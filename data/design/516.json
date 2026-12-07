@@ -1,0 +1,65 @@
+{
+  "id": 516,
+  "name": "Nissan Skyline 2000GT-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No exterior stylist for the C10 hardtop is named in the sources found. Wikipedia's infobox lists Shinichiro Sakurai as designer, but Auto Messe Web describes him as the Skyline's development chief (second to seventh generation), so he is not counted as a stylist.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period price for the two-door KPGC10 found; the 1,540,000 yen quoted by Motor Fan is for the 1969 four-door GT-R."
+    },
+    "latest": {
+      "value": 179200,
+      "currency": "USD",
+      "date": "2022",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Gooding & Company Pebble Beach 2022, lot 45, 1971 car KPGC10-000641, about 59,000 km, described as highly original. A later Bring a Trailer sale (211,000 USD, October 2023) had suspension, exhaust and seat changes."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://carview.yahoo.co.jp/news/detail/d4c266b7ef66da107ea86b5b6080369fb0bce873/",
+      "title": "A letter from the father of the Skyline, vol. 3 (Japanese)",
+      "publisher": "Auto Messe Web via carview!",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2025/https://www.goodingco.com/lot/1971-nissan-skyline-h-t-2000gt-r-hakosuka",
+      "title": "1971 Nissan Skyline H/T 2000GT-R 'Hakosuka'",
+      "publisher": "Gooding Christie's (web.archive.org copy)",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://motor-fan.jp/article/1381150/",
+      "title": "Nissan C110 'Kenmeri' Skyline GT-R (Japanese)",
+      "publisher": "Motor Fan",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1971-nissan-skyline-2000-gt-r-2/",
+      "title": "1971 Nissan Skyline 2000 GT-R",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

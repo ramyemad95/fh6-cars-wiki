@@ -1,0 +1,53 @@
+{
+  "id": 509,
+  "name": "Nissan Skyline GTS-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No exterior stylist for the R31 coupe is named in the sources found. Shinichiro Sakurai and Naganori Ito, listed in Wikipedia's designer field, led development: Nissan says Sakurai chose Ito as his successor partway through the R31 programme.",
+  "price": {
+    "new": {
+      "value": 3400000,
+      "currency": "JPY",
+      "year": 1987,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "New price of the 800-unit GTS-R as quoted by Best Car; tax treatment not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent sale of a road-going GTS-R could be opened. The Group A race car sold by Bonhams is a different version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/JP/HERITAGE/LEGENDS/LEGEND_04/",
+      "title": "Legend 04: Shinichiro Sakurai (Japanese)",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bestcarweb.jp/usedcar/289898?prd=3",
+      "title": "Skyline GTS-R, the car that could not be called GT-R (Japanese)",
+      "publisher": "Best Car Web",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "title": "Nissan Skyline",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

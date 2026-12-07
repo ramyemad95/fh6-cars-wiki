@@ -1,0 +1,53 @@
+{
+  "id": 505,
+  "name": "Nissan S-Cargo",
+  "designers": [
+    {
+      "name": "Jim Shimizu",
+      "role": "base car designer (Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox names Jim Shimizu as designer of the standard S-Cargo. The Forza Edition body kit and mid-engine V6 layout are a game creation."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "The Forza Edition is a Forza creation, so only the base van's design is credited. AutoZine says the S-Cargo came from the same team as the other Pike cars but was not penned by Naoki Sakai.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Forza Edition is a game-only variant that was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Forza Edition is a game-only variant; prices of the standard S-Cargo are in record 508."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_S-Cargo",
+      "title": "Nissan S-Cargo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autozine.org/Archive/Nissan/classic/Be1.html",
+      "title": "Nissan Be-1, Pao, Figaro & S-Cargo",
+      "publisher": "AutoZine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

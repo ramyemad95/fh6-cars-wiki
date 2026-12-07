@@ -1,0 +1,63 @@
+{
+  "id": 515,
+  "name": "Nissan Skyline H/T 2000GT-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No exterior stylist for the C110 is named in the sources found. Wikipedia's infobox lists Shinichiro Sakurai as designer, but Auto Messe Web describes him as the Skyline's development chief (second to seventh generation), so he is not counted as a stylist. The same article says Sakurai did not much like the C110's styling.",
+  "price": {
+    "new": {
+      "value": 1630000,
+      "currency": "JPY",
+      "year": 1973,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "KPGC110 GT-R launch price as given by Motor Fan; tax treatment not stated."
+    },
+    "latest": {
+      "value": 176000,
+      "currency": "USD",
+      "date": "2015",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2015, lot 303, 1973 Kenmeri GT-R, shown as sold."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://carview.yahoo.co.jp/news/detail/d4c266b7ef66da107ea86b5b6080369fb0bce873/",
+      "title": "A letter from the father of the Skyline, vol. 3 (Japanese)",
+      "publisher": "Auto Messe Web via carview!",
+      "type": "press"
+    },
+    {
+      "url": "https://motor-fan.jp/article/1381150/",
+      "title": "Nissan C110 'Kenmeri' Skyline GT-R, 1,630,000 yen (Japanese)",
+      "publisher": "Motor Fan",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r155-1973-nissan-skyline-ht-2000gtr-kenmeri/",
+      "title": "1973 Nissan Skyline H/T 2000GT-R 'Kenmeri'",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

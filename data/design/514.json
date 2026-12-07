@@ -1,0 +1,55 @@
+{
+  "id": 514,
+  "name": "Nissan Skyline 2000 Turbo RS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No exterior stylist for the R30 is named in the sources found. Wikipedia's infobox lists Shinichiro Sakurai as designer, but Auto Messe Web describes him as the Skyline's development chief (second to seventh generation), so he is not counted as a stylist.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motor Fan quotes 2,356,000 yen for the Turbo RS added in February 1983 but does not say whether that is the two-door hardtop or the four-door sedan, so it is not recorded."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of an unmodified Turbo RS found: Collecting Cars sold a 1983 hardtop with a replaced close-ratio gearbox and aftermarket wheels for 36,000 AUD in November 2022 (reported by Kuruma News)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://carview.yahoo.co.jp/news/detail/d4c266b7ef66da107ea86b5b6080369fb0bce873/",
+      "title": "A letter from the father of the Skyline, vol. 3 (Japanese)",
+      "publisher": "Auto Messe Web via carview!",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "title": "Nissan Skyline",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://motor-fan.jp/article/254691/",
+      "title": "R30 Skyline 2000 Turbo RS (Japanese)",
+      "publisher": "Motor Fan",
+      "type": "press"
+    },
+    {
+      "url": "https://kuruma-news.jp/post/585277",
+      "title": "1983 Skyline RS Turbo sold in Australia (Japanese)",
+      "publisher": "Kuruma News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 508,
+  "name": "Nissan S-Cargo",
+  "designers": [
+    {
+      "name": "Jim Shimizu",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Only the Wikipedia infobox credits him for the S-Cargo."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "AutoZine says the S-Cargo came from the same team as the other Pike cars but was not penned by Naoki Sakai.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's roof cannot be determined and the two were priced differently. Motor Fan gives 1,220,000 yen standard roof and 1,330,000 yen canvas top; Gulliver's catalogue gives 1,132,000 and 1,234,000 yen including tax. Sources: https://motor-fan.jp/article/292037/ https://221616.com/catalog/nissan/scargo/198901_199106/152487/"
+    },
+    "latest": {
+      "value": 3456,
+      "currency": "GBP",
+      "date": "2026-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Anglia Car Auctions, 22-23 August 2026, lot 571: 1990 car, 190,879 km, result including premium; the listing does not say which roof it has."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_S-Cargo",
+      "title": "Nissan S-Cargo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autozine.org/Archive/Nissan/classic/Be1.html",
+      "title": "Nissan Be-1, Pao, Figaro & S-Cargo",
+      "publisher": "AutoZine",
+      "type": "press"
+    },
+    {
+      "url": "https://motor-fan.jp/article/292037/",
+      "title": "Nissan Pike car No.2 Pao, from 1,385,000 yen (Japanese)",
+      "publisher": "Motor Fan",
+      "type": "press"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/scargo/198901_199106/152487/",
+      "title": "S-Cargo standard roof catalogue entry (Japanese)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://angliacarauctions.co.uk/auctions/2774-22-Aug-2026/15448~12-1990-nissan-s-cargo",
+      "title": "1990 Nissan S-Cargo",
+      "publisher": "Anglia Car Auctions",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,98 @@
+{
+  "id": 507,
+  "name": "Nissan PAO",
+  "designers": [
+    {
+      "name": "Naoki Sakai",
+      "role": "product designer, co-creator",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "AutoZine says Nissan worked with Naoki Sakai again to create the Pao; Wikipedia says the design is usually credited to him. In an Openers interview Sakai and Nissan's Jun Shimizu recall developing its concept together."
+    },
+    {
+      "name": "Yoshiro Kobata",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Listed in the designer field of the English Wikipedia infobox (the Japanese edition also lists him)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "Openers quotes Jun Shimizu, Nissan's design director at the time, on Sakai proposing a 'Banana Republic and Paris-Dakar' theme.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's roof cannot be determined and the two were priced differently. Motor Fan gives 1,440,000 yen for the standard-roof 3-speed automatic and 100,000 yen more for the canvas top; Gulliver's catalogue lists the canvas-top automatic at 1,357,000 yen including tax, which conflicts. Sources: https://motor-fan.jp/article/292037/ https://www.caranddriver.co.jp/culture/87870/"
+    },
+    "latest": {
+      "value": 5700,
+      "currency": "USD",
+      "date": "2026-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        6
+      ],
+      "note": "Bring a Trailer, sold 11 June 2026: 1990 car, three-speed automatic, power fabric sunroof, about 122,000 km, located in Canada; winning bid."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.autozine.org/Archive/Nissan/classic/Be1.html",
+      "title": "Nissan Be-1, Pao, Figaro & S-Cargo",
+      "publisher": "AutoZine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Pao",
+      "title": "Nissan Pao",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://openers.jp/en/car/car_features/19437",
+      "title": "The Story Behind Nissan Pike Cars: The PAO and FIGARO",
+      "publisher": "Openers",
+      "type": "press"
+    },
+    {
+      "url": "https://motor-fan.jp/article/292037/",
+      "title": "Nissan Pike car No.2 Pao, from 1,385,000 yen (Japanese)",
+      "publisher": "Motor Fan",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.co.jp/culture/87870/",
+      "title": "Reprinted catalogue: 1989 Nissan Pao (Japanese)",
+      "publisher": "Car and Driver Japan",
+      "type": "press"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/pao/198901_199102/1502932/",
+      "title": "Pao canvas top catalogue entry (Japanese)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1990-nissan-pao-18/",
+      "title": "1990 Nissan Pao",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

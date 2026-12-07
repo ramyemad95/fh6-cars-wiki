@@ -1,0 +1,56 @@
+{
+  "id": 512,
+  "name": "Nissan #11 Tomica Skyline Turbo Super Silhouette",
+  "designers": [
+    {
+      "name": "Takuya Yura",
+      "role": "body designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's infobox names Takuya Yura of Mooncraft as designer; a Japanese enthusiast blog says he did the body design."
+    }
+  ],
+  "design_house": {
+    "value": "Mooncraft (bodywork)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia credits the bodywork to Mooncraft."
+  },
+  "design_note": "Wikipedia says the car combines a space frame built by Nova Engineering with Mooncraft bodywork, styled to share design elements with the road-going R30 Skyline RS.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works race car with no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_RS_Silhouette_Formula",
+      "title": "Nissan Skyline RS Silhouette Formula",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ameblo.jp/solid-kenken/entry-12518076925.html",
+      "title": "Nissan Skyline Gr.5 (Japanese)",
+      "publisher": "Ameba blog",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

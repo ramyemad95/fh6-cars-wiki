@@ -1,0 +1,47 @@
+{
+  "id": 513,
+  "name": "Nissan 240RS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No individual designer is named in the sources found; Wikipedia says Nissan designed and developed the 240RS for Group B rallying.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found for this competition model."
+    },
+    "latest": {
+      "value": 214560,
+      "currency": "EUR",
+      "date": "2021",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Artcurial, Automobiles sur les Champs, Paris: a 1986 Nissan 240 RS, as reported in Artcurial's own sale article, which does not say how fees are counted. A 2023 Iconic Auctioneers result could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_240RS",
+      "title": "Nissan 240RS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.artcurial.com/articles/franc-succes-pour-la-nouvelle-edition-dautomobiles-sur-les-champs-avec-pres-de-6-meu",
+      "title": "Automobiles sur les Champs results article (French)",
+      "publisher": "Artcurial",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
