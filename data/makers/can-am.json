@@ -1,0 +1,123 @@
+{
+  "slug": "can-am",
+  "name": "Can-Am",
+  "kind": "brand",
+  "founded": {
+    "value": "1972",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: created as a Bombardier subsidiary in 1972 making motocross and enduro motorcycles; the ATV/side-by-side line took the Can-Am name in 2007 (BRP entered ATVs in 1998)."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "A Bombardier Inc. brand; no individual founder named for the Can-Am name (Bombardier itself was founded by Joseph-Armand Bombardier in 1942)."
+  },
+  "origin": {
+    "value": "Valcourt, Quebec, Canada",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Bombardier's home town; Wikipedia calls Can-Am a Canadian subsidiary of BRP."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Can-Am motorcycles ended with the 1987 model year; the brand continues on off-road vehicles (the game car is a Maverick side-by-side) and Spyder roadsters."
+  },
+  "parent_now": {
+    "value": "BRP Inc. (Bombardier Recreational Products)",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "ownership": [
+    {
+      "owner": "Bombardier Inc.",
+      "from": 1972,
+      "to": 2003,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Licensed the motorcycle brand to Armstrong-CCM (England) in 1983."
+    },
+    {
+      "owner": "BRP Inc. (spun off 2003; investors Bain Capital, the Bombardier-Beaudoin family and Caisse de depot et placement du Quebec)",
+      "from": 2003,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1972,
+      "fact": "Bombardier created Can-Am to build high-performance motocross and enduro motorcycles with Rotax engines.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1974,
+      "fact": "Gary Jones won the US 250cc AMA motocross national championship on a Can-Am.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1983,
+      "fact": "Bombardier licensed the motorcycle brand to Armstrong-CCM of Lancashire; 1987 was the last Can-Am motorcycle model year.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "BRP entered the ATV market with a prototype Traxter; its DS650 later won the quad class of the 2004 Dakar Rally.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "BRP renamed its ATV line Can-Am and launched the three-wheeled Spyder roadster, its first road vehicle.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "summary": "Can-Am is a Canadian brand of Bombardier, now BRP. It started in 1972 with competition motorcycles and since 2007 has been BRP's name for ATVs, side-by-sides and Spyder three-wheelers.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Can-Am_Off-Road",
+      "title": "Can-Am Off-Road - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombardier_Recreational_Products",
+      "title": "Bombardier Recreational Products - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

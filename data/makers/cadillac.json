@@ -1,0 +1,131 @@
+{
+  "slug": "cadillac",
+  "name": "Cadillac",
+  "kind": "brand",
+  "founded": {
+    "value": "1902",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Cadillac Automobile Company established 22 August 1902 from the remnants of the Henry Ford Company; the first cars were finished in October 1902."
+  },
+  "founders": {
+    "value": [
+      "Henry M. Leland"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Leland, an engineer called in to appraise the Henry Ford Company plant, persuaded its backers William Murphy and Lemuel Bowen to keep building cars."
+  },
+  "origin": {
+    "value": "Detroit, Michigan, United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Named after Antoine de la Mothe Cadillac, who founded Detroit; built in the former Henry Ford Company factory."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "General Motors",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "GM's luxury division."
+  },
+  "ownership": [
+    {
+      "owner": "Cadillac Automobile Company / Cadillac Motor Company (Leland and backers)",
+      "from": 1902,
+      "to": 1909,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Merged with Leland & Faulconer Manufacturing in 1905."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1909,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bought on 29 July 1909 (Wikipedia); GM's own history lists Cadillac among Durant's 1909 acquisitions."
+    }
+  ],
+  "history": [
+    {
+      "year": 1902,
+      "fact": "Formed from the remnants of the Henry Ford Company after Ford left; named after the founder of Detroit.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1903,
+      "fact": "Showed its single-cylinder cars at the New York Auto Show and took over 2,000 firm orders.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1908,
+      "fact": "Won the Dewar Trophy in Britain for interchangeable precision parts.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1909,
+      "fact": "General Motors bought Cadillac and made it the prestige division.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1912,
+      "fact": "First maker to build in an electrical system for starting, ignition and lighting.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1930,
+      "fact": "Introduced the first V-16 engine.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Cadillac was formed in 1902 by Henry Leland from the remains of the Henry Ford Company and became known for precision manufacturing. General Motors bought it in 1909 and it is GM's luxury division.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac",
+      "title": "Cadillac - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.gm.com/heritage/durant",
+      "title": "GM Founder William Durant's Story",
+      "publisher": "General Motors",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

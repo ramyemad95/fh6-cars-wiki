@@ -1,0 +1,153 @@
+{
+  "slug": "de-tomaso",
+  "name": "De Tomaso",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1959",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "founders": {
+    "value": [
+      "Alejandro de Tomaso"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Argentine-born racing driver; most early funding came from Amory Haskell Jr."
+  },
+  "origin": {
+    "value": "Modena, Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Went into voluntary liquidation in 2004; brand bought in 2015 by Hong Kong-based Ideal Team Ventures and relaunched with the P72 in 2019."
+  },
+  "parent_now": {
+    "value": "Ideal Team Ventures (Hong Kong)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia's lead says the brand was acquired in 2014; the sale was approved by an Italian bankruptcy court in April 2015 for EUR 1,050,000."
+  },
+  "ownership": [
+    {
+      "owner": "Alejandro de Tomaso",
+      "from": 1959,
+      "to": 1971,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Ford Motor Company (84% stake)",
+      "from": 1971,
+      "to": 1974,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "De Tomaso held the balance. The Pantera section says Ford bought all the shares in 1973; the lead says 84% from 1971. Ford sold its stake back in 1974."
+    },
+    {
+      "owner": "Alejandro de Tomaso",
+      "from": 1974,
+      "to": 2003,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ford sold back its stake in 1974; de Tomaso died in 2003 and the firm went into voluntary liquidation in June 2004."
+    },
+    {
+      "owner": "Gian Mario Rossignolo (De Tomaso Automobili SpA)",
+      "from": 2009,
+      "to": 2015,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought the trademark in 2009; the company was for sale again from 2012."
+    },
+    {
+      "owner": "Ideal Team Ventures (Hong Kong)",
+      "from": 2015,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1959,
+      "fact": "Argentine racer Alejandro de Tomaso founded the firm in Modena to build sports prototypes and racing cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "The Mangusta, with a Ford V8 and Ghia body, was the first De Tomaso built in significant numbers (about 400).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1971,
+      "fact": "The Pantera, styled by Ghia's Tom Tjaarda, went on sale in the US through Ford's Lincoln-Mercury dealers; 6,128 were built in Modena by 1973.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1976,
+      "fact": "De Tomaso owned Maserati from 1976 to 1993 (Wikipedia's Citroën article dates the Maserati sale to May 1975) and Moto Guzzi from 1973 to 1993.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2004,
+      "fact": "De Tomaso went into voluntary liquidation after the death of its founder in 2003.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "The new De Tomaso brand unveiled the retro-styled P72 sports car at the Goodwood Festival of Speed.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "De Tomaso was founded in Modena in 1959 by Alejandro de Tomaso and is best known for the Mangusta and Pantera. It owned Maserati and Moto Guzzi, was liquidated in 2004 and was revived by Hong Kong owners with the 2019 P72.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso",
+      "title": "De Tomaso - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

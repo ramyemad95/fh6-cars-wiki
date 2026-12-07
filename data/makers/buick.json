@@ -1,0 +1,153 @@
+{
+  "slug": "buick",
+  "name": "Buick",
+  "kind": "brand",
+  "founded": {
+    "value": "1899",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: started by David Dunbar Buick in 1899 (first two cars 1899 and 1900); incorporated as the Buick Motor Company on 19 May 1903 in Detroit."
+  },
+  "founders": {
+    "value": [
+      "David Dunbar Buick"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Walter Marr was chief engineer on the first cars; William C. Durant later built the company up."
+  },
+  "origin": {
+    "value": "Detroit, Michigan, United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Moved to Flint, Michigan in 1904; headquarters moved back to Detroit in 1998 (Wikipedia)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: the oldest surviving American car brand since Oldsmobile ended in 2004."
+  },
+  "parent_now": {
+    "value": "General Motors",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "GM division; positioned as a premium brand between Chevrolet and Cadillac."
+  },
+  "ownership": [
+    {
+      "owner": "David Dunbar Buick (financed by Benjamin Briscoe)",
+      "from": 1899,
+      "to": 1903,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Briscoe sold control in September 1903."
+    },
+    {
+      "owner": "James H. Whiting (Flint Wagon Works)",
+      "from": 1903,
+      "to": 1904,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Moved the firm to Flint; ran out of capital in 1904."
+    },
+    {
+      "owner": "William C. Durant (controlling investor)",
+      "from": 1904,
+      "to": 1908,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM: Durant took over management of Buick in 1904. David Buick sold his stock and left in 1906."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1908,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Durant founded GM in 1908 with Buick as its foundation."
+    }
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "fact": "David Dunbar Buick's firm built the first Buick cars in 1899 and 1900 under chief engineer Walter Marr.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1903,
+      "fact": "Incorporated as the Buick Motor Company on 19 May.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1904,
+      "fact": "William C. Durant took over management; the company moved to Flint and 37 cars were built that year.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1906,
+      "fact": "David Buick sold his stock and left; he died in modest circumstances 25 years later.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1908,
+      "fact": "Buick built 8,820 cars and took the number one sales spot; Durant founded General Motors the same year with Buick as its foundation.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2004,
+      "fact": "With the end of Oldsmobile, Buick became the oldest surviving American car brand.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Buick began with David Dunbar Buick's engine business in 1899 and became America's biggest car seller by 1908 under William Durant. It was the foundation of General Motors, where it is still a premium division.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Buick",
+      "title": "Buick - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.gm.com/heritage/durant",
+      "title": "GM Founder William Durant's Story",
+      "publisher": "General Motors",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

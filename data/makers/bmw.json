@@ -1,0 +1,112 @@
+{
+  "slug": "bmw",
+  "name": "BMW",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1916",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Gustav Otto founded the aircraft-engine firm Otto Flugmaschinenfabrik in 1910; it was reorganised as Bayerische Flugzeugwerke on 18 August 1916 and renamed Bayerische Motoren Werke (BMW) in 1922. The BMW name was first used by Rapp Motorenwerke (founded 1913), renamed BMW GmbH in 1917. BMW's official history page could not be opened (access denied)."
+  },
+  "founders": {
+    "value": [
+      "Gustav Otto (Otto Flugmaschinenfabrik, 1910)",
+      "Karl Rapp (Rapp Motorenwerke, 1913)"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The two firms from which the BMW name and assets descend."
+  },
+  "origin": {
+    "value": "Munich, Germany",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters; Wikipedia says the firm originated in the Kingdom of Bavaria."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "BMW AG is itself the group parent (BMW, Mini, Rolls-Royce, BMW Motorrad); Wikipedia names the Quandt family as long-term shareholder, the rest public."
+  },
+  "ownership": [
+    {
+      "owner": "Quandt family (long-term shareholder; remaining shares public)",
+      "from": 1959,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Herbert and Harald Quandt invested in 1959, saving BMW from bankruptcy and a Daimler-Benz takeover."
+    }
+  ],
+  "history": [
+    {
+      "year": 1916,
+      "fact": "Reorganised as Bayerische Flugzeugwerke (aircraft engines); renamed Bayerische Motoren Werke in 1922.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1928,
+      "fact": "Became a car maker by buying Fahrzeugfabrik Eisenach, which built the Austin 7 under licence as the Dixi; the first car sold as a BMW was the 3/15.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1959,
+      "fact": "Nearly taken over by rival Daimler-Benz; large investment by Herbert and Harald Quandt kept it independent.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1962,
+      "fact": "The New Class compact saloons began BMW's reputation for sporty cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1978,
+      "fact": "The BMW M division released its first road car, the mid-engined M1 supercar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1994,
+      "fact": "Bought the Rover Group; it went badly and in 2000 BMW sold most Rover brands but kept Mini (it also acquired the Rolls-Royce brand rights in 1998).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "BMW grew out of Bavarian aircraft-engine makers and has been a Munich car and motorcycle maker since 1928. It was saved from a takeover in 1959 by the Quandt family, who remain long-term shareholders, and now owns the Mini and Rolls-Royce brands.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW",
+      "title": "BMW - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

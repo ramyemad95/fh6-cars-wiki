@@ -1,0 +1,125 @@
+{
+  "slug": "datsun",
+  "name": "Datsun",
+  "kind": "brand",
+  "founded": {
+    "value": "1931",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: the small 'Datson' car appeared in 1931 from DAT Automobile Manufacturing; the DAT car itself dates from 1914. The name became 'Datsun' in 1933 in one passage, and when Nissan took control of DAT in 1934 in the lead paragraph (the article conflicts with itself)."
+  },
+  "founders": {
+    "value": [
+      "Kenjiro Den",
+      "Rokuro Aoyama",
+      "Meitaro Takeuchi"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The partners whose initials form 'DAT' (Kaishinsha Motorcar Works, 1914)."
+  },
+  "origin": {
+    "value": "Japan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "DAT car built in Tokyo (Azabu-Hiroo); later made by Nissan at Yokohama."
+  },
+  "status": {
+    "value": "brand retired (2022)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Phased out in March 1986, relaunched June 2013 for low-cost emerging-market cars, discontinued again April 2022."
+  },
+  "parent_now": {
+    "value": "Nissan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Brand owned by Nissan; no longer used."
+  },
+  "ownership": [
+    {
+      "owner": "DAT Motorcar Co. / DAT Automobile Manufacturing Co.",
+      "from": 1914,
+      "to": 1934,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Kaishinsha Motorcar Works (1914), renamed DAT Motorcar Co. in 1925, merged 1926 with Jitsuyo Jidosha."
+    },
+    {
+      "owner": "Nissan",
+      "from": 1934,
+      "to": 2022,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Nissan took control of DAT in 1934."
+    }
+  ],
+  "history": [
+    {
+      "year": 1914,
+      "fact": "The DAT car was built in Tokyo; its name came from the initials of partners Den, Aoyama and Takeuchi.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "The 495 cc 'Datson' (son of DAT) was built for a new Japanese licence-free class; about ten were sold that year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1958,
+      "fact": "Datsun entered the American market with sales in California.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "Nissan phased out the Datsun brand in March, after the name was best known for the 510, Fairlady roadsters and Z cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2013,
+      "fact": "Nissan relaunched Datsun in June as a low-cost brand for emerging markets.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2022,
+      "fact": "Nissan discontinued the struggling brand in April.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Datsun began as the small-car name of Japan's DAT company in the early 1930s and was owned by Nissan from 1934. Famous for the 510 and Z cars, it was retired in 1986, revived in 2013 for emerging markets and dropped again in 2022.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun",
+      "title": "Datsun - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

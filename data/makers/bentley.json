@@ -1,0 +1,160 @@
+{
+  "slug": "bentley",
+  "name": "Bentley",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1919",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Bentley: Bentley Motors was established by October 1919; the first production car left the factory in September 1921."
+  },
+  "founders": {
+    "value": [
+      "W. O. Bentley"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Walter Owen Bentley."
+  },
+  "origin": {
+    "value": "Cricklewood, London, England",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia: founded in Cricklewood, North London. Bentley says the company is located in Crewe, England (production moved to Crewe in 1946)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Volkswagen AG (Volkswagen Group)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Bentley: owned by Volkswagen AG since 1998. Wikipedia adds it has been consolidated under Audi since 2022."
+  },
+  "ownership": [
+    {
+      "owner": "W. O. Bentley / Bentley Motors (independent)",
+      "from": 1919,
+      "to": 1931,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bentley: financial difficulty; Rolls-Royce bought it in 1931 (Wikipedia: Bentley was then in receivership)."
+    },
+    {
+      "owner": "Rolls-Royce",
+      "from": 1931,
+      "to": 1971,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Production moved to Derby, then Crewe in 1946. In 1971 Rolls-Royce went into receivership and was nationalised."
+    },
+    {
+      "owner": "Rolls-Royce Motors Limited (split from Rolls-Royce)",
+      "from": 1971,
+      "to": 1980,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: the 1971 break-up created Rolls-Royce Motors, which stayed independent until Vickers bought it in August 1980. 'from' is the year of the receivership; the exact split year is not given in the source."
+    },
+    {
+      "owner": "Vickers plc",
+      "from": 1980,
+      "to": 1998,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bought Rolls-Royce Motors in August 1980."
+    },
+    {
+      "owner": "Volkswagen AG (Volkswagen Group)",
+      "from": 1998,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bentley and Rolls-Royce became separate companies again after 67 years together."
+    }
+  ],
+  "history": [
+    {
+      "year": 1919,
+      "fact": "W. O. Bentley set out to build 'a fast car, a good car, the best in its class'; Bentley Motors was established in October 1919.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1924,
+      "fact": "Won the 24 Hours of Le Mans, then again in 1927, 1928, 1929 and 1930 (the 'Bentley Boys' era).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "Rolls-Royce bought the financially troubled company; production moved to Derby.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1952,
+      "fact": "The R-Type Continental, a Mulliner-bodied coupe, became the fastest four-seater in the world.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "Volkswagen Group took over, Bentley and Rolls-Royce split after 67 years, and the Crewe factory was upgraded.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Bentley was founded by W. O. Bentley in 1919 and won Le Mans five times in the 1920s. Rolls-Royce bought it in 1931, Vickers owned it from 1980, and Volkswagen has owned it since 1998 from its base in Crewe.",
+  "sources": [
+    {
+      "url": "https://www.bentleymedia.com/en/company/heritage",
+      "title": "BENTLEY NEWSROOM: Heritage",
+      "publisher": "Bentley Motors",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley",
+      "title": "Bentley - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

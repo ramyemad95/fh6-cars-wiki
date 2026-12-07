@@ -1,0 +1,111 @@
+{
+  "slug": "delorean",
+  "name": "DeLorean",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1975",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded by John DeLorean in Detroit on 24 October 1975."
+  },
+  "founders": {
+    "value": [
+      "John DeLorean"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Former youngest General Motors executive."
+  },
+  "origin": {
+    "value": "Detroit, Michigan, United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded there; the only factory was in Dunmurry, near Belfast, Northern Ireland."
+  },
+  "status": {
+    "value": "defunct (1982)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Receivership and bankruptcy in 1982. A separate, unrelated DeLorean Motor Company (Texas), founded 1995 by Stephen Wynne, holds the remaining parts stock and name."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The original company was independent; the Texas company is not a successor."
+  },
+  "ownership": [
+    {
+      "owner": "John DeLorean and investors",
+      "from": 1975,
+      "to": 1982,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Funded by Bank of America loans, private investors (including Johnny Carson), a dealer investment programme and about 120 million dollars of 200 million startup cost from the British Government (The Times, via Wikipedia)."
+    }
+  ],
+  "history": [
+    {
+      "year": 1975,
+      "fact": "John DeLorean founded the company in Detroit on 24 October.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1978,
+      "fact": "Construction began in October on the Dunmurry plant, backed by the UK Government to create jobs in Northern Ireland.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1981,
+      "fact": "After engineering delays the assembly line started in early 1981 and the stainless-steel, gull-wing DeLorean DMC-12 went on sale.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1982,
+      "fact": "The company went into receivership and then bankruptcy; John DeLorean was arrested in an FBI sting in October and later acquitted on grounds of entrapment.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1985,
+      "fact": "The DeLorean became a movie star as the time machine in Back to the Future, after the company had closed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1995,
+      "fact": "Stephen Wynne founded the unrelated DeLorean Motor Company (Texas) in Humble, Texas.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "John DeLorean founded the company in 1975 and built one car, the stainless-steel DMC-12, in Northern Ireland from 1981 to 1982. It collapsed in 1982 and was later made famous by Back to the Future.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/DeLorean_Motor_Company",
+      "title": "DeLorean Motor Company - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

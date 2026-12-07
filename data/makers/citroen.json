@@ -1,0 +1,136 @@
+{
+  "slug": "citroen",
+  "name": "Citroën",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1919",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Automobiles Citroën founded 4 June 1919; the first Type A customer delivery was 7 July 1919. André Citroën's gear business dates from 1900-1901."
+  },
+  "founders": {
+    "value": [
+      "André Citroën"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Paris, France",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "First cars built at Quai de Javel, Vaugirard, Paris."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "A brand of Stellantis."
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Owned by Stellantis since 2021."
+  },
+  "ownership": [
+    {
+      "owner": "André Citroën",
+      "from": 1919,
+      "to": 1934,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Filed for bankruptcy in December 1934; Wikipedia also says the firm 'remained independent until 1935'."
+    },
+    {
+      "owner": "Michelin",
+      "from": 1934,
+      "to": 1974,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Michelin, the largest creditor, became principal shareholder within a month of the December 1934 bankruptcy; in June 1974 it agreed to transfer control to Peugeot."
+    },
+    {
+      "owner": "Peugeot S.A. / PSA Group (PSA Peugeot Citroën)",
+      "from": 1974,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Peugeot took 38.2% in December 1974 and 89.95% on 9 April 1976, creating PSA."
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Formed by the 2021 merger of FCA and PSA Group."
+    }
+  ],
+  "history": [
+    {
+      "year": 1919,
+      "fact": "André Citroën, who had built armaments in World War I, launched the Type A, France's answer to mass-produced light cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1934,
+      "fact": "Launched the Traction Avant, the first mass-produced front-wheel-drive car with a unitary body and four-wheel independent suspension; costs sent the firm bankrupt in December and Michelin took over.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1955,
+      "fact": "Introduced the DS, the first mass-produced car with modern disc brakes (hydropneumatic suspension came in 1954).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1976,
+      "fact": "Peugeot raised its stake to 89.95%, forming the PSA group.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Became a Stellantis brand after the FCA and PSA merger.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Citroën was founded in 1919 by André Citroën and became known for innovations such as the Traction Avant and DS. It went bankrupt in 1934 and passed to Michelin, then Peugeot in 1976, and is now part of Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn",
+      "title": "Citroën - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

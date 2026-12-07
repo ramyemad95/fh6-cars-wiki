@@ -1,0 +1,90 @@
+{
+  "slug": "casey-currie-motorsports",
+  "name": "Casey Currie Motorsports",
+  "kind": "race_builder",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No source opened states when the team or company was founded."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The sources are about driver and team owner Casey Currie; none states who founded the company."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Casey Currie grew up in Anaheim Hills, California (KMC Wheels), but no source gives the company's base."
+  },
+  "status": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not stated in the sources opened."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent racing team; no parent named."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2010,
+      "fact": "Casey Currie won the Pro Light championship in the Traxxas TORC short course series; at 22 he had become the youngest team owner in short course racing.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Currie won the Baja 1000 in the Ultra4 class in a Trophy Jeep.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Per a KMC Wheels profile (dated 1 January 2021), Currie had brought build work in-house and could build several race vehicles and custom Jeeps for racing and non-race events.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "Casey Currie, with Sean Berriman, won the UTV category at the Dakar Rally for Monster Energy Can-Am, the first American Dakar winner (alongside Ricky Brabec on bikes).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "summary": "Casey Currie Motorsports is the off-road racing and Jeep-building outfit of driver Casey Currie. The sources found describe Currie's results (2010 TORC Pro Light title, 2017 Baja 1000 Ultra4 win, 2020 Dakar UTV win) but not the company's own founding or ownership.",
+  "sources": [
+    {
+      "url": "https://www.kmcwheels.com/athletes/casey-currie",
+      "title": "Casey Currie | KMC Wheels (athlete profile)",
+      "publisher": "KMC Wheels",
+      "type": "other"
+    },
+    {
+      "url": "https://www.drivingline.com/articles/casey-currie-joins-the-nitto-racing-family/",
+      "title": "Casey Currie Joins the Nitto Racing Family",
+      "publisher": "DrivingLine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Casey_Currie",
+      "title": "Casey Currie - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

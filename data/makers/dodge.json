@@ -1,0 +1,189 @@
+{
+  "slug": "dodge",
+  "name": "Dodge",
+  "kind": "brand",
+  "founded": {
+    "value": "1900",
+    "confidence": "conflicting",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: Dodge Brothers Company machine shop founded in 1900. Stellantis' chronology says the brothers sold their bicycle business in 1901 to start the machine shop. First Dodge car left the plant on 14 November 1914."
+  },
+  "founders": {
+    "value": [
+      "John Francis Dodge",
+      "Horace Elgin Dodge"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Detroit, Michigan, United States",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Stellantis: the brothers started what became the largest machine shop in Detroit; the main plant ran in Hamtramck."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Brand of Stellantis; Ram and Viper were split off in 2011."
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Based in Auburn Hills, Michigan."
+  },
+  "ownership": [
+    {
+      "owner": "John and Horace Dodge (then their widows)",
+      "from": 1900,
+      "to": 1925,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Both brothers died in 1920; the families sold in 1925. 'from' follows Wikipedia (1900); Stellantis implies 1901."
+    },
+    {
+      "owner": "Dillon, Read & Co. (New York bankers' consortium)",
+      "from": 1925,
+      "to": 1928,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stellantis: bought for 146 million dollars."
+    },
+    {
+      "owner": "Chrysler Corporation",
+      "from": 1928,
+      "to": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bought for 170 million dollars on 30 July 1928 (Stellantis)."
+    },
+    {
+      "owner": "DaimlerChrysler",
+      "from": 1998,
+      "to": 2007,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Chrysler merged with Daimler-Benz in 1998."
+    },
+    {
+      "owner": "Cerberus Capital Management (Chrysler)",
+      "from": 2007,
+      "to": 2009,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Chrysler filed for Chapter 11 on 1 May 2009."
+    },
+    {
+      "owner": "Fiat / Fiat Chrysler Automobiles",
+      "from": 2009,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Fiat took Chrysler in June 2009; the group became FCA in 2014."
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Formed by the FCA and PSA merger."
+    }
+  ],
+  "history": [
+    {
+      "year": 1914,
+      "fact": "The Dodge brothers, who had supplied Ford engines and transmissions, gave up Ford work and built their own car, the first with an all-steel body.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1916,
+      "fact": "Dodge supplied 150 cars to the US Army for the Pershing expedition against Pancho Villa.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1920,
+      "fact": "Both Dodge brothers died of influenza in 1920, John in January and Horace in December.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1928,
+      "fact": "Chrysler bought Dodge Brothers for 170 million dollars.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1963,
+      "fact": "Dodge built the Dart compact from 1963 to 1976, and the Coronet and Charger midsize cars from 1965.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "Chrysler's bankruptcy ended with Fiat taking over; Dodge split off Ram and Viper in 2011.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "The Dodge brothers made parts for early Ford cars before building their own from 1914. After they died in 1920, Dodge was sold to bankers in 1925 and to Chrysler in 1928, and is now a Stellantis performance brand.",
+  "sources": [
+    {
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=16096&fIId=15776&mid=171",
+      "title": "100 Years of Dodge: Dodge Brand 100-Year Chronology",
+      "publisher": "Stellantis North America Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge",
+      "title": "Dodge - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

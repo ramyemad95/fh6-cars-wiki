@@ -1,0 +1,129 @@
+{
+  "slug": "chevrolet",
+  "name": "Chevrolet",
+  "kind": "brand",
+  "founded": {
+    "value": "1911",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Chevrolet Motor Car Company started 3 November 1911 (incorporated 8 November per Wikipedia)."
+  },
+  "founders": {
+    "value": [
+      "Louis Chevrolet",
+      "William C. Durant",
+      "Arthur Chevrolet"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "GM's heritage page credits Durant and Louis Chevrolet; Wikipedia adds Louis's brother Arthur and investment partners."
+  },
+  "origin": {
+    "value": "Flint, Michigan, United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "First factory location (Wilcox and Kearsley Streets, Flint); Wikipedia also names Detroit as the base of later headquarters."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "General Motors",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Division of GM since 1918."
+  },
+  "ownership": [
+    {
+      "owner": "Chevrolet Motor Car Company (Louis Chevrolet, William Durant and investors)",
+      "from": 1911,
+      "to": 1918,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Louis Chevrolet sold his share to Durant in 1914. Durant used Chevrolet to regain control of GM (GM: announced in 1916)."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1918,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Reverse merger on 2 May 1918 made Chevrolet a GM division."
+    }
+  ],
+  "history": [
+    {
+      "year": 1911,
+      "fact": "Founded by racer Louis Chevrolet and ousted GM founder William Durant; the brand was named after Louis.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1913,
+      "fact": "First production Chevrolet, the Series C Classic Six, appeared (1913 model, shown at the New York auto show in autumn 1912).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1914,
+      "fact": "Introduced the bowtie logo; launched two models with the first valve-in-head engine; Louis Chevrolet sold his share to Durant after design disagreements.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1916,
+      "fact": "Chevrolet's profits let Durant gain a controlling interest in General Motors and become its president again.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1918,
+      "fact": "Chevrolet merged into GM as a separate division after the reverse merger.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Chevrolet was founded in 1911 by Louis Chevrolet and William Durant. Durant used its success to retake General Motors, which absorbed Chevrolet in 1918; it became GM's volume brand.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet",
+      "title": "Chevrolet - Wikipedia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.gm.com/heritage/durant",
+      "title": "GM Founder William Durant's Story",
+      "publisher": "General Motors",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
