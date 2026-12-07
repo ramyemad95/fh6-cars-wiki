@@ -1,0 +1,54 @@
+{
+  "id": 281,
+  "name": "Hennessey Venom GT",
+  "designers": [
+    {
+      "name": "Steve Everitt",
+      "role": "designer (penned the concept)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Drive (Australia, 20 Nov 2007, opened via web.archive.org copy) quotes Hennessey's announcement: 'Penned by British auto designer, Steve Everitt, the Venom GT'. That was the 2007 concept announcement; Wikipedia's infobox repeats the credit and cites the same article, so it is not independent. Whether he drew the 2012 production coupe's final shape is not stated."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources opened."
+  },
+  "design_note": "Hennessey announced the Venom GT in 2007 as a concept 'penned by British auto designer Steve Everitt'. Wikipedia says the production car is a heavily modified Lotus Elise/Exige chassis and body, Hennessey not being associated with Lotus Cars.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Figures seen were only 'about $1.5 million' (Motor1) and a 2012 base price of $1.1 million in a CNN gallery that could not be opened (HTTP 503); no opened source gives an exact list price for the 2012 coupe."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motor1 reports a 2014 car with 745 miles advertised at 1.25 million USD, which is an asking price, not a sale. Wikipedia mentions an 800,000 USD Barrett-Jackson sale (2017) of the Spyder, a different body and a Wikipedia-only claim."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://www.drive.com.au/news/hennessey-set-to-produce-a-veyron-slayer/",
+      "title": "Hennessey set to produce a Veyron slayer",
+      "publisher": "Drive (Australia)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hennessey_Venom_GT",
+      "title": "Hennessey Venom GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

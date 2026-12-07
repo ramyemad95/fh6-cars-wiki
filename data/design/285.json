@@ -1,0 +1,74 @@
+{
+  "id": 285,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "Dai Hara",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese Nostalgic Car calls him 'exterior designer Dai Hara' (July 2022); Wikipedia's FL5 infobox lists him as designer and cites that article, so the two are not independent. Covers the FL5 (2023) Civic Type R."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not stated in the sources opened; Honda's US reveal release names no designer."
+  },
+  "design_note": "Honda's US reveal release (2022) names no designer. The only credit found is Japanese Nostalgic Car's 'exterior designer Dai Hara'. Wikipedia calls the FL5 less aggressive in design than its predecessor, with smaller vents and fewer decorative elements.",
+  "price": {
+    "new": {
+      "value": 43990,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1, 28 Oct 2022: 2023 Civic Type R starts at 43,990 USD including the 1,095 USD destination charge."
+    },
+    "latest": {
+      "value": 47395,
+      "currency": "USD",
+      "date": "2026-09",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "Honda release of 9 Sep 2026: 2026 Civic Type R (6-speed manual) MSRP 47,395 USD; 48,690 USD with the 1,295 USD destination charge; excludes tax, license, registration, options."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R_(FL5)",
+      "title": "Honda Civic Type R (FL5)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://japanesenostalgiccar.com/2023-honda-civic-type-r-30th-anniversary/",
+      "title": "30 years of Type R, 50 years of Civic converge into Honda's next masterpiece",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/619058/civic-type-r-price-starts-at/",
+      "title": "2023 Honda Civic Type R Price Starts At $43,990",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-bb136e6e7af7ccb6b0336e10d811139a-2026-honda-civic-type-r-pricing-and-epa-ratings-september",
+      "title": "2026 Honda Civic Type R Pricing and EPA Ratings",
+      "publisher": "American Honda (Honda News)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

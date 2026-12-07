@@ -1,0 +1,87 @@
+{
+  "id": 256,
+  "name": "Ford Thunderbird",
+  "designers": [
+    {
+      "name": "Bill Boyer",
+      "role": "designer (1955 Thunderbird)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia infobox lists him; MotorCities: 'The Ford Thunderbird for 1955 was designed by Bill Boyer'; Ate Up With Motor: Hershey 'assigned' the car to 'a young designer named Bill Boyer', who said several other stylists helped. Covers the original 1955 body, which the 1957 car restyles."
+    },
+    {
+      "name": "Frank Hershey",
+      "role": "head of Ford Division studios (infobox designer)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia infobox lists him as designer; Ate Up With Motor says he headed the Ford Division studios, started the project and later claimed that only he and Boyer worked on it, which Boyer disputed. Credit disputed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford's own styling studios under George Walker (per Ate Up With Motor); no outside design house."
+  },
+  "design_note": "The two-seat Thunderbird was styled at Ford in 1953-54; the 1957 model is a mild restyle (new trunk lid, larger grille and bumper, sharper fins per Muscle Car Facts) and no separate designer for the 1957 changes is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found for this exact car. Muscle Car Facts lists an 'Original Base Price' of $3,458 under the 312ci/300 hp car (not the 270 hp E-code the game models), and Ate Up With Motor gives only 1955 ($2,695, quickly raised to $2,944) and 1956 ($3,163) base prices; no source opened gives the 1957 E-code price."
+    },
+    "latest": {
+      "value": 63300,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer, 1957 Thunderbird convertible with E-code 312 V8 (page says one of about 1,499 built with it), sold 6 November 2026; page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Thunderbird_(first_generation)",
+      "title": "Ford Thunderbird (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorcities.org/story-of-the-week/2026/the-1955-ford-thunderbird-an-iconic-design",
+      "title": "The 1955 Ford Thunderbird: An Iconic Design",
+      "publisher": "MotorCities (Automotive National Heritage Area)",
+      "type": "other"
+    },
+    {
+      "url": "https://ateupwithmotor.com/model-histories/1955-1957-ford-thunderbird/",
+      "title": "Little Bird: The 1955-1957 Ford Thunderbird",
+      "publisher": "Ate Up With Motor",
+      "type": "other"
+    },
+    {
+      "url": "https://www.musclecarfacts.com/?p=317",
+      "title": "1957 Ford Thunderbird",
+      "publisher": "Muscle Car Facts",
+      "type": "other"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1957-ford-thunderbird-478/",
+      "title": "1957 Ford Thunderbird E-Code",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

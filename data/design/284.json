@@ -1,0 +1,57 @@
+{
+  "id": 284,
+  "name": "Holden Monaro GTS 327",
+  "designers": [
+    {
+      "name": "John Schinella",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Holden Monaro infobox lists 'designer = John Schinella (HK)', citing a Sydney Morning Herald article that could not be opened (blocked), so the role word is unverified. Covers the first-generation HK body that the GTS 327 uses."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not stated in the sources opened (Holden is the maker)."
+  },
+  "design_note": "Wikipedia says the Monaro's styling was unique but used GM cues, a 'coke bottle' look similar to the Camaro, Corvair and Nova coupes of the late 1960s. Schinella's credit comes only from the infobox.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page with the 1968 GTS 327 list price was opened."
+    },
+    "latest": {
+      "value": 330000,
+      "currency": "AUD",
+      "date": "2022-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motorious (3 Mar 2022): 1968 HK GTS 327 'Bathurst' coupe, 57,593 miles, numbers-matching and unrestored, sold at Lloyds (Australia) for 330,000 AUD, under a 500,000 estimate some had floated; the article does not say whether the buyer's premium is included. Search summaries mention a 302,000 AUD Shannons record and other figures; those pages were not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Monaro",
+      "title": "Holden Monaro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorious.com/articles/news/holden-hk-gts-monaro",
+      "title": "1968 Holden HK GTS Monaro Auctions For Less Than Expected",
+      "publisher": "Motorious",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

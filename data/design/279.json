@@ -1,0 +1,55 @@
+{
+  "id": 279,
+  "name": "Hennessey Venom F5",
+  "designers": [],
+  "design_house": {
+    "value": "Hennessey Special Vehicles (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Motor1 credits Hennessey Special Vehicles' own team with developing the design; Wikipedia says Hennessey contracted Delta Motorsport of Silverstone for development of the vehicle (not styling)."
+  },
+  "design_note": "Motor1 says Hennessey Special Vehicles and its team developed the F5's design, with John Hennessey as founder and CEO; CarExpert names no designer. No individual designer is credited in the sources opened.",
+  "price": {
+    "new": {
+      "value": 2100000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CarExpert, 16 Dec 2020: prices start at US$2.1 million for the production car (Wikipedia: initially US$1.6 million, raised to US$2.1 million for the last 12 of the 24 first-run cars; Motor1 2017 quoted a $1.6 million base with about $600,000 of options). Excludes taxes and shipping per search listing only, not confirmed on the page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "All 24 first-run cars sold; no auction result or current list price for the coupe opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.carexpert.com.au/car-news/hennessey-venom-f5-production-model-revealed",
+      "title": "Hennessey Venom F5 production model revealed",
+      "publisher": "CarExpert",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/185382/hennessey-venom-f5-debut-sema/",
+      "title": "Hennessey's 1,600-HP Venom F5 Is Gunning For 300 MPH",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hennessey_Venom_F5",
+      "title": "Hennessey Venom F5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

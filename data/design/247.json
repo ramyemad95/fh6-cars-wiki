@@ -1,0 +1,77 @@
+{
+  "id": 247,
+  "name": "Ford RS200 Evolution",
+  "designers": [
+    {
+      "name": "Tony Southgate",
+      "role": "designer (per Bonhams)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams lot text: 'The design, by Tony Southgate, eventually crystallised as a compact mid-engined coupe'. Racing Car Network says the chassis was 'engineered with input from F1 designer Tony Southgate'; so the credit is for the car's engineering layout, not its styling."
+    }
+  ],
+  "design_house": {
+    "value": "Carrozzeria Ghia",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2,
+      3
+    ],
+    "note": "Wikipedia: composite body 'designed by Ghia'; Bonhams: Ghia 'entrusted with the styling'; Racing Car Network: 'Ghia-styled'. Bodyshells were built by Tickford per Bonhams."
+  },
+  "design_note": "Ford commissioned a bespoke Group B car: Ghia styled the composite body, with the overall design credited to Tony Southgate by Bonhams, and Ford Motorsport Chief Engineer John Wheeler oversaw the project. The Evolution is a later (1986) conversion of 24 cars with the 2.1 L BDT-E engine.",
+  "price": {
+    "new": {
+      "value": 49995,
+      "currency": "GBP",
+      "year": 1985,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the Ford RS200 'originally cost 49,995 pounds in 1985'. That is the standard road car; the 24 Evolution cars were conversions of existing cars, and no separate list price was found."
+    },
+    "latest": {
+      "value": 615500,
+      "currency": "USD",
+      "date": "2023-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2023, lot 221: 1986 RS200 Evolution (one of 24), 'Sold' at $615,500. The page does not say whether the figure includes buyer's premium. Earlier: Bonhams, 2 Dec 2017, a c.1986 Evolution sold for 281,500 pounds including premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_RS200",
+      "title": "Ford RS200",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo23/lots/r0141-1986-ford-rs200-evolution/",
+      "title": "1986 Ford RS200 Evolution (Monterey 2023, lot 221)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/24124/lot/128/c1986-ford-rs200-evolution-group-b-rally-coupe",
+      "title": "c.1986 Ford RS200 Evolution Group B Rally Coupe (Bond Street Sale, 2017, lot 128)",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://racingcarnetwork.com/wiki/ford-rs200",
+      "title": "Ford RS200",
+      "publisher": "Racing Car Network",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

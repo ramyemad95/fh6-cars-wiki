@@ -1,0 +1,37 @@
+{
+  "id": 278,
+  "name": "GR GR GT (Prototype)",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Toyota's release credits Toyota Gazoo Racing's aerodynamics engineers and exterior designers as one team; it does not name a design studio."
+  },
+  "design_note": "Toyota says the styling followed an 'aerodynamics first' concept in which aerodynamics engineers and exterior designers worked as a single team, and designers only then drew sketches with mass production in mind. No individual designer is named in the release.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Prototype shown December 2025; Toyota's release gives no price, launch is planned around 2027."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not on sale; no price published in the source opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.toyota/en/newsroom/toyota/43622107.html",
+      "title": "TOYOTA GAZOO Racing World Premieres GR GT and GR GT3",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

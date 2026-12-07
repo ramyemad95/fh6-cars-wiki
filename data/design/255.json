@@ -1,0 +1,82 @@
+{
+  "id": 255,
+  "name": "Ford Mustang GT Coupe",
+  "designers": [
+    {
+      "name": "Joe Oros",
+      "role": "project design chief",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the Ford design studio produced the winning design 'under Project Design Chief Joe Oros and his team'. Credit is for the original 1964.5-1965 Mustang body, which is the body of this car."
+    },
+    {
+      "name": "Gale Halderman",
+      "role": "designer (per Wikipedia infobox; sketch designer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox lists him as designer; Jalopnik says Halderman, 'part of Joe Oros' design studio', made the sketch 'remarkably close' to the final car. Credit is for the original 1964.5-1965 Mustang body, which is the body of this car."
+    },
+    {
+      "name": "L. David Ash",
+      "role": "stylist (credited by some)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Ash 'is often credited with the actual styling'; Ash himself said it was designed by a group. Credit is for the original 1964.5-1965 Mustang body, which is the body of this car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Ford's design studio (Dearborn); no outside design house."
+  },
+  "design_note": "Wikipedia says Ford's design studio produced the winning design in an internal contest under Joe Oros, with Ash, Halderman, John Foster and George Schumaker; Ash said no single person designed it.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found for this exact car. Wikipedia gives only the 1965 base hardtop price (US$2,368); a GT-package K-code hardtop total was not found on a page opened."
+    },
+    "latest": {
+      "value": 45800,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer, 1965 Mustang coupe with K-code 289 Hi-Po and 4-speed, 66k miles, modified (aluminium intake, Shelby-style parts); sold 8 October 2026. A different car from a GT-package coupe, shown as the closest sale found; page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)",
+      "title": "Ford Mustang (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/the-strange-journey-that-led-to-the-original-ford-musta-1475204609",
+      "title": "The Strange Journey That Led To The Original Ford Mustang",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1965-ford-mustang-992/",
+      "title": "1965 Ford Mustang Coupe K-Code 289 4-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

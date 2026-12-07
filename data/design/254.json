@@ -1,0 +1,53 @@
+{
+  "id": 254,
+  "name": "Ford #2 GT40 Mk II",
+  "designers": [
+    {
+      "name": "Ron Bradshaw",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox 'Designer' field for the GT40 family, with no role word and no citation seen on the page; not specific to the Mk II."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford's GT40 programme was run through Ford Advanced Vehicles in Slough with Shelby American and Holman-Moody modifying the Mk II; the sources opened name no design house."
+  },
+  "design_note": "Wikipedia says the programme team was Eric Broadley (Lola's owner and chief designer, who contributed personally), Roy Lunn (a Ford engineer, not credited as the body designer) and John Wyer, and that Shelby American and Holman-Moody separately altered the Mk I design to take the 427 engine for the Mk II. No source opened credits one person for the P/1046 Mk II body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race car, not sold new to the public; no list price found in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Chassis P/1046 has changed hands privately (Supercar Nostalgia lists owners to George Stauffer, 1980-2010); no auction result or confirmed price for it was found on a page opened. The RM Sotheby's 2018 $9,795,000 result on Wikipedia is for a different Mk II (3rd overall at Le Mans 1966)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_GT40",
+      "title": "Ford GT40",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/ford-gt40-mk2-chassis-p1046",
+      "title": "Ford GT40 Mk2 chassis P/1046",
+      "publisher": "Supercar Nostalgia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

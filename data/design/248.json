@@ -1,0 +1,37 @@
+{
+  "id": 248,
+  "name": "Ford #5 Escort RS1800 MkII",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford (UK/Germany joint development of the Mk II Escort); no studio named."
+  },
+  "design_note": "A works Group 4 rally version of the Mk II Escort RS1800. Wikipedia's Escort article says the second generation was developed jointly by Ford UK and Ford of Germany (codename 'Brenda') and credits no individual designer; works cars had strengthened shells, wide arch extensions and the 2.0 L BDG engine.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works Group 4 rally car, never sold new at a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The in-game car is not tied to a specific chassis, so no sale is recorded. A search summary mentioned a Bonhams 2015 sale of an ex-works 1975 RS1800 with Waldegard in its history, but that page was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Escort_(Europe)",
+      "title": "Ford Escort (Europe)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,71 @@
+{
+  "id": 277,
+  "name": "Gordon Murray Automotive T.50",
+  "designers": [
+    {
+      "name": "Gordon Murray",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Motor1: \"All engineering, design and styling is by Gordon Murray Design\"; RM Sotheby's lot page: designed by Professor Gordon Murray."
+    }
+  ],
+  "design_house": {
+    "value": "Gordon Murray Design",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Motor1: all engineering, design and styling is by Gordon Murray Design."
+  },
+  "design_note": "Motor1 credits Professor Gordon Murray with the design; RM Sotheby's calls the car the spiritual successor to the McLaren F1.",
+  "price": {
+    "new": {
+      "value": 2360000,
+      "currency": "GBP",
+      "year": 2020,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Price at launch (2020) before taxes, for the 100-car road T.50; Top Gear adds that with VAT it is about 2.8 million pounds. Not the track-only T.50s Niki Lauda."
+    },
+    "latest": {
+      "value": 5630000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Abu Dhabi, lot 431, chassis 458035, about 217 km; the lot page does not say whether the figure includes buyer's premium or give the sale date (page last modified 2025-12-05). A newer, higher sale (8,035,000 USD at Broad Arrow, 2026) was reported only in search summaries and was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/437374/gordon-murray-automotive-t50-debut/",
+      "title": "Gordon Murray T.50 Debuts With Fan-Assist, Major McLaren F1 Vibes",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-reviews/gordon-murray-automotive/t50/buying",
+      "title": "Gordon Murray Automotive T.50 buying guide",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0003-2025-gordon-murray-automotive-t50/",
+      "title": "2025 Gordon Murray Automotive T.50",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

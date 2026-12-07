@@ -1,0 +1,43 @@
+{
+  "id": 280,
+  "name": "Hennessey Ford F-150 VelociRaptor 6x6",
+  "designers": [],
+  "design_house": {
+    "value": "Hennessey Performance (builder of the conversion)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "SlashGear (1 Nov 2017) presents the 6x6 as Hennessey's conversion of the 2018 Ford Raptor and names no individual designer or engineer."
+  },
+  "design_note": "The 6x6 is a Hennessey conversion of a Ford F-150 Raptor four-door; the article opened names no individual designer, and Ford's own body designers are not credited in the sources found.",
+  "price": {
+    "new": {
+      "value": 349000,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "SlashGear, 1 Nov 2017: 'base' price of the VelociRaptor 6x6, which includes the donor 2018 Raptor 4-door, 6x6 locking rear axles, VelociRaptor 600 twin-turbo engine upgrade, updated suspension and 20-inch wheels. Brembo brakes were an extra 22,000 USD."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price for this first-generation (F-150 Raptor, 2017-2020) 6x6 found. A later 6x6 built on the Raptor R is listed at 499,999 USD in search results, but that is a different version and its page was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.slashgear.com/hennessey-velociraptor-6x6-costs-349000-01506302/vr-3-2",
+      "title": "Hennessey Velociraptor 6x6 Costs $349,000",
+      "publisher": "SlashGear",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

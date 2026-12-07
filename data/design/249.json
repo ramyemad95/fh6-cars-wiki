@@ -1,0 +1,77 @@
+{
+  "id": 249,
+  "name": "Ford XB Falcon GT",
+  "designers": [
+    {
+      "name": "Jack Telnack",
+      "role": "designer (XA Falcon)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's XA Falcon article: 'Designed by Jack Telnack' (cites the Automotive Hall of Fame). The XB is a cosmetic update of the XA (XB article), so this credits the body the XB GT is built on; no source opened credits the XB changes separately."
+    },
+    {
+      "name": "Brian Rossi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed with Telnack and Allan Jackson in the 'designer' field of the XA Falcon infobox; no role word given."
+    },
+    {
+      "name": "Allan Jackson",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox field as above."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford Australia in-house; Wikipedia says the XA was designed in Australia with assistance from Ford's US headquarters."
+  },
+  "design_note": "The XB Falcon (1973-76) was a muscular-looking update of the XA, the first Falcon designed and built in Australia, with help from Ford's US headquarters. The XB GT's front end and bonnet scoops resemble the US Mach 1 Mustang (ABCFalcons).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "ABCFalcons (enthusiast site) lists Australian prices at introduction (31 Oct 1973): XB GT sedan A$5,200, hardtop (auto) A$5,316. Not recorded because the in-game body style is not stated, so the matching version is unknown."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed XB GT auction result was opened; search results showed only dealer listings and XA GT sales, which are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Falcon_(XA)",
+      "title": "Ford Falcon (XA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Falcon_(XB)",
+      "title": "Ford Falcon (XB)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://abcfalcons.com/xbgt.html",
+      "title": "XB GT",
+      "publisher": "ABCFalcons",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

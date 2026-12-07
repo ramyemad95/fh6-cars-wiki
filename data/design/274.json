@@ -1,0 +1,57 @@
+{
+  "id": 274,
+  "name": "GMC Typhoon",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Neither Car and Driver's test nor Wikipedia names a designer for the Typhoon; Wikipedia says it was built by GMC with Production Automotive Services (PAS) of Troy, Michigan, and is based on the GMC Jimmy platform.",
+  "price": {
+    "new": {
+      "value": 29530,
+      "currency": "USD",
+      "year": 1992,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver 'base price: $29,530' (as tested $29,790) for the 1992 Typhoon. Wikipedia's Typhoon article gives US$29,970, probably a different model year; not used."
+    },
+    "latest": {
+      "value": 25060,
+      "currency": "USD",
+      "date": "2026-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer no-reserve sale of a 1992 Typhoon on 8 June 2026; BaT's buyer's fee is charged on top of the bid, so the figure excludes it. A 1993 Typhoon sold for $25,500 on 4 Aug 2026 (not opened further)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a32501063/tested-1992-gmc-typhoon/",
+      "title": "Tested: 1992 GMC Typhoon",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/GMC_Typhoon",
+      "title": "GMC Typhoon",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1992-gmc-typhoon-37-2/",
+      "title": "No Reserve: 1992 GMC Typhoon",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

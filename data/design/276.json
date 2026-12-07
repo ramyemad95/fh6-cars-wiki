@@ -1,0 +1,47 @@
+{
+  "id": 276,
+  "name": "GMC Jimmy",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia's article on the Chevrolet K5 Blazer (of which the GMC Jimmy is the GMC-badged version, rebadged for 1970) says only that designers shortened the half-ton K10 pickup wheelbase from 115 to 104 inches; it names no individual designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states a 1970 GMC Jimmy list price: Hagerty and carsforsale pages were blocked, and Sports Car Market's $3,225 is for a 1971 Chevrolet K5 Blazer only from a search summary, so not used."
+    },
+    "latest": {
+      "value": 36750,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bring a Trailer sale on 8 Oct 2026 of a 1970 Jimmy 4x4 with three-speed manual, replacement 350ci V8 and removable hardtop; BaT's buyer's fee is charged on top of the bid, so the figure excludes it."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer",
+      "title": "Chevrolet K5 Blazer",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1970-gmc-jimmy-14/",
+      "title": "Single-Family-Owned 1970 GMC Jimmy 4x4 3-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

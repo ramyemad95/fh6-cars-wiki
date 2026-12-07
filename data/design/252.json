@@ -1,0 +1,72 @@
+{
+  "id": 252,
+  "name": "Ford Mustang GT 2+2 Fastback",
+  "designers": [
+    {
+      "name": "Joe Oros",
+      "role": "project design chief (original Mustang)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Ford's design studio produced the winning Mustang design 'under Project Design Chief Joe Oros and his team'. Covers the 1964-65 original; the larger 1967-68 redesign this car uses is described only as drawn up by 'Ford's designers', with no names."
+    },
+    {
+      "name": "Charlie Phaneuf",
+      "role": "fastback studio head (original Mustang)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the fastback idea 'originated with Joe Oros as well and was designed in Charlie Phaneuf's studio'. A studio credit for the original fastback, not for the 1968 restyle."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford in-house design studios (Dearborn)."
+  },
+  "design_note": "The first-generation Mustang came from a Ford design contest won under Project Design Chief Joe Oros, with the fastback designed in Charlie Phaneuf's studio (Wikipedia); the 1967-68 body is a larger redesign of it. The 'Forza Edition' build (engine swap, drift tuning) is a game creation; only the real base car is covered here.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the GT 390 fastback itself was found. Base 1968 fastback is $2,689 per Sports Car Market (S-code 390 engine +$263, GT equipment group extra) but $2,818 per MustangSpecs; the sources conflict and neither prices the GT 390 car, so nothing is recorded."
+    },
+    "latest": {
+      "value": 56100,
+      "currency": "USD",
+      "date": "2015-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sports Car Market profile of a 1968 Mustang GT 390 S-code fastback: Lot 468 sold for $56,100 including buyer's premium at Barrett-Jackson Las Vegas, 24-26 Sept 2015. The Barrett-Jackson page was not opened and a more recent sale may exist."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)",
+      "title": "Ford Mustang (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/profile/1968-ford-mustang-gt-390-s-code-fastback",
+      "title": "1968 Ford Mustang GT 390 S-code fastback",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    },
+    {
+      "url": "https://www.mustangspecs.com/1968-ford-mustang/",
+      "title": "1968 Ford Mustang: Ultimate In-Depth Guide",
+      "publisher": "MustangSpecs",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

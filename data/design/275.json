@@ -1,0 +1,58 @@
+{
+  "id": 275,
+  "name": "GMC Syclone",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "The Autopian credits GM engineer and drag racer Kim Nielsen with the original 'Cyclone' concept and says Production Automotive Services (PAS) handled development and production; it names no stylist. Kim Nielsen is an engineer, not credited as a designer.",
+  "price": {
+    "new": {
+      "value": 25970,
+      "currency": "USD",
+      "year": 1991,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Base price per Car and Driver's 1991 Syclone vs Ferrari 348ts test (as tested $26,120); The Autopian gives the same $25,970."
+    },
+    "latest": {
+      "value": 66599,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer sale on 27 Nov 2026 of a 13k-mile 1991 Syclone; BaT's buyer's fee is charged on top of the bid, so the figure excludes it."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/comparison-test/a15141954/gmc-syclone-vs-ferrari-348ts-archived-comparison-test/",
+      "title": "GMC Syclone vs Ferrari 348ts (archived comparison test)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theautopian.com/gmc-made-a-syclone-pickup-truck-for-people-with-light-wallets-and-its-largely-forgotten/",
+      "title": "GMC made a Syclone pickup truck for people with light wallets",
+      "publisher": "The Autopian",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1991-gmc-syclone-137/",
+      "title": "13k-Mile 1991 GMC Syclone",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

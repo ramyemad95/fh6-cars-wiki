@@ -1,0 +1,70 @@
+{
+  "id": 286,
+  "name": "Honda e",
+  "designers": [
+    {
+      "name": "Ken Sahara",
+      "role": "lead exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mobility Engineering & Technology (SAE): 'lead exterior designer Ken Sahara'; Wikipedia: the exterior styling team was led by Ken Sahara. Wikipedia also says the project was led by Kohei Hitomi and the interior styling team by Akinori Myoui; Car Design News calls Koichi Tanaka the Honda e's 'chief interior designer' (a conflict over the interior lead that does not affect the exterior credit)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house is implied but no opened source states a studio."
+  },
+  "design_note": "Wikipedia says the Honda e grew from the 2017 Urban EV Concept after positive reaction led to approval; the project was led by Kohei Hitomi (a project leader, so not listed above). Car Design News names Koichi Tanaka as chief interior designer.",
+  "price": {
+    "new": {
+      "value": 30900,
+      "currency": "GBP",
+      "year": 2021,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Honda UK price list (21YM, Oct 2021): Honda e Standard (100 kW, 16 inch wheels) recommended retail price 30,900 GBP including 20% VAT, before the 2,500 GBP government grant; on-the-road price 31,665 GBP before the grant, 29,165 GBP after it. Launch-time UK prices (about 26,160 GBP after a 3,500 GBP grant) are in Wikipedia only."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The car was discontinued in 2024; no later list price, auction result or valuation guide figure was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.mobilityengineeringtech.com/component/content/article/44065-sae-ma-03380",
+      "title": "Honda E Prototype Makes It Simple, Again",
+      "publisher": "Mobility Engineering & Technology (SAE)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_e",
+      "title": "Honda e",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.honda.co.uk/content/dam/local/uk/brochures/cars/Oct2021/21YM%20Honda%20e%20Price%20List.pdf",
+      "title": "21YM Honda e Price List",
+      "publisher": "Honda UK",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.cardesignnews.com/interiors/interior-motives-honda-e/450487",
+      "title": "Interior motives: Honda e",
+      "publisher": "Car Design News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 283,
+  "name": "Holden Torana A9X",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia only says the LH/LX Torana body resembled other GM products (Opel Rekord D, Vauxhall Victor FE); no studio or designer is credited."
+  },
+  "design_note": "Wikipedia credits no designer for the Torana LX body. It says the LH series (1974) was the first completely new Torana body and resembled other GM products of its generation, notably the Opel Rekord D. The A9X was a limited performance option built for touring-car racing, adding a rear-facing bonnet scoop to the LX look.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Press pages with new-price figures (WhichCar, Drive/CarAdvice) returned HTTP 403, and search summaries are not sources."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia only says an A9X 'recently sold at auction for $500,000' with no date, house or currency; carsales and Drive result pages were blocked (HTTP 403), so no sale result could be confirmed."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Torana",
+      "title": "Holden Torana",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 250,
+  "name": "Ford Capri RS3100",
+  "designers": [
+    {
+      "name": "Philip T. Clark",
+      "role": "stylist (Mk I Capri)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Hemmings (2010): 'the stylist responsible for the car's lines' is Phil Clark, with Ford Capri Hall of Fame executive Norm Murdock describing his 1964-66 'Project Colt' drawings; Wikipedia's Ford Capri article credits 'Philip T. Clark' as designer. Covers the Mk I body that the RS3100 uses; the RS3100's own air dam and boot spoiler are not credited to anyone in the sources read."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford of Europe in-house; the RS3100 was developed and marketed by Ford Advanced Vehicle Operations (per Motor Sport) but built at Halewood."
+  },
+  "design_note": "Phil Clark, who had worked on the Mustang, is credited as stylist of the first-generation Capri from drawings and clay models for Ford's 'Project Colt' (1964-66). The RS3100 is a 1973 homologation special of that body, developed by Ford's Advanced Vehicle Operations with a front air dam and a boot-lid spoiler.",
+  "price": {
+    "new": {
+      "value": 2412.64,
+      "currency": "GBP",
+      "year": 1973,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor Sport, January 1974 announcement of the RS 3100: 'Its price is 2,412.64 pounds'. Sold only through Ford Rallye Sport dealers in Great Britain; tax treatment not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Search results listed RS3100 auction sales (Iconic Auctioneers, 2016 and Dec 2023) but their pages did not load and aggregator pages are not used, so no sale figure is recorded."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20100918102302/http://blog.hemmings.com/index.php/2010/09/16/capris-designer-a-mystery-no-longer",
+      "title": "Capri's designer a mystery no longer",
+      "publisher": "Hemmings Blog",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Capri",
+      "title": "Ford Capri",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/january-1974/20/new-rs-capri/",
+      "title": "New RS Capri",
+      "publisher": "Motor Sport Magazine (January 1974)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
