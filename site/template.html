@@ -772,11 +772,13 @@ function startRace(){
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const t0 = performance.now();
   const step = now => {
+    const clock = $('#clock');
+    if (!clock || !lanes[0].isConnected) return;
     const t = reduce ? maxT : Math.min((now - t0) / 1000, maxT);
     for (const l of lanes){ const T = +l.dataset.t, p = Math.min(t / T, 1), strip = l.querySelector('.strip');
       l.querySelector('.runner').style.transform = `translateX(${p * (strip.clientWidth - 76)}px)`;
       l.querySelector('.time').textContent = (p >= 1 ? T : t).toFixed(1) + ' s'; l.classList.toggle('done', p >= 1); }
-    $('#clock').textContent = t.toFixed(1) + ' s';
+    clock.textContent = t.toFixed(1) + ' s';
     if (t < maxT) raceRaf = requestAnimationFrame(step);
   };
   raceRaf = requestAnimationFrame(step);

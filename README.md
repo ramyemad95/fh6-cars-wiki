@@ -18,6 +18,15 @@ Three more sections sit next to the car list:
   time on their sourced 0–60 mph (or 0–100 km/h) times next to the game's 0–60 times.
 - **Game vs real**: the cars whose in-game power is furthest above or below the real car's.
 - **Records**: the extremes among real cars, counting only verified figures.
+- **Makers**: all 95 makers with when and where they were founded, who founded them, who owns them today, the chain
+  of owners over the years, and a few milestones. Each car page says who owned its maker when the car was built
+  (when the sources give the years).
+- **Designers**: the people and design houses credited with each car, linked to every car they shaped.
+
+Each car page also shows **what it costs**: the price when new (list price, in the period currency) and the latest
+known real price (a completed auction sale, a price guide, or the maker's current list price). Prices are never
+converted between currencies, and asking prices in classifieds are never used. Where no source credits a designer or gives
+a price, the page says so instead of guessing.
 
 Car images are the FH6 gallery images from the Forza Wiki (CC BY-SA), loaded from its CDN; `data/images.json` maps each
 car to its image (`scripts/fetch_images.py` rebuilds it).
@@ -29,12 +38,16 @@ car to its image (`scripts/fetch_images.py` rebuilds it).
 - `data/wiki_pages.json` — Forza Wiki page text for every car (not in the repo; regenerate with `scripts/fetch_pages.py`).
 - `data/batches.json` — the 7 research batches (one session each).
 - `data/cars/NNN.json` — one researched record per car.
+- `DESIGN_RESEARCH.md`, `DESIGN_AGENT.md` — rules and batch brief for the designer, price and maker research.
+- `data/design/NNN.json` — designers and prices per car; `data/makers/<slug>.json` — one record per maker
+  (`data/makers_map.json` maps the game's make names to makers).
 - `site/template.html` → `site/index.html` — the wiki page (data embedded, works offline).
 
 ## Commands
 ```bash
 python3 -I scripts/progress.py              # research progress per batch
 python3 -I scripts/validate.py data/cars    # check every record against the rules
+python3 -I scripts/validate_design.py data/design data/makers   # check designer, price and maker records
 python3 -I scripts/build_site.py            # rebuild site/index.html from the records
 ```
 Rebuilding the roster from the Forza Wiki: `scripts/parse_roster.py`, `scripts/fetch_pages.py`, `scripts/build_baseline.py`.

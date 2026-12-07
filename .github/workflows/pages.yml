@@ -23,7 +23,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Validate records
-        run: python3 -I scripts/validate.py data/cars
+        run: |
+          python3 -I scripts/validate.py data/cars
+          python3 -I scripts/validate_design.py data/design data/makers
       - name: Build page
         run: |
           python3 -I scripts/build_site.py
