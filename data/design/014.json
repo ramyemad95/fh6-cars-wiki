@@ -1,0 +1,70 @@
+{
+  "id": 14,
+  "name": "Alfa Romeo 155 Q4",
+  "designers": [
+    {
+      "name": "Ercole Spada",
+      "role": "design lead at I.DE.A Institute",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "automobile-sportive.com (French): design by Institut I.DE.A 'sous la direction d'Ercole Spada'. Wikipedia names only the I.DE.A Institute."
+    }
+  ],
+  "design_house": {
+    "value": "I.DE.A Institute",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: 'The 155 was designed by Italian design house I.DE.A Institute'; the French guide agrees. Both are non-press, so single_source."
+  },
+  "design_note": "The 155 saloon (Fiat Tipo Tre platform) was styled by I.DE.A Institute with a 0.29 drag coefficient; the Q4 is the all-wheel-drive turbo version with a Lancia Delta Integrale-derived drivetrain. The 155 was previewed in Barcelona in January 1992 and shown at Geneva that March.",
+  "price": {
+    "new": {
+      "value": 186400,
+      "currency": "FRF",
+      "year": 1992,
+      "market": "France",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "automobile-sportive.com: 'PRIX NEUF (1992): 186.400 FF' for the 155 Q4."
+    },
+    "latest": {
+      "value": 13529,
+      "currency": "GBP",
+      "date": "2022-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Collecting Cars sale of a 1995 155 Q4 on 30 Aug 2022, as shown by The Classic Valuer; page does not say whether buyer's fees are included. The car was modified (chip tune, exhaust, upgraded chassis/brakes per search listing, not verified on the page). Other Q4 sale pages (Collecting Cars 1994, Car & Classic, Iconic) returned 403."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_155",
+      "title": "Alfa Romeo 155",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.automobile-sportive.com/guide/alfaromeo/155q4.php",
+      "title": "Alfa Romeo 155 Q4",
+      "publisher": "automobile-sportive.com",
+      "type": "other"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/collecting-cars-2022-08-30-alfa-romeo-155-f5c964",
+      "title": "1995 Alfa Romeo 155 Q4 (Collecting Cars, 30 Aug 2022)",
+      "publisher": "The Classic Valuer",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

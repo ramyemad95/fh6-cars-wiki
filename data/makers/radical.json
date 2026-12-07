@@ -1,0 +1,92 @@
+{
+  "slug": "radical",
+  "name": "Radical",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1997",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded January 1997."
+  },
+  "founders": {
+    "value": [
+      "Mick Hyde",
+      "Phil Abbott"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Amateur drivers and engineers."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The article text read does not state where the firm is based."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Article describes it in the present tense."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent named in the source."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1996,
+      "fact": "Phil Abbott built the first car, the Radical 1100 Clubsport, with a Kawasaki motorcycle engine in a small open-cockpit chassis.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "A one-make series was created around the 1100 Clubsport, and the second model, the Prosport, debuted.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2001,
+      "fact": "The SR3 launched; it became the most popular Radical, with over 1,000 built.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "Radical announced plans to race its new SR9 in the LMP2 class of the Le Mans Series; Rollcentre Racing entered the first car at the 24 Hours of Le Mans and finished 20th.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "Michael Vergers set a 6:48 Nürburgring Nordschleife lap record for a road-legal production car in an SR8LM.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Radical is a British maker of race cars and road-legal track cars, founded in 1997 by amateur racers Mick Hyde and Phil Abbott. It began with motorcycle-engined open-cockpit sports cars and grew into one-make race series and an LMP2 prototype.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Radical_Sportscars",
+      "title": "Radical Sportscars",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

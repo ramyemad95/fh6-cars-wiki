@@ -1,0 +1,63 @@
+{
+  "id": 4,
+  "name": "Abarth 595 esseesse",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Abarth converted incomplete Fiat Nuova 500 cars; no design house or stylist named for the 595 SS in the pages opened."
+  },
+  "design_note": "RM Sotheby's describes the 595 SS as a variation of the Fiat 500 D that looks very similar externally, differing by badges and engine-cover straps. Stellantis Heritage credits Dante Giacosa with the engineering of the Nuova 500 (the base car), but does not call him its stylist; the 595 SS body designer was not found.",
+  "price": {
+    "new": {
+      "value": 5760,
+      "currency": "DEM",
+      "year": 1964,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto Bild: 'Neupreis 1964: 5760 Mark' for the 595 SS, the first-series car; the game car is a 1968 second-series (Fiat 500 F body) and no price for that year was found. RM Sotheby's separately says the 595 SS conversion cost 650,000 lire (the conversion, not the complete car)."
+    },
+    "latest": {
+      "value": 40597,
+      "currency": "GBP",
+      "date": "2015-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, 5 Feb 2015, 1965 Fiat-Abarth 595 SS Berline Competition (a competition-prepared car), as recorded by The Classic Valuer; premium inclusion not stated. Not a recent sale: no newer 595 SS result was found. RM Sotheby's London 2016 1967 595 SS (estimate GBP 25,000-45,000) did not sell."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/lf16/lots/r133-1967-fiatabarth-595-ss/",
+      "title": "1967 Fiat-Abarth 595 SS",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.autobild.de/klassik/artikel/fiat-abarth-595-ss-1675618.html",
+      "title": "Fiat Abarth 595 SS",
+      "publisher": "Auto Bild Klassik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/bonhams-2015-02-05-fiat-abarth-595-5d3009",
+      "title": "Bonhams 2015-02-05 Fiat-Abarth 595 SS",
+      "publisher": "The Classic Valuer",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/fiat-500-n",
+      "title": "Fiat 500 N",
+      "publisher": "Stellantis Heritage",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

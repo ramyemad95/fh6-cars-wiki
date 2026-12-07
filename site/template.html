@@ -393,7 +393,7 @@ const MAKERS = /*__MAKERS__*/null;
 const MAKER = new Map(MAKERS.map(m => [m.slug, m]));
 // Who owned the maker in a given year, when the ownership chain says so unambiguously.
 function ownerIn(m, year){
-  const own = m?.record?.ownership || [];
+  const own = (m?.record?.ownership || []).filter(o => !o.minority);
   const sure = o => isNum(o.from) && o.from <= year && (o.to == null || (isNum(o.to) && year <= o.to));
   const maybe = o => (o.from === 'unknown' || (isNum(o.from) && o.from <= year)) && (o.to == null || o.to === 'unknown' || (isNum(o.to) && year <= o.to));
   const hits = own.filter(sure), maybes = own.filter(maybe);
@@ -662,7 +662,7 @@ function openMaker(slug){
       <div>
         ${r ? `<div class="note-box">${esc(r.summary)}</div>
           ${facts ? `<section><dl class="spec">${facts}</dl></section>` : ''}
-          ${r.ownership.length ? `<section><h3>Who has owned it</h3><div class="owners">${r.ownership.map(o => `<div><span>${o.from === 'unknown' ? '?' : o.from}–${o.to == null ? 'now' : o.to === 'unknown' ? '?' : o.to}</span><span>${esc(o.owner)}${dot(o)}${o.note ? `<span class="n" style="display:block;color:var(--muted);font-size:13px">${esc(o.note)}</span>` : ''}</span></div>`).join('')}</div></section>` : ''}`
+          ${r.ownership.length ? `<section><h3>Who has owned it</h3><div class="owners">${r.ownership.map(o => `<div><span>${o.from === 'unknown' ? '?' : o.from}–${o.to == null ? 'now' : o.to === 'unknown' ? '?' : o.to}</span><span>${esc(o.owner)}${o.minority ? ' <small>(minority stake)</small>' : ''}${dot(o)}${o.note ? `<span class="n" style="display:block;color:var(--muted);font-size:13px">${esc(o.note)}</span>` : ''}</span></div>`).join('')}</div></section>` : ''}`
           : '<p class="missing">This maker has not been researched yet.</p>'}
       </div>
       <div>

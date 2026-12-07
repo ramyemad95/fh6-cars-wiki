@@ -1,0 +1,57 @@
+{
+  "id": 3,
+  "name": "Abarth Fiat 131",
+  "designers": [],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Bodywork of the 131 Abarth Rally Stradale: Octane 'Bodywork design and initial construction were handed over to Bertone'; Stellantis Heritage 'entrusted to the Bertone Style Centre'; RM Sotheby's says Bertone developed special bodywork. Covers the road-going homologation car, not the base Fiat 131 Mirafiori."
+  },
+  "design_note": "The road-going Abarth Rally was developed by Abarth and Bertone from the Fiat 131 two-door; Bertone handled bodywork design and construction (fibreglass bonnet, aluminium doors, flared arches, spoilers per RM Sotheby's). No individual designer is named in the pages opened, and the original stylist of the base Fiat 131 was not found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found in the pages opened (Octane, Petrolicious, Stellantis Heritage, RM Sotheby's give none)."
+    },
+    "latest": {
+      "value": 170500,
+      "currency": "CHF",
+      "date": "2021-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Open Roads, June 2021, lot 119, 1976 Fiat 131 Abarth Rally Stradale, listed as sold; page does not say whether the buyer's premium is included. A later sale may exist; not found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.octane-magazine.com/articles/features/fiat-131-abarth-rally-stradale-rally-giant-on-the-road/",
+      "title": "Fiat 131 Abarth Rally Stradale: rally giant on the road",
+      "publisher": "Octane",
+      "type": "press"
+    },
+    {
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/fiat-131-abarth-rally-gr-4",
+      "title": "Fiat 131 Abarth Rally Gr. 4",
+      "publisher": "Stellantis Heritage",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0621/lots/r0011-1976-fiat-131-abarth-rally-stradale",
+      "title": "1976 Fiat 131 Abarth Rally Stradale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

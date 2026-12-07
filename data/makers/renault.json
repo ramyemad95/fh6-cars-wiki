@@ -1,0 +1,136 @@
+{
+  "slug": "renault",
+  "name": "Renault",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1899",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded 25 February 1899 as Société Renault Frères."
+  },
+  "founders": {
+    "value": [
+      "Louis Renault",
+      "Marcel Renault",
+      "Fernand Renault"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Boulogne-Billancourt (Paris), France",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters; the article does not say where the firm began."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent: the French state and Nissan each hold 15%."
+  },
+  "ownership": [
+    {
+      "owner": "Renault brothers (Louis, Marcel, Fernand)",
+      "from": 1899,
+      "to": 1906,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Marcel died in 1903; Fernand retired in 1906."
+    },
+    {
+      "owner": "Louis Renault",
+      "from": 1906,
+      "to": 1945,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Took full control 1906; sole owner from 1909 after Fernand died. Posthumously expropriated 1 January 1945."
+    },
+    {
+      "owner": "French state (Régie Nationale des Usines Renault)",
+      "from": 1945,
+      "to": 1996,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Nationalised 16 January 1945; privatised 1996."
+    },
+    {
+      "owner": "Public shareholders; French state and Nissan 15% each",
+      "from": 1996,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Nissan alliance dates from 1999."
+    }
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "fact": "Louis, Marcel and Fernand Renault founded the company; the first car, the Voiturette 1CV, was sold after a test ride on 24 December 1898.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1906,
+      "fact": "Ferenc Szisz won the first Grand Prix motor race in a Renault AK 90CV.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1945,
+      "fact": "The company was expropriated from Louis Renault and nationalised as Régie Nationale des Usines Renault.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1996,
+      "fact": "Renault was privatised.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "Renault joined Nissan in what is now the Renault-Nissan-Mitsubishi Alliance.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Renault is a French carmaker founded in 1899 by the three Renault brothers. It was nationalised in 1945, privatised in 1996, and has been allied with Nissan since 1999.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault",
+      "title": "Renault",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

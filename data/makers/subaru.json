@@ -1,0 +1,125 @@
+{
+  "slug": "subaru",
+  "name": "Subaru",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1953-1955 (as Fuji Heavy Industries)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "FHI formed by merging five companies; roots go back to the Aircraft Research Laboratory in 1915."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Formed by a merger; Kenji Kita (FHI CEO) chose the name and started the car plan."
+  },
+  "origin": {
+    "value": "Japan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Described as a Japanese conglomerate's car division; city not stated in the text read."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Subaru Corporation (formerly Fuji Heavy Industries)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "ownership": [
+    {
+      "owner": "Nissan (20.7% stake)",
+      "from": 1968,
+      "to": 1999,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Minority stake in Fuji Heavy Industries; sold to GM after Nissan's alliance with Renault.",
+      "minority": true
+    },
+    {
+      "owner": "General Motors (stake)",
+      "from": 1999,
+      "to": 2005,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Minority stake; GM liquidated its holdings in 2005.",
+      "minority": true
+    },
+    {
+      "owner": "Toyota (stake, 8.7% then 16.5%)",
+      "from": 2005,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Raised to 16.5% in July 2008.",
+      "minority": true
+    }
+  ],
+  "history": [
+    {
+      "year": 1954,
+      "fact": "The first car, the Subaru 1500, was planned under code name P-1; only twenty were made.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1958,
+      "fact": "The tiny air-cooled Subaru 360 arrived.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1965,
+      "fact": "The Subaru 1000 introduced the boxer engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1972,
+      "fact": "Symmetrical All Wheel Drive was introduced.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2012,
+      "fact": "The Toyota-co-developed BRZ went on sale in January.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Subaru is the car division of Fuji Heavy Industries, formed by a 1953-55 merger and named after the Pleiades star cluster. It is known for boxer engines and all-wheel drive.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru",
+      "title": "Subaru",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

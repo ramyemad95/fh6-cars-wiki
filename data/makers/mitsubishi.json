@@ -59,7 +59,8 @@
       "sources": [
         0
       ],
-      "note": "Chrysler bought 15% in 1971; cut below 3% in 1992 and planned to sell the remainder in 1993."
+      "note": "Chrysler bought 15% in 1971; cut below 3% in 1992 and planned to sell the remainder in 1993.",
+      "minority": true
     },
     {
       "owner": "Nissan (about one third, now one quarter)",

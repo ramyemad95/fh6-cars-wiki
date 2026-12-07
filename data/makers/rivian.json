@@ -1,0 +1,93 @@
+{
+  "slug": "rivian",
+  "name": "Rivian",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2009",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded as Mainstream Motors; renamed Avera, then Rivian Automotive in 2011."
+  },
+  "founders": {
+    "value": [
+      "RJ Scaringe"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Rockledge, Florida, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Where it was founded; now based in Irvine, California."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent public company (Nasdaq: RIVN)."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2009,
+      "fact": "RJ Scaringe founded the company in Rockledge, Florida as Mainstream Motors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Rivian bought a former Mitsubishi plant in Normal, Illinois for $16 million.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "The R1T pickup and R1S SUV were unveiled at the LA Auto Show.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Rivian began delivering the R1T in October and went public on 10 November.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Ford and Rivian dropped plans to co-develop an EV; Ford kept a stake.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Rivian is an American electric vehicle maker founded in 2009 by RJ Scaringe. It started delivering the R1T pickup in 2021, the year it went public.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rivian",
+      "title": "Rivian",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

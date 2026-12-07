@@ -1,0 +1,52 @@
+{
+  "id": 16,
+  "name": "Alfa Romeo Autodelta Tipo 33/2 Daytona",
+  "designers": [],
+  "design_house": {
+    "value": "Autodelta",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Alfa Romeo heritage page spec table lists 'DESIGN: Autodelta'; RM Sotheby's: 'Largely developed by ex-Ferrari engineer Carlo Chiti's Autodelta'."
+  },
+  "design_note": "The Tipo 33 project passed to engineer Carlo Chiti and Autodelta, who developed the 2.0 L V8; Chiti is credited as engineer, not as body designer. Neither the Alfa Romeo heritage page nor RM Sotheby's names a stylist for the 33/2 bodywork.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory race car, not sold at a list price; no price in the sources opened."
+    },
+    "latest": {
+      "value": 1160000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2025, lot 123, 1968 Alfa Romeo T33/2 Daytona (restored in the 1990s by ex-Autodelta mechanic Marcello Gambi); page shows '$1,160,000 USD | Sold' and does not say whether the buyer's premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/alfa-romeo-33-daytona",
+      "title": "Alfa Romeo 33 Daytona",
+      "publisher": "Stellantis Heritage (Heritage Hub)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0012-1968-alfa-romeo-t332-daytona/",
+      "title": "1968 Alfa Romeo T33/2 Daytona",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

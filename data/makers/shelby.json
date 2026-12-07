@@ -1,0 +1,106 @@
+{
+  "slug": "shelby",
+  "name": "Shelby",
+  "kind": "tuner",
+  "founded": {
+    "value": "1962",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Shelby American, Inc. founded April 1962 in Venice, California; the name has been used by several legally distinct companies."
+  },
+  "founders": {
+    "value": [
+      "Carroll Shelby"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Venice, Los Angeles, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original shop; the 1995 company was founded in Las Vegas."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Article describes it in the present tense."
+  },
+  "parent_now": {
+    "value": "Carroll Shelby International, Inc.",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Holding company formed in 2003."
+  },
+  "ownership": [
+    {
+      "owner": "Carroll Shelby International, Inc.",
+      "from": 2003,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Current Shelby American is its wholly owned subsidiary."
+    }
+  ],
+  "history": [
+    {
+      "year": 1962,
+      "fact": "Carroll Shelby put a Ford V8 into an AC Ace body to create the first Cobra, then founded Shelby American in Venice, California.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The Cobra Daytona coupe won its class at Le Mans.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "Shelby American's GT40 Mk II cars finished first and second at Le Mans.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1965,
+      "fact": "The Shelby GT350 Mustang was developed with Ford.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1970,
+      "fact": "Shelby announced his retirement from the car business and Shelby American was essentially defunct.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Shelby American was founded in 1962 by Carroll Shelby to turn AC bodies and Ford V8s into the Cobra. It went on to race Ford's GT40s and build the Shelby Mustangs.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_American",
+      "title": "Shelby American",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

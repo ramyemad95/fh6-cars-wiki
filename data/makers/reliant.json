@@ -1,0 +1,125 @@
+{
+  "slug": "reliant",
+  "name": "Reliant",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1935",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "First vehicle licensed January 1935; first delivery 3 June 1935."
+  },
+  "founders": {
+    "value": [
+      "T. L. Williams",
+      "E. S. Thompson"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Williams was works manager at Raleigh; the article says the two decided to build their own three-wheeler."
+  },
+  "origin": {
+    "value": "Tamworth, Staffordshire, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Prototype built in a back garden in Tamworth; later moved to Fazeley, Burntwood."
+  },
+  "status": {
+    "value": "dormant",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Car production ended in 2002; the article calls it a dormant company."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Dormant company; only a separate parts firm, Reliant Partsworld, remains."
+  },
+  "ownership": [
+    {
+      "owner": "Hodge Group",
+      "from": 1962,
+      "to": 1977,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Source: bought the majority in 1962 and sold it 15 years later, so the end year is approximate."
+    },
+    {
+      "owner": "J.F. Nash Securities",
+      "from": 1977,
+      "to": 1992,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Start approximate (see Hodge Group). Source says the company was sold to Beans Engineering after the 1992 recession."
+    },
+    {
+      "owner": "Beans Engineering",
+      "from": 1992,
+      "to": "unknown",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "End year not given; by 1996 Jonathan Haynes led the company with his main backer taking control."
+    }
+  ],
+  "history": [
+    {
+      "year": 1935,
+      "fact": "T. L. Williams and E. S. Thompson, ex-Raleigh, built a three-wheeled van in a back garden in Tamworth; the first Reliant was delivered on 3 June 1935.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1956,
+      "fact": "The Regal Mk 3 had a fully fibreglass body, making Reliant a fibreglass pioneer.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1969,
+      "fact": "Reliant bought Bond Cars after Bond went into liquidation.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1973,
+      "fact": "The Reliant Robin appeared; the Bond Bug, drawn by Ogle designer Tom Karen, shared its new parts.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2001,
+      "fact": "Production of the Robin ended as shareholders chose to import Ligier microcars and Piaggio Ape three-wheelers; car production ended in 2002.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Reliant was a Tamworth firm that built three-wheelers and fibreglass sports cars. It was best known for the Robin and ended car production in 2002.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliant_Motors",
+      "title": "Reliant Motors",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

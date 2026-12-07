@@ -1,0 +1,106 @@
+{
+  "slug": "rimac",
+  "name": "Rimac",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2009",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Groundwork was Mate Rimac's garage project from 2007."
+  },
+  "founders": {
+    "value": [
+      "Mate Rimac"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Sveta Nedelja (near Zagreb), Croatia",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Company was founded there in rented facilities."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Bugatti Rimac",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Rimac Automobili sits under the joint company Bugatti Rimac."
+  },
+  "ownership": [
+    {
+      "owner": "Bugatti Rimac (Rimac Group 55%, Porsche 45%)",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Joint venture announced July 2021, also holding Bugatti."
+    }
+  ],
+  "history": [
+    {
+      "year": 2007,
+      "fact": "Mate Rimac began converting a BMW E30 into an electric car in his garage.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "Rimac Automobili was founded in Sveta Nedelja, Croatia.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2011,
+      "fact": "The Concept One was shown at the Frankfurt Motor Show; only 8 were built.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "The Nevera (originally Concept Two) was unveiled at the Geneva Motor Show; Porsche took a 10% stake the same year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Porsche and Rimac announced the Bugatti Rimac joint venture, with Rimac Group holding 55%.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Rimac is a Croatian maker of electric sports cars founded in 2009 by Mate Rimac. Since 2021 it has been part of the Bugatti Rimac joint venture with Porsche.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rimac_Automobili",
+      "title": "Rimac Automobili",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "ram",
+  "name": "Ram",
+  "kind": "brand",
+  "founded": {
+    "value": "2009",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Spun off from Dodge as a truck division of Chrysler."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "A corporate division; no founder named."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not stated in the source; the article lists Sterling Heights, Michigan as the plant making the 1500."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis North America",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Part of the Stellantis Pro One commercial vehicles division since October 2023."
+  },
+  "ownership": [
+    {
+      "owner": "Chrysler Group LLC",
+      "from": 2009,
+      "to": "unknown",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Source calls Ram a division of Stellantis North America, \"previously Chrysler Group LLC\"; transition years are not given."
+    }
+  ],
+  "history": [
+    {
+      "year": 2009,
+      "fact": "Ram Trucks was established as a division of Chrysler, spun off from Dodge using the name of the Ram pickup line, as Chrysler left Chapter 11 bankruptcy.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2023,
+      "fact": "Ram became part of the Stellantis Pro One global commercial vehicles division (October).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2024,
+      "fact": "Former Dodge and Ram CEO Tim Kuniskis came out of retirement to lead Ram again (December).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "The high-performance Ram 1500 TRX was built from 2021 to 2024, with a return listed from 2027.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Ram is a pickup and commercial-vehicle brand created in 2009 when Chrysler split the Ram line off from Dodge. It is now part of Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_Trucks",
+      "title": "Ram Trucks",
+      "publisher": "Wikipedia (English)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 15,
+  "name": "Alfa Romeo SE 048SP",
+  "designers": [
+    {
+      "name": "Giuseppe Petrotta",
+      "role": "designer of the SE 048SP at Abarth",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ultimatecarpage: 'In charge of the design of the SE 048SP was Giuseppe Petrotta, who had just joined Abarth from Osella.' Wikipedia: 'the man selected to design the SE 048SP', formerly of Osella."
+    }
+  ],
+  "design_house": {
+    "value": "Abarth",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Abarth was given the chassis development of the Group C car (project code SE 048SP)."
+  },
+  "design_note": "Fiat turned to Abarth, which had developed the Lancia LC2, for the chassis of Alfa Romeo's Group C car; Petrotta drew a fairly conventional design with front radiators, covered rear wheels and an Alfa grille nose. The car never left the development phase and is shown at Alfa Romeo's Museo Storico.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Unraced development prototype, never sold; no list price exists in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the car or chassis found; the ultimatecarpage page gives no price and says the car is on display in the Alfa Romeo museum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_SE_048SP",
+      "title": "Alfa Romeo SE 048SP",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/4488/Alfa-Romeo-SE-048SP.html",
+      "title": "Alfa Romeo SE 048SP",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

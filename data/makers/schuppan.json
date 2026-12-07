@@ -1,0 +1,88 @@
+{
+  "slug": "schuppan",
+  "name": "Schuppan",
+  "kind": "manufacturer",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Founding year not stated in the pages read; the 962CR road car dates from about 1993."
+  },
+  "founders": {
+    "value": [
+      "Vern Schuppan"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Page refers to \"his car company\"."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Final assembly of the 962CR was at Modena Cars in Buckinghamshire, England; the firm's home is not stated."
+  },
+  "status": {
+    "value": "defunct",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Closed after bankruptcy; the year is not given."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1983,
+      "fact": "Australian driver Vern Schuppan won the 24 Hours of Le Mans in a Rothmans Porsche 956 with Hurley Haywood and Al Holbert.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1984,
+      "fact": "Schuppan began developing a carbon-fibre tub for the Porsche 962 with his British-based Team Schuppan.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": null,
+      "fact": "The 962CR road car used a Reynard-built carbon monocoque and Schuppan's own body; 50 were planned, funded by a Japanese investor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": null,
+      "fact": "High costs, recession and a failed payment for two cars from Japan forced Schuppan into bankruptcy; six 962CRs were built.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Schuppan is the one-car company of racing driver Vern Schuppan, built around the Porsche 962-inspired 962CR road car. It closed after bankruptcy with six cars built.",
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/view/z29589/schuppan-962-cr.aspx",
+      "title": "Schuppan 962 CR",
+      "publisher": "conceptcarz.com",
+      "type": "database"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1998-schuppan-962c/",
+      "title": "1998 Schuppan 962C",
+      "publisher": "supercars.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

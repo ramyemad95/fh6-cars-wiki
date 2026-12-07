@@ -1,0 +1,93 @@
+{
+  "slug": "saleen",
+  "name": "Saleen",
+  "kind": "tuner",
+  "founded": {
+    "value": "1983",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Source lists 1983; other sources were not checked (a search summary mentioned 1984, unverified)."
+  },
+  "founders": {
+    "value": [
+      "Steve Saleen"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Professional racing driver."
+  },
+  "origin": {
+    "value": "Corona, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters as listed on the page."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Page describes it in the present tense."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Page lists Steve Saleen as owner; no parent named."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1983,
+      "fact": "Steve Saleen founded the company, first as Saleen Autosport, to modify Ford Mustangs.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1984,
+      "fact": "The first car was the 1984 Saleen Mustang with upgraded suspension, aero and engine tuning.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1987,
+      "fact": "A Saleen Mustang won the SCCA Escort Endurance Championship.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2000,
+      "fact": "The Saleen S7, billed as America's first mid-engine supercar, was introduced (built 2000 to 2009).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "The mid-engine Saleen 1 was launched.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Saleen was founded by racer Steve Saleen as a Ford Mustang tuner and grew into a maker of its own cars such as the mid-engine S7. The facts here come from one enthusiast site.",
+  "sources": [
+    {
+      "url": "https://www.supercars.net/blog/all-brands/saleen/",
+      "title": "Saleen",
+      "publisher": "supercars.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
