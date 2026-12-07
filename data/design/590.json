@@ -1,0 +1,61 @@
+{
+  "id": 590,
+  "name": "Schuppan 962CR",
+  "designers": [
+    {
+      "name": "Mike Simcoe",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Jalopnik: exterior 'styled by one Mike Simcoe'; auto motor und sport: Michael Simcoe shaped the body; Wikipedia infobox 'Designer'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by Vern Schuppan Ltd; no design house credited"
+  },
+  "design_note": "Reynard built the carbon monocoques and Schuppan the bodies, which carry design elements of the Porsche 962 race car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only approximate or disputed figures: auto motor und sport 'about US$1.5 million', Wikipedia 'over US$1.5 million' and ¥195,000,000 attributed to Karl Ludvigsen, Jalopnik US$1.5 million, The Drive a rumoured US$1.5-1.9 million."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale with a published figure found; Jalopnik says cars have changed hands for undisclosed sums."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://jalopnik.com/the-realest-road-going-group-c-car-of-them-all-is-up-fo-1850533238",
+      "title": "The realest road-going Group C car of them all is up for auction",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/schuppan-porsche-962/",
+      "title": "Schuppan Porsche 962",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Schuppan_962CR",
+      "title": "Schuppan 962CR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

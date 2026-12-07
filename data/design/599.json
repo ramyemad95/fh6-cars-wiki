@@ -1,0 +1,47 @@
+{
+  "id": 599,
+  "name": "Subaru BRZ",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "No designer is credited for the second-generation BRZ in the sources found. For its twin, the Toyota GR86, Wikipedia cites Toyota crediting Koichi Matsumoto (project chief designer) and Kosuke Kubo and Kazuhiko Ito (exterior).",
+  "price": {
+    "new": {
+      "value": 27995,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Base MSRP, Premium manual, before $960 destination (July 2021 announcement). Limited manual was $30,495; the game's weight matches Subaru's Limited estimate but the game names no trim."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure for a 2022 BRZ opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://media.subaru.com/pressrelease/1753/117/subaru-announces-pricing-all-new-2022-brz",
+      "title": "Subaru announces pricing on all-new 2022 BRZ",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

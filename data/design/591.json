@@ -1,0 +1,75 @@
+{
+  "id": 591,
+  "name": "Shelby Cobra 427 S/C",
+  "designers": [
+    {
+      "name": "John Tojeiro",
+      "role": "base car (AC Ace) design",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: AC took up Tojeiro's design (tubular frame and open alloy two-seater body) for the Ace, from which the Cobra was developed. Not a credit for the wide-fendered 427 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house credited"
+  },
+  "design_note": "The coil-spring Mark III chassis for the 427 was designed in cooperation with Ford, with wider fenders and a larger radiator opening; no individual stylist of the 427 body is named. Wikipedia's Daytona article says Bob Negstad designed the chassis and suspension of this CSX3000 series.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No reliable list price for the S/C. RM Sotheby's says CSX 3036 was sold to a dealer in 1966 for $7,395; Supercars.net's table gives $9,500. The two disagree and neither is stated as the S/C list price."
+    },
+    "latest": {
+      "value": 3030000,
+      "currency": "USD",
+      "date": "2024-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2024, lot 335, original S/C CSX 3036 with SCCA racing history; sold price as published by the auction house."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_Cobra",
+      "title": "AC Cobra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/AC_Ace",
+      "title": "AC Ace",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_Daytona",
+      "title": "Shelby Daytona",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo24/lots/r0173-1966-shelby-427-sc-cobra/",
+      "title": "1966 Shelby 427 S/C Cobra, CSX 3036",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1966-shelby-cobra-427-sc/",
+      "title": "1966 Shelby Cobra 427 S/C",
+      "publisher": "Supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

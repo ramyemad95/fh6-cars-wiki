@@ -1,0 +1,80 @@
+{
+  "id": 596,
+  "name": "SRT Viper GTS",
+  "designers": [
+    {
+      "name": "Scott Krugger",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox of the fifth-generation (VX I) article: 'Scott Krugger (2010)'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house SRT design; no outside design house credited"
+  },
+  "design_note": "The fifth-generation car keeps classic Viper cues: cab-rearward proportions, fender gills, a double-bubble roof and exhausts exiting ahead of the rear wheels.",
+  "price": {
+    "new": {
+      "value": 120395,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "GTS MSRP before the $1,995 delivery charge."
+    },
+    "latest": {
+      "value": 117600,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Dare to Dream Collection, lot 313: Canadian-delivery GTS Launch Edition, 4,946 km. ClubAlfa reports a 469-mile 2013 GTS at $230,000 in August 2026 without naming the auction platform; not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "title": "Dodge Viper (VX I)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://moparinsiders.com/the-introduction-of-the-fifth-generation-viper-happened-a-decade-ago/",
+      "title": "The introduction of the fifth-generation Viper happened a decade ago",
+      "publisher": "Mopar Insiders",
+      "type": "press"
+    },
+    {
+      "url": "https://www.guideautoweb.com/en/articles/17572/2013-srt-viper-priced-for-american-showrooms",
+      "title": "2013 SRT Viper priced for American showrooms",
+      "publisher": "Guide Auto",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/dd24/lots/r0030-2013-dodge-srt-viper-gts/",
+      "title": "2013 Dodge SRT Viper GTS",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://torquenews.com/106/2013-srt-viper-official-pricing-announced-starting-15k-less-corvette-zr1",
+      "title": "2013 SRT Viper official pricing announced",
+      "publisher": "Torque News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

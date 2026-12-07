@@ -1,0 +1,47 @@
+{
+  "id": 600,
+  "name": "Subaru WRX",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "Subaru's debut release describes the new body, including aluminium front fenders and functional aero details, without naming a designer; none was found in the sources searched.",
+  "price": {
+    "new": {
+      "value": 29105,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Starting price of the base manual WRX; higher trims run to $41,895 (GT)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure for a 2022 WRX opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.subaru.com/pressrelease/1790/173/subaru-debuts-all-new-2022-wrx",
+      "title": "Subaru debuts all-new 2022 WRX",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.subaru.com/pressrelease/1869/173/subaru-announces-pricing-all-new-2022-wrx",
+      "title": "Subaru announces pricing on all-new 2022 WRX",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

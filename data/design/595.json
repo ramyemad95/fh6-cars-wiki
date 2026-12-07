@@ -1,0 +1,53 @@
+{
+  "id": 595,
+  "name": "SIERRA Cars #23 Yokohama ALPHA",
+  "designers": [
+    {
+      "name": "Cole Powelson",
+      "role": "builder, with his shop",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Powelson, quoted by Garrett about his turbocharged Pikes Peak Alpha: 'we have completely designed and built this car in our own shop'. The #23 Yokohama version is not tied to a real car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by SIERRA Cars in Utah; no outside design house credited"
+  },
+  "design_note": "SIERRA describes the Alpha as its asphalt-focused model; Powelson's own turbocharged car was built up from raw steel tubes in his shop.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the Alpha found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or current price found; the #23 Yokohama car is not identified in the sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.garrettmotion.com/news/newsroom/article/pikes-peak-sub-10-minute-club-cole-powelson-sierra-alpha-g25-660/",
+      "title": "Pikes Peak sub-10 minute club: Cole Powelson, SIERRA Alpha",
+      "publisher": "Garrett Motion",
+      "type": "press"
+    },
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

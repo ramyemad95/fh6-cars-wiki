@@ -1,0 +1,41 @@
+{
+  "id": 594,
+  "name": "SIERRA Cars 700R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by SIERRA Cars in Utah; no outside design house credited"
+  },
+  "design_note": "Founder Cole Powelson says a side project at his race shop, LYFE Motorsport, led to SIERRA Cars; the sources found credit no individual with the 700R's design.",
+  "price": {
+    "new": {
+      "value": 32000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'At $32,000 the 700R model', 2020 company profile; the game car is dated 2021. A South African reseller's $41,250 '700RX' with accessories is a different package."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or maker's current price for a new 700R confirmed; a used 2018 car listed on the maker's shop is a dealer listing, not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

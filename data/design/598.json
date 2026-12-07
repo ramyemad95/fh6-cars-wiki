@@ -1,0 +1,37 @@
+{
+  "id": 598,
+  "name": "Subaru BRZ",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "the Forza Edition is a game creation; no designer credited"
+  },
+  "design_note": "The Forza Edition (lifted, off-road styled, with a different engine and drivetrain) is a Forza creation with no real counterpart found. For the stock body's twin, Toyota's GR86, Wikipedia cites Toyota crediting Koichi Matsumoto as project chief designer; no BRZ designer credit was found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fictional game variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fictional game variant; no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

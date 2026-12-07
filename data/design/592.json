@@ -1,0 +1,65 @@
+{
+  "id": 592,
+  "name": "Shelby Cobra Daytona Coupe",
+  "designers": [
+    {
+      "name": "Pete Brock",
+      "role": "designer of aerodynamic coupe body",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: Shelby asked employee Pete Brock to design the aerodynamic bodywork. Old Cars Weekly: coupe body designed by Peter Brock."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed at Shelby American; no design house credited"
+  },
+  "design_note": "Brock's coupe body went on an existing Cobra chassis to raise top speed. Wikipedia credits Bob Negstad with the suspension and says Convair aerodynamicist Ben Howard was consulted.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory team race cars with no list price (Sports Car Market: 'n/a (factory team cars)')."
+    },
+    "latest": {
+      "value": 7685000,
+      "currency": "USD",
+      "date": "2009-08",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Mecum Monterey, chassis CSX2601 (1965 works car with class wins), including buyer's premium; Old Cars Weekly reports the $7.25 million bid."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_Daytona",
+      "title": "Shelby Daytona",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://oldcarsweekly.com/news/daytona-cobra-auction-record",
+      "title": "Daytona Cobra breaks U.S. auction record at $7.25M",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://sportscarmarket.com/profile/1965-shelby-cobra-daytona-coupe",
+      "title": "1965 Shelby Cobra Daytona Coupe",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

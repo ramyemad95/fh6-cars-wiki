@@ -1,0 +1,43 @@
+{
+  "id": 593,
+  "name": "SIERRA Cars RX3",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by SIERRA Cars in Utah; no outside design house credited"
+  },
+  "design_note": "Founder Cole Powelson says a side project at his race shop, LYFE Motorsport, led to SIERRA Cars; the sources found credit no individual with the RX3's design.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for a new RX3 found. A $30,000 figure reported in 2023 was a live bid on a modified ex-Pikes Peak car."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a stock RX3 found; the ex-Pikes Peak auction car has a different engine and no published result in the pages read."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    },
+    {
+      "url": "https://formacar.com/en/this-race-to-the-clouds-buggy-can-be-yours-for-30k--57966--article",
+      "title": "This Race to the Clouds buggy can be yours for $30K",
+      "publisher": "Formacar",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
