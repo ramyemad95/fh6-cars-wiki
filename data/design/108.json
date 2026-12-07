@@ -1,0 +1,82 @@
+{
+  "id": 108,
+  "name": "Chevrolet Corvette Stingray Coupe",
+  "designers": [
+    {
+      "name": "Kirk Bennion",
+      "role": "exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CorvetteBlogger: 'exterior design manager Kirk Bennion' explains the C8 design in a Business Insider interview. Credit is for the C8 generation launched as the 2020 Stingray."
+    },
+    {
+      "name": "Tom Peters",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's C8 infobox: 'designer = Tom Peters (2015)'. Credit is for the C8 generation launched as the 2020 Stingray."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at GM Design; no outside design house named"
+  },
+  "design_note": "The 2020 Stingray is the first mid-engine production Corvette; the sources opened name the designers above.",
+  "price": {
+    "new": {
+      "value": 59995,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Chevrolet announcement reprinted by the National Corvette Museum (archived copy dated 15 Aug 2019); its headline says the 2020 Stingray 'starts at $59,995'. Whether destination is included, and the trim, were not confirmed from the page text opened (1LT assumed)."
+    },
+    "latest": {
+      "value": 72100,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "chevrolet.com Corvette lineup page: 2026 Corvette Stingray 'From' price; a later model year than the game's 2020 car; the page's asterisk footnote was not captured."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.corvetteblogger.com/2020/08/17/video-corvette-exterior-design-manager-kirk-bennion-breaks-down-the-key-c8-design-features/",
+      "title": "Corvette Exterior Design Manager Kirk Bennion Breaks Down the Key C8 Design Features",
+      "publisher": "CorvetteBlogger",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "title": "Chevrolet Corvette (C8)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2019/https://www.corvettemuseum.org/?p=9322",
+      "title": "2020 Mid-Engine Chevrolet Corvette Stingray Starts at $59,995",
+      "publisher": "National Corvette Museum (Chevrolet announcement)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.chevrolet.com/performance/corvette/z06",
+      "title": "Corvette lineup",
+      "publisher": "Chevrolet",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

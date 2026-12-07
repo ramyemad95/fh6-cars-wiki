@@ -1,0 +1,82 @@
+{
+  "id": 107,
+  "name": "Chevrolet Corvette Z06",
+  "designers": [
+    {
+      "name": "Kirk Bennion",
+      "role": "exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CorvetteBlogger: 'exterior design manager Kirk Bennion' explains the C8 design in a Business Insider interview. Credit is for the C8 generation; the Z06 is its wide-body variant."
+    },
+    {
+      "name": "Tom Peters",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's C8 infobox: 'designer = Tom Peters (2015)'. Credit is for the C8 generation; the Z06 is its wide-body variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at GM Design; no outside design house named"
+  },
+  "design_note": "The Z06 is the wide-body C8 with the flat-plane-crank V8; the C8 designers are credited as above, with no separate Z06 designer named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 106395,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1: 2023 Z06 1LZ coupe starts at $106,395 including $1,395 shipping (destination)."
+    },
+    "latest": {
+      "value": 122800,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "chevrolet.com Corvette lineup page: 2026 Corvette Z06 'From' price; a later model year than the game's 2023 car; the page's asterisk footnote was not captured."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.corvetteblogger.com/2020/08/17/video-corvette-exterior-design-manager-kirk-bennion-breaks-down-the-key-c8-design-features/",
+      "title": "Corvette Exterior Design Manager Kirk Bennion Breaks Down the Key C8 Design Features",
+      "publisher": "CorvetteBlogger",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "title": "Chevrolet Corvette (C8)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/598543/2023-corvette-z06-price-starts/",
+      "title": "2023 Chevrolet Corvette Z06 price starts at $106,395",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.chevrolet.com/performance/corvette/z06",
+      "title": "Corvette lineup",
+      "publisher": "Chevrolet",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

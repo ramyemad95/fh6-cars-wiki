@@ -1,0 +1,58 @@
+{
+  "id": 97,
+  "name": "Buick Regal GNX",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house or coachbuilder named in the sources opened"
+  },
+  "design_note": "Per Wikipedia, Buick sent 547 Grand Nationals to McLaren Performance Technologies/ASC to be upgraded into GNXs for 1987; the GNX body is the rear-drive G-body Regal. No individual designer is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 29900,
+      "currency": "USD",
+      "year": 1987,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and HotCars both give the initial MSRP as $29,900. A search summary mentioned a different window-sticker figure ($29,290) from a page that was not opened, so treat as unconfirmed."
+    },
+    "latest": {
+      "value": 154000,
+      "currency": "USD",
+      "date": "2025-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Hershey 2025, GNX serial 035 of 547, with original window sticker; the page does not say whether the figure includes buyer's premium. A later Mecum Kissimmee (Jan 2026) result was seen only in search summaries and not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Buick_Regal",
+      "title": "Buick Regal",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.hotcars.com/check-out-this-immaculate-1987-buick-gnx-with-just-55-miles-up-for-auction-mecum/",
+      "title": "Immaculate 1987 Buick GNX with just 55 miles up for auction at Mecum",
+      "publisher": "HotCars",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/hf25/lots/r0146-1987-buick-gnx/",
+      "title": "1987 Buick GNX",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

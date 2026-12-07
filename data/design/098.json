@@ -1,0 +1,67 @@
+{
+  "id": 98,
+  "name": "Cadillac CT5-V Blackwing",
+  "designers": [
+    {
+      "name": "Brian Smith",
+      "role": "exterior design director",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car Design News identifies him as Cadillac's exterior design director and quotes him on the CT5-V Blackwing exterior ('The CT5 has wide fenders and a unique front fascia'); the article does not say he personally styled it, so this is the design lead quoted, not a stated author."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Cadillac; no outside design house named"
+  },
+  "design_note": "Car Design News quotes Cadillac exterior design director Brian Smith on the wide fenders and unique front fascia of the CT5-V Blackwing.",
+  "price": {
+    "new": {
+      "value": 84990,
+      "currency": "USD",
+      "year": 2021,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Starting MSRP of the 2022 CT5-V Blackwing as announced Aug 2021, including the $995 destination charge (Cadillac footnote). Fully configured MSRP was $125,980."
+    },
+    "latest": {
+      "value": 98900,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "cadillac.com V-Series page: 2026 CT5-V Blackwing 'From' price; a later model year than the game's 2022 car; the page's asterisk footnote was not captured."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cardesignnews.com/cars/cadillac-unveils-seriously-sporty-ct4-and-ct5-v-series-blackwings/481815",
+      "title": "Cadillac unveils seriously sporty CT4 and CT5-V Series Blackwings",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2021/aug/0810-blackwing.html",
+      "title": "The V-Series Blackwings Have Landed",
+      "publisher": "Cadillac Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.cadillac.com/v-series",
+      "title": "V-Series",
+      "publisher": "Cadillac",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

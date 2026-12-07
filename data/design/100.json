@@ -1,0 +1,41 @@
+{
+  "id": 100,
+  "name": "Cadillac CTS-V Sedan",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Cadillac; no outside design house named"
+  },
+  "design_note": "The Cadillac release reprint describes the 2016 CTS-V as the most powerful car in Cadillac's history; neither source opened credits an individual designer.",
+  "price": {
+    "new": {
+      "value": 83995,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2016 CTS-V sedan 'priced from $83,995'; the release says MSRP excludes the $995 destination charge, tax and options. Reprint of the Cadillac release."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price guide could be opened for a 2016 CTS-V; Hagerty pages were blocked and aggregators are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/a11283/next-generation-640-hp-cadillac-cts-v-launches-this-summer.aspx",
+      "title": "Next-generation 640-hp Cadillac CTS-V launches this summer",
+      "publisher": "Conceptcarz (reprint of Cadillac release)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

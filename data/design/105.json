@@ -1,0 +1,72 @@
+{
+  "id": 105,
+  "name": "Chevrolet Corvette E-Ray",
+  "designers": [
+    {
+      "name": "Kirk Bennion",
+      "role": "exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CorvetteBlogger: 'exterior design manager Kirk Bennion' explains the C8 design in a Business Insider interview. Credit is for the C8 generation that the E-Ray body builds on."
+    },
+    {
+      "name": "Tom Peters",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's C8 infobox: 'designer = Tom Peters (2015)'. Credit is for the C8 generation that the E-Ray body builds on."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at GM Design; no outside design house named"
+  },
+  "design_note": "GM's release says the E-Ray shares the Z06's wide-body proportions; Phil Zak, executive design director, Global Chevrolet, is quoted on its design but is not credited as its designer.",
+  "price": {
+    "new": {
+      "value": 104295,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "MSRP for the 2024 E-Ray 1LZ coupe in GM's January 2023 release; the release excludes tax, title, license, dealer fees and options and does not mention destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "E-Ray was not on chevrolet.com's current Corvette lineup page when opened; no auction result or price guide opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.corvetteblogger.com/2020/08/17/video-corvette-exterior-design-manager-kirk-bennion-breaks-down-the-key-c8-design-features/",
+      "title": "Corvette Exterior Design Manager Kirk Bennion Breaks Down the Key C8 Design Features",
+      "publisher": "CorvetteBlogger",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "title": "Chevrolet Corvette (C8)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/jan/0117-eray.html",
+      "title": "2024 Chevrolet Corvette E-Ray",
+      "publisher": "GM Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

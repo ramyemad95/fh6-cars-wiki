@@ -1,0 +1,62 @@
+{
+  "id": 102,
+  "name": "Cadillac XTS Limousine",
+  "designers": [
+    {
+      "name": "Tim Kozub",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Cadillac XTS infobox lists him as designer (citing US design patent USD644567S1, not opened) and Christine Park for the interior. Covers the XTS sedan the limousine is built from, not the stretch."
+    },
+    {
+      "name": "Christine Park",
+      "role": "lead designer (per Autoweb)",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "Autoweb calls her Cadillac's lead designer of the XTS and says she discussed its exterior; Wikipedia credits her with the interior only, so the two sources disagree on her role."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "the stretch/coachbuilder for the game's limousine is not named in any source opened"
+  },
+  "design_note": "Wikipedia says limousine and hearse versions of the XTS were sold for fleet and coachbuilder markets until late 2019. The XTS body is credited as above; which coachbuilder stretched the game's car is not stated.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Limousine chassis were sold to coachbuilders; no list price for the limousine found in sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No price guide or auction result for an XTS limousine found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_XTS",
+      "title": "Cadillac XTS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autobytel.com/cadillac-xts--lead-designer-takes-us-on-a-tour",
+      "title": "Cadillac XTS - Lead Designer Takes Us on a Tour",
+      "publisher": "Autoweb / Autobytel",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 106,
+  "name": "Chevrolet Camaro ZL1",
+  "designers": [
+    {
+      "name": "Hawsup Lee",
+      "role": "exterior designer (6th-gen Camaro)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Automotive Design & Production: the 2016 car 'came out of Peters' Performance Car studio, penned by Hawsup Lee' (spelling as in source; Wikipedia spells Hwasup). Covers the 2016 sixth-generation body; the 2019 facelift's designers are not named in the sources opened."
+    },
+    {
+      "name": "Tom Peters",
+      "role": "Camaro exterior design director",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same article quotes Tom Peters as Camaro exterior design director and names his Performance Car studio as the source of the sixth-gen car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at GM Design; no outside design house named"
+  },
+  "design_note": "The sixth-generation Camaro came out of GM's Performance Car studio per Automotive Design & Production. The 2024 ZL1 is the facelifted car; no facelift designer is named.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Base ZL1 MSRP for 2024 could not be confirmed on a page opened (GM Authority, Edmunds and KBB were blocked; GM's Collector's Edition release gives only the LT price)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Car is out of production; no completed auction result or price guide opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://adandp.media/articles/on-the-2016-chevrolet-camaro-the-sixth-generation",
+      "title": "On the 2016 Chevrolet Camaro: The Sixth Generation",
+      "publisher": "Automotive Design & Production",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
