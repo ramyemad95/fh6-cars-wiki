@@ -1,0 +1,72 @@
+{
+  "id": 213,
+  "name": "Ford Focus ST",
+  "designers": [
+    {
+      "name": "Jordan Demkiw",
+      "role": "Ford of Europe exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GoAuto: credited with the exterior design of the fourth-generation (C519) Focus, begun in Cologne after he joined Ford of Europe in 2012; Wikipedia's infobox lists him but cites GoAuto, so they are not independent. Covers the base body; the ST and its 2022 facelift styling are not separately credited."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "GoAuto says the exterior design was finalised in late 2016 and softened after market research. No designer was found for the ST variant or the 2022 facelift.",
+  "price": {
+    "new": {
+      "value": 33885,
+      "currency": "GBP",
+      "year": 2021,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "evo (14 Oct 2021) gives UK price of the 2022 Focus ST as £33,885, before UK specs were confirmed. Auto Express's later review of the manual ST gives £34,960 (Ford Performance Pack option £800, not stated whether included); the figures differ, probably a price rise."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price or opened auction result found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://goauto.com.au/amp/74392/aussie-ford-focus-designer-defends-lsquo-derivative-styling-rsquo.html",
+      "title": "Aussie Ford Focus designer defends 'derivative styling'",
+      "publisher": "GoAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(fourth_generation)",
+      "title": "Ford Focus (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://evo.co.uk/ford/focus-st/204256/refreshed-2022-ford-focus-st-revealed-key-tech-and-styling-updates-incoming",
+      "title": "Refreshed 2022 Ford Focus ST revealed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ford/focus/358457/new-ford-focus-st-2022-review",
+      "title": "New Ford Focus ST 2022 review",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

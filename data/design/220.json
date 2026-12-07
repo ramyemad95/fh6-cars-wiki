@@ -1,0 +1,45 @@
+{
+  "id": 220,
+  "name": "Ford Mustang RTR Spec 5",
+  "designers": [],
+  "design_house": {
+    "value": "RTR Vehicles",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: RTR Vehicles, founded 2009 by Vaughn Gittin Jr., designs and makes OEM-style performance packages for Ford; the 2018 Mustang RTR Spec 5 appears in its article. No individual designer is credited."
+  },
+  "design_note": "No individual designer is named in the sources opened. The base car is the sixth-generation Ford Mustang GT; RTR supplies styling and tuning packages. The 2018 Spec 5 is not the 2026 Spec 5 (a later, different car).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Drive (2017) said the cost of the 2018 RTR upgrades was still to be announced and only gave the $39,990 base price of a 2018 Mustang GT with the Performance Package; no price for the Spec 5 itself was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide for a 2018 Spec 5 found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/RTR_Vehicles",
+      "title": "RTR Vehicles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thedrive.com/news/15483/vaughn-gittin-jr-s-new-ford-mustang-rtr-packs-north-of-700-horsepower",
+      "title": "Vaughn Gittin Jr.'s new Ford Mustang RTR packs north of 700 horsepower",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

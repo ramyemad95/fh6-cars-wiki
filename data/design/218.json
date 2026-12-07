@@ -1,0 +1,47 @@
+{
+  "id": 218,
+  "name": "Ford #2069 Ford Performance Bronco R",
+  "designers": [
+    {
+      "name": "Paul Wraith",
+      "role": "Bronco chief designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motorious: 'Paul Wraith, Bronco chief designer for Ford, explains the process of designing' the Bronco R; he says the project took about three months from start to finish."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed by Ford's own team per Motorious; Geiser Bros Design and Development is named by the car record as a collaborator on the build, not as a design house in the page opened."
+  },
+  "design_note": "Motorious describes the Bronco R as designed on a roughly three-month timeline by Ford's Bronco design team, with the builder in Arizona and the designers in Michigan, who had met face to face once.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off race prototype; never offered for sale."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the truck found; not opened in any auction result."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motorious.com/articles/news/bronco-r-design/",
+      "title": "Designing The New Baja-Ready Bronco R On A Time Crunch",
+      "publisher": "Motorious",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

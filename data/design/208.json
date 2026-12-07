@@ -1,0 +1,74 @@
+{
+  "id": 208,
+  "name": "Ford Mustang GT",
+  "designers": [
+    {
+      "name": "Chris Walter",
+      "role": "Mustang design manager (exterior)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car Design News names him as the Mustang design manager for the seventh-generation (S650) car."
+    },
+    {
+      "name": "Ricardo Garcia",
+      "role": "interior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car Design News: interior design manager for the S650 Mustang."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Car Design News credits Chris Walter (exterior) and Ricardo Garcia (interior) for the seventh-generation Mustang; it describes a lower beltline and a U-shaped grille inspired by the 1964 to 1967 Mustangs.",
+  "price": {
+    "new": {
+      "value": 43090,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "2024 Mustang GT launch price reported by The Drive (Feb 2023), including $1,595 destination; Ford announced it on its consumer site. Motor1's later-updated table shows $42,495 base / $44,090 with destination after a gas guzzler tax. Fastback; trim of the game car (GT vs GT Premium) not confirmed."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price found: ford.com pages show no figure ('As Shown Price'), and auction results (Bring a Trailer etc.) could not be opened, so no latest price is recorded.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cardesignnews.com/cars/2024-ford-mustang-debuts-pure-american-muscle/43431.article",
+      "title": "2024 Ford Mustang debuts: 'Pure American muscle'",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/2024-ford-mustang-price-starts-at-32515-dark-horse-runs-nearly-60000",
+      "title": "2024 Ford Mustang Price Starts at $32,515, Dark Horse Runs Nearly $60,000",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/654868/2024-ford-mustang-price/",
+      "title": "2024 Ford Mustang price",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

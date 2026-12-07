@@ -1,0 +1,41 @@
+{
+  "id": 212,
+  "name": "Ford Supervan 4",
+  "designers": [],
+  "design_house": {
+    "value": "Ford design studio, Cologne",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Goodwood describes 'sculped Ford Cologne-designed carbon bodywork'."
+  },
+  "design_note": "Goodwood credits Ford's Cologne design team for the bodywork and names no individual; development was by Ford Performance with STARD. Wikipedia's infobox lists Ernesto Rupar and Sebastian Toddenroth, but for the later SuperVan 4.2, not this 2022 car, so they are not credited here.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off promotional demonstrator, not for sale."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the vehicle found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.goodwood.com/grr/event-coverage/festival-of-speed/2000ps-ford-electric-supervan-revealed-at-fos/",
+      "title": "2000PS Ford electric SuperVan revealed at FoS",
+      "publisher": "Goodwood",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,65 @@
+{
+  "id": 214,
+  "name": "Ford F-150 Lightning",
+  "designers": [
+    {
+      "name": "Kenny Moore",
+      "role": "exterior design manager for the Lightning",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CleanTechnica (Ford video series coverage) describes him as 'exterior design manager for the Lightning'; the Lightning keeps the F-150 cab and mostly the bed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Car Design News also quotes Elvir Mesalic (senior exterior designer) on lightweighting the front trunk and Scott Anderson (lead interior designer for SUVs and trucks); neither is credited with the exterior as a whole. Wikipedia's infobox lists Raleigh Haire and Josh Henry (exterior), which no opened source confirmed.",
+  "price": {
+    "new": {
+      "value": 92569,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Starting MSRP of the 2022 Lightning Platinum (extended-range battery standard) per The Drive, 4 Jan 2022; the article does not say whether destination is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price (Lightning production ended) or opened auction result found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cleantechnica.com/2021/05/23/ford-gives-us-the-f-150-lightning-lowdown-a-video-series-with-much-more-information-about-the-vehicle/",
+      "title": "Ford gives us the F-150 Lightning lowdown",
+      "publisher": "CleanTechnica",
+      "type": "press"
+    },
+    {
+      "url": "https://www.cardesignnews.com/cars/lightening-the-ford-f-150-lightning/497471",
+      "title": "Lightening the Ford F-150 Lightning",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/43731/2022-ford-f-150-lightning-platinum-starts-at-92569",
+      "title": "2022 Ford F-150 Lightning Platinum Starts at $92,569",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

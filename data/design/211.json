@@ -1,0 +1,59 @@
+{
+  "id": 211,
+  "name": "Ford Fiesta ST",
+  "designers": [
+    {
+      "name": "Ivan Telesca",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the infobox 'designer' field of Wikipedia's seventh-generation Fiesta article (the source it cites, eurekar.co.uk, was not opened). It covers the 2017 body the 2022 facelift ST is built on; no facelift designer was confirmed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Only Wikipedia's infobox credit was verifiable. A designer interview about the 2022 facelift (Autodaily) was blocked, so the facelift styling is not credited to anyone here.",
+  "price": {
+    "new": {
+      "value": 33490,
+      "currency": "AUD",
+      "year": 2021,
+      "market": "Australia",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2022 Fiesta ST (facelift, 6-speed manual) price before on-road costs per CarExpert, 21 Dec 2021. No UK or EU launch price was found; the game car is the European-spec facelift."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price (car out of production since 2023) or opened auction result found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation)",
+      "title": "Ford Fiesta (seventh generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carexpert.com.au/car-news/2022-ford-fiesta-st-price-and-specs",
+      "title": "2022 Ford Fiesta ST price and specs",
+      "publisher": "CarExpert",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,68 @@
+{
+  "id": 215,
+  "name": "Ford Bronco Raptor",
+  "designers": [
+    {
+      "name": "Paul Wraith",
+      "role": "chief program designer (2018)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the sixth-generation Bronco (cites SAE); the Raptor trim shares the body. The cited Car Design News article could not be opened."
+    },
+    {
+      "name": "Robert Gelardi",
+      "role": "design manager (2018)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia infobox entry for the sixth-generation Bronco."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Credits come only from Wikipedia's infobox for the sixth-generation Bronco; no designer specific to the Raptor trim's wider body was found.",
+  "price": {
+    "new": {
+      "value": 69995,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 (24 Jan 2022): 'will start at $69,995, which includes the $1,495 destination fee'; Ford confirmed the pricing to Motor1."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current price found: ford.com pages show no figure ('As Shown Price'), and auction results (Bring a Trailer etc.) could not be opened, so no latest price is recorded.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco_(sixth_generation)",
+      "title": "Ford Bronco (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/562789/2022-ford-bronco-raptor-price/",
+      "title": "2022 Ford Bronco Raptor price",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

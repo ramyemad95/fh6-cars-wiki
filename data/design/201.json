@@ -1,0 +1,57 @@
+{
+  "id": 201,
+  "name": "Ferrari #24 Ferrari Spa 330 P4",
+  "designers": [
+    {
+      "name": "Piero Drogo",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's 330 P4 infobox lists 'designer: Piero Drogo' with no role word and no cited source for it; in the same article, the 330 P3 bodies are said to have been created in Drogo's workshop (citing ferrari.com's P3 page, not opened). Ferrari's own P4 page, which was opened, names no body designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ferrari's P4 page names no coachbuilder; Wikipedia mentions Piero Drogo's workshop only for the earlier 330 P3 bodies."
+  },
+  "design_note": "Wikipedia's infobox credits Piero Drogo as designer of the 330 P4. Ferrari's page says the styling is very similar to the 330 P3's and that the V12 was radically redesigned by Franco Rocchi (an engine credit, not a body design credit).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works prototype built for Ferrari's own team; no source opened gives a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed public sale of an original 330 P4 chassis was found on a page opened (chassis 0856 changed hands privately in 2020 per Wikipedia, with no price)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_P",
+      "title": "Ferrari P (330 P4 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://auto.ferrari.com/en_EN/sports-cars-models/past-models/330-p4/",
+      "title": "Ferrari 330 P4 (1967)",
+      "publisher": "Ferrari (web.archive.org copy)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

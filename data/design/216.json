@@ -1,0 +1,74 @@
+{
+  "id": 216,
+  "name": "Ford Mustang Shelby GT500",
+  "designers": [
+    {
+      "name": "Chris Stevens",
+      "role": "Mustang exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1: his sketch from the GT500's first six months of development was chosen; its face carried into production."
+    },
+    {
+      "name": "Melvin Betancourt",
+      "role": "Ford exterior design manager of the new GT500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "DL Magazine's wording."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Motor1 says Stevens' early sketch (blackout panel between the grilles, Shelby Cobra logo) became the production face. Betancourt is credited as exterior design manager; his hands-on role is not detailed.",
+  "price": {
+    "new": {
+      "value": 73995,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1 (28 Jun 2019): $70,300 base + $1,095 destination + $2,600 gas guzzler tax = $73,995; Ford spokesperson confirmed. Figure for the 2020 car."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened auction result or price-guide figure found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/420793/mustang-gt500-sketch-story/",
+      "title": "We talk to a Mustang designer about this GT500 sketch becoming reality",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://dlmag.com/?p=13602",
+      "title": "2020 Ford Shelby GT500 Design Walkthrough",
+      "publisher": "DL Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/357225/2020-ford-mustang-shelby-gt500-price/",
+      "title": "2020 Ford Mustang Shelby GT500 priced below $74K",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,68 @@
+{
+  "id": 206,
+  "name": "Ford Mustang GTD",
+  "designers": [
+    {
+      "name": "Anthony Colard",
+      "role": "design manager, Ford Performance",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car Design News: GTD design team of about eight people 'including' Platto and Colard, plus colour and trim designers."
+    },
+    {
+      "name": "Gordon Platto",
+      "role": "Ford brand and CUV design director",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Named in the same article as part of the GTD design team; the article does not say which parts he designed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Ford; no outside design house named in the sources opened"
+  },
+  "design_note": "Car Design News says an about-eight-person Ford team, working on Ford Performance vehicles including the Mustang GT3 race car, designed the GTD in a secret NDA program; Joel Piaskowski (Ford global design director) talks through the design but is not credited as its designer. Multimatic supplies the dampers and assembles the car; no styling role for Multimatic is stated.",
+  "price": {
+    "new": {
+      "value": 318760,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Base price on a 2025 Mustang GTD window sticker shown by Motor1, before $5,500 destination and $3,700 gas guzzler tax (total $327,960). Motor1 also says Ford first projected about $300,000, then about $325,000."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a GTD found; no current Ford price page found.",
+      "date": null,
+      "kind": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cardesignnews.com/main-navigation/ford-mustang-gtd-emerges-from-secret-skunkworks/44654.article",
+      "title": "Ford Mustang GTD emerges from secret skunkworks",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/762588/ford-mustang-gtd-price-window-sticker/",
+      "title": "The Ford Mustang GTD Is Even More Expensive Than We Thought",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

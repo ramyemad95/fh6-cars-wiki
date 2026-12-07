@@ -1,0 +1,47 @@
+{
+  "id": 217,
+  "name": "Ford Super Duty F-450 DRW PLATINUM",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford's in-house design; no design house named."
+  },
+  "design_note": "No individual designer for the fourth-generation (2017-) Super Duty was found in the sources opened; the English Wikipedia article credits designers (Andrew Jacobson, Moray Callum and others) only to earlier generations' infoboxes. The in-game car is the Forza Edition variant (a game creation); the price is for the stock base truck.",
+  "price": {
+    "new": {
+      "value": 83520,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MSRP listed by CarBuzz for the 2020 F-450 Super Duty Platinum 4WD crew cab, 8 ft box, dual rear wheels; the page gives no destination charge. The game car's drivetrain is not established, so this is the 4WD version."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or valuation-guide figure for a 2020 F-450 Platinum could be opened; used-listing asking prices are not prices."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Super_Duty",
+      "title": "Ford Super Duty",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carbuzz.com/cars/ford/f-450/2020-ford-f-450-super-duty-platinum-4wd-crew-cab-8-box-drw/",
+      "title": "2020 Ford F-450 Super Duty Platinum 4WD Crew Cab 8' Box DRW",
+      "publisher": "CarBuzz",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

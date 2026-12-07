@@ -1,0 +1,69 @@
+{
+  "id": 222,
+  "name": "Ford GT",
+  "designers": [
+    {
+      "name": "Garen Nicoghosian",
+      "role": "exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Design Milk interview names him 'Exterior Design Manager' of the 2017 Ford GT."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Ford design; no outside design house named in the sources opened."
+  },
+  "design_note": "Wards Auto reports a small team of designers and engineers was given 14 months, working in a basement room at Ford's Product Development Center. Moray Callum (vice president, design) and Craig Metros (exterior design director) are quoted on the project but the sources do not credit them with the body design; Wards says wind-tunnel aerodynamics drove the final shapes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ford only said the GT would have 'a starting price in the mid-$400,000s, excluding destination and delivery' (quoted by Road & Track); a vague band, not a figure."
+    },
+    "latest": {
+      "value": 858000,
+      "currency": "USD",
+      "date": "2020",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's SHIFT/Monterey 2020, lot 153: 2017 Ford GT, just under 1,300 miles, listed 'Sold'; page does not state whether the figure includes buyer's premium. A later Mecum Jan 2025 sale was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://design-milk.com/sketch-comes-life-2016-detroit-auto-show-2017-ford-gt-supercar/",
+      "title": "From sketch to life: the 2017 Ford GT supercar",
+      "publisher": "Design Milk",
+      "type": "press"
+    },
+    {
+      "url": "https://www.wardsauto.com/ford/ford-gt-supercar-collaborative-effort",
+      "title": "Ford GT Supercar Collaborative Effort",
+      "publisher": "WardsAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo20/lots/r0097-2017-ford-gt/",
+      "title": "2017 Ford GT",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.yahoo.com/autos/ford-gt-configurator-450-000-152858835.html",
+      "title": "The Ford GT Configurator Is Here",
+      "publisher": "Road & Track (via Yahoo)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

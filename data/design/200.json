@@ -1,0 +1,80 @@
+{
+  "id": 200,
+  "name": "Ferrari Dino 246 GT",
+  "designers": [
+    {
+      "name": "Aldo Brovarone",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's 246 GT infobox lists Pininfarina, Aldo Brovarone and Leonardo Fioravanti as designers (citing Glen Smale's 'Ferrari Design', not opened); the article says the production 206 GT, which the 246 GT continues, was designed by Brovarone and Fioravanti at Pininfarina. No role words in the infobox."
+    },
+    {
+      "name": "Leonardo Fioravanti",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox and 206 GT sentence as for Brovarone."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia infobox and RM Sotheby's ('styled by Pininfarina with coachwork by Scaglietti') agree."
+  },
+  "design_note": "Wikipedia credits Aldo Brovarone and Leonardo Fioravanti at Pininfarina with the Dino 206 GT design that the 246 GT carries on. RM Sotheby's says the 246 GT was styled by Pininfarina with coachwork by Scaglietti and names no individuals.",
+  "price": {
+    "new": {
+      "value": 5485,
+      "currency": "GBP",
+      "year": 1971,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, citing a July 1971 Motor road test (not opened): 'manufacturer's recommended UK retail price of GBP 5,485'; the trim (GT or GTS) is not stated."
+    },
+    "latest": {
+      "value": 566000,
+      "currency": "USD",
+      "date": "2026-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's Miami, 27 February 2026, lot 159, 1969 Dino 246 GT L-Series by Scaglietti; the lot page does not say whether the figure includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dino_206_GT_and_246_GT",
+      "title": "Dino 206 GT and 246 GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0073-1969-ferrari-dino-246-gt-lseries-by-scaglietti",
+      "title": "1969 Ferrari Dino 246 GT L-Series by Scaglietti",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/",
+      "title": "RM Sotheby's Miami 2026",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

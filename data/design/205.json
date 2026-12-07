@@ -1,0 +1,58 @@
+{
+  "id": 205,
+  "name": "FIAT Panda",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: first-generation Panda (Type 141, 1980) 'designed by Giorgetto Giugiaro and Aldo Mantovani of the newly formed Italdesign'; says Giugiaro developed the packaging and styling. The game car is the 1986 facelift of the same body."
+    },
+    {
+      "name": "Aldo Mantovani",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: named with Giugiaro at Italdesign; Mantovani 'conceived the car's technical approach'."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia credits Italdesign for the first-generation Panda."
+  },
+  "design_note": "Wikipedia says Giugiaro and Mantovani designed the first-generation Panda at Italdesign in summer 1976 as a simple, utilitarian 'container'; it won Giugiaro the 1981 Compasso d'Oro. The 1986 facelift (internal code 141A) restyled the car; no facelift designer is named in the source. Single Wikipedia source only: other pages (Gazzetta, Autocar) were blocked.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found: pages that might state it (Quattroruote, Fiat price lists) were not reachable; search results gave only used-car asking prices."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only auction/classified results seen were in search summaries; the auction pages (Iconic Auctioneers, Car & Classic, Hagerty) returned 403 so no figure was read."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiat_Panda",
+      "title": "Fiat Panda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
