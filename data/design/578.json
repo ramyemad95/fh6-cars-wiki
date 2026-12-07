@@ -1,0 +1,67 @@
+{
+  "id": 578,
+  "name": "Renault Mégane R26.R",
+  "designers": [
+    {
+      "name": "Patrick Le Quément",
+      "role": "design lead (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "The infobox for the second-generation Mégane reads 'Under the lead of Patrick Le Quément'. Covers the base body, not the R26.R changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Renault in-house design"
+  },
+  "design_note": "No individual designer of the R26.R's own changes is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 23815,
+      "currency": "GBP",
+      "year": 2008,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto Express list price for the Renaultsport Mégane R26.R, before options."
+    },
+    "latest": {
+      "value": 28608,
+      "currency": "EUR",
+      "date": "2026-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Artcurial online sale 'Le Mans Classic Legend' (15 June to 8 July 2026), lot 122, 2009 R26.R, under 40,000 km. Figure as shown on the lot page, which does not say whether premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
+      "title": "Renault Mégane",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/car-reviews/38597/renaultsport-m-gane-r26r",
+      "title": "Renaultsport Mégane R26.R",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.artcurial.com/en/sales/IT6626/lots/122-a",
+      "title": "2009 Renault Mégane RS R26.R, lot 122",
+      "publisher": "Artcurial",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

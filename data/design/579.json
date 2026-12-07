@@ -1,0 +1,81 @@
+{
+  "id": 579,
+  "name": "Renault Sport Spider",
+  "designers": [
+    {
+      "name": "Benoît Jacob",
+      "role": "designer of chosen drawing",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "The 25th-anniversary article says Jacob's drawing was picked from a competition among young designers."
+    },
+    {
+      "name": "Patrick Le Quément",
+      "role": "design director",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Named as design director for the project; the Wikipedia infobox lists him as designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Renault in-house design"
+  },
+  "design_note": "The design came out of an internal competition among young designers, overseen by Yves Legal.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give a base price of 200,000 francs (Planète Renault, a 'from' figure) and 195,000 francs (Motor1 France); neither establishes the price of the windscreen car the game's weight points to."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a road car confirmed as the windscreen version was found. Artcurial sold a 1997 wind-deflector (saute-vent) car for €38,144 in 2018; its 2025 lots were a prototype and a Trophy race car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cliocup.fr/the-25th-anniversary-of-the-renault-sport-spider-a-design-in-a-class-of-its-own.html",
+      "title": "The 25th anniversary of the Renault Sport Spider: a design in a class of its own",
+      "publisher": "ClioCup France",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_Sport_Spider",
+      "title": "Renault Sport Spider",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.planeterenault.com/1-gamme/4-collection/5152-spider-1996-1999/",
+      "title": "Spider (1996-1999)",
+      "publisher": "Planète Renault",
+      "type": "other"
+    },
+    {
+      "url": "https://fr.motor1.com/news/129421/renault-spider-derniere-alpine-sport/",
+      "title": "Renault Spider, la dernière Alpine Sport",
+      "publisher": "Motor1 France",
+      "type": "press"
+    },
+    {
+      "url": "https://www.artcurial.com/en/sales/3887/lots/54-a",
+      "title": "1997 Renault Spider, lot 54",
+      "publisher": "Artcurial",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 587,
+  "name": "RJ Anderson #37 Polaris RZR Pro 2 Truck",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "none named"
+  },
+  "design_note": "No source opened names a designer or chassis builder of the 2016 Pro 2 truck; the 2016 announcement lists Kroyer Racing Engines as drivetrain sponsor, which is not a design credit.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race truck; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this truck was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rockcrawler.com/2016/03/rj-anderson-charging-into-2016-with-new-look",
+      "title": "RJ Anderson charging into 2016 with new look",
+      "publisher": "RockCrawler",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

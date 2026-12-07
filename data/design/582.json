@@ -1,0 +1,47 @@
+{
+  "id": 582,
+  "name": "Renault 4L Export",
+  "designers": [
+    {
+      "name": "Robert Barthaud",
+      "role": "design team leader",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor.es: the team led by Barthaud created the Renault 4 concept, following lines set by company chief Pierre Dreyfus."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Renault in-house"
+  },
+  "design_note": "Credit covers the original Renault 4; no designer of the Export trim is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1968 list price for the 4 L Export was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale confirmed as a 1968 4 L Export car was found. Artcurial's '1968 Renault 4L Export' lot in 'The Renault Icons' is a scale model; its other 1968 Renault 4 lots are not identified as Export cars."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor.es/noticias/renault-4-historia-202183057.html",
+      "title": "Amores de juventud: el Renault 4",
+      "publisher": "Motor.es",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

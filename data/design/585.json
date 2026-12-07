@@ -1,0 +1,60 @@
+{
+  "id": 585,
+  "name": "RIVIAN R1T",
+  "designers": [
+    {
+      "name": "Jeff Hammoud",
+      "role": "design studio head",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox lists him as designer (citing the interview); Car Design News says the Rivian studio has been led by him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Rivian's own design studio"
+  },
+  "design_note": "",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "TechCrunch (November 2020) reported the Launch Edition would 'start at $75,000' before incentives; later coverage seen only in search results gives other figures. No fixed list price for the quad-motor truck was confirmed."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide figure for a first-generation quad-motor R1T could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rivian_R1T",
+      "title": "Rivian R1T",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.cardesignnews.com/cars/design-interview-rivians-jeff-hammoud/42345.article",
+      "title": "Design Interview: Rivian's Jeff Hammoud",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://techcrunch.com/2020/11/11/rivian-electric-pickup-will-debut-with-three-editions-with-a-cheaper-one-to-follow/",
+      "title": "Rivian electric pickup will debut with three editions",
+      "publisher": "TechCrunch",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

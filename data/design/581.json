@@ -1,0 +1,110 @@
+{
+  "id": 581,
+  "name": "Renault 5 Turbo",
+  "designers": [
+    {
+      "name": "Marc Deschamps",
+      "role": "exterior designer at Bertone",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lignes Auto credits Deschamps with the exterior; Planète Renault names him with Yves Legal for the design."
+    },
+    {
+      "name": "Yves Legal",
+      "role": "stylist at Alpine",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Planète Renault: Legal and Deschamps were in charge of the design; Aguttes: the styling was entrusted to Yves Légal."
+    },
+    {
+      "name": "Marcello Gandini",
+      "role": "interior (some credit styling)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Lignes Auto says Gandini only designed the interior; evo says the box-arched styling was drawn by Gandini."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      3
+    ],
+    "note": "evo and Lignes Auto; sources differ on how the exterior and interior work was split."
+  },
+  "design_note": "The idea came from Renault's Jean Terramorsi and Henri Lherm, for a mid-engined rally homologation car based on the R5.",
+  "price": {
+    "new": {
+      "value": 115000,
+      "currency": "FRF",
+      "year": 1980,
+      "market": "France",
+      "confidence": "verified",
+      "sources": [
+        4,
+        1
+      ],
+      "note": "Turbo 1. Planète Renault's text also mentions 125,000 francs for the first version; its spec sheet gives 115,000."
+    },
+    "latest": {
+      "value": 163304,
+      "currency": "EUR",
+      "date": "2023",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Artcurial Rétromobile 2023, lot 208, 1982 Turbo 1, Swiss-delivered, probably used in the Renault Europa Cup, later returned to road trim and restored. Figure as shown on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lignesauto.fr/?p=33231",
+      "title": "Let's give Marc Deschamps what Marcello Gandini doesn't have",
+      "publisher": "LIGNES/auto",
+      "type": "press"
+    },
+    {
+      "url": "https://www.planeterenault.com/1-gamme/4-collection/4875-r5-turbosportive-devenuemythe/",
+      "title": "R5 Turbo: sportive devenue mythe",
+      "publisher": "Planète Renault",
+      "type": "other"
+    },
+    {
+      "url": "https://www.aguttes.com/en/lot/80047/7559547",
+      "title": "1982 Renault 5 Turbo, lot 134 (sale of June 2017)",
+      "publisher": "Aguttes",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/renault/5/turbo",
+      "title": "Renault 5 Turbo: review, history, prices and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.largus.fr/actualite-automobile/renault-5-turbo-30-ans-de-legende-183326.html",
+      "title": "Renault 5 Turbo: 30 ans de légende",
+      "publisher": "L'argus",
+      "type": "press"
+    },
+    {
+      "url": "https://www.artcurial.com/en/sales/4315/lots/208-a",
+      "title": "1982 Renault 5 Turbo 1, lot 208",
+      "publisher": "Artcurial",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

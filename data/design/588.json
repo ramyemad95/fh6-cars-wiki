@@ -1,0 +1,72 @@
+{
+  "id": 588,
+  "name": "Saleen S7 LM",
+  "designers": [
+    {
+      "name": "Phil Frank",
+      "role": "body and aero design (S7)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Frank did aerodynamic, body and interior CAD design and development of the original S7."
+    },
+    {
+      "name": "Steve Saleen",
+      "role": "initial concept and direction",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Saleen provided the initial concept, direction and engine of the original S7; its infobox lists him as designer with Frank."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Developed by Saleen with outside partners"
+  },
+  "design_note": "Credits are for the original S7; no designer of the LM's added aerodynamic parts is named. The LM cars are recommissioned S7 Twin Turbo cars.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Press reports gave an expected price of about $1 million, which is not a list price."
+    },
+    "latest": {
+      "value": 885000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Miami 2026, lot 127, car LM-003 (built 2007, converted to LM specification in 2018), 547 miles since conversion."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Saleen_S7",
+      "title": "Saleen S7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0043-2007-saleen-s7-lm/",
+      "title": "2007 Saleen S7 LM",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.rcnmag.com/news/2017-saleen-s7-lm",
+      "title": "2017 Saleen S7 LM",
+      "publisher": "RCN",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

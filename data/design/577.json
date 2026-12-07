@@ -1,0 +1,60 @@
+{
+  "id": 577,
+  "name": "Renault Megane RS 250",
+  "designers": [
+    {
+      "name": "François Leboine",
+      "role": "designer, Mégane III body styles",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "In a Lignes Auto interview Leboine says he took on the Mégane III programme, won the internal competition to develop its body styles and worked on all four, the coupé leading the rest. Covers the base third-generation body, not the Renault Sport additions."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Renault in-house design"
+  },
+  "design_note": "The Renault Sport 250 uses the third-generation Mégane coupé body; no source opened names a designer for the Renault Sport changes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "UK launch coverage (2009) gives £21,995 for the 250 Cup and 'from £22,995' for the Renaultsport 250; the game car is not identified as either, so no figure is used."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure for a confirmed 2010 Mégane RS 250 was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lignesauto.fr/?p=14608",
+      "title": "Renault Megane - Interview: François Leboine",
+      "publisher": "LIGNES/auto",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
+      "title": "Renault Mégane",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.whatcar.com/news/megane-renaultsport-250-launched/n5981",
+      "title": "Megane Renaultsport 250 launched",
+      "publisher": "What Car?",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,83 @@
+{
+  "id": 580,
+  "name": "Renault Clio Williams",
+  "designers": [
+    {
+      "name": "Jean-François Venet",
+      "role": "design studio chief (base Clio)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lignes Auto: the model finally chosen for the first Clio was the one from Studio B, led by Venet."
+    },
+    {
+      "name": "Hermidas Atabeki",
+      "role": "initial sketch (base Clio)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lignes Auto: then an intern, drew the initial sketch behind the Studio B model that became the final Clio."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Renault in-house design"
+  },
+  "design_note": "Credits are for the first-generation Clio body; no designer of the Williams-specific changes is named. Giugiaro submitted a rival proposal that lost to the in-house one.",
+  "price": {
+    "new": {
+      "value": 129500,
+      "currency": "FRF",
+      "year": 1993,
+      "market": "France",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "1993 launch price; Planète Renault's spec sheet also shows 129,000 F."
+    },
+    "latest": {
+      "value": 54180,
+      "currency": "EUR",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Artcurial 'The Renault Icons', lot 63, 1994 Clio Williams Série 2 (later series), used by Renault Sport from new, 83,030 km. Figure as shown on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lignesauto.fr/?p=41752",
+      "title": "When Giugiaro charmed Renault. Episode #02: the Clio",
+      "publisher": "LIGNES/auto",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caradisiac.com/la-williams-celle-qui-a-eleve-la-renault-clio-au-rang-de-mythe-217772.htm",
+      "title": "La Williams, celle qui a élevé la Renault Clio au rang de mythe",
+      "publisher": "Caradisiac",
+      "type": "press"
+    },
+    {
+      "url": "https://www.planeterenault.com/1-gamme/1713-anciennes-renault-sport/11109-decouvrez-secrets-la-clio-williams-origine-cet-article/",
+      "title": "Les secrets de la Clio Williams",
+      "publisher": "Planète Renault",
+      "type": "other"
+    },
+    {
+      "url": "https://www.artcurial.com/en/sales/6445/lots/63-a",
+      "title": "1994 Renault Clio Williams Série 2, lot 63",
+      "publisher": "Artcurial",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

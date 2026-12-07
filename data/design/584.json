@@ -1,0 +1,61 @@
+{
+  "id": 584,
+  "name": "Rimac Nevera",
+  "designers": [
+    {
+      "name": "Adriano Mudri",
+      "role": "exterior designer, design director",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Rimac's release quotes him as Director of Design; Auto&Design credits the Rimac style centre he led; Wikipedia lists him as exterior designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Rimac's own design studio"
+  },
+  "design_note": "The flank 'cravat' motif refers to the necktie as a Croatian symbol and doubles as a rear cooling intake.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rimac's 2021 release calls it a '€2m hypercar', a rounded figure and not treated as a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale with a published result from an auction house was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-takes-the-hypercar-market-by-storm",
+      "title": "Rimac Nevera takes the hypercar market by storm",
+      "publisher": "Rimac Automobili",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://autodesignmagazine.com/en/2021/06/rimac-nevera-electric-hypercar/",
+      "title": "Rimac Nevera, electric hypercar",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+      "title": "Rimac Nevera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
