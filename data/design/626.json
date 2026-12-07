@@ -1,0 +1,107 @@
+{
+  "id": 626,
+  "name": "Toyota 4Runner TRD Pro",
+  "designers": [
+    {
+      "name": "Eishi Suzuki",
+      "role": "design patent inventor (facelift)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "US design patent D710253, which Wikipedia cites for the 2014 facelift of the fifth generation (the face the 2019 truck has)."
+    },
+    {
+      "name": "Ken Iwasaki",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US design patent D605559, which Wikipedia cites for the original fifth-generation (N280) design."
+    },
+    {
+      "name": "Tom Matsumoto",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US design patent D605559, which Wikipedia cites for the original fifth-generation (N280) design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design; patents assigned to Toyota."
+  },
+  "design_note": "The names come from US design patents assigned to Toyota; no press credit with a design role was found.",
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/USD710253S1/en",
+      "title": "US D710253: Automobile and/or toy replica thereof",
+      "publisher": "Google Patents (USPTO record)",
+      "type": "other"
+    },
+    {
+      "url": "https://patents.google.com/patent/USD605559S1/en",
+      "title": "US D605559: Automobile and toy replica thereof",
+      "publisher": "Google Patents (USPTO record)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_4Runner",
+      "title": "Toyota 4Runner",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.automoblog.net/2019-toyota-4runner-trd-pro-review/",
+      "title": "2019 Toyota 4Runner TRD Pro review",
+      "publisher": "Automoblog",
+      "type": "press"
+    },
+    {
+      "url": "https://info.oregon.aaa.com/2019-toyota-4runner-trd-pro/",
+      "title": "2019 Toyota 4Runner TRD Pro",
+      "publisher": "AAA Oregon/Idaho",
+      "type": "other"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2024-toyota-4runner-10/",
+      "title": "18-Mile 2024 Toyota 4Runner TRD Pro",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 46415,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "TRD Pro price before the delivery fee."
+    },
+    "latest": {
+      "value": 65500,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Bring a Trailer, sold 2 December 2026: a 2024 (same generation and 4.0 L V6) TRD Pro with only 18 miles, so well above a typical used example. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

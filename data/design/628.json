@@ -1,0 +1,57 @@
+{
+  "id": 628,
+  "name": "Toyota JPN Taxi",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota product; no outside design house found."
+  },
+  "design_note": "No individual designer is credited in the sources opened. Hiroshi Kayukawa, listed as 'designer' in Wikipedia's infobox, is described in the same article as the chief engineer. Toyota says the styling aims to be recognisable as a taxi and to outlast trends.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_JPN_Taxi",
+      "title": "Toyota JPN Taxi",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.toyota/en/detail/19173376",
+      "title": "Toyota Rolls Out New Model for \"JPN Taxi\"",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carview.yahoo.co.jp/news/detail/70546c187b3780bf08717afdd2aa717853493a8d/",
+      "title": "トヨタ ジャパンタクシーの一部改良",
+      "publisher": "Auto Prove (carview!)",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 3277800,
+      "currency": "JPY",
+      "year": 2017,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Base Nagomi grade at launch, consumption tax included; Takumi grade 3,499,200 yen."
+    },
+    "latest": {
+      "value": 3489200,
+      "currency": "JPY",
+      "date": "2026-05",
+      "kind": "current list price",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Nagomi grade, tax included, after a partial update; Takumi 3,713,600 yen."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

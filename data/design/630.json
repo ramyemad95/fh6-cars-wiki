@@ -1,0 +1,123 @@
+{
+  "id": 630,
+  "name": "Toyota 86 'Stories'",
+  "designers": [
+    {
+      "name": "Kenji Kido",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Tatsuya Sonoda",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Kosuke Kubo",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Takanori Ito",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Ryota Nakai",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Hiroyuki Kobayashi",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Kouhei Kobayashi",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Troy Shuji Sumitomo",
+      "role": "base car design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Also named as an inventor on US design patent D686111; Wikipedia's infobox does not list him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house design; patent assigned to Toyota and Fuji Heavy Industries."
+  },
+  "design_note": "The names are for the stock 86 body. The 'Stories' bodykit and livery are a game variant with no designer credit found.",
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/USD686111S1/en",
+      "title": "US D686111: Motor vehicle and/or toy replica thereof",
+      "publisher": "Google Patents (USPTO record)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The 'Stories' variant is a game creation that was never sold. The stock 86 is covered in car 631."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The 'Stories' variant does not exist in reality; see car 631 for the stock car."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 629,
+  "name": "Toyota Land Cruiser Arctic Trucks AT37",
+  "designers": [
+    {
+      "name": "Arctic Trucks",
+      "role": "builder (AT37 conversion)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Icelandic converter's own package page; no individual designer is named."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Conversion by Arctic Trucks; the base Land Cruiser Prado is Toyota's design."
+  },
+  "design_note": "The AT37 package raises the suspension, lifts the body and adds fender flares so 37-inch tyres can fit. No designer for the base J150 Prado body was established.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20140118053606/http://www.arctic-trucks.co.uk/Frontpage-uk/Modifications/Toyota/Land-Cruiser/AT37",
+      "title": "AT37 conversion package for Toyota Land Cruiser (archived)",
+      "publisher": "Arctic Trucks",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No price for the AT37 package or a complete J150 AT37 was found. Arctic Trucks UK prices seen in search results are for the later Land Cruiser 250 or for the AT35."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or current price for a J150 AT37 was found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

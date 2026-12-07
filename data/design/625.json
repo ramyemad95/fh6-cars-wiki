@@ -1,0 +1,53 @@
+{
+  "id": 625,
+  "name": "Toyota Tacoma TRD Pro",
+  "designers": [
+    {
+      "name": "Kevin Hunter",
+      "role": "base truck designer; Calty president",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MotorTrend's headline calls him the '2016 Toyota Tacoma Designer'; the article says he was president of Toyota's Calty Design Research studio, overseeing design where the 2016 Tacoma was designed. Covers the third-generation body the 2019 truck keeps."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design (Calty Design Research)."
+  },
+  "design_note": "Toyota says Calty designers in Newport Beach and Ann Arbor styled the third-generation Tacoma, inspired by desert racing. The Forza Edition widebody is a game creation with no real designer found.",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20261203113826/https://www.motortrend.com/features/1509-interview-with-2016-toyota-tacoma-designer-kevin-hunter",
+      "title": "Interview With 2016 Toyota Tacoma Designer Kevin Hunter (archived)",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://pressroom.toyota.com/2015-naias-2016-toyota-tacoma-dominates/",
+      "title": "2016 Toyota Tacoma debut release (2015 NAIAS)",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Forza Edition is a game creation that was never sold. The stock 2019 TRD Pro is priced in car 627."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Forza Edition does not exist in reality; see car 627 for the stock truck."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

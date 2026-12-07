@@ -1,0 +1,43 @@
+{
+  "id": 633,
+  "name": "Toyota Crown Super Deluxe Taxi",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house found."
+  },
+  "design_note": "No designer is credited in the sources opened.",
+  "sources": [
+    {
+      "url": "https://response.jp/assistance/catalog/model/TO/S054/F001/M007/G008/",
+      "title": "クラウンコンフォート 2.0 スタンダード (2004/06-2008/07)",
+      "publisher": "Response",
+      "type": "database"
+    },
+    {
+      "url": "https://ucarpac.com/catalog/m001/n140/g25410/B140128",
+      "title": "クラウンセダン LPガス スーパーデラックス (2004)",
+      "publisher": "UcarPac",
+      "type": "database"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's 'Super Deluxe' name does not match one priced version. UcarPac lists a Crown Sedan LPG Super Deluxe (ABA-YXS10, June 2004) at a range of 2.240-2.390 million yen; Response lists the Crown Comfort 2.0 Standard at 1,701,000 yen."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a matching 2.0 LPG car was found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

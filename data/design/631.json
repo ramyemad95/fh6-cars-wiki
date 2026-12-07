@@ -1,0 +1,145 @@
+{
+  "id": 631,
+  "name": "Toyota 86",
+  "designers": [
+    {
+      "name": "Kenji Kido",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Tatsuya Sonoda",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Kosuke Kubo",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Takanori Ito",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Ryota Nakai",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Hiroyuki Kobayashi",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Kouhei Kobayashi",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inventor on US design patent D686111, which Wikipedia cites for the Toyota 86 exterior."
+    },
+    {
+      "name": "Troy Shuji Sumitomo",
+      "role": "design patent inventor",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Also named as an inventor on US design patent D686111; Wikipedia's infobox does not list him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house design; patent assigned to Toyota and Fuji Heavy Industries."
+  },
+  "design_note": "Co-developed by Toyota and Subaru; the names come from the US design patent, and no single chief designer was confirmed.",
+  "sources": [
+    {
+      "url": "https://patents.google.com/patent/USD686111S1/en",
+      "title": "US D686111: Motor vehicle and/or toy replica thereof",
+      "publisher": "Google Patents (USPTO record)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.webcg.net/articles/-/897",
+      "title": "トヨタの新型スポーツカー「86」がデビュー",
+      "publisher": "webCG",
+      "type": "press"
+    },
+    {
+      "url": "https://news.livedoor.com/article/detail/6246228/",
+      "title": "新型トヨタ86新車情報",
+      "publisher": "CORISM (livedoor News)",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2016-scion-fr-s-9/",
+      "title": "Original-Owner 2016 Scion FR-S",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's grade is not established and grades were priced differently at the 2012 Japanese launch (six-speed manual): RC 1,990,000, G 2,410,000, GT 2,790,000, GT Limited 2,970,000 yen."
+    },
+    "latest": {
+      "value": 11750,
+      "currency": "USD",
+      "date": "2025-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer, sold 13 November 2025: the US-market sibling 2016 Scion FR-S, automatic, 55,000 miles. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

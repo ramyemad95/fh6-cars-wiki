@@ -1,0 +1,53 @@
+{
+  "id": 636,
+  "name": "Toyota Supra RZ",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design."
+  },
+  "design_note": "No individual designer is credited in the sources opened. Toyota says an advanced concept from its Calty studio influenced the fourth-generation (A80) Supra.",
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/full-speed-ahead-evolution-of-caltys-sports-cars-part-2/",
+      "title": "Full Speed Ahead: Evolution of CALTY's Sports Cars, Part 2",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/199708/1000971/",
+      "title": "スープラ RZ (1997年8月発売)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1993-toyota-supra-196/",
+      "title": "JDM 1993 Toyota Supra RZ Turbo",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 4480000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "RZ six-speed manual, August 1997 release (covers 1998). The page does not say whether consumption tax is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a matching VVT-i six-speed RZ was found. The nearest read, a modified 1993 pre-VVT-i RZ automatic (USD 46,500, Bring a Trailer, October 2026), is a different engine version."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

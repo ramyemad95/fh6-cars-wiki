@@ -1,0 +1,54 @@
+{
+  "id": 632,
+  "name": "Toyota Hilux Arctic Trucks AT38",
+  "designers": [
+    {
+      "name": "Arctic Trucks",
+      "role": "builder (AT38 conversion)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Arctic Trucks' own AT38 page; Top Gear says its polar Hilux was modified by the Icelandic specialists. No individual designer is named."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Conversion by Arctic Trucks; the base Hilux is Toyota's design."
+  },
+  "design_note": "Arctic Trucks says three AT38s drove to the Magnetic North Pole with Top Gear in 2007. No designer for the base Hilux body was established.",
+  "sources": [
+    {
+      "url": "https://arctictrucks.com/toyota-hilux-at38/",
+      "title": "Toyota Hilux AT38",
+      "publisher": "Arctic Trucks",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/retro/a-piece-television-history-driving-tgtvs-record-breaking-arctic-toyota-hilux",
+      "title": "Driving TGTV's record-breaking Arctic Toyota Hilux",
+      "publisher": "Top Gear",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the AT38 conversion or a complete truck was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or current price for an AT38 of this generation was found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
