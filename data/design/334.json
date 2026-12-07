@@ -1,0 +1,37 @@
+{
+  "id": 334,
+  "name": "Jeep Trailcat",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "one-off built by Jeep with Mopar for the 2016 Easter Jeep Safari"
+  },
+  "design_note": "AutoGuide names no designer or team for the Trailcat, only that 'designers' stretched the Wrangler by 12 inches to fit the Hellcat V8; it was one of seven Jeep/Mopar concepts for the 50th Easter Jeep Safari (Hooniverse/search coverage, not opened). No individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off concept, never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autoguide.com/auto-news/2016/03/jeep-reveals-hellcat-powered-wrangler-and-other-crazy-concepts.html",
+      "title": "Jeep Reveals Hellcat-Powered Wrangler and Other Crazy Concepts",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,43 @@
+{
+  "id": 336,
+  "name": "Jimco #179 Hammerhead Class 1",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by Jimco Racing Inc."
+  },
+  "design_note": "Jimco's page lists Jimco Racing Inc. as builder (chassis 'Jimco Hammerhead Class 1 Mid-Engine', body 'Jimco 2018 Class 1 Composite', completed 2 April 2020, paint and graphics by Sign Pros); Jalopnik says Mario Fuentes commissioned it. No individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No price on Jimco's or Jalopnik's page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.jimcoracing.com/pages/la-buchoncita-class-1-hammerhead",
+      "title": "JIMCO Hammerhead Class 1 Car 'La Buchoncita'",
+      "publisher": "Jimco Racing",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://jalopnik.com/take-a-close-look-at-an-incredible-iridescent-jimco-ham-1844003799",
+      "title": "Take A Close Look At An Incredible Iridescent Jimco Hammerhead",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

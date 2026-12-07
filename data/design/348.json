@@ -1,0 +1,53 @@
+{
+  "id": 348,
+  "name": "Lamborghini Huracán Sterrato",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Huracan infobox: 'Filippo Perini (original design)'. The article does not name a Sterrato designer; Mitja Borkert is listed there for the LP 640-4 facelift, which the Sterrato (Huracan Evo based) follows, but no source ties him to the Sterrato."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened credits an individual with the Sterrato itself; Motor1 and Goodwood name no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "CarBuzz lists a starting MSRP of $278,972 without a model year; Motor1 only said pricing would be announced later. Not recorded because the year is not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Hurac%C3%A1n",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carbuzz.com/cars/lamborghini/huracan-sterrato",
+      "title": "Lamborghini Huracan Sterrato",
+      "publisher": "CarBuzz",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

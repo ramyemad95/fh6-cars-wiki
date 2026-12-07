@@ -1,0 +1,64 @@
+{
+  "id": 328,
+  "name": "Jaguar XJ-S",
+  "designers": [
+    {
+      "name": "Malcolm Sayer",
+      "role": "early design (first prototypes)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar: Sayer 'drew the first prototypes' but died suddenly; Wikipedia: 'initial shape penned by Malcolm Sayer' (XJ27 project). Original 1975 design of the XJ-S body, not specific to the 1990 model year."
+    },
+    {
+      "name": "Doug Thorpe",
+      "role": "completed the design work",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar: 'Design work was completed by Doug Thorpe'; Wikipedia: completed after Sayer's death in 1970 by the in-house design team headed by Thorpe."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Jaguar"
+  },
+  "design_note": "Jaguar says the XJ-S design started with Malcolm Sayer and was completed by Doug Thorpe, with William Heynes leading development until he retired. Wikipedia credits Geoff Lawson with the 1991 facelift, which is after the 1990 model year.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jaguar's page gives only the 1975 launch price (£8,900, UK, 'at £8,900' when unveiled), not the price of the 1990 US-market V12 coupe. Search-result figures for 1990 US MSRP came from aggregators and were not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed 1990 XJS V12 coupe sale was found on an auction house's or guide's own page; Hagerty and Classic.com pages could not be opened or are aggregators."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.jaguar.com/en-au/jdx/news/2024/october/xj-series.html",
+      "title": "The XJ Series 1 and 2 and the XJ-S",
+      "publisher": "Jaguar",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJS",
+      "title": "Jaguar XJS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

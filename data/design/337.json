@@ -1,0 +1,43 @@
+{
+  "id": 337,
+  "name": "Jimco #240 Fastball Racing Spec Trophy Truck",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "The Drive says the chassis was built in-house by Jimco and Off Road Xtreme says Bobby Patton teamed up with Jimco to build the truck; Danzio Performance worked on the engine and Gearworks built the transmission. Neither article names an individual designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race truck built for one team; no price in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or price found for this truck in the sources opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.thedrive.com/news/27614/dodgers-owner-readies-his-weapons-grade-ford-raptor-trophy-truck",
+      "title": "Dodgers owner readies his weapons-grade Ford Raptor Trophy Truck",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.offroadxtreme.com/news/big-league-build-l-a-dodgers-owner-unveils-fastball-trophy-truck/",
+      "title": "Big League Build: L.A. Dodgers owner unveils Fastball Trophy Truck",
+      "publisher": "Off Road Xtreme",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

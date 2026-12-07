@@ -1,0 +1,66 @@
+{
+  "id": 346,
+  "name": "Lamborghini Revuelto",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "head of design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo ('by head of design Mitja Borkert') presents him leading the Revuelto's design; Car Design News calls him 'design director' heading the Centro Stile studio. Wikipedia infobox also lists him."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile (Lamborghini in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Car Design News: Borkert heads the Centro Stile studio."
+  },
+  "design_note": "Borkert says the car was the work of the whole Centro Stile; evo also names Walter de Silva only as the former VW Group design head who sent him to Lamborghini.",
+  "price": {
+    "new": {
+      "value": 612852,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1: starting price for the 2025 model year including the $3,995 destination fee and $4,500 gas guzzler tax; game car is 2024."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Car still on sale; no current list price page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/lamborghini/205802/lamborghini-revuelto-the-design-story",
+      "title": "Lamborghini Revuelto: the design story",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.cardesignnews.com/cars/lamborghini-on-design-dna-longevity-and-the-revuelto/464153",
+      "title": "Lamborghini on design DNA, longevity and the Revuelto",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/features/344294/how-much-is-a-lamborghini/",
+      "title": "How Much Does a Lamborghini Actually Cost?",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

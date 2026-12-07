@@ -1,0 +1,57 @@
+{
+  "id": 342,
+  "name": "Koenigsegg One:1",
+  "designers": [
+    {
+      "name": "Christian von Koenigsegg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox of the Agera article, which covers the One:1; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Only the Wikipedia Agera infobox credits a designer; Bonhams's One:1 lot page credits no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Bonhams's lot page says it cost 'a cool $2.85 million' new, but The Drive calls the price never public and only rumoured, so no figure recorded."
+    },
+    "latest": {
+      "value": 4600000,
+      "currency": "CHF",
+      "date": "2019-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bonhams, The Bonmont Sale, 29 September 2019, chassis 7111, CHF 4,600,000 including buyer's premium. Another One:1 (chassis 7108) sold at RM Sotheby's Tegernsee later but the page shows no price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Agera",
+      "title": "Koenigsegg Agera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/25819/lot/24/2015-koenigsegg-one1-chassis-no-yt9lk1a38ea007111/",
+      "title": "2015 Koenigsegg One:1 chassis YT9LK1A38EA007111",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

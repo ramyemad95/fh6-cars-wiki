@@ -1,0 +1,64 @@
+{
+  "id": 332,
+  "name": "Jeep JT",
+  "designers": [
+    {
+      "name": "Taylor Langhals",
+      "role": "lead exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GoAuto: 'Lead exterior designer' of the Gladiator; Wikipedia: 'Taylor Langhals was the lead exterior designer on Gladiator' (also its infobox designer). Covers the JT Gladiator generally, including the Rubicon trim."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Jeep (FCA)"
+  },
+  "design_note": "The Gladiator (JT) was styled with exterior and interior cues from the JL Wrangler; GoAuto says its design studies began in 2015, about a year to 18 months after the JL Wrangler styling was finished.",
+  "price": {
+    "new": {
+      "value": 43545,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "SlashGear (updated March 2019, attributing to Jeep): 2020 Gladiator Rubicon base price $43,545 'plus destination' (destination given as $1,495 for Sport/Sport S only). Other outlets show a later $43,875 Rubicon figure that was not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Current list price and a completed auction result for a 2020 Gladiator Rubicon were not found on a maker or auction-house page that could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.goauto.com.au/news/jeep/gladiator/2020-01-15/81319.html",
+      "title": "Gladiator: more than just a Wrangler ute",
+      "publisher": "GoAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)",
+      "title": "Jeep Gladiator (JT)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.slashgear.com/2020-jeep-gladiator-price-availability-epa-fuel-economy-launch-edition-30571474",
+      "title": "2020 Jeep Gladiator pricing and fuel economy revealed",
+      "publisher": "SlashGear",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

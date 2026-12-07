@@ -1,0 +1,54 @@
+{
+  "id": 344,
+  "name": "Koenigsegg CCGT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Bonhams says the car was 'created by the Swedish supercar company'; no individual designer is credited. Wikipedia's CCX infobox names designers for the CCX road car, not the CCGT.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off race car, never sold new at a list price."
+    },
+    "latest": {
+      "value": 3319000,
+      "currency": "GBP",
+      "date": "2023-07",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bonhams Goodwood Festival of Speed sale, 14 July 2023, the only CCGT built; Wikipedia says the figure includes buyer's premium (Bonhams and Goodwood pages do not say)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bonhams.com/press_release/36828/",
+      "title": "Koenigsegg CCGT GT1 Racer Tops Milestone Goodwood Sale",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/event-coverage/festival-of-speed/koenigsegg-ccgt-headlines-the-bonhams-festival-of-speed-sale/",
+      "title": "Koenigsegg CCGT headlines the Bonhams Festival of Speed sale",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_CCX",
+      "title": "Koenigsegg CCX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

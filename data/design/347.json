@@ -1,0 +1,66 @@
+{
+  "id": 347,
+  "name": "Lamborghini Temerario",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "head of design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CarExpert: 'head of design', who set the direction from the first sketches; Car Design News: 'design director', 'design boss'. Wikipedia infobox also lists him."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile (Lamborghini in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "CarExpert mentions the in-house Centro Stile team; no individuals credited."
+  },
+  "design_note": "Borkert says he defined the Y-shaped DRL in early sketches and chose the hexagon as the car's signature.",
+  "price": {
+    "new": {
+      "value": 361616,
+      "currency": "USD",
+      "year": 2026,
+      "market": "US",
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "Motor1: starting price for the 2026 model year including the mandatory $3,995 destination fee; other outlets quote different US figures, so treat as approximate."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Car still on sale; no current list price page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cardesignnews.com/cars/lamborghinis-mitja-borkert-we-give-adrenaline-a-shape/45998.article",
+      "title": "Lamborghini's Mitja Borkert: we give adrenaline a shape",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carexpert.com.au/car-news/beyond-the-bull-the-design-story-behind-the-lamborghini-temerario",
+      "title": "Beyond the bull: the design story behind the Lamborghini Temerario",
+      "publisher": "CarExpert",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/features/344294/how-much-is-a-lamborghini/",
+      "title": "How Much Does a Lamborghini Actually Cost?",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 340,
+  "name": "Koenigsegg Agera RS",
+  "designers": [
+    {
+      "name": "Christian von Koenigsegg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox of the Agera article; the article names no separate designer for the Agera RS."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Only the Wikipedia Agera infobox credits a designer (Christian von Koenigsegg, no role stated); no source opened credits the RS separately.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price found on a page opened (Wikipedia gives none; a 1,650,000 USD figure seen only in a search snippet)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a standard Agera RS found on an auction house page; an RM Sotheby's result was for an Agera RSR, a different car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Agera",
+      "title": "Koenigsegg Agera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 339,
+  "name": "Koenigsegg Jesko",
+  "designers": [
+    {
+      "name": "Christian von Koenigsegg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jesko article infobox; covers the Jesko in general, not the Attack specifically."
+    },
+    {
+      "name": "Joachim Nordwall",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jesko article infobox; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Wikipedia's infobox lists Christian von Koenigsegg and Joachim Nordwall as designers; Koenigsegg's launch release names no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Koenigsegg published no price. Press quotes are approximate ('just under $3m plus local taxes' per Top Gear, as relayed by a CarWhere page; Wikipedia says only that the Absolut will cost more than the Attack), so no figure recorded for the Attack."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A Jesko Attack was listed at Mecum Monterey 2026 but no result was seen; no completed sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko",
+      "title": "Koenigsegg Jesko",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.cision.com/koenigsegg/r/all-new-koenigsegg-jesko-announced-at-geneva-2019,c2881595",
+      "title": "All-new Koenigsegg Jesko announced at Geneva 2019",
+      "publisher": "Koenigsegg (Cision)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

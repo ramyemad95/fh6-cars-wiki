@@ -1,0 +1,56 @@
+{
+  "id": 345,
+  "name": "KTM X-Bow GT4",
+  "designers": [],
+  "design_house": {
+    "value": "KISKA GmbH",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia infobox 'Designer' field for the X-Bow; evo calls Kiska the 'design consultancy' behind the rendering of the 2014 GT4 plan. GT4 was built with Reiter Engineering."
+  },
+  "design_note": "Wikipedia says the X-Bow GT4 was built in collaboration with Reiter Engineering and KISKA GmbH. No individual designer is named.",
+  "price": {
+    "new": {
+      "value": 152360,
+      "currency": "EUR",
+      "year": 2017,
+      "market": "Europe (pre-tax)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1: 'pre-tax starting price' of EUR 152,360 for the 2018 X-Bow GT4, published 27 Dec 2017."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or newer price found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/KTM_X-Bow",
+      "title": "KTM X-Bow",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://www.evo.co.uk/ktm/14830/hardcore-ktm-x-bow-set-for-gt4-racing",
+      "title": "Hardcore KTM X-Bow set for GT4 racing",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/225516/2018-ktm-x-bow-gt4/",
+      "title": "2018 KTM X-Bow GT4",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

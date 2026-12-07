@@ -1,0 +1,72 @@
+{
+  "id": 341,
+  "name": "Koenigsegg Regera",
+  "designers": [
+    {
+      "name": "Christian von Koenigsegg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Regera infobox."
+    },
+    {
+      "name": "Joachim Nordwall",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Regera infobox; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Wikipedia's infobox lists Christian von Koenigsegg and Joachim Nordwall; Motor1 names no official designer but says staff, including the CEO, produced alternative exterior and interior concepts.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motor1 quotes a rounded '$1.9M' per car (June 2017, when all 80 were sold); a rounded figure is not recorded as a list price."
+    },
+    "latest": {
+      "value": 3250000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2026, lot 230, 2020 Regera, about 2,123 km; page says Sold but not whether premium is included. Earlier: 2021 Regera sold EUR 2,423,750 at RM Sotheby's Paris 2024."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Regera",
+      "title": "Koenigsegg Regera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/148383/koenigsegg-regera-sold-out/",
+      "title": "Koenigsegg Regera sold out",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0137-2020-koenigsegg-regera/",
+      "title": "2020 Koenigsegg Regera",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

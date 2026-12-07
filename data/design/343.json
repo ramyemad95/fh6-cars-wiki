@@ -1,0 +1,57 @@
+{
+  "id": 343,
+  "name": "Koenigsegg Agera",
+  "designers": [
+    {
+      "name": "Christian von Koenigsegg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Agera article infobox; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Only the Wikipedia infobox credits a designer; the RM Sotheby's lot page credits none.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price found on a page opened."
+    },
+    "latest": {
+      "value": 1917500,
+      "currency": "EUR",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Paris 2025, lot 241, 2011 Agera, 20,367 km; page says Sold, premium inclusion not stated, no sale date given."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Agera",
+      "title": "Koenigsegg Agera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa25/lots/r0002-2011-koenigsegg-agera/",
+      "title": "2011 Koenigsegg Agera",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
