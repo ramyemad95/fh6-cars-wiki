@@ -83,6 +83,8 @@ Rules:
   - `current list price`: the maker's current price for a car still on sale.
   Pick the most recent of these you can open. **Asking prices in classified ads or dealer listings are not prices**:
   never use them. Unsold auction lots and "estimates" are not prices either.
+  Aggregators that convert currencies (e.g. The Classic Valuer, classic.com conversions) are not sources for a
+  price: open the auction house's own result page and take its figure in its own currency.
 - Keep the source's currency and number. Do not convert currencies. `value` is a number.
 - Race cars, prototypes, concepts and one-offs often have no price: use a sale result if the car itself (or its
   chassis) was sold, otherwise null with a note. Fictional cars: both null.

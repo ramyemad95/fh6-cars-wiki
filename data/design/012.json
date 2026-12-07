@@ -1,0 +1,82 @@
+{
+  "id": 12,
+  "name": "Alfa Romeo Giulietta Quadrifoglio Verde",
+  "designers": [
+    {
+      "name": "Alessandro Maccolini",
+      "role": "chief exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto&Design (2020) identifies him as chief exterior designer commenting on the Giulietta's nose; Al Volante describes him as a designer at Alfa's Centro Stile who presented the Giulietta's style proposals. The roles in the two pages differ slightly, so kept single_source. Credit is for the Giulietta (940) body, which the QV shares."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Alfa Romeo",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Al Volante places Maccolini at Alfa Romeo's in-house Centro Stile."
+  },
+  "design_note": "Auto&Design quotes Lorenzo Ramaciotti as Fiat Group design manager discussing the car (he is not credited as its designer in the text opened). Al Volante says the 8C Competizione shaped the design direction of the Giulietta and MiTo, per Maccolini. No QV-specific styling credit was found.",
+  "price": {
+    "new": {
+      "value": 29250,
+      "currency": "EUR",
+      "year": 2012,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto Bild (26 Sep 2012): 'ab 29.250 Euro', with 4,300 euros off for the September launch; a 235 PS test car. The article says 'soll kosten' (expected price); the exact original 2010-2011 launch price was not found, so this may differ from the price when the game's 2011 car was new. UK: evo lists 'from GBP 28,120' (launch edition GBP 30,280), undated."
+    },
+    "latest": {
+      "value": 4050,
+      "currency": "GBP",
+      "date": "2025-04",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Anglia Car Auctions, 5-6 April 2025: 2014 Giulietta Quadverde Launch Edition, 1,742 cc, 81,340 miles, 'Result inc Premium' GBP 4,050 (premium included). Condition not stated; likely a cheap, high-mileage example, not a typical value."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2020/03/alfa-romeo-giulietta-design-history/",
+      "title": "Classic style and dynamism (Giulietta design history)",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://www.alvolante.it/news/proposte_stile_alfa_romeo_giulietta-369041044",
+      "title": "Proposte di stile Alfa Romeo Giulietta",
+      "publisher": "Al Volante",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autobild.de/artikel/alfa-giulietta-qv-fahrbericht-3649478.html",
+      "title": "Alfa Giulietta QV Fahrbericht",
+      "publisher": "Auto Bild",
+      "type": "press"
+    },
+    {
+      "url": "https://angliacarauctions.co.uk/auctions/2694-05-Apr-2025/9470~1-2014-alfa-romeo-giulietta-quadverde-le-mt",
+      "title": "2014 Alfa Romeo Giulietta Quadverde LE MT",
+      "publisher": "Anglia Car Auctions",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/alfa-romeo/giulietta/qv",
+      "title": "Alfa Romeo Giulietta QV",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

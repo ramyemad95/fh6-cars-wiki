@@ -1,0 +1,82 @@
+{
+  "id": 11,
+  "name": "Alfa Romeo 4C",
+  "designers": [
+    {
+      "name": "Alessandro Maccolini",
+      "role": "exterior designer and chief exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Openers interview bio: 'Alfa Romeo Exterior Chief Designer'; for the 4C he was involved as 'exterior designer and chief exterior designer' from the 2011 4C Concept through the production car and the 4C Spider."
+    },
+    {
+      "name": "Lorenzo Ramaciotti",
+      "role": "designer (Good Design Award credit)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Good Design Award page lists 'Lorenzo Ramaciotti at Centro Stile Alfa Romeo' as designer, with no job title; his exact role was not checked."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Alfa Romeo",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "In-house design centre per the Good Design Award page; designed in Italy."
+  },
+  "design_note": "Alfa Romeo's in-house Centro Stile designed the 4C, which began as the 2011 4C Concept. The two named people come from different sources and neither source states the other's role.",
+  "price": {
+    "new": {
+      "value": 55000,
+      "currency": "USD",
+      "year": 2014,
+      "market": "North America",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Fortune (27 Jun 2014): regular coupe 'starting at $55,000' (rounded; destination not stated); the Launch Edition was 'just under $70,000'. Precise US MSRPs were seen only in unopened search summaries."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A sale was found only on The Classic Valuer (35,966 GBP), an aggregator that shows prices converted to GBP; the auction house's own figure was not opened, so it is not used. Sale: 2015 4C Coupe, 8,000 miles, Bring a Trailer sale of 10 Dec 2025 as recorded by The Classic Valuer, which shows the figure in pounds (the original sale was in US"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openers.jp/en/car/23380",
+      "title": "An interview with Alessandro Maccolini, Alfa Romeo exterior chief designer",
+      "publisher": "Openers",
+      "type": "press"
+    },
+    {
+      "url": "https://good-design.org/projects/alfa-romeo-4c/",
+      "title": "Alfa Romeo 4C",
+      "publisher": "Good Design Award",
+      "type": "other"
+    },
+    {
+      "url": "https://fortune.com/2014/06/27/alfa-romeos-4c-coupe-now-ready-for-prime-time/",
+      "title": "Alfa Romeo's 4C coupe now ready for prime time",
+      "publisher": "Fortune",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/bring-a-trailer-2025-12-10-alfa-romeo-4c-97a9b5",
+      "title": "Bring a Trailer 2025-12-10 Alfa Romeo 4C",
+      "publisher": "The Classic Valuer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

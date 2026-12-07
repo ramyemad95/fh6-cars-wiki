@@ -21,6 +21,8 @@ Accuracy beats coverage: a null or empty list with a note is correct; a guessed 
    Other batches run at the same time: wait at least 5 seconds between requests to the same site (Wikipedia
    included). If a site answers 429 (too many requests), stop using it for this batch and use other sources.
    Write each record as soon as it is done, so finished work survives an interruption.
+   Aggregators that convert currencies (e.g. The Classic Valuer, classic.com conversions) are not sources for a
+   price: open the auction house's own result page and take its figure in its own currency.
 4. Run `python3 -I scripts/validate_design.py data/design data/makers` and fix every error in your files.
    Edit no other files.
 5. If the drive /Volumes/DevSSD disappears mid-task, stop and report which items you finished; write nothing

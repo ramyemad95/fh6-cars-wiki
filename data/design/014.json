@@ -35,15 +35,13 @@
       "note": "automobile-sportive.com: 'PRIX NEUF (1992): 186.400 FF' for the 155 Q4."
     },
     "latest": {
-      "value": 13529,
-      "currency": "GBP",
-      "date": "2022-08",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Collecting Cars sale of a 1995 155 Q4 on 30 Aug 2022, as shown by The Classic Valuer; page does not say whether buyer's fees are included. Single sale of one car; not a market value."
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A sale was found only on The Classic Valuer (13,529 GBP), an aggregator that shows prices converted to GBP; the auction house's own figure was not opened, so it is not used. Sale: Collecting Cars sale of a 1995 155 Q4 on 30 Aug 2022, as shown by The Classic Valuer; page does not say whether buyer's fees are included. Single sale of one ca"
     }
   },
   "sources": [

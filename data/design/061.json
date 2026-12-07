@@ -1,0 +1,76 @@
+{
+  "id": 61,
+  "name": "Austin-Healey 3000 MkIII",
+  "designers": [
+    {
+      "name": "Gerry Coker",
+      "role": "body styling, Austin-Healey 100",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'Body styling was by Gerry Coker'; Ate Up With Motor: 'The task of clothing the new chassis fell to Gerry Coker', a body engineer who 'was not a stylist'. Credit is for the original 1953 100 body; the 3000 article says wheelbase and body were unchanged from the 100-6 to the 3000, but neither source credits anyone for the Mk III itself."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Body shells were built by Jensen Motors and the cars assembled by BMC at Abingdon (Wikipedia, Ate Up With Motor); neither is credited with the design."
+  },
+  "design_note": "The big Healey line descends from Donald Healey's Healey Hundred, whose body was styled by Gerry Coker, with Donald Healey closely directing changes (he ordered Coker's rear fins removed). The Mk III BJ8 is the last of the line; the sources opened name no separate Mk III stylist.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price for the 1965 BJ8 found on a page that states it. Supercars.net shows '$ 3,699' with no currency, market or source, so it was not used; Wikipedia gives only 1960-61 UK test-car prices for earlier 3000s."
+    },
+    "latest": {
+      "value": 67200,
+      "currency": "USD",
+      "date": "2026-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Arizona 2026 lot 136, 1965 BJ8 convertible (Canadian-market, older restoration); page says 'Sold' and does not state whether buyer's premium is included; month inferred from the sale name 'Arizona 2026'. A 2015 Hershey sale of another 1965 BJ8 was $49,500."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Austin-Healey_100",
+      "title": "Austin-Healey 100",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ateupwithmotor.com/model-histories/austin-healey-100-100-6-3000/view-all/",
+      "title": "A Big Healey History: The Austin-Healey 100, 100-6, and 3000",
+      "publisher": "Ate Up With Motor",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az26/lots/r0042-1965-austinhealey-3000-mk-iii-bj8/",
+      "title": "1965 Austin-Healey 3000 Mk III BJ8 (Arizona 2026, lot 136)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/hf15/lots/r219-1965-austinhealey-3000-mk-iii-bj8/",
+      "title": "1965 Austin-Healey 3000 Mk III BJ8 (Hershey 2015)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austin-Healey_3000",
+      "title": "Austin-Healey 3000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

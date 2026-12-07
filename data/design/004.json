@@ -22,15 +22,13 @@
       "note": "Auto Bild: 'Neupreis 1964: 5760 Mark' for the 595 SS, the first-series car; the game car is a 1968 second-series (Fiat 500 F body) and no price for that year was found. RM Sotheby's separately says the 595 SS conversion cost 650,000 lire (the conversion, not the complete car)."
     },
     "latest": {
-      "value": 40597,
-      "currency": "GBP",
-      "date": "2015-02",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bonhams, 5 Feb 2015, 1965 Fiat-Abarth 595 SS Berline Competition (a competition-prepared car), as recorded by The Classic Valuer; premium inclusion not stated. Not a recent sale: no newer 595 SS result was found. RM Sotheby's London 2016 1967 595 SS (estimate GBP 25,000-45,000) did not sell."
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A sale was found only on The Classic Valuer (40,597 GBP), an aggregator that shows prices converted to GBP; the auction house's own figure was not opened, so it is not used. Sale: Bonhams, 5 Feb 2015, 1965 Fiat-Abarth 595 SS Berline Competition (a competition-prepared car), as recorded by The Classic Valuer; premium inclusion not stated. "
     }
   },
   "sources": [

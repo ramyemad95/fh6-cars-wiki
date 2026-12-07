@@ -22,15 +22,13 @@
       "note": "Starting UK price quoted in Auto Express's review; the exact on-sale year and whether it includes on-the-road charges are not stated, other launch-era reports give slightly different figures."
     },
     "latest": {
-      "value": 23584,
-      "currency": "GBP",
-      "date": "2025-07",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "2016 Abarth 695 Biposto, 4,434 miles, Collecting Cars sale on 17 Jul 2025 as recorded by The Classic Valuer; buyer's fee inclusion not stated."
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A sale was found only on The Classic Valuer (23,584 GBP), an aggregator that shows prices converted to GBP; the auction house's own figure was not opened, so it is not used. Sale: 2016 Abarth 695 Biposto, 4,434 miles, Collecting Cars sale on 17 Jul 2025 as recorded by The Classic Valuer; buyer's fee inclusion not stated."
     }
   },
   "sources": [

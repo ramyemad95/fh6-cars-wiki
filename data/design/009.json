@@ -22,15 +22,13 @@
       "note": "Auto Express (6 May 2020): GTAm 'at least EUR 181,500' (GTA from EUR 176,500); UK price about GBP 158,000 for the GTAm converted, to be set at purchase. Other outlets' euro figures seen only in search snippets differed and were not opened."
     },
     "latest": {
-      "value": 114132,
-      "currency": "GBP",
-      "date": "2026-05",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "Broad Arrow, Villa d'Este, 16 May 2026, lot 129, 2022 GTAm, listed Sold below estimate per The Classic Valuer; premium inclusion not stated and the mileage entry is inconsistent. RM Sotheby's Monaco 2024 sold another 2022 GTAm for EUR 161,000 (838 km, premium not stated)."
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A sale was found only on The Classic Valuer (114,132 GBP), an aggregator that shows prices converted to GBP; the auction house's own figure was not opened, so it is not used. Sale: Broad Arrow, Villa d'Este, 16 May 2026, lot 129, 2022 GTAm, listed Sold below estimate per The Classic Valuer; premium inclusion not stated and the mileage entr"
     }
   },
   "sources": [
