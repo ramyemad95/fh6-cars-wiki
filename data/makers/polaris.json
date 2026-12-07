@@ -3,12 +3,10 @@
   "name": "Polaris",
   "kind": "manufacturer",
   "founded": {
-    "value": "1954",
-    "confidence": "single_source",
-    "sources": [
-      0
-    ],
-    "note": "Wikipedia: prototype snow machine built in 1954 and Edgar Hetteen's leadership listed from 1954; exact incorporation date not given."
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No founding date stated in the sources found. Wikipedia: the first snow machine prototype was built in 1954 by employees of Hetteen Hoist and Derrick, led by Edgar Hetteen."
   },
   "founders": {
     "value": [
