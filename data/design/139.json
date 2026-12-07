@@ -1,0 +1,45 @@
+{
+  "id": 139,
+  "name": "Datsun 510",
+  "designers": [],
+  "design_house": {
+    "value": "Datsun / Nissan in-house",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia calls Uchino a Datsun in-house designer."
+  },
+  "design_note": "Wikipedia attributes the 510's styling to in-house Datsun designer Teruo Uchino, an attribution it marks as needing a citation. Wikipedia says US Nissan president Yutaka Katayama pushed for the more powerful overhead-cam engine for this generation. Wikipedia names Teruo Uchino, but the credit is tagged 'citation needed', so it is not listed.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated as a single price: ConceptCarz gives a range of $1,940-$2,260 for the 1970 US 510 across body styles, and the game car's body style is not fixed by the specs record. Ranges are not recorded."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or valuation-guide figure for a 1970 510 was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun_510",
+      "title": "Datsun 510",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/s11635/datsun-510.aspx",
+      "title": "1970 Datsun 510 Specifications & Dimensions",
+      "publisher": "ConceptCarz",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

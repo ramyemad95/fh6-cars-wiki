@@ -1,0 +1,53 @@
+{
+  "id": 140,
+  "name": "Datsun 2000 Roadster",
+  "designers": [
+    {
+      "name": "Yuichi Ōta",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's Datsun Sports infobox lists 'Yuichi Ōta' under Designer for the whole Sports series (spelled Ohta in the S211 box). The article text does not say he designed the SR311/SRL311 specifically."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Nissan in-house; no design house named in the sources opened"
+  },
+  "design_note": "Nissan's heritage page describes the 2000 Sports (SRL311, export spec) and names no designer. Wikipedia says the 1964-65 restyling of the earlier SP310 car was executed in part by Count Albrecht Goertz; it does not say whether that body carried into the SR311, so he is not credited here.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result found; only market-index pages and asking prices turned up, which are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_2000_roadster.html",
+      "title": "Datsun 2000 Sports No.217",
+      "publisher": "Nissan Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun_Sports",
+      "title": "Datsun Sports",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

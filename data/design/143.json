@@ -1,0 +1,46 @@
+{
+  "id": 143,
+  "name": "DeBerti Ford Super Duty F-250 Lariat 'Transformer'",
+  "designers": [],
+  "design_house": {
+    "value": "DeBerti Design",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Equipment World: 'Built for Ford by DeBerti Design'; The Drive: 'DeBerti Design took this one several steps further' on an F-250 Super Duty Lariat 4x4. The pages opened do not name individual designers."
+  },
+  "design_note": "Equipment World (archived) says the 2019 F-250 'Transformer Work Truck' was designed as a blue-collar dream truck and built for Ford's SEMA booth by DeBerti Design; The Drive says it adds a twin-turbo kit to the 6.7 L Power Stroke. No individual designer is named in the pages opened, and no designer of the base F-250 body was sourced.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off SEMA show truck built for Ford; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation found in the sources opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2019/https://www.equipmentworld.com/trucks/article/14970322/all-new-2019-ford-f250-transformer-work-truck-at-sema",
+      "title": "All New 2019 Ford F-250 \"Transformer Work Truck\" at SEMA",
+      "publisher": "Equipment World (web.archive.org copy)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/24533/ford-brings-seven-wild-f-series-pickup-truck-concepts-to-sema",
+      "title": "Ford Brings Seven Wild F-Series Pickup Truck Concepts to SEMA",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

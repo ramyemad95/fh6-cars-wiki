@@ -1,0 +1,72 @@
+{
+  "id": 144,
+  "name": "DeBerti Chevrolet Silverado 1500 Drift Truck",
+  "designers": [
+    {
+      "name": "Doug DeBerti",
+      "role": "builder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "The Shop Magazine: 'built by Doug and Brad DeBerti, the father-son duo featured on Twin Turbos'; DeBerti's own sale post says they used a cab and a small amount of factory frame 'then built the whole chassis'."
+    },
+    {
+      "name": "Brad DeBerti",
+      "role": "builder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Same sources; Brad is also quoted in The Shop Magazine about the truck."
+    }
+  ],
+  "design_house": {
+    "value": "DeBerti (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Built by the DeBertis' own shop; no outside design house named."
+  },
+  "design_note": "The Shop Magazine says the DeBertis applied the geometry of drift cars to a single-cab Silverado, cutting its weight sharply; DeBerti says the chassis geometry was mirrored from Justin Pawlak's Mustang. No source found names a designer of the base Silverado body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off custom build; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "DeBerti's 2020 post offered the truck at $115,000, an asking price, which is not recorded. No completed sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://theshopmag.com/news/thermo-tec-booth-feature-twin-turbos-drift-truck/",
+      "title": "Thermo-Tec Booth to Feature 'Twin Turbos' Drift Truck",
+      "publisher": "The Shop Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-drift-truck-for-sale",
+      "title": "DeBerti Drift Truck FOR SALE",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

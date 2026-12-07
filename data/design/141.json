@@ -1,0 +1,46 @@
+{
+  "id": 141,
+  "name": "Datsun Baby",
+  "designers": [],
+  "design_house": {
+    "value": "Nissan (in-house)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Nissan's heritage page says 'Nissan designed Datsun Baby'; the US press release says it was 'designed and developed by Nissan specifically for Kodomo no Kuni'."
+  },
+  "design_note": "Nissan says it designed the Datsun Baby for the Kodomo no Kuni children's park, based on Aichi Machine Industry's Cony Guppy utility truck, and hand-built about 100 units for donation. No individual designer is named in either source.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not sold: Nissan donated the 100 cars to the Kodomo no Kuni park (per Nissan)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation found; the surviving car No. 100 is preserved by the park per Nissan."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_baby.html",
+      "title": "Datsun Baby No.452",
+      "publisher": "Nissan Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-restores-datsun-baby-car-for-kids",
+      "title": "Nissan restores Datsun Baby car for kids",
+      "publisher": "Nissan USA News",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

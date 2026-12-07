@@ -1,0 +1,53 @@
+{
+  "id": 157,
+  "name": "Dodge Ram SRT-10",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; built by Chrysler's Performance Vehicle Operations."
+  },
+  "design_note": "Chrysler's design brief credits no individual designer; it quotes Trevor M. Creed (Senior Vice President-Design), Rick Aneiros (Jeep/Truck Color and Trim design) and Mark Trostle (Design Manager, Truck Exterior and Interior Studios) commenting on the truck, and says an aerodynamicist from the NASCAR truck team handled the aero. Wind-tunnel work shaped the body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Pre-launch reports said only 'close to $45,000' (WardsAuto, Jan 2004), which is not a price; no opened source states the launch MSRP."
+    },
+    "latest": {
+      "value": 33250,
+      "currency": "USD",
+      "date": "2024-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2005 Quad Cab, 20,000 miles, Bring a Trailer sale as listed by Hypercars.io; buyer's premium inclusion not stated. Game car is the 2006 model; 2005-2006 Quad Cabs are the same truck."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/attachments/04_SRT10_DESIGN.pdf",
+      "title": "04 SRT10 DESIGN (Chrysler press kit)",
+      "publisher": "Chrysler Group",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://hypercars.io/listing/998667",
+      "title": "2005 Dodge Ram SRT-10 Quad Cab sold listing",
+      "publisher": "Hypercars.io",
+      "type": "auction"
+    },
+    {
+      "url": "https://wardsauto.com/chrysler/brute-force",
+      "title": "Brute Force",
+      "publisher": "WardsAuto",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

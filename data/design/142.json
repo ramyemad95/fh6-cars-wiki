@@ -51,5 +51,21 @@
       "type": "press"
     }
   ],
-  "researched_on": "2026-12-07"
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off SEMA show/drift build; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale, auction result or valuation found in the sources opened or a search; Brad DeBerti is described as owner and driver."
+    }
+  }
 }
