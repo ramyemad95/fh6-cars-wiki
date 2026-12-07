@@ -1,0 +1,93 @@
+{
+  "slug": "gr-toyota-gazoo-racing",
+  "name": "GR (Toyota Gazoo Racing)",
+  "kind": "brand",
+  "founded": {
+    "value": "2007",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Toyota's in-house team competed at the 2007 24 Hours Nurburgring as Team Gazoo; no formal founding date given. The GR series was reorganised in 2017."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Toyota in-house motorsport division; no individual founder named."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia names no headquarters for the division; TGR Europe is based in Cologne, Germany."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Toyota announced in January 2026 that TGR will revert to the name Gazoo Racing, with TGR Europe renamed Toyota Racing by January 2027."
+  },
+  "parent_now": {
+    "value": "Toyota Motor Corporation",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "ownership": [
+    {
+      "owner": "Toyota Motor Corporation",
+      "from": null,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "In-house division and brand of Toyota throughout."
+    }
+  ],
+  "history": [
+    {
+      "year": 2007,
+      "fact": "Toyota's in-house team entered the 24 Hours Nurburgring as Team Gazoo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Returned to the World Rally Championship with the Yaris WRC; the sports line was reorganised as the GR series.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "The GR Supra was released as the first GR-exclusive car, followed by the GR Yaris in 2020.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2022,
+      "fact": "Won the inaugural World Rally-Raid Championship title, and Dakar wins in 2022 and 2023.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "GR is Toyota's performance brand, grown out of the in-house Gazoo racing team that started in 2007. Its road cars include the GR Supra and GR Yaris.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Gazoo_Racing",
+      "title": "Toyota Gazoo Racing",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

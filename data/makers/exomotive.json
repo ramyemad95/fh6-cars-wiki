@@ -1,0 +1,92 @@
+{
+  "slug": "exomotive",
+  "name": "Exomotive",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2011",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Company's own account: 'Exomotive was founded in July 2011.'"
+  },
+  "founders": {
+    "value": [
+      "Kevin Patrick"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Described as the company's founder on its About page."
+  },
+  "origin": {
+    "value": "Atlanta, Georgia, USA",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "'Proudly based in Atlanta, GA.'"
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      1
+    ],
+    "note": "Home page shows a 2026 copyright for Exomotive LLC and sells the Exocet kits."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company named in the sources opened."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2011,
+      "fact": "Founder Kevin Patrick met Stuart Mills at MEV's headquarters in July 2011 and agreed that Exomotive would be the exclusive US provider of the Exocet.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2012,
+      "fact": "Exomotive worked with MEV through 2012 to adapt the Exocet design for American buyers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2013,
+      "fact": "Final chassis production moved to the US.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2026,
+      "fact": "Sells the Mazda Miata-based Exocet in Sport, Race and Off-Road versions.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Exomotive is an Atlanta-based US kit car maker founded in 2011 by Kevin Patrick. It builds the Mazda Miata-based Exocet, which it first took on as the exclusive US provider of the British MEV design.",
+  "sources": [
+    {
+      "url": "https://exomotive.com/about/",
+      "title": "About Exomotive",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://exomotive.com",
+      "title": "Exocet Sport & Exocet Race",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

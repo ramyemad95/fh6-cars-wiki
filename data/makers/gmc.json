@@ -1,0 +1,109 @@
+{
+  "slug": "gmc",
+  "name": "GMC",
+  "kind": "brand",
+  "founded": {
+    "value": "1911",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Infobox year; Wikipedia says the roots go back to 1900 and the GMC name dates from 1912."
+  },
+  "founders": {
+    "value": [
+      "William C. Durant"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Infobox founder; the predecessor Grabowsky Motor Company was established in 1900 by brothers Max and Morris Grabowsky."
+  },
+  "origin": {
+    "value": "Detroit, Michigan, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "General Motors",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "ownership": [
+    {
+      "owner": "Grabowsky Motor Company / Rapid Motor Vehicle Company",
+      "from": 1900,
+      "to": 1909,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Renamed Rapid in 1902."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1909,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Durant gained control of Rapid in 1909 and made it a subsidiary of his General Motors Company."
+    }
+  ],
+  "history": [
+    {
+      "year": 1900,
+      "fact": "The Grabowsky Motor Company was established in Detroit by Max and Morris Grabowsky.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1909,
+      "fact": "William Durant gained control of Rapid Motor Vehicle Company and made it a General Motors subsidiary.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1912,
+      "fact": "The Rapid and Reliance names were dropped in favour of GMC.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "The Hummer name was revived as a sub-brand of GMC.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "GMC traces back to a 1900 Detroit truck maker that General Motors took over in 1909. It has been GM's truck and SUV division since the GMC name was adopted in 1912.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/GMC_(automobile)",
+      "title": "GMC (automobile)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

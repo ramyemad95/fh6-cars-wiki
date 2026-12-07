@@ -1,0 +1,126 @@
+{
+  "slug": "fiat",
+  "name": "FIAT",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1899",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "11 July 1899, as Fabbrica Italiana Automobili Torino."
+  },
+  "founders": {
+    "value": [
+      "Giovanni Agnelli"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Agnelli was one of a group of founding members (nine listed, incl. Luigi Damevino, Alfonso Ferrero)."
+  },
+  "origin": {
+    "value": "Turin, Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters at Lingotto, Turin; founded in Turin."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "As of 2021 onward, per Wikipedia."
+  },
+  "ownership": [
+    {
+      "owner": "Fiat Group",
+      "from": 1899,
+      "to": 2014,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia parent chain; FIAT Automobiles S.p.A. itself was formed in 2007 when the Group reorganised its car business."
+    },
+    {
+      "owner": "Fiat Chrysler Automobiles",
+      "from": 2014,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "fact": "FIAT was founded in Turin on 11 July 1899 by a group of founding members including Giovanni Agnelli.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1923,
+      "fact": "The Lingotto factory opened, described as the first FIAT factory to use assembly lines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "The Fiat Group acquired a 20% stake in Chrysler LLC.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2014,
+      "fact": "Fiat Group and Chrysler Group merged into Fiat Chrysler Automobiles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "FCA merged with PSA Group to form Stellantis.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "FIAT was founded in Turin in 1899 and became a long-running Italian volume maker. It passed into Fiat Chrysler Automobiles in 2014 and into Stellantis in 2021.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiat_Automobiles",
+      "title": "Fiat Automobiles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

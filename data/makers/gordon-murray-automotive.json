@@ -1,0 +1,88 @@
+{
+  "slug": "gordon-murray-automotive",
+  "name": "Gordon Murray Automotive",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2017",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: 'Murray founded GMA in 2017.'"
+  },
+  "founders": {
+    "value": [
+      "Gordon Murray"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Windlesham, Surrey, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Moved to a new facility at Highams Park, Surrey, in 2022."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Gordon Murray Group",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Listed as a subsidiary of the Gordon Murray Group."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2017,
+      "fact": "Gordon Murray founded GMA to build limited-run supercars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "The T.50 was launched; production began in 2023 and ended in 2025 after 100 units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "The track-only T.50s Niki Lauda edition was revealed (25 units).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2025,
+      "fact": "A Special Vehicles Division was launched and the company received a King's Award for Enterprise.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Gordon Murray Automotive is a Surrey-based supercar maker founded in 2017 by the former F1 and McLaren F1 designer Gordon Murray. Its T.50 was built in 100 units.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive",
+      "title": "Gordon Murray Automotive",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

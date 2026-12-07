@@ -1,0 +1,104 @@
+{
+  "slug": "hsv",
+  "name": "HSV",
+  "kind": "tuner",
+  "founded": {
+    "value": "1987",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "15 October 1987."
+  },
+  "founders": {
+    "value": [
+      "Tom Walkinshaw"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Clayton, Victoria, Australia",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters per Wikipedia; production began in 1987 at Notting Hill and moved to Clayton in December 1994."
+  },
+  "status": {
+    "value": "defunct (2020)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: closed 18 August 2020 when GM announced its replacement by General Motors Specialty Vehicles (GMSV)."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Defunct."
+  },
+  "ownership": [
+    {
+      "owner": "Holden and Tom Walkinshaw Racing (joint venture)",
+      "from": 1987,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists Walkinshaw Group and Holden as owners but gives no dates for the stakes."
+    }
+  ],
+  "history": [
+    {
+      "year": 1987,
+      "fact": "Holden Special Vehicles was established as a joint venture between Holden and Tom Walkinshaw Racing, replacing the Holden Dealer Team.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1988,
+      "fact": "The VL Commodore SS Group A SV, the first HSV-built car, was sold by Holden for homologation.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "The Group A SV won the Bathurst 1000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Commodore-based models ceased production; the 90,000th HSV was built in December.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "GM announced HSV's closure and replacement by GMSV.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "HSV was the Australian performance arm of Holden, set up in 1987 with Tom Walkinshaw Racing. It built tuned Commodores until GM closed it in 2020.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Special_Vehicles",
+      "title": "Holden Special Vehicles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

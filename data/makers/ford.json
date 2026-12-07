@@ -1,0 +1,101 @@
+{
+  "slug": "ford",
+  "name": "Ford",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1903",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Incorporated 16 June 1903 in Detroit (Wikipedia); Ford's site: 'Since 1903'."
+  },
+  "founders": {
+    "value": [
+      "Henry Ford"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Dearborn, Michigan, USA",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Current world headquarters; incorporated in Detroit."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Publicly traded (NYSE: F)."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Publicly traded; the Ford family keeps 40% of voting power through Class B shares (Wikipedia)."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1903,
+      "fact": "Ford Motor Company was incorporated in Detroit on 16 June 1903.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1908,
+      "fact": "The mass-produced Model T was introduced.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1913,
+      "fact": "The first moving assembly line opened at the Highland Park plant.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The Mustang debuted at the New York World's Fair.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2022,
+      "fact": "Ford reorganised into three divisions: Ford Blue, Ford Model e and Ford Pro.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Ford was incorporated in 1903 by Henry Ford and has stayed under family influence for over a century. It brought the Model T and the moving assembly line to mass production.",
+  "sources": [
+    {
+      "url": "https://corporate.ford.com/about/history.html",
+      "title": "Ford history",
+      "publisher": "Ford Motor Company",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+      "title": "Ford Motor Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

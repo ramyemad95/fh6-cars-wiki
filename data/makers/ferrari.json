@@ -1,0 +1,111 @@
+{
+  "slug": "ferrari",
+  "name": "Ferrari",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1939",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: 13 September 1939 in Modena as Auto Avio Costruzioni; the Ferrari name was adopted in 1945."
+  },
+  "founders": {
+    "value": [
+      "Enzo Ferrari"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Maranello, Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters Maranello; Modena is the legal seat per Wikipedia."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Public company listed on Borsa Italiana and NYSE."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent public company since 2016 spin-off; largest holders per Wikipedia: Exor 24.65%, Piero Ferrari 10.48%, public 58.8%."
+  },
+  "ownership": [
+    {
+      "owner": "Fiat",
+      "from": 1969,
+      "to": 2016,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia is inconsistent: its lead says Fiat subsidiary from 1963 to 2014, the body says Fiat bought a stake in 1969 (50% or controlling) and raised it to 90% in 1988; spin-off from FCA in 2016. Years are approximate."
+    }
+  ],
+  "history": [
+    {
+      "year": 1939,
+      "fact": "Enzo Ferrari founded Auto Avio Costruzioni, the company that became Ferrari.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1945,
+      "fact": "The company adopted the Ferrari name.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1947,
+      "fact": "Ferrari began producing its current line of road cars and its 125 S won many races that year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1960,
+      "fact": "Ferrari became a public company.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1988,
+      "fact": "After Enzo Ferrari's death Fiat's stake rose to 90%.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "Ferrari was spun off from Fiat Chrysler Automobiles.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Ferrari grew out of Enzo Ferrari's 1939 company in Modena and adopted its name in 1945. It was tied to Fiat for decades and has been spun off and independent since 2016.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari",
+      "title": "Ferrari",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

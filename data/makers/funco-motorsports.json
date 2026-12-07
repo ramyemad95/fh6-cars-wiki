@@ -1,0 +1,79 @@
+{
+  "slug": "funco-motorsports",
+  "name": "Funco Motorsports",
+  "kind": "race_builder",
+  "founded": {
+    "value": "1968",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "founders": {
+    "value": [
+      "Gilmon \"Gil\" George"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia notes George died in October 2019."
+  },
+  "origin": {
+    "value": "Rialto, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia says the company currently produces off-road racing vehicles; no more detail on current operations."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company mentioned."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1968,
+      "fact": "Founded by Gil George; 'Funco' is short for 'Fun Company'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "George was inducted into the Off-Road Motorsports Hall of Fame.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Red Bull Torque 2017 in the UAE used Funco F9 sand cars as its series vehicles.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Funco Motorsports is a Californian off-road racing vehicle builder founded in 1968 by Gil George. Its F9 sand car has been used in a Red Bull event.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Funco_Motorsports",
+      "title": "Funco Motorsports",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

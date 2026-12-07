@@ -1,0 +1,139 @@
+{
+  "slug": "ginetta",
+  "name": "Ginetta",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1958",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Ginetta: 'Founded in 1958 by the four Walklett brothers'; first car built 1957."
+  },
+  "founders": {
+    "value": [
+      "Bob Walklett",
+      "Ivor Walklett",
+      "Trevers Walklett",
+      "Douglas Walklett"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia names the four Walklett brothers; Ginetta's site says 'the four Walklett brothers'."
+  },
+  "origin": {
+    "value": "Woodbridge, Suffolk, England",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Founded in Woodbridge; now based near Leeds, West Yorkshire."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "LNT Group (Lawrence Tomlinson)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia infobox parent LNT Group."
+  },
+  "ownership": [
+    {
+      "owner": "Walklett family",
+      "from": 1958,
+      "to": 1989,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Enthusiast group led by Martin Phaff",
+      "from": 1989,
+      "to": 2005,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bought 7 November 1989; Wikipedia gives no end date, 2005 inferred from the LNT purchase."
+    },
+    {
+      "owner": "Lawrence Tomlinson (LNT Automotive)",
+      "from": 2005,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1957,
+      "fact": "The first car, later known as the G1, was built.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1958,
+      "fact": "The four Walklett brothers founded Ginetta; the first production car was the G2.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1989,
+      "fact": "The Walkletts sold Ginetta to an enthusiast group led by Martin Phaff.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "Lawrence Tomlinson's LNT Automotive acquired the company.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2008,
+      "fact": "The G50 was launched, marking 50 years of production.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Ginetta is a British sports and racing car maker founded by the four Walklett brothers in 1958. It has been owned by Lawrence Tomlinson's group since 2005 and builds cars near Leeds.",
+  "sources": [
+    {
+      "url": "https://www.ginetta.com/about-us",
+      "title": "About us",
+      "publisher": "Ginetta",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ginetta_Cars",
+      "title": "Ginetta Cars",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

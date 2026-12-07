@@ -1,0 +1,92 @@
+{
+  "slug": "hennessey",
+  "name": "Hennessey",
+  "kind": "tuner",
+  "founded": {
+    "value": "1991",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: established in 1991 by John Hennessey. Hennessey Special Vehicles' site shows only 'Copyright since 1991'."
+  },
+  "founders": {
+    "value": [
+      "John Hennessey"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Sealy, Texas, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Main facility about 45 minutes west of Houston."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Listed as a private company."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Privately held; no parent named."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1991,
+      "fact": "John Hennessey established Hennessey Performance Engineering, a tuner and later sports car maker.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "Hennessey revealed the Venom GT, based on the Lotus Exige.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Hennessey Special Vehicles was established as a division, and the Venom F5 was unveiled at SEMA.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "The Ford VelociRaptor 6x6 became available.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Hennessey is a Texas tuner founded in 1991 by John Hennessey. It builds modified muscle cars and trucks and the Venom hypercars.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hennessey_Performance_Engineering",
+      "title": "Hennessey Performance Engineering",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.hennesseyspecialvehicles.com/about",
+      "title": "About",
+      "publisher": "Hennessey Special Vehicles",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "ford-fpv",
+  "name": "Ford (FPV)",
+  "kind": "tuner",
+  "founded": {
+    "value": "2002",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia infobox."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Formed as a joint venture between Ford Australia and Prodrive; no individual founder named."
+  },
+  "origin": {
+    "value": "Campbellfield, Melbourne, Australia",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "defunct (2014)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Brand and range discontinued in 2014 after 12 years."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Defunct. Wikipedia says Ford Australia bought FPV's assets in 2012; the infobox says management buyout, becoming Premcar, and the page does not reconcile the two."
+  },
+  "ownership": [
+    {
+      "owner": "Ford Australia and Prodrive (joint venture)",
+      "from": 2002,
+      "to": 2012,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Formed after Prodrive bought Tickford; Ford Australia had partnered with Tickford in 1991 to form Tickford Vehicle Engineering."
+    },
+    {
+      "owner": "Ford Australia",
+      "from": 2012,
+      "to": 2014,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ford Australia announced it had bought FPV's assets in 2012."
+    }
+  ],
+  "history": [
+    {
+      "year": 1991,
+      "fact": "Ford Australia partnered with Tickford to form Tickford Vehicle Engineering, FPV's predecessor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2002,
+      "fact": "After Prodrive bought Tickford, Ford Performance Vehicles was formed as a joint venture with Ford Australia.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2004,
+      "fact": "The BA Mk II introduced the F6 Typhoon and Tornado with the turbocharged 4.0-litre Barra 270T.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "The Boss V8 was replaced by a supercharged 5.0-litre V8.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2014,
+      "fact": "The GT-F 351 was presented as the last Falcon GT and last FPV model.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "FPV was the Melbourne-based performance arm of Ford Australia, formed in 2002 with Prodrive. It built tuned Falcons until the range ended in 2014.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Performance_Vehicles",
+      "title": "Ford Performance Vehicles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
