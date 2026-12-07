@@ -1,0 +1,104 @@
+{
+  "slug": "noble",
+  "name": "Noble",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1999",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Established by Lee Noble in Leeds, West Yorkshire."
+  },
+  "founders": {
+    "value": [
+      "Lee Noble"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Leeds, West Yorkshire, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded in Leeds; later based in Leicester."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia describes Noble in the present tense as a Leicester-based maker; no recent production confirmed from the page."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia says the company was sold in August 2006 without naming the buyer in the text read."
+  },
+  "ownership": [
+    {
+      "owner": "Lee Noble (chief designer and part owner)",
+      "from": 1999,
+      "to": 2006,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Company sold August 2006; Lee Noble left in February 2008."
+    }
+  ],
+  "history": [
+    {
+      "year": 1999,
+      "fact": "Lee Noble founded the company to build rear mid-engined, rear-wheel-drive sports cars; the first car was the M10.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2000,
+      "fact": "The M12 replaced the M10 and evolved into the M400 and GTO-3R, using tuned turbocharged Ford Duratec V6 engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2006,
+      "fact": "The company was sold in August 2006; Lee Noble left in February 2008 and later started Fenix Automotive.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "US distribution rights to the M12 and M400 were sold to 1G Racing, which built its own copy, the Rossion Q1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "Noble began sales of the M600, with a Volvo-derived twin-turbo V8 producing 650 bhp.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Noble is an English sports car maker founded in 1999 by Lee Noble and known for lightweight turbocharged mid-engined cars such as the M12, M400 and M600. It was sold in 2006 and Lee Noble left in 2008.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Noble_Automotive",
+      "title": "Noble Automotive",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

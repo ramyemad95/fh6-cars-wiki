@@ -1,0 +1,77 @@
+{
+  "slug": "penhall",
+  "name": "Penhall",
+  "kind": "custom_builder",
+  "founded": {
+    "value": "1957",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Penhall's own site says 'since 1957'; BIC Magazine also says founded in 1957."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No founder named in the pages opened."
+  },
+  "origin": {
+    "value": "Irvine, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Per BIC Magazine; other sources not opened may differ (Anaheim). Today's HQ is Irving, Texas per penhall.com."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Operating concrete-services company."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Owner not stated in the pages opened."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1957,
+      "fact": "Penhall began as a concrete services firm, per its own website and BIC Magazine.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "Engineering News-Record ranked Penhall No. 3 in its Top 600 for demolition and wrecking; it had over 30 branches and 1,300 professionals in the US and Canada.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Penhall is a US concrete cutting and removal services company that dates its start to 1957. It is not a car maker; in Forza the name appears on a desert buggy carrying its sponsorship (see the car record's own caveat).",
+  "sources": [
+    {
+      "url": "https://www.bicmagazine.com/departments/maintenance-reliability/a-leader-in-concrete-cutting-removal-services/",
+      "title": "A leader in concrete cutting removal services",
+      "publisher": "BIC Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.penhall.com/",
+      "title": "Penhall",
+      "publisher": "Penhall Company",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

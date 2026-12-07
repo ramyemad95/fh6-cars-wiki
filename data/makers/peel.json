@@ -1,0 +1,110 @@
+{
+  "slug": "peel",
+  "name": "Peel Engineering Company",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "late 1940s",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia and P50CARS both say the late 1940s; no exact year given."
+  },
+  "founders": {
+    "value": [
+      "Cyril Cannell"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Peel, Isle of Man",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "West coast of the Isle of Man."
+  },
+  "status": {
+    "value": "defunct (1974)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original company dissolved 1974; later revival firms are separate companies."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent; original firm dissolved."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1955,
+      "fact": "Peel built its first microcar, the Manxcar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1962,
+      "fact": "The P50 debuted in November 1962 at the Earls Court show in London; it is listed by Guinness as the world's smallest production car.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The Trident two-seater was launched in January 1964; roughly 50 P50s and 75 Tridents were built between 1962 and 1965.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "Peel stopped car production and refocused on motorcycle fairings and boats.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1974,
+      "fact": "The owners voted to dissolve the company, ending original production.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2008,
+      "fact": "A separate firm named Peel Engineering was founded in Sidcup; it announced a 50-unit rebuild of the P50 in 2010.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Peel Engineering was founded in the late 1940s by Cyril Cannell on the Isle of Man and is best known for the P50 microcar of 1962. Car production stopped in 1966 and the company was dissolved in 1974; later P50 builders are separate companies.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peel_Engineering_Company",
+      "title": "Peel Engineering Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://p50cars.com/history-heritage/",
+      "title": "History & Heritage",
+      "publisher": "P50CARS (modern P50 builder, not affiliated with Peel Engineering Ltd.)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

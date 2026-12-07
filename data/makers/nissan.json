@@ -1,0 +1,111 @@
+{
+  "slug": "nissan",
+  "name": "Nissan",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1934",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Aikawa separated the car-parts division of Tobata Casting in 1934 and incorporated it as Nissan Motor Co., Ltd. Its roots go back to Kwaishinsha (1911) and the DAT car (1914)."
+  },
+  "founders": {
+    "value": [
+      "Yoshisuke Aikawa"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founder of the Nihon Sangyo holding company that formed Nissan Motor in 1934."
+  },
+  "origin": {
+    "value": "Yokohama, Japan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Yokohama plant completed 1935; headquartered in Yokohama, Kanagawa today (HQ moved around in the 1930s-40s)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent. Wikipedia: part of the Renault-Nissan-Mitsubishi Alliance since 1999 (Renault 15% voting stake, Nissan 15% of Renault, as of Nov 2023); Nissan held 24% of Mitsubishi Motors after Nov 2024."
+  },
+  "ownership": [
+    {
+      "owner": "Nihon Sangyo and Hitachi",
+      "from": 1934,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says Nissan Motor 'effectively became owned by Nihon Sangyo and Hitachi' in June 1934; end year not given in the page, so left null."
+    }
+  ],
+  "history": [
+    {
+      "year": 1914,
+      "fact": "The company's predecessor built its first car, the DAT, and later named its small car Datsun ('son of DAT').",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1934,
+      "fact": "Yoshisuke Aikawa incorporated Nissan Motor Co., Ltd. from the car-parts division of Tobata Casting.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "Nissan merged with Prince Motor Company, bringing in the Skyline and Gloria.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1969,
+      "fact": "The Datsun 240Z, with a six-cylinder L-series engine, was an immediate sensation and lifted Nissan to world-class status.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "Facing severe financial difficulties, Nissan entered an alliance with Renault; Carlos Ghosn became CEO in June 2001.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1985,
+      "fact": "The Datsun name was completely dropped in 1985 after a 1984 phase-out in favour of Nissan.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Nissan Motor Co., Ltd. was incorporated in 1934 by Yoshisuke Aikawa from Tobata Casting's car-parts division, with roots in the DAT and Datsun cars. It merged with Prince in 1966, joined the Renault alliance in 1999 and is headquartered in Yokohama.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan",
+      "title": "Nissan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "polaris",
+  "name": "Polaris",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1954",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: prototype snow machine built in 1954 and Edgar Hetteen's leadership listed from 1954; exact incorporation date not given."
+  },
+  "founders": {
+    "value": [
+      "Edgar Hetteen",
+      "David Johnson",
+      "Allan Hetteen"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Partners in Hetteen Hoist and Derrick, Roseau, Minnesota."
+  },
+  "origin": {
+    "value": "Roseau, Minnesota, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquartered in Medina, Minnesota today."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Publicly traded; renamed Polaris Inc. in 2019."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent public company."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1954,
+      "fact": "Employees at Hetteen Hoist and Derrick built the first snow machine prototype, using a grain conveyor belt as a track.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1956,
+      "fact": "The first production Polaris snowmobile, the Sno Traveler, left the line in Minnesota.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1965,
+      "fact": "The Mustang became a hit family snowmobile after the Comet had to be recalled.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1985,
+      "fact": "Polaris introduced the Scrambler ATC and Trail Boss, regarded as the first American-made production ATVs.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2011,
+      "fact": "Polaris bought Indian Motorcycle (sale to Carolwood announced October 2025).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Polaris began in Roseau, Minnesota, in the mid-1950s as a snowmobile maker and grew into an off-road vehicle company making ATVs and side-by-sides like the RZR. It was renamed Polaris Inc. in 2019.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Polaris_Inc.",
+      "title": "Polaris Inc.",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

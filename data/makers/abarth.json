@@ -1,0 +1,138 @@
+{
+  "slug": "abarth",
+  "name": "Abarth",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "31 March 1949",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Abarth & C. built from the remains of Cisitalia."
+  },
+  "founders": {
+    "value": [
+      "Carlo Abarth"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: funded by Armando Scagliarini; CAR Magazine: founded with Armando Scagliarini."
+  },
+  "origin": {
+    "value": "Turin, Italy",
+    "confidence": "conflicting",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia says founded in Bologna and moved headquarters to Turin on 9 April 1951; CAR Magazine says it was founded in Turin. Current brand base is Turin (Mirafiori)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Re-established as Abarth & C. S.p.A. in 2007."
+  },
+  "parent_now": {
+    "value": "Stellantis (through its Italian subsidiary)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia as read in Dec 2026."
+  },
+  "ownership": [
+    {
+      "owner": "Carlo Abarth",
+      "from": 1949,
+      "to": 1971,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: sold 31 July 1971, made public 15 October; CAR Magazine: merger with Fiat in August 1971."
+    },
+    {
+      "owner": "Fiat (Fiat Group)",
+      "from": 1971,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: from 2007 controlled 100% by Fiat Group Automobiles; 2015 parent renamed FCA Italy. End year not given in the sources."
+    },
+    {
+      "owner": "Stellantis",
+      "from": null,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Start year not given in the source opened."
+    }
+  ],
+  "history": [
+    {
+      "year": 1949,
+      "fact": "Carlo Abarth founded Abarth & C. on 31 March 1949 from the assets of the collapsed Cisitalia, using his star sign Scorpio as the logo.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1952,
+      "fact": "The Abarth 1500 Biposto, built on Fiat mechanicals, began the company's long association with Fiat.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1957,
+      "fact": "Abarth struck a deal with Fiat that paid it fees for successful competition finishes, so it entered cars in every class it could.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1971,
+      "fact": "Carlo Abarth sold the company to Fiat, which made it the Fiat group's racing department.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "Abarth was re-established as an independent unit, Abarth & C. S.p.A., wholly controlled by Fiat Group Automobiles, with the Grande Punto as its first model.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Abarth was founded in 1949 by Carlo Abarth from the remains of Cisitalia and became famous for tuning Fiats and racing small sports cars. It was sold to Fiat in 1971 and relaunched as a separate company in 2007. It is now part of Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Abarth",
+      "title": "Abarth",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carmag.co.za/lifestyle-interests/abarth-unique-history-fiat/",
+      "title": "Celebrating the 'unique' history of Abarth from 1949 to 2017",
+      "publisher": "CAR Magazine (South Africa)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

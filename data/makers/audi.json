@@ -1,0 +1,160 @@
+{
+  "slug": "audi",
+  "name": "Audi",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1909",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "August Horch founded Audi Automobilwerke in Zwickau in 1909 after leaving his first company; Auto Union followed in 1932 and the modern Audi in 1969."
+  },
+  "founders": {
+    "value": [
+      "August Horch"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Ingolstadt, Germany",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Current headquarters; the company began in Zwickau, Saxony."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Volkswagen Group (wholly owned subsidiary)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: Audi AG is a wholly owned subsidiary of the Volkswagen Group."
+  },
+  "ownership": [
+    {
+      "owner": "August Horch (Audiwerke)",
+      "from": 1909,
+      "to": 1928,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Horch left in 1920 for the transport ministry but stayed on the board of trustees."
+    },
+    {
+      "owner": "Jorgen Skafte Rasmussen (DKW)",
+      "from": 1928,
+      "to": 1932,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Rasmussen bought the majority of shares in Audiwerke AG in 1928; Audi, DKW, Horch and Wanderer merged into Auto Union in 1932."
+    },
+    {
+      "owner": "Daimler-Benz",
+      "from": 1958,
+      "to": 1965,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Took 87% of Auto Union in 1958 and 100% in 1959 per Wikipedia."
+    },
+    {
+      "owner": "Volkswagen",
+      "from": 1965,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Volkswagenwerk bought 50.3% on 1 January 1965 and owned it fully from 1966 (VW Group); Wikipedia dates the 50% stake to 1964."
+    }
+  ],
+  "history": [
+    {
+      "year": 1909,
+      "fact": "August Horch, barred from using his own name, founded a second company in Zwickau and chose 'Audi', the Latin form of 'Horch'.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "year": 1932,
+      "fact": "Audi merged with Horch, DKW and Wanderer to form Auto Union; the four rings of the badge stand for these four companies.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "year": 1965,
+      "fact": "After Volkswagen took over Auto Union from Daimler-Benz, the Audi name returned with a four-stroke model shown in September 1965.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1969,
+      "fact": "Auto Union merged with NSU Motorenwerke, giving Audi roughly its present form.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1980,
+      "fact": "The turbocharged, four-wheel-drive Audi Quattro was introduced.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Audi grew out of August Horch's 1909 company in Zwickau and the 1932 Auto Union merger. Volkswagen took control in 1964-65 and it merged with NSU in 1969. It is a wholly owned Volkswagen Group subsidiary based in Ingolstadt.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi",
+      "title": "Audi",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.volkswagen-group.com/en/the-history-of-the-brands-17668/the-history-of-audi-17672",
+      "title": "The History of Audi",
+      "publisher": "Volkswagen Group",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.audi.com/en/media-releases/history-of-the-four-rings-4093",
+      "title": "History of the Four Rings",
+      "publisher": "Audi",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

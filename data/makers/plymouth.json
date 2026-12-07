@@ -1,0 +1,104 @@
+{
+  "slug": "plymouth",
+  "name": "Plymouth",
+  "kind": "brand",
+  "founded": {
+    "value": "1928",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Introduced at Madison Square Garden on 7 July 1928."
+  },
+  "founders": {
+    "value": [
+      "Chrysler Corporation"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Launched by Chrysler Corporation; the name was chosen by Joe Frazer."
+  },
+  "origin": {
+    "value": "United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Marketed mainly in the US and Canada."
+  },
+  "status": {
+    "value": "brand retired (2001)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Brand withdrawn; last owner Chrysler (DaimlerChrysler)."
+  },
+  "ownership": [
+    {
+      "owner": "Chrysler Corporation (later DaimlerChrysler)",
+      "from": 1928,
+      "to": 2001,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Brand of Chrysler Corporation and its successor DaimlerChrysler."
+    }
+  ],
+  "history": [
+    {
+      "year": 1928,
+      "fact": "Plymouth launched as Chrysler's first entry in the low-priced field dominated by Chevrolet and Ford; the Touring Sedan listed at US$695.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "Plymouth rose to third place in US sales during the Depression, helping Chrysler survive.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The Barracuda fastback arrived, considered Plymouth's first sporty car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1968,
+      "fact": "The stripped-down Road Runner arrived, available with big-block engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2001,
+      "fact": "The brand was withdrawn, with models discontinued or rebadged as Chrysler or Dodge.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Plymouth was Chrysler Corporation's low-priced brand, launched in 1928 and withdrawn in 2001. It helped Chrysler through the Depression and later built muscle cars like the Barracuda and Road Runner.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_(automobile)",
+      "title": "Plymouth (automobile)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

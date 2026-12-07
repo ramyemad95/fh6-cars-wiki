@@ -1,0 +1,121 @@
+{
+  "slug": "ariel",
+  "name": "Ariel",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1991",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: founded as Solocrest Ltd, renamed Ariel Motor Company Ltd in 1999. Ariel's own history page dates the Atom launch to 1999."
+  },
+  "founders": {
+    "value": [
+      "Simon Saunders"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Ariel's page: Saunders worked with student Niki Smart on the Lightweight Sports Car idea."
+  },
+  "origin": {
+    "value": "Crewkerne, Somerset, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company named; sources describe it as a small independent maker."
+  },
+  "ownership": [
+    {
+      "owner": "Simon Saunders",
+      "from": 1991,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Founder; no later owner named in the sources."
+    }
+  ],
+  "history": [
+    {
+      "year": 1991,
+      "fact": "Simon Saunders founded Solocrest Ltd to modernise the Lotus Seven idea after other sports car firms rejected his proposal.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1996,
+      "fact": "The Lightweight Sports Car prototype, built with student Niki Smart, was shown at the British Motor Show.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "The Atom launched with a Rover K-series engine, with first deliveries in 2000, and the company became Ariel Motor Company Ltd.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2003,
+      "fact": "The Atom 2 switched to Honda's Civic Type R engine.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2015,
+      "fact": "Ariel introduced the Nomad, a road-legal off-road buggy with a 2.4 L Honda engine making 235 bhp.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "The Atom 4 became the first turbocharged Ariel.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Ariel is a very small British maker from Crewkerne, Somerset, founded by Simon Saunders in 1991 and best known for the open-framed Atom. It later added the Nomad off-road buggy.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ariel_Motor_Company",
+      "title": "Ariel Motor Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.arielmotor.co.uk/our-history/",
+      "title": "Our History",
+      "publisher": "Ariel Motor Company",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

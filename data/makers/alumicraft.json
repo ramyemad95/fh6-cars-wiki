@@ -1,0 +1,87 @@
+{
+  "slug": "alumicraft",
+  "name": "Alumicraft",
+  "kind": "race_builder",
+  "founded": {
+    "value": "1996",
+    "confidence": "conflicting",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "SCORE's journal says John Cooley started Alumicraft in 1996; a SCORE 2025 news release says it was founded in 2004."
+  },
+  "founders": {
+    "value": [
+      "John Cooley"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "SCORE journal: Cooley, who raced in the 1980s and 90s, decided to start building sand cars and pre-runners."
+  },
+  "origin": {
+    "value": "Santee, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "SCORE release says it is based in Santee, California."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Won SCORE's 2025 buggy manufacturer title."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company mentioned in the sources."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1996,
+      "fact": "John Cooley, a desert racer of the 1980s and 90s, began building sand cars and pre-runners as Alumicraft, specialising in 4130 chromoly chassis (SCORE journal; another SCORE release gives 2004).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "fact": "Alumicraft won SCORE's buggy Manufacturer of the Year for the seventh time, all within ten years, finishing with 174 points and 13 podiums.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2025,
+      "fact": "Its chassis swept the Class 10 podium at the Baja 400 and Baja 1000.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Alumicraft is a Santee, California builder of off-road racing chassis and buggies, started by desert racer John Cooley (1996 per one SCORE source, 2004 per another). It won SCORE's buggy manufacturer title for the seventh time in 2025.",
+  "sources": [
+    {
+      "url": "https://score-international.com/journal_v2.php?jyear=2024&jmonth=5&pagenum=48",
+      "title": "Buggy Building Blocks (SCORE Journal, May 2024)",
+      "publisher": "SCORE International",
+      "type": "racing"
+    },
+    {
+      "url": "https://score-international.com/score-news-story.php?newsID=2350",
+      "title": "Mason, Dougans, Can-Am, Alumicraft, Honda earn MFG Point crowns in 2025 SCORE World Desert Championship",
+      "publisher": "SCORE International",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

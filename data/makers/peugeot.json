@@ -1,0 +1,133 @@
+{
+  "slug": "peugeot",
+  "name": "Peugeot",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1810",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Family business began 1810 (steel foundry); Automobiles Peugeot established 1896."
+  },
+  "founders": {
+    "value": [
+      "Armand Peugeot (Automobiles Peugeot, 1896)"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The 1810 family business was started by the Peugeot family; Armand Peugeot incorporated the car company in 1896."
+  },
+  "origin": {
+    "value": "Franche-Comté, France (operational HQ Sochaux)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "A brand of Stellantis."
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Stellantis formed 16 January 2021 from the FCA-PSA merger."
+  },
+  "ownership": [
+    {
+      "owner": "Peugeot family company (Automobiles Peugeot / Peugeot S.A.)",
+      "from": 1896,
+      "to": 1976,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Peugeot bought 30% of Citroen in 1974 and took full control in 1975."
+    },
+    {
+      "owner": "PSA group",
+      "from": 1976,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox dates the merger forming PSA to 1976; Peugeot family stake cut from 25% to 14% in 2014 with Dongfeng and the French state each taking 14%."
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1810,
+      "fact": "The Peugeot family began manufacturing, starting with a steel foundry.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1896,
+      "fact": "Automobiles Peugeot was established to focus entirely on cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1913,
+      "fact": "A Peugeot won the Indianapolis 500, the first non-American-based company to do so.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1978,
+      "fact": "The PSA group took over Chrysler Europe.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1983,
+      "fact": "The Peugeot 205 launched and is credited with turning the company's fortunes around.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Stellantis was formed through the merger with Fiat Chrysler Automobiles.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Peugeot began as a French family business in 1810 and became Automobiles Peugeot in 1896 under Armand Peugeot. It formed PSA with Citroen in the 1970s and has been a Stellantis brand since 2021.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peugeot",
+      "title": "Peugeot",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

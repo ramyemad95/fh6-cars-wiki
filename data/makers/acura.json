@@ -1,0 +1,115 @@
+{
+  "slug": "acura",
+  "name": "Acura",
+  "kind": "brand",
+  "founded": {
+    "value": "27 March 1986",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "US launch date; Honda's luxury division was formally conceived on 1 April 1984 per Acura's own history."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "A Honda division; no individual founders named in the sources."
+  },
+  "origin": {
+    "value": "United States (North America)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Launched in America as the first Japanese luxury brand; Wikipedia says it is based primarily in North America."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Acura marked 40 years in the US in March 2026."
+  },
+  "parent_now": {
+    "value": "Honda",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Acura is the luxury and performance division of Honda."
+  },
+  "ownership": [
+    {
+      "owner": "Honda",
+      "from": 1986,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda's division for its whole life."
+    }
+  ],
+  "history": [
+    {
+      "year": 1986,
+      "fact": "Acura launched on 27 March 1986 as the first Japanese luxury car brand, with the Legend sedan and the sporty Integra.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "The Legend came from a joint project between Honda and the UK's Austin Rover Group and was mechanically related to the Rover 800 series.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "The hand-built, mid-engined NSX debuted; it was the first car to wear Acura's caliper 'A' badge and was developed with input from Ayrton Senna.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "The RL introduced SH-AWD torque-vectoring all-wheel drive.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "A second-generation NSX launched with a twin-turbo mid-mounted engine, nine-speed dual-clutch gearbox and Sport Hybrid SH-AWD.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Acura is Honda's luxury and performance brand, launched in the United States on 27 March 1986 as the first Japanese luxury marque. It is best known for the Integra, Legend and the NSX supercar. It has always been part of Honda.",
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/acura-celebrates-40-years-of-precision-crafted-performance",
+      "title": "Acura Celebrates 40 Years of Precision Crafted Performance",
+      "publisher": "Acura (Honda)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acura",
+      "title": "Acura",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

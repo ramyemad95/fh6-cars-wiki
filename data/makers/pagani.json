@@ -1,0 +1,93 @@
+{
+  "slug": "pagani",
+  "name": "Pagani",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1992",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Pagani Automobili founded 1992; Horacio Pagani's earlier firm Pagani Composite Research dates from 1988."
+  },
+  "founders": {
+    "value": [
+      "Horacio Pagani"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "San Cesario sul Panaro (near Modena), Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters; the page does not say where the firm began in 1992."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent named in the source; founder-led."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1988,
+      "fact": "Horacio Pagani, formerly head of Lamborghini's composites department, founded Pagani Composite Research.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1992,
+      "fact": "Pagani began building a prototype of his own car, then called the Fangio F1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1994,
+      "fact": "Mercedes-Benz agreed to supply V12 engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "The Zonda C12 was presented at the Geneva Motor Show.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "A Zonda R claimed a production-based Nurburgring record of 6:47.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Pagani is an Italian hypercar maker founded in 1992 by Horacio Pagani, a former Lamborghini composites chief. Its cars, from the Zonda to the Utopia, use Mercedes-AMG V12 engines and are built near Modena.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pagani_Automobili",
+      "title": "Pagani Automobili",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

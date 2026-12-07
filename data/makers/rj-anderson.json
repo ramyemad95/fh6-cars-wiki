@@ -1,0 +1,62 @@
+{
+  "slug": "rj-anderson",
+  "name": "RJ Anderson",
+  "kind": "race_builder",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not applicable/unknown: RJ Anderson is an off-road racer and team owner rather than a company with a documented founding."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Person, not a firm."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not found in sources opened."
+  },
+  "status": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not found in sources opened."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not found."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2019,
+      "fact": "BFGoodrich describes RJ and his brother Ronnie Anderson as second-generation off-roaders who compete in the Pro 2 short-course class.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "RJ's father gave him a 1966 Chevy pickup for his 25th birthday, and his lead fabricator proposed fitting it with an 800-horsepower race engine.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "RJ Anderson is a second-generation short-course off-road racer who competes in the Pro 2 class, per BFGoodrich. Little else about his team could be confirmed from pages opened; a reviewer may want a proper racing source.",
+  "sources": [
+    {
+      "url": "https://www.bfgoodrichtires.com/auto/garage/articles/building-for-a-good-time-rj-ronnie-anderson",
+      "title": "Building for a good time: RJ and Ronnie Anderson",
+      "publisher": "BFGoodrich Tires",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

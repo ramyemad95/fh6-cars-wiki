@@ -1,0 +1,117 @@
+{
+  "slug": "pontiac",
+  "name": "Pontiac",
+  "kind": "brand",
+  "founded": {
+    "value": "1926",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Introduced as a companion make to Oakland; production began 28 Dec 1925 for 1926 models."
+  },
+  "founders": {
+    "value": [
+      "General Motors"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "MotorCities says Alfred P. Sloan championed its creation."
+  },
+  "origin": {
+    "value": "Pontiac, Michigan, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Cars were produced in Pontiac, Michigan."
+  },
+  "status": {
+    "value": "brand retired (2010)",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Phase-out announced 27 April 2009; last car built 4 Jan 2010; dealer franchises expired 31 Oct 2010."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Brand retired."
+  },
+  "ownership": [
+    {
+      "owner": "General Motors",
+      "from": 1926,
+      "to": 2010,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1926,
+      "fact": "The Pontiac Series 6-27 launched as a companion to GM's Oakland and soon outsold it.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "Oakland was discontinued, leaving Pontiac as its own GM division.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The GTO arrived as an option package on the Tempest/LeMans.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1967,
+      "fact": "The Firebird pony car was introduced; the Trans Am package followed in 1969.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "GM announced on 27 April 2009 that Pontiac would be phased out; the last car, a white G6, was built 4 January 2010.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "summary": "Pontiac was a General Motors brand introduced in 1926 as a companion to Oakland and known for performance cars like the GTO, Firebird and Trans Am. GM announced its phase-out in 2009 and the last car was built in January 2010.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac_(automobile)",
+      "title": "Pontiac (automobile)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorcities.org/kk96",
+      "title": "Pontiac history",
+      "publisher": "MotorCities National Heritage Area",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

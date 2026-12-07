@@ -1,0 +1,90 @@
+{
+  "slug": "porsche",
+  "name": "Porsche",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1931",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "founders": {
+    "value": [
+      "Ferdinand Porsche",
+      "Adolf Rosenberger",
+      "Anton Piëch"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Stuttgart, Germany",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original offices at Kronenstrasse 24, Stuttgart."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Volkswagen AG",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Controlling stake in VW is held by Porsche Automobil Holding SE."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1931,
+      "fact": "Ferdinand Porsche founded a design and consulting firm in Stuttgart with Adolf Rosenberger and Anton Piëch.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "An early assignment from the German government was to design a car for the people, which became the Volkswagen Beetle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1948,
+      "fact": "The Porsche 356, built by Ferry Porsche after the war, was road-certified.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "Porsche agreed with Volkswagen to merge their car-making operations into an integrated group.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Porsche was founded in Stuttgart in 1931 by Ferdinand Porsche as a design firm and built its first road car, the 356, in 1948. It is now owned by Volkswagen AG, whose controlling stake belongs to Porsche SE.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche",
+      "title": "Porsche",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

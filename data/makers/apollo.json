@@ -1,0 +1,144 @@
+{
+  "slug": "apollo",
+  "name": "Apollo",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2004",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Founded as GMG Sportwagenmanufaktur Altenburg GmbH, later Gumpert Sportwagenmanufaktur; renamed Apollo Automobil after the 2016 takeover."
+  },
+  "founders": {
+    "value": [
+      "Roland Gumpert"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "CarBuzz adds Roland Meyer (MTM) as a co-founder; Wikipedia says Meyer asked Gumpert to help build a prototype."
+  },
+  "origin": {
+    "value": "Denkendorf, Germany",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters per Wikipedia."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia as read in Dec 2026."
+  },
+  "parent_now": {
+    "value": "Ideal Team Venture (Hong Kong consortium)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: also owner of the De Tomaso marque. Not independently confirmed as current."
+  },
+  "ownership": [
+    {
+      "owner": "Roland Gumpert (Gumpert Sportwagenmanufaktur)",
+      "from": 2004,
+      "to": 2013,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia's Apollo article says the company went bankrupt in August 2013; its Roland Gumpert article says the sale came after insolvency in 2014."
+    },
+    {
+      "owner": "Ideal Team Venture (Hong Kong consortium)",
+      "from": 2016,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CarBuzz: bought three years after the bankruptcy; Wikipedia: January 2016."
+    }
+  ],
+  "history": [
+    {
+      "year": 2004,
+      "fact": "Former Audi Sport director Roland Gumpert founded the company to build a race-ready yet street-legal sports car.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "Production of the Gumpert Apollo began in October 2005.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2008,
+      "fact": "An Apollo Sport set a 1:17.1 on Top Gear's Power Lap board, beating the Bugatti Veyron and Pagani Zonda at the time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2013,
+      "fact": "The company filed for bankruptcy and went into liquidation after a backer pulled out of a rescue deal.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "Hong Kong consortium Ideal Team Venture bought the company and renamed it Apollo Automobil.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "The Apollo Intensa Emozione, a V12 hypercar built with HWA AG, followed after founder Gumpert left the company in late 2016.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Apollo began as Roland Gumpert's Gumpert Sportwagenmanufaktur in 2004, known for the road-legal race car Gumpert Apollo. It went bankrupt in 2013 and was bought in 2016 by a Hong Kong consortium, which renamed it Apollo Automobil.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Apollo_Automobil",
+      "title": "Apollo Automobil",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carbuzz.com/gumpert-apollo-street-legal-race-car-did-not-sell/",
+      "title": "German Engineering, 780 HP Twin-Turbo V8, Zero Mercy: The Apollo Proves That Road-Legal Race Cars Don't Work",
+      "publisher": "CarBuzz",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roland_Gumpert",
+      "title": "Roland Gumpert",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

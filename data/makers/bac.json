@@ -1,0 +1,104 @@
+{
+  "slug": "bac",
+  "name": "BAC",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2009",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Briggs Automotive Company; the Mono's first production car came in 2011."
+  },
+  "founders": {
+    "value": [
+      "Neill Briggs",
+      "Ian Briggs"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Brothers; Neill is product development director and Ian design director."
+  },
+  "origin": {
+    "value": "Liverpool, England",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "BAC's own release describes its Liverpool factory in the present tense (2022)."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company named in the sources."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2009,
+      "fact": "Brothers Neill and Ian Briggs, who had consulted on projects for Mercedes, Porsche, Bentley and Ford, founded Briggs Automotive Company.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2011,
+      "fact": "The first BAC Mono, a single-seat road-legal sports car, was produced and shown at the Retro Classics show in Stuttgart.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2013,
+      "fact": "The Mono set the second-fastest Top Gear Power Lap of all time, 1:14.3, and the fastest on road-legal tyres.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2015,
+      "fact": "The original Cosworth-tuned engine was replaced by a 2.5 L Mountune unit making 305 bhp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2022,
+      "fact": "BAC delivered its 150th Mono, a Mono R, from its Liverpool factory.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "BAC (Briggs Automotive Company) was founded in Liverpool in 2009 by brothers Neill and Ian Briggs to build the single-seat, road-legal Mono. It has delivered around 150 cars.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Briggs_Automotive_Company",
+      "title": "Briggs Automotive Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bac-mono.com/news/bac-culminates-exceptional-year-with-delivery-of-its-150th-mono",
+      "title": "BAC culminates exceptional year with delivery of its 150th Mono",
+      "publisher": "BAC",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

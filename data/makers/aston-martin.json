@@ -1,0 +1,219 @@
+{
+  "slug": "aston-martin",
+  "name": "Aston Martin",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1913",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Official site: 15 January 1913, Lionel Martin and Robert Bamford set up in premises previously Hesse & Savory's, London."
+  },
+  "founders": {
+    "value": [
+      "Lionel Martin",
+      "Robert Bamford"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Gaydon, Warwickshire, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters and main production per Wikipedia; founded in London."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Listed on the London Stock Exchange."
+  },
+  "parent_now": {
+    "value": "Aston Martin Lagonda Global Holdings plc (publicly listed)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: a consortium led by Lawrence Stroll took a stake in 2020."
+  },
+  "ownership": [
+    {
+      "owner": "Lionel Martin and Robert Bamford (Bamford & Martin)",
+      "from": 1913,
+      "to": 1924,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bankrupt in 1924 and bought by Dorothea, Lady Charnwood; Bamford left in 1920."
+    },
+    {
+      "owner": "Lady Charnwood and investors, then Bill Renwick and Bert Bertelli",
+      "from": 1924,
+      "to": 1947,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Martin was forced to sell in 1925; Renwick, Bertelli and investors took control in 1926. Intermediate ownership not detailed here."
+    },
+    {
+      "owner": "David Brown Limited (Sir David Brown)",
+      "from": 1947,
+      "to": 1972,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Also bought Lagonda in 1947."
+    },
+    {
+      "owner": "Company Developments (William Willson)",
+      "from": 1972,
+      "to": 1975,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sold by David Brown for 101 pounds; receivership at end of 1974."
+    },
+    {
+      "owner": "Peter Sprague, George Minden, Jeremy Turner, later Alan Curtis and George Flather",
+      "from": 1975,
+      "to": 1981,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Pace Petroleum / CH Industries (Victor Gauntlett), then Kuwait Investment Office and Peter Livanos's ALL Inc.",
+      "from": 1981,
+      "to": 1987,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Years are approximate: Gauntlett took over from January 1981; the 1983 sales to Kuwait Investment Office and ALL Inc. are described in the source."
+    },
+    {
+      "owner": "Ford Motor Company",
+      "from": 1987,
+      "to": 2007,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought 75% in 1987; fully owned by 1993; kept a stake worth 40 million pounds after the 2007 sale."
+    },
+    {
+      "owner": "Consortium led by Prodrive chairman David Richards",
+      "from": 2007,
+      "to": 2018,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought for 475 million pounds; Investindustrial took 37.5% in 2012."
+    },
+    {
+      "owner": "Public shareholders (London Stock Exchange)",
+      "from": 2018,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Floated 3 October 2018; Lawrence Stroll's Yew Tree consortium invested in 2020 and he became chairman."
+    }
+  ],
+  "history": [
+    {
+      "year": 1913,
+      "fact": "Lionel Martin and Robert Bamford founded the company in London; the name comes from Martin's hill-climb runs at Aston Hill.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "year": 1947,
+      "fact": "Industrialist David Brown bought Aston Martin and then Lagonda, the base for the DB2 and the DB cars.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "A DB5 became James Bond's car in the film Goldfinger, helping make Aston Martin a cultural icon.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1987,
+      "fact": "Ford bought 75% of the company and built up its ownership to full control by 1993.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "A consortium led by Prodrive chairman David Richards bought Aston Martin from Ford for 475 million pounds.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "Aston Martin floated on the London Stock Exchange on 3 October 2018.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Aston Martin was founded in London in 1913 by Lionel Martin and Robert Bamford and has changed hands many times, notably David Brown from 1947 and Ford from 1987. It has been a listed company since 2018.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin",
+      "title": "Aston Martin",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.astonmartin.com/en/corporate/about-us",
+      "title": "About Us",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.astonmartin.com/en-us/our-world/113-years-in-the-making",
+      "title": "113 Years in the Making",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

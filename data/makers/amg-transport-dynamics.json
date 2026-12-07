@@ -1,0 +1,88 @@
+{
+  "slug": "amg-transport-dynamics",
+  "name": "AMG Transport Dynamics",
+  "kind": "fictional",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Fictional company from the Halo franchise; none of the sources opened gives a founding date."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No founders named in the sources."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Halopedia lists facilities on Earth, Luna and Mars (central office on Luna); no single home is stated as the origin."
+  },
+  "status": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Imaginary company; no real-world status. Unrelated to Mercedes-AMG."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent company named."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2319,
+      "fact": "In Halo lore (per fan wiki Halopedia), AMG designed the Z-12 prototype, which became the M12 Warthog after winning a 2321 deal with the Colonial Military Authority.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2483,
+      "fact": "Per Halopedia, AMG began making lightly armoured all-terrain vehicles for the UNSC, the Mongoose line.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "For Forza Horizon 3, Playground Games, Turn 10 and 343 Industries created the street-legal M12S Warthog CST; Playground's handling designer said the team approached it as if they were AMG Transport Dynamics engineers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": null,
+      "fact": "The Warthog itself is a fictional vehicle from the Halo games, and replicas such as Weta Workshop's for the cancelled Halo film were built on real trucks.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "summary": "AMG Transport Dynamics is the imaginary vehicle maker of the Halo universe, credited with the Warthog and Mongoose. It has no real-world existence and is unrelated to Mercedes-AMG. The Forza Horizon 3 Warthog CST is a game creation attributed to it.",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20161010214158/http://forzamotorsport.net:80/en-us/news/hma_9_1_16",
+      "title": "Heavy Metal Affliction - 2554 AMG Dynamics M12S Warthog CST (archived)",
+      "publisher": "Turn 10 / ForzaMotorsport.net",
+      "type": "game"
+    },
+    {
+      "url": "https://www.halopedia.org/AMG_Transport_Dynamics",
+      "title": "AMG Transport Dynamics",
+      "publisher": "Halopedia (fan-maintained wiki)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Warthog_(Halo)",
+      "title": "Warthog (Halo)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

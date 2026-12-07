@@ -1,0 +1,172 @@
+{
+  "slug": "alfa-romeo",
+  "name": "Alfa Romeo",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "24 June 1910",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Founded in Milan as A.L.F.A. (Anonima Lombarda Fabbrica Automobili); renamed Alfa Romeo in 1920 per Wikipedia."
+  },
+  "founders": {
+    "value": [
+      "Ugo Stella"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: established by Cavaliere Ugo Stella to buy the assets of Italian Darracq. Nicola Romeo took over in 1915 (both sources)."
+  },
+  "origin": {
+    "value": "Milan, Italy",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Founded in Milan; Wikipedia says it is now headquartered in Turin."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: subsidiary of Stellantis Europe, one of 14 Stellantis brands."
+  },
+  "ownership": [
+    {
+      "owner": "A.L.F.A. (Ugo Stella and Italian investors)",
+      "from": 1910,
+      "to": 1915,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Nicola Romeo",
+      "from": 1915,
+      "to": 1928,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Romeo left in 1928 and the government rescued the company in 1933."
+    },
+    {
+      "owner": "Italian state (IRI)",
+      "from": 1933,
+      "to": 1986,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sold to the Fiat Group in 1986."
+    },
+    {
+      "owner": "Fiat Group",
+      "from": 1986,
+      "to": 2014,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "End year is the 2014 Fiat-Chrysler merger named in the source."
+    },
+    {
+      "owner": "Fiat Chrysler Automobiles (FCA)",
+      "from": 2014,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "FCA merged with PSA in 2021."
+    }
+  ],
+  "history": [
+    {
+      "year": 1910,
+      "fact": "A.L.F.A. was founded in Milan on 24 June 1910; its first car was the 24 HP designed by Giuseppe Merosi.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1915,
+      "fact": "Neapolitan engineer Nicola Romeo took over the company in 1915, and the Alfa Romeo name followed in 1920.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1925,
+      "fact": "Alfa Romeo won the first AIACR World Manufacturers' Championship, in the 1925 Grand Prix season.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1929,
+      "fact": "Enzo Ferrari founded Scuderia Ferrari as an Alfa Romeo racing team.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1954,
+      "fact": "The Giulietta family cars launched, with the Twin Cam engine that stayed in production until 1994.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "The Italian state sold the loss-making company to Fiat.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Alfa Romeo was founded in Milan in 1910 as A.L.F.A. and became Alfa Romeo under Nicola Romeo. It built its name on racing, was state-owned from 1933, and was sold to Fiat in 1986. It now belongs to Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo",
+      "title": "Alfa Romeo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.alfaromeousa.com/history",
+      "title": "Our History",
+      "publisher": "Alfa Romeo USA",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

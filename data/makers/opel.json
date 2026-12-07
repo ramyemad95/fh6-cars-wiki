@@ -1,0 +1,143 @@
+{
+  "slug": "opel",
+  "name": "Opel",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1862",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded 21 January 1862 as a sewing machine maker; first car 1899."
+  },
+  "founders": {
+    "value": [
+      "Adam Opel"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Rüsselsheim am Main, Germany",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Still headquartered there."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Subsidiary since 16 January 2021."
+  },
+  "ownership": [
+    {
+      "owner": "Opel family",
+      "from": 1862,
+      "to": 1929,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "After listing on the stock market in 1929 GM took a majority stake."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1929,
+      "to": 2017,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Majority stake 1929; full control (wholly owned) from 1931."
+    },
+    {
+      "owner": "PSA Group",
+      "from": 2017,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "PSA agreed to acquire Opel/Vauxhall in March 2017 for 2 billion euro; completion date not read on the page."
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1862,
+      "fact": "Adam Opel founded the company in Rüsselsheim to make sewing machines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1886,
+      "fact": "Opel began selling high-wheel bicycles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1899,
+      "fact": "The first Opel car, the Patent Motor Car built with Friedrich Lutzmann, was completed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1928,
+      "fact": "The Opel RAK rocket programme, led by Fritz von Opel, achieved the world's first rocket-powered flights in 1928 and 1929.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1929,
+      "fact": "General Motors took a majority stake, and full control in 1931.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "PSA Peugeot Citroen agreed to buy Opel and Vauxhall from GM; Opel became part of Stellantis in 2021.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Opel is a German maker founded by Adam Opel in 1862 in Rüsselsheim, first making sewing machines and bicycles. It was owned by General Motors from 1929 until 2017, then PSA, and has been part of Stellantis since 2021.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opel",
+      "title": "Opel",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "austin-healey",
+  "name": "Austin-Healey",
+  "kind": "brand",
+  "founded": {
+    "value": "1952",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Marque set up in 1952; the Healey Hundred prototype was shown at the Earls Court Motor Show that year."
+  },
+  "founders": {
+    "value": [
+      "Donald Healey",
+      "Leonard Lord"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Arrangement between Leonard Lord of the Austin division of BMC and Donald Healey."
+  },
+  "origin": {
+    "value": "England, UK",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Cars were built at Austin's Longbridge factory per the club history."
+  },
+  "status": {
+    "value": "brand retired (1972)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Production ended in 1972 when the 20-year agreement between Healey and Austin ended."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Marque no longer exists; Wikipedia says the Austin name later passed to British Aerospace, BMW and then Nanjing Automobile Group, and revival attempts failed."
+  },
+  "ownership": [
+    {
+      "owner": "Joint venture: Austin division of BMC and Donald Healey Motor Company",
+      "from": 1952,
+      "to": 1966,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    {
+      "owner": "British Motor Holdings (BMC merged with Jaguar)",
+      "from": 1966,
+      "to": 1968,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Donald Healey left BMH in 1968."
+    },
+    {
+      "owner": "British Leyland",
+      "from": 1968,
+      "to": 1972,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1952,
+      "fact": "Leonard Lord of BMC ran an informal competition for a new sports car using Austin parts; Donald Healey's Healey Hundred won and Lord took it over on the show's opening day, renaming it Austin-Healey.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": 1953,
+      "fact": "A special streamlined Austin-Healey set several land speed records at the Bonneville Salt Flats.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1958,
+      "fact": "The small Austin-Healey Sprite ('Frogeye' in the UK, 'Bugeye' in the US) went on sale.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1972,
+      "fact": "Austin-Healey cars ended production when the 20-year agreement expired, after about 74,000 had been built.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2001,
+      "fact": "BMW showed the Project Warwick concept, a revival attempt that was cancelled for lack of marque rights.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Austin-Healey was a British sports car marque created in 1952 by Austin (BMC) and Donald Healey's firm, famous for the Big Healeys and the Sprite. It ended in 1972 and later revival attempts failed.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Austin-Healey",
+      "title": "Austin-Healey",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.healey.org/about-the-marque",
+      "title": "About The Marque",
+      "publisher": "Austin-Healey Club of America",
+      "type": "other"
+    },
+    {
+      "url": "https://www.austinhealeyclub.com/pages/bighealeys.html",
+      "title": "The Big Healeys",
+      "publisher": "Austin-Healey Club",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
