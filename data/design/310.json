@@ -1,0 +1,49 @@
+{
+  "id": 310,
+  "name": "Honda City E II",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside house named for the base car"
+  },
+  "design_note": "No designer for the first-generation City is named in the Wikipedia article or Honda releases opened. (Pininfarina designed only the later Cabriolet.)",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda's 1981 release gives 760,000 yen for the original City E and its 1985 release lists the E-III at 820,000 yen, but no opened release gives the E II price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_City_(AA)",
+      "title": "Honda City (AA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/jp/news/1981/4811029.html",
+      "title": "City launch press release 1981",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://global.honda/jp/news/1985/4850314.html",
+      "title": "City E-III release 1985",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

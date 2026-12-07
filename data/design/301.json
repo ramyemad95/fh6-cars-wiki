@@ -1,0 +1,47 @@
+{
+  "id": 301,
+  "name": "Honda Prelude Si",
+  "designers": [
+    {
+      "name": "Yukio Kurosu",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the fourth-generation Prelude (1989, cited to a design patent); no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house named in the source"
+  },
+  "design_note": "Wikipedia credits Yukio Kurosu (1989) as designer of the fourth-generation Prelude, whose body the Si keeps.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "1994 Si US list price not found on a page that could be opened; only search-result summaries and used-car price sites showed figures. No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Prelude",
+      "title": "Honda Prelude",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

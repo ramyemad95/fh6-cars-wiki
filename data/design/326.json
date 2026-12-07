@@ -1,0 +1,64 @@
+{
+  "id": 326,
+  "name": "Jaguar Sport XJR-15",
+  "designers": [
+    {
+      "name": "Peter Stevens",
+      "role": "body designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's: 'The body was designed by Peter Stevens, who was also responsible for the McLaren F1'; Wikipedia: 'The body of the XJR-15 was designed by Peter Stevens'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by JaguarSport (Jaguar/TWR joint venture)"
+  },
+  "design_note": "The chassis was based on the Le Mans-winning XJR-9, designed by Tony Southgate (a race-car designer, per Wikipedia); Tom Walkinshaw conceived the road car and brought in Stevens to develop it.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources differ: Wikipedia (citing the JaguarSport press pack, not opened) says each sold for £500,000; RM Sotheby's says one chassis was bought from TWR-JaguarSport for £620,000 on 14 January 1991. No list price opened from a primary source."
+    },
+    "latest": {
+      "value": 907000,
+      "currency": "USD",
+      "date": "2024-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2024, 83 miles, road-specification car; buyer's premium inclusion not stated. RM Sotheby's Amelia Island 2023 sold another for $1,270,000; a Gooding Amelia Island 2026 sale was reported in search results but its page could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/am23/lots/r0031-1991-jaguar-xjr15/",
+      "title": "1991 Jaguar XJR-15",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJR-15",
+      "title": "Jaguar XJR-15",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo24/lots/r0212-1991-jaguar-xjr15/",
+      "title": "1991 Jaguar XJR-15",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

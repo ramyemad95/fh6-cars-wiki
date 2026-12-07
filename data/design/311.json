@@ -1,0 +1,54 @@
+{
+  "id": 311,
+  "name": "Honda Civic RS",
+  "designers": [
+    {
+      "name": "Shinya Iwakura",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda's heritage page says Kume introduced him as 'the guy who designed the Honda Civic'; Wikipedia infobox lists him for the first-generation Civic. Covers the first-generation body that the RS keeps."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Honda"
+  },
+  "design_note": "Honda's heritage page credits Iwakura as designer and names Hiroshi Kizawa as LPL (project leader), who Wikipedia's infobox also lists as designer; the Honda page does not call Kizawa a designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A Honda 1974 release (global.honda/jp/news/1974/4741015.html) seems to show 765,000 yen for the 1200 RS but its text was garbled and the Tokyo price could not be confirmed."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(first_generation)",
+      "title": "Honda Civic (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/heritage/episodes/1972announcingthecivic.html",
+      "title": "Announcing the Civic / 1972",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

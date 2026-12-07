@@ -1,0 +1,56 @@
+{
+  "id": 309,
+  "name": "Honda Civic CRX Mugen",
+  "designers": [
+    {
+      "name": "Osamu Akimoto",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the first-generation CR-X (1983-1987); the Mugen prototype uses that body."
+    },
+    {
+      "name": "Shinya Iwakura",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox field."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Honda; the Mugen car is a parts-evaluation prototype"
+  },
+  "design_note": "Wikipedia credits two designers for the first-generation CR-X; it says the design was inspired by an Alfa Romeo GT Junior Zagato owned by the CR-X designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off Mugen prototype; no price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "title": "Honda CR-X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

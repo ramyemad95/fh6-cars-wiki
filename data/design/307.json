@@ -1,0 +1,37 @@
+{
+  "id": 307,
+  "name": "Honda #19 101 Motorsport CRX WTAC",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by 101 Motorsport and JHH Racing per the cars record; no design house"
+  },
+  "design_note": "A one-car time-attack build of a second-generation CR-X; no source opened names a designer of the build or of the base body (MotorTrend blocked automated fetch, World Time Attack page text was truncated).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition build; no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.worldtimeattack.com/post/the-mighty-mouse-returns-2024",
+      "title": "The Mighty Mouse Returns",
+      "publisher": "World Time Attack",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

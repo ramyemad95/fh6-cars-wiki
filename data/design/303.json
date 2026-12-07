@@ -1,0 +1,37 @@
+{
+  "id": 303,
+  "name": "Honda #21 Hardrace/JDMYard Civic WTAC",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built by the JDM Yard shop; not a design house"
+  },
+  "design_note": "A one-car time-attack build of an EG6 Civic. The Narita Dogfight article credits Zi Yap (shop lead at JDM Yard) with overseeing the in-house K-series engine, Freddy Carbon at Topstage Composites with the aerodynamics, and an unnamed ex-Formula 1 engineer hired by Hardrace with reviewing the suspension kinematics; it names no single designer or builder of the whole car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition build; no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://thenaritadogfight.com/2018/11/01/feature-third-times-a-charm-the-jdm-yard-eg6/",
+      "title": "Third time's a charm: the JDM Yard EG6",
+      "publisher": "The Narita Dogfight",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

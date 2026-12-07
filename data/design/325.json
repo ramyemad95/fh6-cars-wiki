@@ -1,0 +1,74 @@
+{
+  "id": 325,
+  "name": "Jaguar XJ220",
+  "designers": [
+    {
+      "name": "Keith Helfet",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar archive: 'Designed by Keith Helfet'; RM Sotheby's: bodywork 'penned by Jaguar Design's Keith Helfet'. Wikipedia says Helfet redid the design when the production car's wheelbase was shortened by 200 mm."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Jaguar"
+  },
+  "design_note": "RM Sotheby's credits Keith Helfet with the bodywork and names Jim Randle (written 'Randall' on the page) as director of product engineering who conceptualised the model; Jaguar's archive says 275 production cars were built.",
+  "price": {
+    "new": {
+      "value": 470000,
+      "currency": "GBP",
+      "year": 1992,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jaguar archive: first customer car completed June 1992 'with a retail price of £470,000'. Production-car price (3.5 L twin-turbo V6); the 1990 list price was lower (Wikipedia: £290,000 ex-VAT on 1 Jan 1990)."
+    },
+    "latest": {
+      "value": 310500,
+      "currency": "GBP",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1992 XJ220 coupe, Bonhams Goodwood Festival of Speed sale 2025, 'including premium' per Goodwood. Higher results exist (e.g. RM Sotheby's Amelia Island 2022: $687,000, 703 miles) but are older."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.jlr.com/archive-jaguar/en-us/news/2012/01/marking-20-years-launch-jaguar-xj220",
+      "title": "Marking 20 Years Since The Launch Of The Jaguar XJ220",
+      "publisher": "Jaguar Land Rover (Jaguar archive)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am22/lots/r0017-1993-jaguar-xj220/",
+      "title": "1993 Jaguar XJ220",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/road/news/ford-to-formula-1-six-lots-that-sold-at-goodwood-in-2025/",
+      "title": "Ford to Formula 1: six lots that sold at Goodwood in 2025",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJ220",
+      "title": "Jaguar XJ220",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

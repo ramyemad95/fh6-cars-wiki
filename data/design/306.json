@@ -1,0 +1,67 @@
+{
+  "id": 306,
+  "name": "Honda Beat",
+  "designers": [
+    {
+      "name": "Pavel Hušek",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia infobox: 'Pavel Hušek at Pininfarina'. Carrozzieri Italiani says Pininfarina's design 'was further refined by Pavel Husek'. Search results mention a competing credit to Pietro Camardella; not confirmed on an opened page."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Carrozzieri Italiani says the design was originally created by Pininfarina, which sold the plans to Honda; Honda's own pages opened do not mention Pininfarina."
+  },
+  "design_note": "Wikipedia and Carrozzieri Italiani credit the Beat design to Pavel Hušek at Pininfarina; Honda's 1991 press release names no designer.",
+  "price": {
+    "new": {
+      "value": 1388000,
+      "currency": "JPY",
+      "year": 1991,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda press release of 15 May 1991: 1,388,000 yen excluding consumption tax, 5-speed manual; SRS airbag version 80,000 yen more."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Brightwells and aggregator pages for sold Beats were blocked or are not valid sources; no completed-sale figure opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Beat",
+      "title": "Honda Beat",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/jp/news/1991/4910515.html",
+      "title": "Honda Beat press release",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carrozzieri-italiani.com/listing/honda-beat/",
+      "title": "Honda Beat",
+      "publisher": "Carrozzieri Italiani",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 312,
+  "name": "Honda Z GT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named"
+  },
+  "design_note": "The Wikipedia article on the Honda Z names no designer; no individual designer was found.",
+  "price": {
+    "new": {
+      "value": 429000,
+      "currency": "JPY",
+      "year": 1972,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda press release of 21 Nov 1972: standard cash price of the Z GT in Tokyo, 429 thousand yen, 356 cc 36 PS; tax status not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Z",
+      "title": "Honda Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/jp/news/1972/4721120.html",
+      "title": "Honda Z hardtop series release",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,43 @@
+{
+  "id": 305,
+  "name": "Honda CR-X SiR",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Honda; no outside house named"
+  },
+  "design_note": "Wikipedia's infobox credits Osamu Akimoto and Shinya Iwakura only for the first-generation CR-X; no designer was found for the second-generation (EF8) body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda's archive page for the CR-X SiR gives specifications but no price; no period price found on an opened page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "title": "Honda CR-X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.honda.co.jp/auto-archive/cr-x/1992/sir_sy.html",
+      "title": "CR-X SiR archive",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

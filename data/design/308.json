@@ -1,0 +1,65 @@
+{
+  "id": 308,
+  "name": "Honda Civic Si",
+  "designers": [
+    {
+      "name": "Yoshio Ui",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the third-generation Civic (1981, cited to a design patent)."
+    },
+    {
+      "name": "Tsuyoshi Nishimura",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox field."
+    },
+    {
+      "name": "Osamu Akimoto",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox field."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Honda; no outside house named"
+  },
+  "design_note": "Wikipedia lists three designers for the third-generation Civic body; it gives no separate credit for the Si trim.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US 1986 Civic Si MSRP not found on an opened page; Barn Finds only has an unverified commenter recollection."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(third_generation)",
+      "title": "Honda Civic (third generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
