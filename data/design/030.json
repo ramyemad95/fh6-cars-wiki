@@ -1,0 +1,69 @@
+{
+ "id": 30,
+ "name": "Aston Martin Valhalla Concept Car",
+ "designers": [
+  {
+   "name": "Adrian Newey",
+   "role": "named collaborator on the AM-RB 003",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "Aston Martin: 'collaboration with Red Bull Advanced Technologies and Adrian Newey'; Motor Sport: 'Adrian Newey's AM-RB 003'. Neither says 'designer'."
+  },
+  {
+   "name": "Miles Nurnberger",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    2
+   ],
+   "note": "Wikipedia infobox only. Motor Sport says design director Miles Nurnberger comments on the design but does not say he designed it."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Collaboration with Red Bull Advanced Technologies; no design house named."
+ },
+ "design_note": "The 2019 AM-RB 003 was Aston Martin's third mid-engined hypercar collaboration with Red Bull Advanced Technologies and Adrian Newey. The production Valhalla differs from this concept.",
+ "sources": [
+  {
+   "url": "https://www.astonmartin.com/en/our-world/news/2019/06/18/the-aston-martin-valhalla-am-rb-003-continues-v-car-tradition",
+   "title": "The Aston Martin Valhalla (AM-RB 003) continues V-car tradition",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://www.motorsportmagazine.com/articles/road-cars/third-aston-martin-red-bull-hypercar-announced-called-valhalla/",
+   "title": "Third Aston Martin-Red Bull hypercar announced, called Valhalla",
+   "publisher": "Motor Sport",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valhalla",
+   "title": "Aston Martin Valhalla",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "Show concept; no price stated in the sources read."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "Concept car, never sold."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

@@ -1,0 +1,57 @@
+{
+ "id": 32,
+ "name": "Aston Martin Vantage",
+ "designers": [
+  {
+   "name": "Marek Reichman",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    1
+   ],
+   "note": "Wikipedia infobox only. Aston Martin's release quotes him as Chief Creative Officer on the design language but does not say 'designed by'."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "No outside design house named."
+ },
+ "design_note": "Aston Martin's release quotes Chief Creative Officer Marek Reichman calling the new Vantage's design language the most powerful and provocative ever seen in a Vantage.",
+ "sources": [
+  {
+   "url": "https://www.astonmartin.com/en/our-world/news/2017/11/22/introducing-the-new-vantage-the-successor-to-a-true-sporting-dynasty",
+   "title": "Introducing the new Vantage",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vantage_(2018)",
+   "title": "Aston Martin Vantage (2018)",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 120900,
+   "currency": "GBP",
+   "year": 2017,
+   "market": "UK",
+   "confidence": "verified",
+   "sources": [
+    0
+   ],
+   "note": "Aston Martin: recommended retail price from £120,900 in the UK (also €154,000 Germany, $149,995 USA)."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No sale result or price guide opened."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

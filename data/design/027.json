@@ -1,0 +1,91 @@
+{
+ "id": 27,
+ "name": "Aston Martin Valkyrie",
+ "designers": [
+  {
+   "name": "Miles Nurnberger",
+   "role": "creative director of exterior design",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "designboom gives his title as 'creative director of exterior design' at Aston Martin and quotes him on the exterior; Wikipedia says Aston Martin oversaw much of the exterior design under his direction."
+  },
+  {
+   "name": "Adrian Newey",
+   "role": "co-designer; aerodynamics",
+   "confidence": "verified",
+   "sources": [
+    2,
+    1
+   ],
+   "note": "RM Sotheby's lot essay: 'Co-designed by multiple Formula 1 championship-winning designer Adrian Newey'. Wikipedia: Red Bull Advanced Technologies was responsible for the aerodynamic profile."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Co-developed with Red Bull Advanced Technologies; Wikipedia says Red Bull was responsible for the aerodynamic profile and Aston Martin oversaw much of the exterior design."
+ },
+ "design_note": "Aston Martin and Red Bull Advanced Technologies built the car together. Wikipedia quotes Newey as saying the green painted surfaces are effectively Aston's and the black parts below the waistline, canopy and rear wing are Red Bull's.",
+ "sources": [
+  {
+   "url": "https://www.designboom.com/technology/aston-martin-valkyrie-hypercar-secrets-of-exterior-interior-design-revealed-07-12-2017/",
+   "title": "Aston Martin Valkyrie hypercar: secrets of exterior and interior design revealed",
+   "publisher": "designboom",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie",
+   "title": "Aston Martin Valkyrie",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/lf25/lots/r0028-2024-aston-martin-valkyrie-coupe/",
+   "title": "2024 Aston Martin Valkyrie Coupé",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-london-auction-achieves-24-million-with-ferrari-fxx-k-evo-and-aston-martin-valkyrie-topping-the-sales/",
+   "title": "RM Sotheby's London auction results (3 Nov 2025)",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://www.autoexpress.co.uk/aston-martin/valkyrie/94896/aston-martin-valkyrie-specs-and-full-details-production-begins",
+   "title": "Aston Martin Valkyrie specs and full details",
+   "publisher": "Auto Express",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 2500000,
+   "currency": "GBP",
+   "year": 2024,
+   "market": "UK",
+   "confidence": "single_source",
+   "sources": [
+    2
+   ],
+   "note": "RM Sotheby's lot essay: original list price '£2.5 million plus taxes' (for a 2024 car; the year is the car's model year). Auto Express gives only a range of '£2-3 million'."
+  },
+  "latest": {
+   "value": 2226875,
+   "currency": "GBP",
+   "date": "2025",
+   "kind": "auction sale",
+   "confidence": "single_source",
+   "sources": [
+    2,
+    3
+   ],
+   "note": "RM Sotheby's London 2025, Lot 144, 2024 Coupé with 112 miles at cataloguing; the release is dated 3 Nov 2025. Whether the figure includes buyer's premium is not stated. Both sources are RM Sotheby's."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

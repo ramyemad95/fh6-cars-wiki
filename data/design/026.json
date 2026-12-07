@@ -1,0 +1,74 @@
+{
+ "id": 26,
+ "name": "Ariel Atom 500 V8",
+ "designers": [
+  {
+   "name": "Niki Smart",
+   "role": "designer (per Wikipedia infobox); original Atom",
+   "confidence": "single_source",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "Wikipedia infobox lists him as designer of the Atom and says it began as his Coventry University transport design student project. evo's buying guide names 'Nik Smart', a student who worked up CAD drawings with Simon Saunders. Credit is for the original Atom, not specifically the V8 variant."
+  },
+  {
+   "name": "Simon Saunders",
+   "role": "originator of the Atom concept; design critic",
+   "confidence": "single_source",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "evo calls him a 'freelance car designer' who came up with the idea and worked up CAD drawings with Smart; Wikipedia quotes Autocar 1996 (not opened) that he was 'financial manager, enabler and chief critic' and that 'most of the LSC's primary design is Smart's'."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Built by Ariel Motor Company; no outside design house."
+ },
+ "design_note": "Wikipedia and evo say the Atom began as a student project at Coventry University by Niki Smart with lecturer Simon Saunders, who then founded the company to build it. The V8 is a limited run of 25 on the same design.",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ariel_Atom",
+   "title": "Ariel Atom",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.evo.co.uk/ariel/atom/6247/ariel-atom-buying-guide",
+   "title": "Ariel Atom buying guide",
+   "publisher": "evo",
+   "type": "press"
+  },
+  {
+   "url": "https://www.evo.co.uk/ariel/atom/11329/ariel-atom-500-v8",
+   "title": "Ariel Atom 500 V8",
+   "publisher": "evo",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 124850,
+   "currency": "GBP",
+   "year": 2010,
+   "market": "UK",
+   "confidence": "single_source",
+   "sources": [
+    2
+   ],
+   "note": "evo: 'asking price of £124,850 plus VAT (£146,699)'; value is the ex-VAT figure. Year is the 2010 announcement (per Wikipedia); the evo page's own date was not seen."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No sale result for an Atom 500 V8 was found."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

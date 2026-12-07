@@ -1,0 +1,48 @@
+{
+ "id": 25,
+ "name": "Ariel Nomad",
+ "designers": [],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "No design house named in the sources read."
+ },
+ "design_note": "evo's review says Ariel used CAD technology to design the Nomad; neither evo nor Auto Express credits an individual designer.",
+ "sources": [
+  {
+   "url": "https://www.evo.co.uk/ariel/16586/ariel-nomad-review-on-road-and-off-road-in-the-craziest-car-of-2015",
+   "title": "Ariel Nomad review",
+   "publisher": "evo",
+   "type": "press"
+  },
+  {
+   "url": "https://www.autoexpress.co.uk/ariel/nomad/91263/ariel-nomad-review-pictures",
+   "title": "Ariel Nomad review",
+   "publisher": "Auto Express",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 33000,
+   "currency": "GBP",
+   "year": 2015,
+   "market": "UK",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "evo: RRP 'from £33,000'; Auto Express: 'priced from £33,000'. Neither states whether VAT is included. Original Nomad, not the later Nomad 2."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No completed sale or price guide for the original Nomad was found; the current Nomad 2 is a different car."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

@@ -1,0 +1,70 @@
+{
+ "id": 34,
+ "name": "Aston Martin DB11",
+ "designers": [
+  {
+   "name": "Marek Reichman",
+   "role": "directed the design approach (per Wikipedia)",
+   "confidence": "single_source",
+   "sources": [
+    1
+   ],
+   "note": "Wikipedia: the second-century plan introduced a design approach 'directed by Marek Reichman', lead designer since May 2005. Aston Martin's release names no designer."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "No outside design house named."
+ },
+ "design_note": "Wikipedia says the DB11 belongs to Aston Martin's Second Century plan and a refreshed design approach directed by Marek Reichman; the manufacturer release and two press pieces name no individual designer.",
+ "sources": [
+  {
+   "url": "https://media.astonmartin.com/aston-martin-db11-the-latest-in-an-illustrious-bloodline/",
+   "title": "Aston Martin DB11: the latest in an illustrious bloodline",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB11",
+   "title": "Aston Martin DB11",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.autoexpress.co.uk/aston-martin/db11/90946/new-aston-martin-db11-price-specs-and-video",
+   "title": "New Aston Martin DB11 price, specs and video",
+   "publisher": "Auto Express",
+   "type": "press"
+  },
+  {
+   "url": "https://www.carbuyer.co.uk/news/151935/aston-martin-db11-full-details-of-new-600bhp-154k-gt",
+   "title": "Aston Martin DB11 full details",
+   "publisher": "Carbuyer",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 154900,
+   "currency": "GBP",
+   "year": 2016,
+   "market": "UK",
+   "confidence": "verified",
+   "sources": [
+    2,
+    3
+   ],
+   "note": "Auto Express 'priced from £154,900'; Carbuyer 'from £154,900 in the UK'. Launch V12 coupé."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "Only aggregator sale data was seen; no auction page opened."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

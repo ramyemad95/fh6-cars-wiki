@@ -1,0 +1,71 @@
+{
+ "id": 28,
+ "name": "Aston Martin Valkyrie AMR Pro",
+ "designers": [
+  {
+   "name": "Adrian Newey",
+   "role": "designer (Autosport: 'chief designer')",
+   "confidence": "single_source",
+   "sources": [
+    0
+   ],
+   "note": "Autosport credits Newey, under the Red Bull Advanced Technologies umbrella, with designing the AMR Pro (wording to be rechecked by a reviewer). No other source read credits a designer for the AMR Pro itself."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Developed with Red Bull Advanced Technologies; no design house named."
+ },
+ "design_note": "The AMR Pro is the track-only Valkyrie. Aston Martin's page names Marek Reichman (EVP and CCO) only for a quote; designboom credits Miles Nurnberger with the road Valkyrie's exterior, but no source read says he designed the AMR Pro itself.",
+ "sources": [
+  {
+   "url": "https://www.autosport.com/f1/news/aston-martin-reveals-details-of-overhauled-1000bhp-valkyrie-amr-pro/6618148/",
+   "title": "Aston Martin reveals details of overhauled 1000bhp Valkyrie AMR Pro",
+   "publisher": "Autosport",
+   "type": "press"
+  },
+  {
+   "url": "https://www.astonmartin.com/en/models/valkyrie-amr-pro/models-overlay-page---blistering-performance?m=1",
+   "title": "Valkyrie AMR Pro",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://www.designboom.com/technology/aston-martin-valkyrie-hypercar-secrets-of-exterior-interior-design-revealed-07-12-2017/",
+   "title": "Aston Martin Valkyrie hypercar: secrets of exterior and interior design revealed",
+   "publisher": "designboom",
+   "type": "press"
+  },
+  {
+   "url": "https://gulfnews.com/auto/news/aston-martin-valkyrie-amr-pro-pushes-hypercar-performance-to-the-limit-1.1626099735603",
+   "title": "Aston Martin Valkyrie AMR Pro pushes hypercar performance to the limit",
+   "publisher": "Gulf News",
+   "type": "press"
+  },
+  {
+   "url": "https://it.motor1.com/news/686743/aston-martin-valkyrie-vendita-sotheby/",
+   "title": "Aston Martin Valkyrie AMR Pro in vendita",
+   "publisher": "Motor1 Italia",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No price stated by Aston Martin, Autosport or Gulf News."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "Motor1 Italia reports a private-sale listing at RM Sotheby's with no published price (the author only guesses above €3 million)."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

@@ -1,0 +1,58 @@
+{
+ "id": 31,
+ "name": "Aston Martin DBS Superleggera",
+ "designers": [
+  {
+   "name": "Marek Reichman",
+   "role": "design guidance (Executive Vice President & Chief Creative Officer)",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "Aston Martin: designed in-house at Gaydon HQ 'under the guidance of Executive Vice President & Chief Creative Officer Marek Reichman'; Wikipedia infobox lists him as designer."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Aston Martin says it was designed in-house at its Gaydon HQ."
+ },
+ "design_note": "Aston Martin says the DBS Superleggera was designed in-house at Gaydon under the guidance of its Chief Creative Officer.",
+ "sources": [
+  {
+   "url": "https://www.astonmartin.com/en/our-world/news/2018/6/26/introducing-the-new-dbs-superleggera-two-illustrious-names-one-magnificent-super-gt",
+   "title": "Introducing the new DBS Superleggera",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBS_Superleggera",
+   "title": "Aston Martin DBS Superleggera",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 225000,
+   "currency": "GBP",
+   "year": 2018,
+   "market": "UK",
+   "confidence": "verified",
+   "sources": [
+    0
+   ],
+   "note": "Aston Martin: 'Priced from £225,000 in the UK, EUR 274,995 in Germany and $304,995 in the USA'."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No sale result or price guide opened."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

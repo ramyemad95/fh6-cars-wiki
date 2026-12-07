@@ -1,0 +1,63 @@
+{
+ "id": 29,
+ "name": "Aston Martin DBX",
+ "designers": [
+  {
+   "name": "Marek Reichman",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    1
+   ],
+   "note": "Wikipedia infobox lists him (cited to Autocar, not opened). Aston Martin's release names him 'Executive Vice President and Chief Creative Officer' and Miles Nurnberger 'Director of Design' and quotes both on the design, but does not say who designed the car."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "No outside design house named."
+ },
+ "design_note": "Aston Martin's release quotes Reichman and Nurnberger on the DBX design; no source read credits a named designer beyond the Wikipedia infobox.",
+ "sources": [
+  {
+   "url": "https://www.astonmartin.com/en/our-world/news/2020/7/23/aston-martin-unveils-dbx-an-suv-with-the-soul-of-a-sports-car",
+   "title": "Aston Martin unveils DBX",
+   "publisher": "Aston Martin",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBX",
+   "title": "Aston Martin DBX",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.motor1.com/news/383278/2021-aston-martin-dbx-debuts/",
+   "title": "2021 Aston Martin DBX debuts",
+   "publisher": "Motor1",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 158000,
+   "currency": "GBP",
+   "year": 2020,
+   "market": "UK",
+   "confidence": "verified",
+   "sources": [
+    0
+   ],
+   "note": "Aston Martin release: recommended retail price £158,000 in the UK, includes three years of servicing. Motor1 gives US $189,900 excluding $3,086 destination."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No sale or current price for the original V8 DBX was found."
+  }
+ },
+ "researched_on": "2026-12-07"
+}

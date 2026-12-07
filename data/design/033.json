@@ -1,0 +1,70 @@
+{
+ "id": 33,
+ "name": "Aston Martin Vulcan AMR Pro",
+ "designers": [
+  {
+   "name": "Marek Reichman",
+   "role": "led the in-house design team (Chief Creative Officer)",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "GTspirit: 'Styled entirely in-house by the Aston Martin design team led by Chief Creative Officer Marek Reichman'; Wikipedia says the Vulcan was designed by Reichman."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Styled in-house by Aston Martin (GTspirit)."
+ },
+ "design_note": "The AMR Pro is a factory aero package for the Vulcan; no source read names a separate designer for it. The Vulcan itself was styled in-house under Reichman.",
+ "sources": [
+  {
+   "url": "https://gtspirit.com/2015/02/25/official-2015-aston-martin-vulcan/",
+   "title": "Official: 2015 Aston Martin Vulcan",
+   "publisher": "GTspirit",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vulcan",
+   "title": "Aston Martin Vulcan",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/az26/lots/r0097-2016-aston-martin-vulcan/",
+   "title": "2016 Aston Martin Vulcan",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://www.evo.co.uk/aston-martin/vulcan",
+   "title": "Aston Martin Vulcan",
+   "publisher": "evo",
+   "type": "press"
+  }
+ ],
+ "price": {
+  "new": {
+   "value": 2200000,
+   "currency": "GBP",
+   "year": 2015,
+   "market": "UK",
+   "confidence": "single_source",
+   "sources": [
+    3
+   ],
+   "note": "Price of the base Vulcan (evo: £2.2m). The AMR Pro upgrade was separately listed at '£155,000' in the RM Sotheby's lot essay. Year is the 2015 reveal."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "An RM Sotheby's Arizona 2026 lot is marked sold but shows no price on the page; no other completed sale found."
+  }
+ },
+ "researched_on": "2026-12-07"
+}
