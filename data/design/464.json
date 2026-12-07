@@ -1,0 +1,54 @@
+{
+  "id": 464,
+  "name": "Mitsubishi #1 Sierra Sierra Enterprises Lancer Evolution Time Attack",
+  "designers": [
+    {
+      "name": "Sierra Sierra Enterprises",
+      "role": "builder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DSPORT: team manager Richard Raeder and his staff built up the Evolution VIII; PASMAG: much of the suspension was custom fabricated in-house. A team credit, not a named stylist."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by the Sierra Sierra Enterprises team; no styling house is named."
+  },
+  "design_note": "The team came from open-wheel racing. DSPORT says Raeder designed the roll cage and that the aero kit was Kaminari carbon fibre customised by SSE; Cosworth supplied the engine long block.",
+  "sources": [
+    {
+      "url": "https://dsportmag.com/the-cars/sierra-sierras-evo-viii-brings-pro-racing-to-time-attack/",
+      "title": "Sierra Sierra's Evo VIII brings pro racing to time attack",
+      "publisher": "DSPORT",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pasmag.com/features/vehicle-features/time-machine-sierra-sierra-mitsubishi-evo-viii",
+      "title": "Time Machine: Sierra Sierra Mitsubishi Evo VIII",
+      "publisher": "PASMAG",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off team-built race car; never sold at a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

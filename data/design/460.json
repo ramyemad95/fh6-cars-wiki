@@ -1,0 +1,57 @@
+{
+  "id": 460,
+  "name": "MINI John Cooper Works GP",
+  "designers": [
+    {
+      "name": "Marcus Syring",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit in the infobox for the second-generation (R56/R57) Mini hatch, the base body of this GP."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named for the 2012 GP (the 2006 GP Kit, a different car, was hand-finished by Bertone)."
+  },
+  "design_note": "No individual is credited with the GP's own styling parts in the sources found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini_Hatch",
+      "title": "Mini Hatch",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cars/2013-mini-john-cooper-works-gp-starts-at-39950/",
+      "title": "Small car, big price: Mini John Cooper Works GP starts at $39,950",
+      "publisher": "Digital Trends",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 39950,
+      "currency": "USD",
+      "year": 2012,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "US starting price announced October 2012 for the 2013 model year; the article does not say whether destination is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale could be opened on an auction house's own page: the result pages found refused automated access, and a 2024 PCARMARKET auction shows no sale."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

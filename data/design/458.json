@@ -1,0 +1,53 @@
+{
+  "id": 458,
+  "name": "MINI X-Raid John Cooper Works Buggy",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by the X-raid team; designboom says the exterior was designed in collaboration with MINI Design. No styling house or individual is named."
+  },
+  "design_note": "X-raid developed the rear-wheel-drive buggy from February 2017, in response to Peugeot's success with two-wheel-drive cars. No individual designer is named in the sources found.",
+  "sources": [
+    {
+      "url": "https://www.designboom.com/technology/mini-john-cooper-works-dakar-11-24-2017/",
+      "title": "MINI's John Cooper Works buggy and rally vehicles ready for Dakar 2018",
+      "publisher": "designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autosport.com/dakar/news/x-raid-reveals-new-buggy-mini-for-2018-dakar-rally-4991020/4991020/",
+      "title": "X-raid reveals new buggy Mini for 2018 Dakar Rally",
+      "publisher": "Autosport",
+      "type": "press"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/30406/lot/123/2017-x-raid-bmw-mini-john-cooper-works-buggy-chassis-no-wegtp9570hxxx0009-engine-no-n57x107b-n57rs19x107b/",
+      "title": "2017 X-raid BMW MINI John Cooper Works Buggy, chassis 0009",
+      "publisher": "Bonhams|Cars",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car built by X-raid; no list price found."
+    },
+    "latest": {
+      "value": 368000,
+      "currency": "EUR",
+      "date": "2025-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, Paris, 6 February 2025, including buyer's premium (hammer 320,000). Chassis 0009, assembled 2017, raced the 2018 Dakar and won the 2021 Dakar with Stéphane Peterhansel, so the figure reflects that history."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

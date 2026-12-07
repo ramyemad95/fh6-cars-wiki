@@ -1,0 +1,67 @@
+{
+  "id": 468,
+  "name": "Mitsubishi GTO",
+  "designers": [
+    {
+      "name": "Masaru Suzuki",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox entry 'Masaru Suzuki (1987)' for the 3000GT/GTO."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named."
+  },
+  "design_note": "The GTO was sold abroad as the Mitsubishi 3000GT. For 1997 the export 3000GT received minor cosmetic changes, including a new front bumper and an arched rear wing.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_3000GT",
+      "title": "Mitsubishi 3000GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/mitsubishi/1019/",
+      "title": "GTO (Mitsubishi) catalogue",
+      "publisher": "Kurumaerabi",
+      "type": "database"
+    },
+    {
+      "url": "https://www.themarket.co.uk/listings/mitsubishi/3000gt/90cefdf3-4018-4c21-8196-8512a16192b8",
+      "title": "1998 Mitsubishi 3000GT",
+      "publisher": "The Market",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 4539000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "3.0 Twin Turbo 4WD, August 1997 model. The August 1996 model, on sale for the earlier part of 1997, is listed at 4,452,000 yen."
+    },
+    "latest": {
+      "value": 20670,
+      "currency": "EUR",
+      "date": "2023-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Market, 30 August 2023, including buyer's fees: left-hand-drive 1998 3000GT VR-4 twin turbo (the export version of the GTO), located near Amsterdam."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,71 @@
+{
+  "id": 463,
+  "name": "Mitsubishi Lancer Evolution IX MR",
+  "designers": [
+    {
+      "name": "Shuzo Akamine",
+      "role": "base car designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' for the eighth-generation (Cedia) Lancer, dated 1997; the Wikipedia Evolution article says the Evolution VII was based on that platform. Not a credit for the Evolution's own body parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named."
+  },
+  "design_note": "No individual is credited with the Evolution IX's own styling in the sources found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "title": "Mitsubishi Lancer",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "title": "Mitsubishi Lancer Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a18202877/2006-mitsubishi-lancer-evolution-ix-first-drive-review/",
+      "title": "2006 Mitsubishi Lancer Evolution IX first drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2007/03/23/041143.html",
+      "title": "2006 Mitsubishi Lancer Evolution MR Edition Review",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pcarmarket.com/results/2006-mitsubishi-evo-9",
+      "title": "33k-Mile 2006 Mitsubishi Lancer Evolution IX MR",
+      "publisher": "PCARMARKET",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price on an opened page: Car and Driver gives only an estimated base price of 35,700 USD, and The Auto Channel an as-tested 37,424 USD for a 2006 MR."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale found on an auction house's own page; a May 2025 PCARMARKET auction of a modified 2006 IX MR shows bidding to 35,250 USD without a sale."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

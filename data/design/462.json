@@ -1,0 +1,63 @@
+{
+  "id": 462,
+  "name": "Mitsubishi Lancer Evolution X GSR",
+  "designers": [
+    {
+      "name": "Omer Halilhodžić",
+      "role": "designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the tenth-generation Lancer Evolution was designed by Omer Halilhodžić; he also designed the 2005 Concept-X that previewed it, at the company's European design centre."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mitsubishi in-house; Wikipedia places the Concept-X design at the company's European design centre."
+  },
+  "design_note": "The 2005 Concept-X shown at the Tokyo Motor Show previewed the Evolution X.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution_X",
+      "title": "Mitsubishi Lancer Evolution X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2009/05/17/461379.html",
+      "title": "2008 Mitsubishi Lancer EVO GSR Review",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2008_mitsubishi_lancer_evolution_gsr/",
+      "title": "2008 Mitsubishi Lancer Evolution GSR",
+      "publisher": "MotorWeek",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 32990,
+      "currency": "USD",
+      "year": 2008,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Base price of the US GSR. MotorWeek gives 33,665 as the GSR starting price, without saying whether that includes destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a matching US-specification GSR could be opened on an auction house's own page."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

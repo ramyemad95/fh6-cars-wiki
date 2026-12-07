@@ -1,0 +1,57 @@
+{
+  "id": 467,
+  "name": "Mitsubishi Lancer Evolution VI GSR TM Edition",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named."
+  },
+  "design_note": "The Tommi Mäkinen Edition, released in December 1999 and named after the Finnish rally driver, added its own front bumper to the Evolution VI body. No individual designer is named in the sources found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "title": "Mitsubishi Lancer Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/mitsubishi/evo/14037/mitsubishi-evo-vi-makinen-edition",
+      "title": "Mitsubishi Evo VI Makinen Edition",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.themarket.co.uk/listings/mitsubishi/lancer-evolution-vi-tommi-makinen-edition/9f08e04d-d33f-47f7-9451-df6ceeb0461c",
+      "title": "2000 Mitsubishi Lancer Evolution VI Tommi Makinen Edition",
+      "publisher": "The Market",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 32995,
+      "currency": "GBP",
+      "year": 2000,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo's specification table: 'price new' for the Makinen Edition, on sale 2000. The same article says TMEs were personal imports, so treat this as a UK price rather than an official list price."
+    },
+    "latest": {
+      "value": 25474,
+      "currency": "GBP",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Market, 4 December 2025, including buyer's fees: Japanese-market 2000 TME imported to the UK, 58,315 miles."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

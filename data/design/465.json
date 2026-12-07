@@ -1,0 +1,71 @@
+{
+  "id": 465,
+  "name": "Mitsubishi Lancer Evolution VIII MR",
+  "designers": [
+    {
+      "name": "Shuzo Akamine",
+      "role": "base car designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' for the eighth-generation (Cedia) Lancer, dated 1997; the Wikipedia Evolution article says the Evolution VII was based on that platform. Not a credit for the Evolution's own body parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named."
+  },
+  "design_note": "The MR version made its debut at the 2003 Tokyo Motor Show. No individual is credited with its own styling in the sources found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer",
+      "title": "Mitsubishi Lancer",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "title": "Mitsubishi Lancer Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/1839/Mitsubishi-Lancer-EVO-VIII-MR-280.html",
+      "title": "Mitsubishi Lancer EVO VIII MR",
+      "publisher": "Ultimatecarpage",
+      "type": "other"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2005_mitsubishi_evolution_mr_program_2429/",
+      "title": "2005 Mitsubishi Evolution MR",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoweb.com/quick-spin-2005-mitsubishi-lancer-evolution-mr",
+      "title": "Quick Spin: 2005 Mitsubishi Lancer Evolution MR",
+      "publisher": "Autoweb",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's market is unknown and no single list price is established. US 2005 MR: MotorWeek says at least 35,274 USD; Autoweb's test car was 35,594 USD including 595 destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a standard (US or Japanese) VIII MR could be opened on an auction house's own page; the results found were UK FQ versions, which differ in power."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
