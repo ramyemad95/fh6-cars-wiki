@@ -1,0 +1,64 @@
+{
+  "id": 676,
+  "name": "Volkswagen Type 2 De Luxe",
+  "designers": [
+    {
+      "name": "Ben Pon",
+      "role": "concept and first sketch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dutch VW importer. Wikipedia: he first sketched the van in a drawing dated 23 April 1947. Bonhams: he drew up plans for a van based on the Beetle floor pan. This covers the T1 concept."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "The van grew from Pon's idea of a load carrier on the Beetle's platform. Wikipedia says engineers then refined the shape in a wind tunnel.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for a 1963 Deluxe Microbus with the 1.5 L engine was found. Bonhams cites an original 1962 German invoice of 8,867 DM for one 23-window bus, which had the 1.2 L engine, so it is not used."
+    },
+    "latest": {
+      "value": 82500,
+      "currency": "USD",
+      "date": "2014",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Arizona 2014, lot 78: restored 23-window with 1,493 cc engine. The lot is titled 1961 but its description calls it a 1963. Buyer's premium treatment not stated on the page. Other 1963 sales found had 1.2 L, 1.6 L or 2.0 L engines or included a camper trailer."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+      "title": "Volkswagen Type 2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/25101/lot/65/1963-volkswagen-type-2-microbus-deluxe-chassis-no-995774-engine-no-7043990/",
+      "title": "1963 Volkswagen Type 2 23 Window Microbus Deluxe",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az14/lots/r219-1961-volkswagen-deluxe-23window-microbus/",
+      "title": "1961 Volkswagen Deluxe '23-Window' Microbus",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

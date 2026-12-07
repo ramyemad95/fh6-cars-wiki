@@ -1,0 +1,49 @@
+{
+  "id": 680,
+  "name": "Wuling Sunshine S",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "The Sunshine S is a redesigned version of the Wuling Sunshine. The sources opened name no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Grades were priced differently and the game's is unknown. Sunshine S launch, June 2015: 32,300 CNY (1.2 L practical) and 34,900 CNY (1.2 L standard). The car may instead be the Hongguang S, whose August 2013 list was 61,800 CNY (1.2 L comfort), 65,800 and 69,800 CNY (1.5 L)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Sunshine",
+      "title": "Wuling Sunshine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autohome.com.cn/news/201506/876162.html",
+      "title": "售价3.23-3.49万元 五菱之光S正式上市",
+      "publisher": "Autohome",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autohome.com.cn/news/201308/588297.html",
+      "title": "售6.18-6.98万元 五菱宏光S正式上市",
+      "publisher": "Autohome",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

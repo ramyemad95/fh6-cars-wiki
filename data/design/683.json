@@ -1,0 +1,47 @@
+{
+  "id": 683,
+  "name": "Honda S2000 'Touge Edition'",
+  "designers": [
+    {
+      "name": "Daisuki Sawai",
+      "role": "Honda designer, production refinement",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda UK: the look of the 1995 Sports Study Model was refined for the S2000 by Honda designer 'Daisuki Sawai' (spelling as on the page). Covers the base S2000 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda UK says the 1995 SSM concept was designed with Pininfarina; it does not credit Pininfarina with the production S2000."
+  },
+  "design_note": "The S2000's look was refined from the 1995 Sports Study Model concept. The 'Touge Edition' is a game variant.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.honda.co.uk/engineroom/cars/how-the-honda-s2000-ripped-up-the-rulebook/",
+      "title": "How the Honda S2000 ripped up the rulebook",
+      "publisher": "Honda UK",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

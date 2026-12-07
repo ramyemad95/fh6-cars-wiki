@@ -1,0 +1,37 @@
+{
+  "id": 682,
+  "name": "GR GR GT (Prototype) (Initial Drive)",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Toyota's release names no design studio."
+  },
+  "design_note": "Toyota says the GR GT's styling was developed under an 'aerodynamics first' concept in which aerodynamics engineers and exterior designers worked as a single team. No individual designer is named. The Initial Drive version is a game variant.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Initial Drive' variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Initial Drive' variant; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.toyota/en/newsroom/toyota/43622107.html",
+      "title": "TOYOTA GAZOO Racing World Premieres GR GT and GR GT3",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

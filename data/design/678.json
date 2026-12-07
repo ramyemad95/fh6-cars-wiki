@@ -1,0 +1,43 @@
+{
+  "id": 678,
+  "name": "Wuling Hongguang Mini EV",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "No individual designer or design studio for the Mini EV or its Macaron version was found. Wikipedia says the Macaron's exclusive colours came from a collaboration between Wuling and Pantone.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's battery version is unknown and the two Macaron versions were priced differently: 37,600 CNY (120 km, 9.3 kWh) and 43,600 CNY (170 km, 13.8 kWh), per Autohome in September 2021."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price-guide figure for this version was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Hongguang_Mini_EV",
+      "title": "Wuling Hongguang Mini EV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autohome.com.cn/news/202109/1198566.html",
+      "title": "售3.76万起 宏光MINIEV马卡龙秋色上市",
+      "publisher": "Autohome",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

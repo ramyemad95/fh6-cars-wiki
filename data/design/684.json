@@ -1,0 +1,37 @@
+{
+  "id": 684,
+  "name": "Honda Acty 'RakuRaku Express'",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "The Wikipedia article on the Acty names no designer for the second-generation model. The 'RakuRaku Express' version is a game creation.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'RakuRaku Express' livery version; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'RakuRaku Express' livery version; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Acty",
+      "title": "Honda Acty",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

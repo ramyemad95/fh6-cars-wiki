@@ -1,0 +1,66 @@
+{
+  "id": 681,
+  "name": "Zenvo TSR-S",
+  "designers": [
+    {
+      "name": "Christian Brandt",
+      "role": "design director",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Zenvo's 2018 team page calls him Design Director, with the company since the beginning, and says he shaped the Zenvo design; it does not name the TSR-S. Wikipedia's TS1 GT article, which also covers the TSR-S, lists him as designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Zenvo."
+  },
+  "design_note": "Zenvo says Brandt, a Royal College of Art graduate who had worked with Alfa Romeo, joined at the start of the project. The TSR-S is the road-legal version of the track-only TSR.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No fixed list price found. evo gives a starting price of $1.45m (£1.15m); Auto Express expected over £1,000,000 at the 2018 reveal."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20180720110153/https://zenvoautomotive.com/team/",
+      "title": "Our Team",
+      "publisher": "Zenvo Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "title": "Zenvo TS1 GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/geneva-motor-show/20941/zenvo-tsr-s-1177bhp-track-going-road-car-revealed-in-geneva",
+      "title": "$1.45m Zenvo TSR-S gains hybrid sequential gearbox",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/car-news/102880/danish-supercar-maker-zenvo-reveals-tsr-s-supercar",
+      "title": "New Zenvo TSR-S arrives with 1,177bhp twin-supercharged V8 engine",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

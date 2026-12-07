@@ -1,0 +1,60 @@
+{
+  "id": 674,
+  "name": "Volkswagen Class 5/1600 Baja Bug",
+  "designers": [
+    {
+      "name": "Erwin Komenda",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Komenda specialised in the bodywork of the Type 60 (Beetle); this covers the base Beetle body, not the Baja modifications."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Modified Beetle used in a racing class; no design house."
+  },
+  "design_note": "The game car stands for a desert-racing class, not one documented car. Wikipedia says Baja Bugs began in Southern California in the late 1960s, and that the first one is generally credited to Gary Emory, built with his father Neil Emory around 1968.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A racing class of individually built cars, not a model sold at a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No specific car is identified, so there is no sale to record."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+      "title": "Volkswagen Beetle",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erwin_Komenda",
+      "title": "Erwin Komenda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Baja_Bug",
+      "title": "Baja Bug",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

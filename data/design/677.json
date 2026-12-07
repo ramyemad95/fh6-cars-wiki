@@ -1,0 +1,70 @@
+{
+  "id": 677,
+  "name": "Volvo 242 Turbo Evolution",
+  "designers": [
+    {
+      "name": "Jan Wilsgaard",
+      "role": "base car chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Daily Collegian: Volvo's chief designer, who penned the conservative 240 design. Wikipedia infobox lists him as designer of the 200 Series. Covers the base 240 body, not the Evolution parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Volvo design."
+  },
+  "design_note": "The 1983 Evolution was a homologation run of 500 cars for Group A touring car racing. Wikipedia says the competition parts were fitted in the US for FIA inspection and then removed from all but one car before sale.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No full list price was found. Barn Finds says the Evolution equipment added $995 to the price of a 240."
+    },
+    "latest": {
+      "value": 8400,
+      "currency": "USD",
+      "date": "2020-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams Quail Motorcar Auction, 14 August 2020, lot 99: 1983 'flat-hood' 242 Group-A Homologation Turbo with automatic transmission. Includes premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://dailycollegian.com/2017/10/campus-classic-the-volvo-240",
+      "title": "Campus classic: the Volvo 240",
+      "publisher": "The Massachusetts Daily Collegian",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volvo_240",
+      "title": "Volvo 200 Series",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/25839/lot/99/1983-volvo-242-coupe-vin-yviax4727d2235725/",
+      "title": "1983 Volvo 'flat-hood' 242 Group-A Homologation Turbo",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://barnfinds.com/1-of-500-1983-volvo-240-turbo-evolution",
+      "title": "1 Of 500: 1983 Volvo 240 Turbo Evolution",
+      "publisher": "Barn Finds",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

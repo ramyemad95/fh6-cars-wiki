@@ -1,0 +1,55 @@
+{
+  "id": 673,
+  "name": "Volkswagen Pickup LX",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia credits the Mk1 Golf (Rabbit) styling to Giugiaro's Italdesign. This covers the hatchback the pickup derives from, not the pickup bed or rear body."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Credit is for the base Mk1 Golf hatchback, not specifically the pickup."
+  },
+  "design_note": "The pickup was developed by Volkswagen of America as a Golf derivative. Its engineering team was led by Duane Miller, who said the initial design was completed in partnership with Sheller Globe.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for a 1982 Rabbit Pickup LX 1.6 diesel was found on an opened period or press page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 1.6 diesel Rabbit Pickup with its original type of engine could be opened on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1",
+      "title": "Volkswagen Golf Mk1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Caddy",
+      "title": "Volkswagen Caddy",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
