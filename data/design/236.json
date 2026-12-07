@@ -1,0 +1,64 @@
+{
+  "id": 236,
+  "name": "Ford Focus RS",
+  "designers": [
+    {
+      "name": "John Doughty",
+      "role": "designer (executed Focus Mk1 design)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, Ford Focus (first generation): New Edge design 'overseen by Jack Telnack and Claude Lobo and executed by Australian designer, John Doughty'. Credits the standard Mk1 Focus body; the RS is a variant of it."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia says the Mk1 Focus styling was overseen by Jack Telnack and Claude Lobo (not credited as its designers) and executed by John Doughty. No source found credits the RS body kit separately.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)",
+      "title": "Ford Focus (first generation) (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/17259/ford-focus-rs-mk1-review-history-prices-and-specs",
+      "title": "Ford Focus RS Mk1 review, history, prices and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://secure.parkers.co.uk/ford/focus/rs-2002/used-review/",
+      "title": "Ford Focus RS (2002-2003) review",
+      "publisher": "Parkers",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 19995,
+      "currency": "GBP",
+      "year": 2002,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo: price new GBP 19,995 (2002); Parkers: price new GBP 19,940. 19,995 chosen as the evo figure for 2002."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "evo gives only a range ('value now' GBP 20,000-40,000); no completed sale found."
+    }
+  }
+}

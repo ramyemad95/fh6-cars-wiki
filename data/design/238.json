@@ -1,0 +1,37 @@
+{
+  "id": 238,
+  "name": "Ford #4 Ford Focus RS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia's Ford Focus RS WRC page credits Guenther Steiner in its infobox designer field, but the page opened does not tie that credit to the 2001 car (it shows a 2009-era car), so it is not used here. No designer is credited for the 2001 Focus RS WRC in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_RS_WRC",
+      "title": "Ford Focus RS WRC (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works rally car; not sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car or chassis found."
+    }
+  }
+}

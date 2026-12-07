@@ -1,0 +1,52 @@
+{
+  "id": 239,
+  "name": "Ford Mustang SVT Cobra R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Silodrome says Ford built 300 SVT Mustang Cobra Rs after the 2000 Cobra was dropped over its power-rating scandal. No designer is credited in the sources opened.",
+  "sources": [
+    {
+      "url": "https://silodrome.com/ford-svt-mustang-cobra-r/",
+      "title": "Ford SVT Mustang Cobra R",
+      "publisher": "Silodrome",
+      "type": "press"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/?p=767997",
+      "title": "2000 Ford Mustang Cobra R",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 54995,
+      "currency": "USD",
+      "year": 2000,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Silodrome: MSRP $54,995; Sports Car Market: original list price $54,995. 2000 model year."
+    },
+    "latest": {
+      "value": 34100,
+      "currency": "USD",
+      "date": "2013-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sold at Russo and Steele Scottsdale on 18 Jan 2013, lot F551, including buyer's premium, as reported by Sports Car Market. Old figure: more recent sales exist but their pages could not be opened."
+    }
+  }
+}

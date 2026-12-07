@@ -1,0 +1,54 @@
+{
+  "id": 234,
+  "name": "Ford Focus RS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia says the second-generation Focus uses the design language of the Mondeo and Fiesta and borrows features from the abandoned 'B-Proposal' for the original Focus. No designer is credited for the Focus RS in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus",
+      "title": "Ford Focus (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ophelia.sdsu.edu:8443/ford/01-24-2009/about-ford/news-announcements/press-releases/press-releases-detail/pr-prices-announced-for-2009-ford-29570.html",
+      "title": "Prices announced for 2009 Ford Focus RS (Ford of Britain release, 15 Dec 2008; mirror)",
+      "publisher": "Ford of Britain",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-news/industry-news/ford/ford-focus-rs-prices-announced",
+      "title": "Ford Focus RS prices announced",
+      "publisher": "CAR",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 24995,
+      "currency": "GBP",
+      "year": 2009,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ford's release says the 2009 Focus RS 'will be priced from' GBP 24,995 on sale in March 2009; CAR says it 'will cost just' GBP 24,995. Single RS model; metallic paint and options extra."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide figure opened (evo gives only a range; Hagerty pages blocked)."
+    }
+  }
+}

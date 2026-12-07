@@ -1,0 +1,37 @@
+{
+  "id": 232,
+  "name": "Ford Transit SuperSportVan",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "CompleteCar.ie (13 April 2011) describes the SuperSportVan as one of Ford's one-off performance Transits, shown at the Commercial Vehicle Show in Birmingham. No designer or design house is named in the sources opened.",
+  "sources": [
+    {
+      "url": "https://www.completecar.ie/car-news/article/878/New-Ford-supervan-revealed",
+      "title": "New Ford supervan revealed",
+      "publisher": "CompleteCar.ie",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off show vehicle; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation found; the van was a one-off Ford show vehicle."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": 229,
+  "name": "Ford Ranger T6 Rally Raid",
+  "designers": [
+    {
+      "name": "Craig Metros",
+      "role": "base car chief designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Ford Ranger (T6) lists 'Craig Metros (chief designer)', citing MotorTrend (2010). This credits the road Ranger T6, not the rally-raid truck, which the car record describes as a purpose-built T1 truck on a Ranger T6 Double Cab theme."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "No source found credits an individual designer for the Team Ford Racing rally-raid truck itself (built by Neil Woolridge Motorsport per the car record). The only credit found is for the road Ranger T6 it is themed on.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Ranger_(T6)",
+      "title": "Ford Ranger (T6)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition truck, two built for Team Ford Racing's 2014 Dakar entry; never sold new and no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation of either truck found in the sources opened."
+    }
+  }
+}

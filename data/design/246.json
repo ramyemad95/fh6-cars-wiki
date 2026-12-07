@@ -1,0 +1,37 @@
+{
+  "id": 246,
+  "name": "Ford F-150 XLT Lariat",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford in-house; no studio named."
+  },
+  "design_note": "The seventh-generation F-Series (1980 to 1986 model years, nicknamed 'bullnose') was the first ground-up redesign since 1965, with flatter body panels and a squarer grille; the Wikipedia article read credits no individual designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No manufacturer or press list price for this exact trim, cab and drivetrain was opened; aggregator pages (CarGurus, CarWeek, GrooveCar) did not load or are not primary sources, and prices vary by cab and bed."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction sale or price-guide figure for a 1986 F-150 XLT Lariat was opened; dealer listings are asking prices and are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(seventh_generation)",
+      "title": "Ford F-Series (seventh generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

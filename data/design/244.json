@@ -1,0 +1,109 @@
+{
+  "id": 244,
+  "name": "Ford Sierra Cosworth RS500",
+  "designers": [
+    {
+      "name": "Uwe Bahnsen",
+      "role": "designer (Sierra body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Ford Sierra article: the Sierra 'was designed by Uwe Bahnsen, Robert Lutz and Patrick Le Quement'. Covers the base Sierra body that the RS500 builds on."
+    },
+    {
+      "name": "Robert Lutz",
+      "role": "designer (Sierra body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia sentence as above; Lutz is better known as a Ford executive, but the source lists him with the designers."
+    },
+    {
+      "name": "Patrick Le Quément",
+      "role": "designer (Sierra body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia sentence as above."
+    },
+    {
+      "name": "Lothar Pinske",
+      "role": "responsible for bodywork (Sierra RS Cosworth)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Pinske was 'responsible for the car's bodywork' on the Sierra RS Cosworth and insisted on the large rear wing; the RS500 is a later evolution, with aero changes by Aston Martin Tickford and Ford (only the general bodywork credit is sourced)."
+    }
+  ],
+  "design_house": {
+    "value": "Aston Martin Tickford (RS500 conversion)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia: Aston Martin Tickford converted the 500 cars in 1987; this is the converter, not the original Sierra styling house."
+  },
+  "design_note": "Ford's Sierra (1982) was styled by Uwe Bahnsen, Robert Lutz and Patrick Le Quement per Wikipedia. The RS Cosworth added a large rear wing and aero work under Lothar Pinske, and 500 cars were converted into RS500s by Aston Martin Tickford in 1987 with revised bumper, spoilers and cooling ducts.",
+  "price": {
+    "new": {
+      "value": 19950,
+      "currency": "GBP",
+      "year": 1987,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RS Owners Club RS500 page lists 'Original cost: 19950'. Goodwood gives a rounded 20,000 pounds for a first owner in 1987. No manufacturer price list opened."
+    },
+    "latest": {
+      "value": 596250,
+      "currency": "GBP",
+      "date": "2023-02",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Silverstone Auctions at the Race Retro show, 25 Feb 2023: hammer 530,000, 596,250 including buyer's fees, 5,192-mile black RS500 (record for a Sierra Cosworth). The most recent result I could open; later sales may exist."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Sierra",
+      "title": "Ford Sierra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Sierra_RS_Cosworth",
+      "title": "Ford Sierra RS Cosworth",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carmagazine.co.uk/features/car-culture/ford-sierra-cosworth-rs500-sells-for-596-250/",
+      "title": "Whale-tail excess: Ford Sierra Cosworth RS500 sells for 596,250",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/road/news/this-ford-sierra-cosworth-rs500-just-sold-for-nearly-600000/",
+      "title": "This Ford Sierra Cosworth RS500 just sold for nearly 600,000",
+      "publisher": "Goodwood Road & Racing",
+      "type": "press"
+    },
+    {
+      "url": "https://www.rsownersclub.co.uk/rs-marques/rs500-2/",
+      "title": "Sierra RS500",
+      "publisher": "RS Owners Club",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

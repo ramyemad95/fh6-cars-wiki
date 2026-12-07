@@ -1,0 +1,65 @@
+{
+  "id": 235,
+  "name": "Ford GT",
+  "designers": [
+    {
+      "name": "Camilo Pardo",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motorious: 'Camilo Pardo, the chief designer of the 2005 Ford GT'. Wikipedia: head of Ford's 'Living Legends' studio. Audrain museum: 'design chief' Camilo Pardo."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Pardo led Ford's Living Legends studio under J Mays, Ford's design chief (Audrain Automobile Museum); Mays is not credited as designer of this car in the sources.",
+  "sources": [
+    {
+      "url": "https://www.motorious.com/articles/news/2005-ford-gt-design/",
+      "title": "Learn How The 2005 Ford GT Design Came About",
+      "publisher": "Motorious",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_GT",
+      "title": "Ford GT (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.audrainautomuseum.org/super-to-hypercars-then-now/2005-ford-gt-coupe",
+      "title": "2005 Ford GT",
+      "publisher": "Audrain Automobile Museum",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 139995,
+      "currency": "USD",
+      "year": 2005,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia and the Audrain museum both give a suggested retail price of $139,995 for 2005; options and destination extra. Wikipedia and a museum page are not treated as independent press."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure could be opened (Hagerty, Mecum, Barrett-Jackson, Bonhams pages returned 403/503); classified asking prices are not used."
+    }
+  }
+}

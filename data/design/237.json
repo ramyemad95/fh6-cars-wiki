@@ -1,0 +1,56 @@
+{
+  "id": 237,
+  "name": "Ford F-150 SVT Lightning",
+  "designers": [
+    {
+      "name": "Andrew Jacobson",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the tenth-generation F-Series lists 'Andrew Jacobson; Bob Aikins (concept: 1992, production design: 1993)'. Credits the base F-150 the Lightning is built on, not the Lightning's own changes."
+    },
+    {
+      "name": "Bob Aikins",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox entry as above (base tenth-generation F-Series)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "The credits are for the tenth-generation F-Series pickup (production design 1993) that the second-generation Lightning is based on. No source found credits the Lightning's own bodywork.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation)",
+      "title": "Ford F-Series (tenth generation) (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the list price (Edmunds and KBB pages returned 403)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure could be opened (Hagerty, Mecum, Barrett-Jackson, Bonhams pages returned 403/503); classified asking prices are not used."
+    }
+  }
+}

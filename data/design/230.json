@@ -1,0 +1,47 @@
+{
+  "id": 230,
+  "name": "Ford Mustang Shelby GT500",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia says the 2013 GT500 had new front-end sheet metal, standard HID headlamps, new LED tail lights and no grille because of its cooling needs. No individual designer is credited for the 2013-2014 GT500 in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Shelby_GT500",
+      "title": "Ford Shelby GT500 (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://blog.consumerguide.com/then-or-now-54995-buys-a-lot-of-mustang/",
+      "title": "Then or Now, $54,995 Buys a Lot of Mustang",
+      "publisher": "Consumer Guide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 54995,
+      "currency": "USD",
+      "year": 2012,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Consumer Guide (16 May 2012) says Ford unveiled 2013 GT500 pricing of $54,995; the article does not say whether destination is included. Coupe; the convertible costs more."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure could be opened (Hagerty, Mecum, Barrett-Jackson, Bonhams pages returned 403/503); classified asking prices are not used."
+    }
+  }
+}

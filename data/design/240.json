@@ -1,0 +1,73 @@
+{
+  "id": 240,
+  "name": "Ford Racing Puma",
+  "designers": [
+    {
+      "name": "Chris Svensson",
+      "role": "exterior stylist (Puma)",
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Driven to Write: the successful design is 'believed to have been the work of exterior stylist, Chris Svensson'. Credit is for the base Puma coupe; Tickford built the Racing Puma conversion."
+    },
+    {
+      "name": "Ian Callum",
+      "role": "designer (Puma)",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "Top Gear: 'Designed by Ian Callum'. Driven to Write says Callum claims at least partial credit and that the clay model was made under his supervision at TWR."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Credit for the base Puma coupe is disputed between Chris Svensson and Ian Callum (Driven to Write). Top Gear says the Racing Puma has Tickford bodywork.",
+  "sources": [
+    {
+      "url": "https://driventowrite.com/2017/10/03/1997-ford-puma-history-profile/",
+      "title": "Bobcat by Another Name",
+      "publisher": "Driven to Write",
+      "type": "other"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/classic/now-time-buy-ford-racing-puma",
+      "title": "Now's the time to buy a Ford Racing Puma",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ford/ford-racing-puma-1999-2001-review",
+      "title": "Ford Racing Puma (1999-2001) review",
+      "publisher": "CAR",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 23000,
+      "currency": "GBP",
+      "year": 1999,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Top Gear: GBP 23,000 new in 1999; CAR: price when new GBP 23,000. UK-only car."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Top Gear and evo give only classified asking-price ranges, which are not used; no completed sale found."
+    }
+  }
+}

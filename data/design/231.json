@@ -1,0 +1,47 @@
+{
+  "id": 231,
+  "name": "Ford F-150 SVT Raptor",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Wikipedia's Ford Raptor page lists designers only for the 2017-2020 (Gordon Platto) and 2021-present (Tom Liu) trucks. No designer is credited for the first-generation SVT Raptor in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Raptor",
+      "title": "Ford Raptor (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoguide.com/auto-news/2010/10/2011-ford-f-150-svt-raptor-priced-from-41550.html",
+      "title": "2011 Ford F-150 SVT Raptor Priced From $41,550",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 41550,
+      "currency": "USD",
+      "year": 2010,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "SuperCab MSRP for the 2011 model year as announced October 2010, excluding freight and taxes (AutoGuide). The SuperCrew was priced higher ($44,315 per the same article). SuperCab chosen because the car record matches the in-game weight to the SuperCab."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure could be opened (Hagerty, Mecum, Barrett-Jackson, Bonhams pages returned 403/503); classified asking prices are not used."
+    }
+  }
+}
