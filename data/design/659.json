@@ -1,0 +1,73 @@
+{
+  "id": 659,
+  "name": "TVR Cerbera Speed 12",
+  "designers": [
+    {
+      "name": "Chris Stallard",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field, citing drive-my.com (a weak source, not opened); no role word given."
+    },
+    {
+      "name": "Darren Hobbs",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field, citing drive-my.com (a weak source, not opened); no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at TVR."
+  },
+  "design_note": "Wikipedia says the car, first called Project 7/12, was meant as a very fast road car and a GT1 racer, and that John Ravenscroft designed its steel V12 engine block.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Never sold new as a production car. Wikipedia (citing evo) says orders were taken at a planned £245,000 before the road car was cancelled."
+    },
+    "latest": {
+      "value": 601500,
+      "currency": "GBP",
+      "date": "2023-05",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "The one road car, sold by Silverstone/Iconic Auctioneers on 20 May 2023. Carscoops calls £601,500 the final bid and mentions buyer's premium on top; the auction page itself was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "title": "TVR Cerbera Speed 12",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2023/06/tvr-cerbera-speed-12-sets-new-auction-record-for-the-brand-at-601500/",
+      "title": "TVR Cerbera Speed 12 sets new auction record at £601,500",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/features/10977/birth-of-an-icon-tvr-speed-12",
+      "title": "Birth of an Icon: TVR Speed 12",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

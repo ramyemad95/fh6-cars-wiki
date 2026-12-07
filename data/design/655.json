@@ -1,0 +1,74 @@
+{
+  "id": 655,
+  "name": "Toyota Sports 800",
+  "designers": [
+    {
+      "name": "Shozo Sato",
+      "role": "body stylist",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota UK: 'the body design by stylist Shozo Sato'. Wikipedia says he was a designer on loan from Datsun."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Wikipedia lists assembly by Kanto Auto Works."
+  },
+  "design_note": "Toyota credits the aerodynamic body to stylist Shozo Sato and says chief engineer Tatsuo Hasegawa, with an aircraft design background, kept the car light.",
+  "price": {
+    "new": {
+      "value": 595000,
+      "currency": "JPY",
+      "year": 1965,
+      "market": "Japan (Tokyo)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Launch price in Tokyo, April 1965."
+    },
+    "latest": {
+      "value": 15284.4,
+      "currency": "EUR",
+      "date": "2025-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "1967 left-hand-drive 790 cc car sold including buyer's fees; not run by the seller, sold with the original engine and a second engine."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mag.toyota.co.uk/toyota-sports-800-history",
+      "title": "Toyota Sports 800 history",
+      "publisher": "Toyota Magazine UK",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sports_800",
+      "title": "Toyota Sports 800",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jafmate.jp/car/todays_memories_20260401.html",
+      "title": "【1965年4月1日】トヨタ・スポーツ800",
+      "publisher": "JAF Mate",
+      "type": "press"
+    },
+    {
+      "url": "https://themarket.co.uk/en/listings/toyota/sport-800/8b9f6e26-dd43-47d9-94cc-865a3ed8bd39",
+      "title": "1967 Toyota Sport 800",
+      "publisher": "The Market by Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

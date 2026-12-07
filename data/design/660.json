@@ -1,0 +1,58 @@
+{
+  "id": 660,
+  "name": "Ultima Evolution Coupe 1020",
+  "designers": [
+    {
+      "name": "Richard Marlow",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the Ultima Evolution; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed by the maker, Ultima Sports; no outside house named."
+  },
+  "design_note": "The Evolution is Ultima's own sports car, sold as a kit or factory-built, in coupe and convertible form.",
+  "price": {
+    "new": {
+      "value": 95995,
+      "currency": "GBP",
+      "year": 2015,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Fully built 1020 bhp model at the April 2015 launch (evo; Wikipedia cites Top Gear for the same figure). Kits were cheaper."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 1020 version or current list price for it was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ultima_Evolution",
+      "title": "Ultima Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://evo.co.uk/news/15706/ultima-evolution-unveiled-with-1020bhp",
+      "title": "Ultima Evolution unveiled with 1020bhp",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 651,
+  "name": "Toyota FJ40",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "No individual designer is credited in the sources opened for the 40-series body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price for a 1979 FJ40 was found in an openable source."
+    },
+    "latest": {
+      "value": 31500,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1979 FJ40 with the 4.2 L 2F and four-speed, refurbished in 2017, with a suspension lift and aftermarket wheels; Bring a Trailer, no reserve, 24 November 2026. Buyer's fee treatment not stated here."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J40)",
+      "title": "Toyota Land Cruiser (J40)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012611/",
+      "title": "Land Cruiser FJ40 (vehicle lineage)",
+      "publisher": "Toyota",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1979-toyota-land-cruiser-fj40-91-2/",
+      "title": "1979 Toyota Land Cruiser FJ40",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

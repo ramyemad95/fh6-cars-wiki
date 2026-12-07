@@ -1,0 +1,87 @@
+{
+  "id": 654,
+  "name": "Toyota 2000GT",
+  "designers": [
+    {
+      "name": "Satoru Nozaki",
+      "role": "industrial designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Silodrome attributes 'the lion's share of the exterior design concept' to Toyota industrial designer Nozaki; Revs Institute says Toyota's head of design Nozaki refined lines first penned by Goertz."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Toyota says the body was designed in-house; developed with Yamaha, which built the car."
+  },
+  "design_note": "Sources differ on Albrecht von Goertz: Revs Institute says the exterior started from his lines for an earlier Yamaha project, while Silodrome ties his work mainly to Nissan's A550X. The Japanese Wikipedia article credits the August 1969 facelift to Heiji Kobayashi of GK.",
+  "price": {
+    "new": {
+      "value": 2380000,
+      "currency": "JPY",
+      "year": 1967,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Japanese list price at launch per Japanese Wikipedia; whether the August 1969 facelift changed it is not stated. English Wikipedia gives about US$7,150 for a 1968 car in America, Silodrome $6,611."
+    },
+    "latest": {
+      "value": 995000,
+      "currency": "USD",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "1967 car (chassis MF1010128) with 3M 2.0 L and five-speed, ex-Bobby Rahal dealership consignment; Bring a Trailer, 26 December 2025."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://silodrome.com/history-toyota-2000gt/",
+      "title": "A Brief History of the Toyota 2000GT",
+      "publisher": "Silodrome",
+      "type": "press"
+    },
+    {
+      "url": "https://automedia.revsinstitute.org/toyota-2000-gt",
+      "title": "Toyota 2000 GT",
+      "publisher": "Revs Institute",
+      "type": "archive"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012817/index.html",
+      "title": "Toyota 2000GT (vehicle lineage)",
+      "publisher": "Toyota",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BB2000GT",
+      "title": "トヨタ・2000GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1967-toyota-2000gt-4/",
+      "title": "Bobby Rahal's 1967 Toyota 2000GT",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_2000GT",
+      "title": "Toyota 2000GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

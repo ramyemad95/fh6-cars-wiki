@@ -1,0 +1,55 @@
+{
+  "id": 650,
+  "name": "Toyota Sprinter Trueno GT Apex",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No stylist is credited in the sources opened. The English Wikipedia infobox names Fumio Agetsuma as 'designer', but the Japanese article lists him as 設計統括 (engineering/design chief), so he is not recorded as a stylist.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's car is the three-door liftback; no list price for the three-door Trueno GT APEX was found. The catalogue opened lists only two-door GT APEX five-speed prices: 1,538,000 yen (May 1983) and 1,582,000 yen (April 1985 facelift)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a stock-engine Japanese-market Sprinter Trueno GT APEX liftback could be opened on an auction house's own page. Sales of US Corolla GT-S, Levin, coupe or engine-swapped cars are other versions."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86",
+      "title": "Toyota AE86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BBAE86",
+      "title": "トヨタ・AE86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/toyota/4056/fmc004/15278/",
+      "title": "スプリンタートレノ 1983年5月モデル 1.6 GT アペックス",
+      "publisher": "車選びドットコム",
+      "type": "database"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/toyota/4056/fmc004/",
+      "title": "スプリンタートレノ 1983年5月モデルのグレード一覧",
+      "publisher": "車選びドットコム",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
