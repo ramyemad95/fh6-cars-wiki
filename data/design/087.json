@@ -1,0 +1,83 @@
+{
+  "id": 87,
+  "name": "BMW M3",
+  "designers": [
+    {
+      "name": "Erik Goplen",
+      "role": "exterior designer, E46 3 Series coupé",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW Blog: Goplen of DesignworksUSA 'submitted the winning design' to BMW's internal contest for the 3 Series; Wikipedia credits him for the E46 coupe, convertible and wagon. Neither source is about the M3 itself, which uses the coupé body."
+    },
+    {
+      "name": "Ulf Weidhase",
+      "role": "head of exterior design (M3)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia's M3 article: 'Concept design of the M3 began in 1997. The head of exterior design was Ulf Weidhase.' Not opened: the design patent it cites."
+    }
+  ],
+  "design_house": {
+    "value": "DesignworksUSA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "BMW Blog says Goplen worked for DesignworksUSA when his E46 design won."
+  },
+  "design_note": "The E46 3 Series coupé design came from Erik Goplen of DesignworksUSA; Wikipedia names Ulf Weidhase as head of exterior design for the M3 version.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened gives a list price for the 2005 US M3 (BMW Group Classic's page has a blank price field)."
+    },
+    "latest": {
+      "value": 16260,
+      "currency": "GBP",
+      "date": "2024-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2004 E46 M3, SMG, right-hand drive, about 66,900 miles, sold on The Market (Bonhams) 12 Nov 2024 including buyer's fees. UK car, not the US spec the game models."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bmwblog.com/2025/11/15/e46-bmw-3-series-designed-in-california-history/",
+      "title": "E46 BMW 3 Series designed in California",
+      "publisher": "BMW Blog",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E46)",
+      "title": "BMW 3 Series (E46)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://themarket.co.uk/en/listings/bmw/e46-m3/f8e74e54-320a-4ed7-81e1-3692ced5276d",
+      "title": "2004 BMW E46 M3 sale result",
+      "publisher": "The Market (Bonhams)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

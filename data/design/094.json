@@ -1,0 +1,70 @@
+{
+  "id": 94,
+  "name": "BMW M1",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer of the M1 body",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW Group Classic: 'designed by Giorgetto Giugiaro and his ItalDesign studio'; BMW newsroom: 'Giorgio Giugiaro created the sharp profile of the M1'. The newsroom also credits Paul Bracq with the 1972 BMW Turbo concept the M1 was modelled on."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "BMW Group Classic names Giugiaro's ItalDesign studio. BMW Group Classic pages carry an AI-generated notice, so they do not count toward verified."
+  },
+  "design_note": "BMW credits Giorgetto Giugiaro and Italdesign with the M1's body, modelled on Paul Bracq's 1972 BMW Turbo concept.",
+  "price": {
+    "new": {
+      "value": 100000,
+      "currency": "DM",
+      "year": 1978,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW newsroom: 'a price-tag back then in 1978 of exactly DM 100,000' for the road car."
+    },
+    "latest": {
+      "value": 604500,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1980 M1, about 15,600 km, first owner Roger Waters, RM Sotheby's Arizona 2026 lot 158; the page gives no date or premium statement."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-2747-1.bmw-m1-e26.html",
+      "title": "BMW M1 (E26)",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/icons-for-connoisseurs---thirty-years-of-the-bmw-m1",
+      "title": "Icons for connoisseurs: thirty years of the BMW M1",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az26/lots/r0077-1980-bmw-m1/",
+      "title": "1980 BMW M1",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

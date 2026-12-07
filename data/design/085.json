@@ -1,0 +1,76 @@
+{
+  "id": 85,
+  "name": "BMW M3",
+  "designers": [
+    {
+      "name": "Karl Elmitt",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's E90/E92 infobox lists 'Karl Elmitt, Hans-Bruno Starke (E92)' as designers; no role word is given."
+    },
+    {
+      "name": "Hans-Bruno Starke",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox entry for the E92 (coupe) body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; no source opened says where the E92 was styled."
+  },
+  "design_note": "Wikipedia credits Karl Elmitt and Hans-Bruno Starke for the E92 body that the 2008 M3 coupe uses. No manufacturer or design-press source naming the designers was found.",
+  "price": {
+    "new": {
+      "value": 57275,
+      "currency": "USD",
+      "year": 2008,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Auto Channel (14 Jan 2008): 2008 M3 Coupe 'priced at $57,275' (sedan $54,575); the page does not say whether destination is included."
+    },
+    "latest": {
+      "value": 22000,
+      "currency": "GBP",
+      "date": "2022-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "2012 E92 M3 coupe, DCT, right-hand drive, about 35,800 miles, sold on The Market (Bonhams) 13 Sep 2022; whether buyer's fees are included is not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3_(E92)",
+      "title": "BMW M3 (E92)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2008/01/14/075030.html",
+      "title": "BMW announces 2008 M3 pricing",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://www.themarket.co.uk/listings/bmw/m3/2c57f448-d1bc-4bfc-bca6-fd1f029d6190",
+      "title": "2012 BMW M3 sale result",
+      "publisher": "The Market (Bonhams)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

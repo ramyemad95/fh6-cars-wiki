@@ -1,0 +1,70 @@
+{
+  "id": 134,
+  "name": "Citroën Ami",
+  "designers": [
+    {
+      "name": "Pierre Leclercq",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Designed by Pierre Leclercq' and calls him 'the exterior designer of the Ami'; infobox designer field also names him. Other pages opened (Wallpaper, Car Design News) quote him as Citroën's design director but do not credit him for the production Ami."
+    },
+    {
+      "name": "Jean-Arthur Madeleine",
+      "role": "interior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia quotes him as 'the Ami's interior designer'."
+    }
+  ],
+  "design_house": {
+    "value": "Citroën (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "No outside design house named; Wikipedia says the Ami and the Ami One concept were developed together."
+  },
+  "design_note": "Wikipedia credits Pierre Leclercq as exterior designer and says the production Ami was developed at the same time as the Ami One concept. It also says the Ami's design was not meant to carry over to the rest of Citroën's range.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found: Citroën's French page (citroen.fr/vehicules/ami.html, opened 2026-12-07) and L'argus (pre-facelift range: Ami from 7,990 EUR, Pop 8,890 EUR) only give 'from' prices or are for the pre-2025 model; no list price for the 2025 restyled car was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Citroën's French site gives only 'a partir de' (from) prices (8,490 EUR / 8,190 EUR shown for different offers), which are not list prices for a specific version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Ami_(electric_vehicle)",
+      "title": "Citroën Ami (electric vehicle)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.citroen.fr/vehicules/ami.html",
+      "title": "Citroën Ami",
+      "publisher": "Citroën France",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.largus.fr/actualite-automobile/nouvelle-citroen-ami-2025-un-lifting-pour-le-quadricycle-le-plus-vendu-30036529.html",
+      "title": "Nouvelle Citroën Ami (2025). Un lifting pour le quadricycle le plus vendu",
+      "publisher": "L'argus",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

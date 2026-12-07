@@ -1,0 +1,76 @@
+{
+  "id": 92,
+  "name": "BMW M3",
+  "designers": [
+    {
+      "name": "Claus Luthe",
+      "role": "chief designer (E30 3 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: E30 styling developed 'under chief designer Claus Luthe'. The M3 uses a widened, heavily redesigned two-door body, so the credit covers the base car."
+    },
+    {
+      "name": "Boyke Boyer",
+      "role": "led exterior styling (E30 3 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'exterior styling led by Boyke Boyer'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "Per Wikipedia, the E30 3 Series was styled under Claus Luthe with exterior styling led by Boyke Boyer; the M3 widened and reworked that body. No manufacturer or design-press source was opened.",
+  "price": {
+    "new": {
+      "value": 59800,
+      "currency": "DM",
+      "year": "production period 1986-1990 (page gives no year for the price)",
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW Group Classic M3 (E30) page lists DM 59.800 without a year. This is the German-market car, not the catalyst North American car the game models. BMW Group Classic pages carry an AI-generated notice, so they do not count toward verified."
+    },
+    "latest": {
+      "value": 86250,
+      "currency": "EUR",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1988 M3, Japanese-specification, 63,082 km, RM Sotheby's Munich (lot 111); year taken from the lot address (mu24), the page gives no date or premium statement. Not the North American spec."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E30)",
+      "title": "BMW 3 Series (E30)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-239-1.bmw-m3-e30.html",
+      "title": "BMW M3 (E30)",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mu24/lots/r0003-1988-bmw-m3/",
+      "title": "1988 BMW M3",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

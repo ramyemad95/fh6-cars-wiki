@@ -1,0 +1,76 @@
+{
+  "id": 95,
+  "name": "BMW 2002 Turbo",
+  "designers": [
+    {
+      "name": "Georg Bertram",
+      "role": "staff designer (02 Series body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: design director Wilhelm Hofmeister 'assigned the project to staffers Georg Bertram and Manfred Rennen, who produced' the 1966 car. The turbo's own body changes are not credited."
+    },
+    {
+      "name": "Manfred Rennen",
+      "role": "staff designer (02 Series body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same sentence."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "The 2002 turbo uses the 02 Series body, which Wikipedia says corporate design director Wilhelm Hofmeister assigned to Georg Bertram and Manfred Rennen (Hofmeister is not listed as designer).",
+  "price": {
+    "new": {
+      "value": 18720,
+      "currency": "DM",
+      "year": "production period 1973-1975 (page gives no year for the price)",
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW Group Classic 2002 turbo page lists DM 18.720 without a year. BMW Group Classic pages carry an AI-generated notice, so they do not count toward verified."
+    },
+    "latest": {
+      "value": 140000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1974 2002 Turbo, about 62,800 km, RM Sotheby's Miami 2025 lot 281; the page gives no date or premium statement."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_02_Series",
+      "title": "BMW 02 Series",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-45-1.bmw-2002-turbo.html",
+      "title": "BMW 2002 turbo",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi25/lots/r0029-1974-bmw-2002-turbo/",
+      "title": "1974 BMW 2002 Turbo",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

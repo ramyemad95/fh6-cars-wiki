@@ -1,0 +1,77 @@
+{
+  "id": 89,
+  "name": "BMW M3",
+  "designers": [
+    {
+      "name": "Pinky Lai",
+      "role": "lead designer (E36 3 Series, per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'The lead designers were Pinky Lai and Boyke Boyer.' The M3 uses the E36 coupé body."
+    },
+    {
+      "name": "Boyke Boyer",
+      "role": "lead designer (E36 3 Series, per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same sentence."
+    },
+    {
+      "name": "Claus Luthe",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the E36 infobox 'Designer' field with Lai and Boyer; no role word."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "Wikipedia says E36 exterior design was heavily shaped by aerodynamics and names Pinky Lai and Boyke Boyer as lead designers. No manufacturer or design-press source was opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW Group Classic's E36 M3 coupé page has a blank price field; no other source opened gives the European list price."
+    },
+    "latest": {
+      "value": 86250,
+      "currency": "GBP",
+      "date": "2025-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "1995 M3 coupé, UK-delivered, under 2,900 miles and one owner, sold at Bonhams Goodwood Festival of Speed 11 Jul 2025 including premium. Page does not say it is the 321 PS version, though UK cars were Euro-spec."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E36)",
+      "title": "BMW 3 Series (E36)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/30543/lot/143/1995-bmw-m3-e36-coupe-chassis-no-wbsbf92070ea85166/",
+      "title": "1995 BMW M3 (E36) Coupé",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

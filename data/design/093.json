@@ -1,0 +1,67 @@
+{
+  "id": 93,
+  "name": "BMW M5",
+  "designers": [
+    {
+      "name": "Claus Luthe",
+      "role": "chief designer (E28 5 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: E28 'styling was developed under BMW's chief designer Claus Luthe'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "Per Wikipedia, the E28 5 Series styling was developed under chief designer Claus Luthe; the M5 uses that body. BMW Group Classic's M5 page names no designer.",
+  "price": {
+    "new": {
+      "value": 80750,
+      "currency": "DM",
+      "year": "production period 1984-1988 (page gives no year for the price)",
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW Group Classic page for the M5 (E28) lists DM 80.750 without a year; European car, not the 256 hp US version. BMW Group Classic pages carry an AI-generated notice, so they do not count toward verified."
+    },
+    "latest": {
+      "value": 71300,
+      "currency": "EUR",
+      "date": "2023",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1985 M5, first supplied in Hamburg, 145,993 km, RM Sotheby's Munich lot 106; year taken from the lot address (mu23), page gives no date or premium statement."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(E28)",
+      "title": "BMW 5 Series (E28)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-241-1.bmw-m5-e28.html",
+      "title": "BMW M5 (E28)",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mu23/lots/r0018-1985-bmw-m5/",
+      "title": "1985 BMW M5",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

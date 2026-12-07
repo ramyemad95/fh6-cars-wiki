@@ -1,0 +1,85 @@
+{
+  "id": 90,
+  "name": "BMW M5",
+  "designers": [
+    {
+      "name": "Ercole Spada",
+      "role": "initial design proposal (E34 5 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'initial design proposal penned by Ercole Spada in 1982'."
+    },
+    {
+      "name": "J Mays",
+      "role": "finalized design for production (E34 5 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: after Spada left and styling was approved in 1983, 'J Mays finalized the design for production in mid-1985'."
+    },
+    {
+      "name": "Claus Luthe",
+      "role": "chief designer (E34 5 Series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: design 'under the guidance of chief designer Claus Luthe'; guidance role, not credited with drawing it."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "Per Wikipedia, the E34 5 Series started with a 1982 proposal by Ercole Spada and was finalized by J Mays under chief designer Claus Luthe. The M5 uses the E34 saloon body. No manufacturer or design-press source was opened.",
+  "price": {
+    "new": {
+      "value": 120850,
+      "currency": "DM",
+      "year": "production period 1992-1995 (page gives no year for the price)",
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW Group Classic page for the M5 (E34) 340 hp lists DM 120.850 without a year. BMW Group Classic pages carry an AI-generated notice, so they do not count toward verified."
+    },
+    "latest": {
+      "value": 16250,
+      "currency": "GBP",
+      "date": "2023-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1993 M5 3.8 (E34), 3.8-litre six, 130,000 miles, sold on The Market (Bonhams) 12 Jan 2023; whether fees are included is not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(E34)",
+      "title": "BMW 5 Series (E34)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1525-1.bmw-m5-e34-340-hp.html",
+      "title": "BMW M5 (E34), 340 hp",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://themarket.co.uk/en/listings/bmw/m5-38-e34/06c8b335-0932-4d7b-b7f7-9f839478b78c",
+      "title": "1993 BMW M5 3.8 (E34) sale result",
+      "publisher": "The Market (Bonhams)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

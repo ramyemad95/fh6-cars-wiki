@@ -1,0 +1,66 @@
+{
+  "id": 91,
+  "name": "BMW 850CSi",
+  "designers": [
+    {
+      "name": "Klaus Kapitza",
+      "role": "designer (E31 8 Series)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car Design News: 'Designed by Klaus Kapitza' with no role word; Wikipedia's E31 infobox lists 'Klaus Kapitza (1986)'. The 850CSi uses the E31 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "Car Design News and Wikipedia credit Klaus Kapitza with the E31 8 Series design. Wikipedia adds that CAD and wind-tunnel work gave Cd 0.29.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened gives the 850CSi's new list price (BMW Group Classic has no 850CSi page; Wikipedia's US$70,000 figure is for an entry-level 8 Series)."
+    },
+    "latest": {
+      "value": 29945,
+      "currency": "GBP",
+      "date": "2023-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1993 850CSi, right-hand drive, about 121,345 miles, sold on The Market (Bonhams) 22 Feb 2023 including buyer's fees. Higher results exist (e.g. RM Sotheby's Amelia 2022 first-built car) but were not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cardesignnews.com/cars/iconic-bmw-designs-8-series-e31/439320",
+      "title": "Iconic BMW designs: 8 Series (E31)",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_8_Series_(E31)",
+      "title": "BMW 8 Series (E31)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://themarket.co.uk/en/listings/bmw/850-csi/178aac70-0d90-48f3-ba23-5f4f8fd3b65b",
+      "title": "1993 BMW 850 CSi sale result",
+      "publisher": "The Market (Bonhams)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
