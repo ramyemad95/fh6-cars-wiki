@@ -1,0 +1,67 @@
+{
+  "id": 546,
+  "name": "Porsche #70 Porsche Motorsport 935",
+  "designers": [
+    {
+      "name": "Grant Larson",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche Newsroom: 'Larson was behind the design of the successor to the legendary 935'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "Porsche says the project was run in secret as 'Project Flatnose' and that the exterior design had to be created in three to four days. The body recalls the 935/78.",
+  "price": {
+    "new": {
+      "value": 701948,
+      "currency": "EUR",
+      "year": 2019,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "vehicle price plus country-specific VAT; deliveries from June 2019"
+    },
+    "latest": {
+      "value": 1130000,
+      "currency": "EUR",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Tegernsee 2024, serial 10/77, 1,709 km, competition-used; the lot is subject to VAT on hammer price and premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-935-exclusive-new-edition-clubsport-race-car-snapshots-development-motorsports-16879.html",
+      "title": "Project Top Secret",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-935-world-premiere-exclusive-new-edition-clubsport-race-car-motorsport-rennsport-reunion-vi-anniversary-70-years-sports-cars-16163.html",
+      "title": "Porsche 935: exclusive new edition clubsport race car",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/tc24/lots/r0027-2019-porsche-935/",
+      "title": "2019 Porsche 935",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

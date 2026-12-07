@@ -1,0 +1,67 @@
+{
+  "id": 547,
+  "name": "Porsche 911 GT3 RS",
+  "designers": [
+    {
+      "name": "Peter Varga",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche's 911 GT3 RS (991.2) catalogue interviews him under the heading 'The exterior designer' about developing the new GT3 RS. Copy hosted by Stuttcars."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "In the catalogue interview Varga describes the GT cars as a balance of form and function worked out between designers and engineers in Weissach, with downforce more important than on the standard model.",
+  "price": {
+    "new": {
+      "value": 187500,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "MSRP excluding $1,050 delivery, processing and handling; without the Weissach package"
+    },
+    "latest": {
+      "value": 257600,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Arizona 2024, Lot 107: Canadian-delivered car, 5,577 km; no Weissach package mentioned."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.stuttcars.com/wp-content/uploads/2021/05/Porsche_int-911GT3RS_2018.pdf",
+      "title": "911 GT3 RS catalogue (Porsche, 2018)",
+      "publisher": "Porsche (copy hosted by Stuttcars)",
+      "type": "archive"
+    },
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:e00c2789-42c7-4dab-a818-a732003194b0/2019_911_GT3_RS_Technical_Specifications.pdf.PDF",
+      "title": "2019 911 GT3 RS Technical Specifications",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az24/lots/r0037-2019-porsche-911-gt3-rs/",
+      "title": "2019 Porsche 911 GT3 RS",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

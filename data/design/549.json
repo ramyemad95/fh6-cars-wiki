@@ -1,0 +1,47 @@
+{
+  "id": 549,
+  "name": "Porsche 911 GT2 RS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house is named in the sources opened"
+  },
+  "design_note": "No individual designer of the 991.2 GT2 RS is named in the sources found.",
+  "price": {
+    "new": {
+      "value": 293200,
+      "currency": "USD",
+      "year": 2018,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "base MSRP excluding $1,050 delivery, processing and handling; the Weissach package was a $31,000 option"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "recorded car is assumed to be without the Weissach package, and only Weissach auction results could be opened (e.g. RM Sotheby's Monaco 2026: EUR 466,250, 101 km, Weissach)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:7b4d72bf-075f-4af0-bdbc-88491ef75b14/PCNA18_0106_us.pdf.PDF",
+      "title": "2018 Porsche 911 GT2 RS (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0014-2018-porsche-911-gt2-rs-weissach/",
+      "title": "2018 Porsche 911 GT2 RS 'Weissach'",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

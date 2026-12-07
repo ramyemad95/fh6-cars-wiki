@@ -1,0 +1,47 @@
+{
+  "id": 551,
+  "name": "Porsche Cayenne Turbo",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "Peter Varga, quoted by Cool Hunting as Porsche's director of exterior design and styling, says lowering the roofline was a big challenge; no source opened credits an individual as the designer.",
+  "price": {
+    "new": {
+      "value": 124600,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "MSRP of the third-generation Cayenne Turbo, sold in the US as a 2019 model; excludes $1,050 delivery and processing"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable completed sale of a third-generation Cayenne Turbo SUV found"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://coolhunting.com/design/test-drive-2019-porsche-cayenne/",
+      "title": "Test drive: 2019 Porsche Cayenne",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en_US/products/the-new-2019-cayenne-turbo-19870.html",
+      "title": "The new 2019 Cayenne Turbo (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

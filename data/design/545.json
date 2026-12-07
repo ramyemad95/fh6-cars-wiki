@@ -1,0 +1,47 @@
+{
+  "id": 545,
+  "name": "Porsche Taycan Turbo S",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "Porsche's launch interview presents Michael Mauer, Head of Style Porsche, discussing the Taycan's design as the work of the design team; no individual exterior designer is credited in the sources opened.",
+  "price": {
+    "new": {
+      "value": 185000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US starting price of the Taycan Turbo S announced October 2019, excluding $1,350 processing, delivery and handling"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable completed sale or price guide figure found for the 2019-2024 Taycan Turbo S; marketplaces with results refused access"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:70bd0e00-eda5-4b91-800e-040dd2a65e6d/85%20-%20Taycan%204S%20announcement_.pdf",
+      "title": "Porsche News Release 85/19: Taycan 4S announcement",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/2019/company/porsche-taycan-exterior-sketches-michael-mauer-interview-17991.html",
+      "title": "\"The Taycan's proportions are unique\"",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

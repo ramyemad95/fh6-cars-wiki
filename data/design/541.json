@@ -1,0 +1,57 @@
+{
+  "id": 541,
+  "name": "Porsche 911 Rallye",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house is named in the sources opened"
+  },
+  "design_note": "Porsche's press material says Porsche designers reinterpreted historic rally decals for the optional sets; no individual designer is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 222000,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "starting MSRP of the 911 Dakar (2023 model), excluding $1,450 delivery, processing and handling"
+    },
+    "latest": {
+      "value": 348500,
+      "currency": "USD",
+      "date": "2025-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer sale as reported by Carscoops: a 2024 911 Dakar with 909 miles. Fee treatment not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:905f5c95-eb8c-4861-88d9-3a39b119a028/PAG-Porsche-911-Dakar-EN.pdf.PDF",
+      "title": "The new Porsche 911 Dakar (press release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/pdf/0960a3cd-84ba-494c-863d-c8c1a5439811",
+      "title": "Taking inspiration from the rally stages: The 2023 Porsche 911 Dakar (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2025/05/they-drove-this-911-dakar-for-909-miles-and-made-a-six-figure-payday/",
+      "title": "They Drove This 911 Dakar For 909 Miles And Made A Six Figure Payday",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

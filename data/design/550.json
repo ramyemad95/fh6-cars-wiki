@@ -1,0 +1,57 @@
+{
+  "id": 550,
+  "name": "Porsche 718 Cayman GTS",
+  "designers": [
+    {
+      "name": "Peter Varga",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the 982 generation reads 'Peter Varga (2015)', citing a Porsche video; this is the base 718 body, not specifically this variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house is named in the sources opened"
+  },
+  "design_note": "The 718 is an evolution of the previous 981-generation exterior; the GTS adds darkened lights and a sportier front fascia.",
+  "price": {
+    "new": {
+      "value": 79800,
+      "currency": "USD",
+      "year": 2018,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "base MSRP of the 718 Cayman GTS, excluding $1,050 delivery, processing and handling"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable completed-sale figure found; marketplaces with results refused access"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_718_Cayman",
+      "title": "Porsche 718 (982)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/pdf/8117440b-985e-4e18-9db5-8a05f2c01326",
+      "title": "2018 Porsche 718 GTS models (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

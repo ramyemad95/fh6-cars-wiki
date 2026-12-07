@@ -1,0 +1,64 @@
+{
+  "id": 543,
+  "name": "Porsche 718 Cayman GT4 RS",
+  "designers": [
+    {
+      "name": "Peter Varga",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the 982 generation reads 'Peter Varga (2015)', citing a Porsche video; this is the base 718 body, not specifically this variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house is named in the sources opened"
+  },
+  "design_note": "No source opened names a designer for the GT4 RS's own aerodynamic parts. The same infobox credits Fabian Schmölz for the 2018 GT4, which is not the RS.",
+  "price": {
+    "new": {
+      "value": 141700,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "MSRP of the 2022 718 Cayman GT4 RS, excluding $1,350 delivery, processing and handling"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable auction result for a car without the Weissach package was found; auction sites with results refused access"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_718_Cayman",
+      "title": "Porsche 718 (982)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/pdf/575bddce-435c-42e6-bbc3-473581184af4",
+      "title": "718 Cayman GT4 RS (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/news/548122/2022-porsche-cayman-gt4rs-debut/",
+      "title": "2022 Porsche Cayman GT4 RS debut",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 544,
+  "name": "Porsche 911 GT3",
+  "designers": [
+    {
+      "name": "Ben Baum",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the 992 generation reads 'Ben Baum under Michael Mauer', citing a design patent; it covers the generation, not this variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "The infobox places Baum's work under Michael Mauer. No source opened names a designer for the GT3's own parts.",
+  "price": {
+    "new": {
+      "value": 161100,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "starting MSRP of the 2022 911 GT3, excluding $1,350 delivery, processing and handling"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable sale of a winged (non-Touring) 992.1 GT3 was found"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/pdf/6444801f-bd4a-4dd4-a66f-25e178705454",
+      "title": "2022 Porsche 911 announced: 911 GT3 pricing (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

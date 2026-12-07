@@ -1,0 +1,63 @@
+{
+  "id": 548,
+  "name": "Porsche 911 Carrera S",
+  "designers": [
+    {
+      "name": "Ben Baum",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the 992 generation reads 'Ben Baum under Michael Mauer', citing a design patent; it covers the generation, not this variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Porsche"
+  },
+  "design_note": "In a Porsche interview about the new 911, Peter Varga (exterior) and Ivo van Hulten (interior) explain its design; Varga headed the exterior design department from 2016. The infobox places Baum's work under Michael Mauer.",
+  "price": {
+    "new": {
+      "value": 113200,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "base MSRP of the 2020 911 Carrera S coupe, excluding $1,050 delivery, processing and handling"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no openable completed sale of a 992.1 Carrera S coupe found"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-2020-porsche-911-18352.html",
+      "title": "The new 2020 Porsche 911 (US release)",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en_CA/products/porsche-911-new-eighth-generation-992-timeless-machine-design-interview-peter-varga-ivo-van-hulten-20070.html",
+      "title": "Design interview: Peter Varga and Ivo van Hulten on the new 911",
+      "publisher": "Porsche",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

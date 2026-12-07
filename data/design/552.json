@@ -1,0 +1,37 @@
+{
+  "id": 552,
+  "name": "Porsche Macan LPR Rally Raid",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "not a Porsche factory car; no design house named"
+  },
+  "design_note": "Petrolicious describes a rally-raid car built for owner-driver Pal Lonyai on a Schlesser GP tubular chassis, with a Macan-style body that had to be fitted around the chassis tubes. No body designer is named.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "one-off private competition build; no price for the car found"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no sale of the car found"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://petrolicious.com/this-porsche-macan-bodied-rally-raider-is-aimed-at-next-years-dakar",
+      "title": "This Porsche Macan-Bodied Rally Raider Was Built For The Dakar",
+      "publisher": "Petrolicious",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
