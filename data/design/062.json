@@ -25,16 +25,13 @@
   "design_note": "The concept began as Suzuki's RS/1 and the Tatsumi Fukunaga-designed RS/3 (Wikipedia); Mazda's team under Toshihiko Hirai took it over and showed three AZ-550 Sports bodies, and production followed the Type A.",
   "price": {
     "new": {
-      "value": 1498000,
-      "currency": "JPY",
-      "year": 1992,
-      "market": "Japan",
-      "confidence": "single_source",
-      "sources": [
-        0,
-        1
-      ],
-      "note": "Wikipedia gives the launch price as '1,498 million yen' (an evident misprint for 1,498,000, about $12,400); Japanese Nostalgic Car says about 1.49 million yen. Year is the October 1992 start of production; trim and tax treatment not stated."
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's figure reads '1,498 million yen', which is garbled; the intended number cannot be read with certainty, so it is not used."
     },
     "latest": {
       "value": 23500,

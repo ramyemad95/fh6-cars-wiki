@@ -1,0 +1,72 @@
+{
+  "id": 72,
+  "name": "BMW iX xDrive50",
+  "designers": [
+    {
+      "name": "Tianyuan Li",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "designboom credits Tianyuan Li as the 'exterior designer' of the BMW iX. Wikipedia's infobox lists 'Sawyer Li (2019)' and 'Chris Lee (2019)'; whether Sawyer Li is the same person was not confirmed."
+    },
+    {
+      "name": "Chris Lee",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Infobox entry dated 2019; role not stated."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at BMW i design (designboom quotes Kai Langer, head of BMW i design, and Dirk Mueller-Stolz, head of BMW i exterior design)."
+  },
+  "design_note": "designboom's iX exterior feature credits exterior designer Tianyuan Li; the heads of BMW i design and i exterior design are quoted but not credited as the car's designers.",
+  "price": {
+    "new": {
+      "value": 83200,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "BMW: 'MSRP of $83,200 plus $995 Destination' for the 2022 iX xDrive50."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No later list price or sale was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.designboom.com/technology/bmw-ix-rethinking-exterior-design-monolith-video-12-03-2020/",
+      "title": "The monolith: rethink design with the exterior of the first-ever BMW iX",
+      "publisher": "designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_iX",
+      "title": "BMW iX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-ix-xdrive50",
+      "title": "The new 2022 BMW iX xDrive50",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,67 @@
+{
+  "id": 69,
+  "name": "BMW M2",
+  "designers": [
+    {
+      "name": "Jose Casas",
+      "role": "senior exterior designer, BMW M and i",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMWBlog's 2022 M2 video-interview post names Jose Casas as 'Senior Exterior Designer of BMW M and i' presenting the new M2 (G87) and its changes from the M240i; the post does not use the words 'designed by'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at BMW M / BMW Group Design."
+  },
+  "design_note": "The second-generation M2 (G87) was presented by BMW M senior exterior designer Jose Casas; BMW's releases opened name no designer. 'Forza Edition' is a game-original variant, so the real M2 is researched.",
+  "price": {
+    "new": {
+      "value": 63194,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: starting price 'of $63,194 (the price includes the $995 destination charge)', although its headline says $63,195; the base MSRP was not itemised on the page."
+    },
+    "latest": {
+      "value": 64900,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "BMW: 'Base MSRP $64,900 + $1,175 destination and handling' for the 2025 M2 (release for the 2025 model year); may have changed since."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bmwblog.com/2022/10/11/2023-bmw-m2-video-interviews/",
+      "title": "2023 BMW M2 video interviews",
+      "publisher": "BMWBlog",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/615676/2023-bmw-m2-debuts-price/",
+      "title": "2023 BMW M2 debuts with 453 HP, price",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/new-2025-bmw-m2",
+      "title": "The new 2025 BMW M2",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

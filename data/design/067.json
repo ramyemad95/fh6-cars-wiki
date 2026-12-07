@@ -1,0 +1,57 @@
+{
+  "id": 67,
+  "name": "BMW M4 CS",
+  "designers": [
+    {
+      "name": "Anne Forschner",
+      "role": "exterior designer, BMW M4 Competition",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW's M Design Talk lists her as 'Exterior Designer BMW M4 Competition' (G82 generation). The CS is a variant of that body; BMW's CS release opened names no one for the CS-specific changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at BMW M / BMW Group Design."
+  },
+  "design_note": "BMW names Anne Forschner as exterior designer of the G82 M4 Competition, whose body the M4 CS builds on; no designer is named for the CS changes in the pages opened.",
+  "price": {
+    "new": {
+      "value": 123500,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW: 'Base MSRP: $123,500 plus $1,175 destination and handling' for the 2025 M4 CS (total $124,675)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No later list price or sale was opened; the 2025 launch price above is the only figure found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/bmw-m-design-talk-the-bmw-m4-meets-the-bmw-m4-gt3",
+      "title": "BMW M Design Talk: the BMW M4 meets the BMW M4 GT3",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-m4-cs",
+      "title": "The new 2025 BMW M4 CS",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

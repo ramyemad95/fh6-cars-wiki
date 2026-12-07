@@ -1,0 +1,64 @@
+{
+  "id": 71,
+  "name": "BMW M5 CS",
+  "designers": [
+    {
+      "name": "Seungmo Lim",
+      "role": "exterior designer, F90 M5",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMWBlog (5 Mar 2018) names him 'Exterior Designer for the new F90 M5'; Wikipedia says the exterior of the M5 was designed by Seungmo Lim. The CS is a later special edition of the F90; no CS-specific designer was found."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at BMW."
+  },
+  "design_note": "The M5 CS is a limited special edition of the F90 M5, whose exterior is credited to Seungmo Lim; BMW's CS release names no designer.",
+  "price": {
+    "new": {
+      "value": 142000,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "BMW: 'MSRP of $142,000 plus $995 Destination', 2022 model year only."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No resale or later price was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bmwblog.com/?p=278421",
+      "title": "F90 M5 design walkthrough with Seungmo Lim",
+      "publisher": "BMWBlog",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-m5-cs",
+      "title": "The new BMW M5 CS",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

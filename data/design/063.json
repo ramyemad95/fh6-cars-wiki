@@ -24,15 +24,13 @@
       "note": "Launch UK price 'including taxes' per Autoesque's launch post (March 2011); original 2.3 L Mono. Pre-launch reports of GBP 66,625 plus taxes were not opened."
     },
     "latest": {
-      "value": 115000,
-      "currency": "GBP",
-      "date": "2025-09",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        3
-      ],
-      "note": "The Market (Bring a Trailer UK) sale of a 2020 Mono with the later 2.5 L Mountune engine, 4,095 miles, 29 Sept 2025, price including buyer's fees. Not the 2.3 L car in the game; no sale of a 2.3 L car could be opened (Hagerty and Car & Classic pages blocked)."
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a sale of a later 2.5 L Mono was found, not the 2.3 L car in the game, so it is not used. The Market (Bring a Trailer UK) sale of a 2020 Mono with the later 2.5 L Mountune engine, 4,095 miles, 29 Sept 2025, price including buyer's fees. Not the 2.3 L car in the game; no sale of a 2.3 L car"
     }
   },
   "sources": [
