@@ -149,6 +149,11 @@ dialog::backdrop{background:#070820cc;backdrop-filter:blur(4px)}
 .real .nums b small{font-size:.45em;font-style:normal;color:var(--muted);margin-left:3px}
 .real .nums span{color:var(--muted);font-size:14px}
 .real .eng{margin:14px 0 0;font-size:15px}
+.real .ph{margin:18px 0 10px;font-size:19px}
+.real>.ph:first-child{margin-top:0}
+.real .prices{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.real .prices b{font-size:clamp(26px,3vw,34px)}
+.real .pn{display:block;font-size:13px;margin-top:3px;color:var(--muted)}
 .cmp{width:100%;border-collapse:collapse;font-size:15px}
 .cmp th{font-weight:500;color:var(--muted);text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
 .cmp td{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
@@ -253,6 +258,45 @@ footer a{color:var(--ink)}
 .rec ol button:hover{color:var(--neon)}
 .rec .tie{color:var(--muted);font-size:13px;margin:6px 0 0}
 
+/* makers + designers */
+.made{color:var(--muted);margin:8px 0 0;font-size:15px}
+.made a,.made button.lnk{color:var(--ink)}
+button.lnk{border:0;background:none;padding:0;font:inherit;text-decoration:underline;text-decoration-color:var(--neon);text-underline-offset:3px;cursor:pointer}
+button.lnk:hover{color:var(--neon)}
+.dz{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dz li{background:var(--night);border-radius:10px;padding:9px 12px}
+.dz b{font:italic 700 19px/1.1 var(--display)}
+.dz .role{display:block;color:var(--muted);font-size:14px}
+.mk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.mk{display:block;width:100%;text-align:left;border:0;padding:0;background:var(--deck);border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.mk:hover{box-shadow:inset 0 0 0 1px var(--neon)}
+.mk .shot{aspect-ratio:16/8}.mk .shot::after{display:none}
+.mk .mb{padding:12px 14px 14px}
+.mk h3{font:italic 700 24px/1 var(--display);margin:0 0 4px}
+.mk p{margin:0;color:var(--muted);font-size:14px}
+.mk .cnt{float:right;font:600 15px/1.4 var(--display);color:var(--ink)}
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line);display:grid;gap:12px}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:999px;background:var(--neon)}
+.timeline b{font:italic 700 20px/1 var(--display);margin-right:8px}
+.owners{display:grid;gap:6px}
+.owners div{display:grid;grid-template-columns:110px 1fr;gap:10px;background:var(--night);border-radius:10px;padding:8px 12px}
+.owners span:first-child{font:600 16px/1.3 var(--display);color:var(--muted);font-variant-numeric:tabular-nums}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.mini button{border:0;padding:0;background:var(--night);border-radius:10px;overflow:hidden;text-align:left}
+.mini button:hover{box-shadow:0 0 0 2px var(--neon)}
+.mini img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.mini span{display:block;padding:6px 8px 8px;font-size:14px;line-height:1.25}
+.mini small{color:var(--muted)}
+.dlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.dlist button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;border:0;background:var(--deck);border-radius:12px;padding:11px 14px;text-align:left}
+.dlist button:hover{background:var(--raised)}
+.dlist b{font:italic 700 19px/1.1 var(--display)}
+.dlist span{color:var(--muted);font-size:14px;white-space:nowrap}
+.plain-head{padding:26px 28px 0}
+.plain-head h2{font:italic 700 clamp(32px,4vw,48px)/1 var(--display);margin:0 0 6px}
+.plain-head .meta{color:var(--muted);margin:0}
+
 @media (max-width:900px){
   #rarityPills{display:none}
   .bar .line1 .btn{padding:9px 12px;font-size:15px}
@@ -281,6 +325,8 @@ footer a{color:var(--ink)}
   <button data-view="compare">Compare &amp; drag race</button>
   <button data-view="gap">Game vs real</button>
   <button data-view="records">Records</button>
+  <button data-view="makers">Makers</button>
+  <button data-view="designers">Designers</button>
 </nav>
 
 <div class="wrap v-cars"><section class="feature" id="feature" aria-live="polite"></section></div>
@@ -320,6 +366,16 @@ footer a{color:var(--ink)}
   <p class="lead">The extremes among the real cars in the game. Only figures verified by the maker or by two independent sources count.</p>
   <div class="recs" id="recs"></div>
 </section>
+<section class="view wrap" id="v-makers" hidden>
+  <h2>Makers</h2>
+  <p class="lead">Who builds the cars in the game: where each company came from, who owns it, and the moments that shaped it.</p>
+  <div class="mk-grid" id="makers"></div>
+</section>
+<section class="view wrap" id="v-designers" hidden>
+  <h2>Designers</h2>
+  <p class="lead">The people and design houses credited with shaping the cars in the game. A name appears only when a source credits it for that car.</p>
+  <div id="designers"></div>
+</section>
 
 <footer class="wrap">
   Unofficial fan project, not affiliated with or endorsed by Microsoft, Xbox Game Studios, Playground Games or any car maker.
@@ -333,14 +389,33 @@ footer a{color:var(--ink)}
 <script>
 const CARS = /*__DATA__*/null;
 const BY_ID = new Map(CARS.map(c => [c.id, c]));
+const MAKERS = /*__MAKERS__*/null;
+const MAKER = new Map(MAKERS.map(m => [m.slug, m]));
+// Who owned the maker in a given year, when the ownership chain says so unambiguously.
+function ownerIn(m, year){
+  const own = m?.record?.ownership || [];
+  const hits = own.filter(o => o.from != null && o.from <= year && (o.to == null || year <= o.to));
+  return hits.length === 1 ? hits[0].owner : null;
+}
+// Designers index: name -> [{car, role, confidence}]; design houses kept apart.
+const DESIGNERS = new Map(), HOUSES = new Map();
+for (const c of CARS){
+  for (const d of c.design?.designers || []) (DESIGNERS.get(d.name) || DESIGNERS.set(d.name, []).get(d.name)).push({c, role: d.role, confidence: d.confidence});
+  const h = c.design?.design_house; if (h?.value) (HOUSES.get(h.value) || HOUSES.set(h.value, []).get(h.value)).push({c, role: 'design house', confidence: h.confidence});
+}
+for (const c of CARS){
+  const m = MAKER.get(c.maker);
+  c.cats.maker = m ? m.name : 'Unknown';
+  c.cats.group = m?.record?.parent_now?.value || (m?.record ? 'Independent or not known' : 'Not researched yet');
+}
 const CLASSES = ['D','C','B','A','S1','S2','R'];
 const RARITIES = [['Common','common'],['Rare','rare'],['Epic','epic'],['Legendary','legendary'],['Forza Edition','fe'],['Barn Find','barn'],['Treasure Car','treasure']];
 const RKEY = Object.fromEntries(RARITIES);
-const FACETS = [['rarity','Rarity'],['kind','Kind of car'],['engine','Engine'],['aspiration','Aspiration'],['power','Power'],['ptw','Power-to-weight'],
+const FACETS = [['maker','Maker'],['group','Parent company today'],['rarity','Rarity'],['kind','Kind of car'],['engine','Engine'],['aspiration','Aspiration'],['power','Power'],['ptw','Power-to-weight'],
   ['drivetrain','Drivetrain'],['position','Engine position'],['gap','Game vs real power'],['decade','Decade'],['country','Country']];
 const ORDER = {power:['Under 100 hp','100–199 hp','200–299 hp','300–399 hp','400–499 hp','500–599 hp','600–799 hp','800–999 hp','1,000+ hp','Unknown'],
   ptw:['Under 100 hp/t','100–149 hp/t','150–199 hp/t','200–299 hp/t','300–399 hp/t','400–599 hp/t','600+ hp/t','Unknown']};
-const LABEL = {kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
+const LABEL = {maker:'', group:'Owned by ', kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-US');
@@ -361,7 +436,7 @@ const piBadge = c => c.cls ? `<span class="pi" style="--ck:var(--c-${c.cls})"><b
 function matches(c, skip){
   const q = $('#q').value.trim().toLowerCase();
   if (q){
-    const hay = (c.name + ' ' + c.year + ' ' + c.country + ' ' + c.cats.engine + ' ' + (c.record?.real_specs?.engine?.value || '')).toLowerCase();
+    const hay = (c.name + ' ' + c.year + ' ' + c.country + ' ' + c.cats.engine + ' ' + c.cats.maker + ' ' + (c.record?.real_specs?.engine?.value || '') + ' ' + (c.design?.designers || []).map(d => d.name).join(' ') + ' ' + (c.design?.design_house?.value || '')).toLowerCase();
     if (!q.split(/\s+/).every(w => hay.includes(w))) return false;
   }
   for (const k in sel) if (k !== skip && sel[k].size && !sel[k].has(c.cats[k])) return false;
@@ -504,18 +579,20 @@ function openCar(id){
         ${k ? `<span class="badge">${esc(k.kind.replace('_', ' '))}</span>` : ''}${c.unobtainable ? '<span class="badge">Unobtainable in game</span>' : ''}</div>
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
+      ${madeBy(c)}
       <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button></div>
     </div>
     ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
     ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
       ${glance ? `<div class="nums">${glance}${ptw || ''}</div>` : ''}
-      ${eng ? `<p class="eng">${eng}</p>` : ''}</section>` : ''}
+      ${eng ? `<p class="eng">${eng}</p>` : ''}${priceBlock(c)}</section>` : real && priceBlock(c) ? `<section class="real">${priceBlock(c)}</section>` : ''}
     <div class="d-body">
       <div>
         ${k && real ? `<div class="note-box">${esc(k.real_world_note)}</div>` : ''}
         ${r ? `<section><h3>${real ? 'Full real-world specs' : 'Published specs'}</h3><dl class="spec">${specs}</dl>
           <div class="legend"><span><span class="conf verified"></span> Verified</span><span><span class="conf single_source"></span> One source</span><span><span class="conf conflicting"></span> Sources disagree</span><span><span class="conf inferred"></span> Inferred</span>${real ? '' : '<span><span class="conf ingame_only"></span> Game figure</span>'}</div>
           ${missing.length ? `<p class="missing">No sourced figure found for: ${missing.join(', ')}.</p>` : ''}</section>` : ''}
+        ${designSection(c)}
         ${r?.unique_facts?.length ? `<section><h3>What makes it special</h3><ul class="facts-list">${r.unique_facts.map(u => `<li>${esc(u.fact)}</li>`).join('')}</ul></section>` : ''}
       </div>
       <div>
@@ -529,9 +606,93 @@ function openCar(id){
     ${r ? `<footer class="d-foot">
       ${r.notes ? `<h3>Notes</h3><p class="missing" style="font-size:14px">${esc(r.notes)}</p>` : ''}
       <h3>Sources</h3><ol class="src">${r.sources.map((s, i) => `<li>${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>${backs[i] ? `<span class="for">Backs: ${backs[i].map(x => x === 'facts' ? 'what makes it special' : x).join(', ')}</span>` : ''}</li>`).join('')}</ol>
-      <p class="missing">Researched ${esc(r.researched_on)}.</p></footer>` : ''}`;
+      <p class="missing">Researched ${esc(r.researched_on)}.</p>
+      ${c.design?.sources?.length ? `<h3>Design sources</h3><ol class="src">${c.design.sources.map(s => `<li>${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a></li>`).join('')}</ol>` : ''}</footer>` : ''}`;
   const d = $('#detail'); if (!d.open) d.showModal(); d.scrollTop = 0;
   history.replaceState(null, '', '#car-' + c.id);
+}
+
+// Real prices: kept in the source's currency, never converted.
+function money(v, cur){
+  try { return new Intl.NumberFormat('en-US', {style: 'currency', currency: cur, maximumFractionDigits: 0}).format(v); }
+  catch { return nfmt(v) + ' ' + esc(cur || ''); }
+}
+function priceBlock(c){
+  const p = c.design?.price; if (!p) return '';
+  const cell = (f, label, sub) => f?.value != null ? `<div><b>${money(f.value, f.currency)}</b><span>${label}${sub ? ', ' + esc(sub) : ''}</span>${dot(f)}${f.note ? `<span class="pn">${esc(f.note)}</span>` : ''}</div>` : '';
+  const html = cell(p.new, 'Price new', [p.new?.year, p.new?.market].filter(Boolean).join(', ')) +
+    cell(p.latest, p.latest?.kind === 'auction sale' ? 'Latest auction sale' : p.latest?.kind === 'price guide' ? 'Latest price guide value' : 'Current list price', p.latest?.date);
+  return html ? `<h3 class="ph">What it costs</h3><div class="nums prices">${html}</div>` : '';
+}
+
+// Maker + designer bits on a car's page
+function madeBy(c){
+  const m = MAKER.get(c.maker); if (!m) return '';
+  const owner = isNum(c.year) ? ownerIn(m, c.year) : null;
+  const names = (c.design?.designers || []).map(d => `<button class="lnk" data-designer="${esc(d.name)}">${esc(d.name)}</button>`);
+  const house = c.design?.design_house?.value;
+  const by = names.length ? names.join(', ') + (house ? ` at <button class="lnk" data-designer="${esc(house)}">${esc(house)}</button>` : '') : house ? `<button class="lnk" data-designer="${esc(house)}">${esc(house)}</button>` : '';
+  return `<p class="made">Made by <button class="lnk" data-maker="${m.slug}">${esc(m.name)}</button>${owner && owner !== m.name ? `, owned by ${esc(owner)} when this car was built` : ''}.${by ? ` Designed by ${by}.` : ''}</p>`;
+}
+function designSection(c){
+  const d = c.design; if (!d) return '';
+  const list = d.designers.map(x => `<li><button class="lnk" data-designer="${esc(x.name)}"><b>${esc(x.name)}</b></button>${dot(x)}<span class="role">${esc(x.role)}${x.note ? '. ' + esc(x.note) : ''}</span></li>`).join('');
+  const house = d.design_house?.value ? `<li><button class="lnk" data-designer="${esc(d.design_house.value)}"><b>${esc(d.design_house.value)}</b></button>${dot(d.design_house)}<span class="role">design house${d.design_house.note ? '. ' + esc(d.design_house.note) : ''}</span></li>` : '';
+  return `<section><h3>Who designed it</h3>${list || house ? `<ul class="dz">${list}${house}</ul>` : ''}${d.design_note ? `<p class="missing" style="font-size:14px">${esc(d.design_note)}</p>` : ''}</section>`;
+}
+const miniCars = cars => `<div class="mini">${cars.map(({c, sub}) => `<button data-open="${c.id}">${img(c)}<span>${esc(c.name)}<br><small>${c.year}${sub ? ', ' + esc(sub) : ''}</small></span></button>`).join('')}</div>`;
+const srcList = r => `<ol class="src">${r.sources.map(s => `<li>${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a></li>`).join('')}</ol>`;
+const fv = f => f?.value == null ? null : Array.isArray(f.value) ? f.value.map(esc).join(', ') : esc(f.value);
+function showDialog(html, hash){
+  $('#detail').innerHTML = html; const d = $('#detail'); if (!d.open) d.showModal(); d.scrollTop = 0;
+  history.replaceState(null, '', hash);
+}
+function openMaker(slug){
+  const m = MAKER.get(slug); if (!m) return; const r = m.record;
+  const cars = m.car_ids.map(id => BY_ID.get(id)).filter(Boolean).sort((a, b) => a.year - b.year);
+  const hero = cars.filter(c => c.img).sort((a, b) => (+b.pi || 0) - (+a.pi || 0))[0];
+  const facts = r ? [['Founded', r.founded], ['Founded by', r.founders], ['From', r.origin], ['Status', r.status], ['Parent company today', r.parent_now]]
+    .filter(([, f]) => fv(f)).map(([l, f]) => `<dt>${l}</dt><dd>${fv(f)}${dot(f)}${f.note ? `<span class="n">${esc(f.note)}</span>` : ''}</dd>`).join('') : '';
+  showDialog(`
+    ${hero ? `<div class="d-hero">${img(hero)}<button class="btn d-close" id="d-close">Close</button></div><div class="d-head">` : `<div class="plain-head"><button class="btn d-close" id="d-close">Close</button>`}
+      <h2 id="d-title">${esc(m.name)}</h2><p class="meta">${cars.length} ${cars.length === 1 ? 'car' : 'cars'} in Forza Horizon 6</p></div>
+    <div class="d-body">
+      <div>
+        ${r ? `<div class="note-box">${esc(r.summary)}</div>
+          ${facts ? `<section><dl class="spec">${facts}</dl></section>` : ''}
+          ${r.ownership.length ? `<section><h3>Who has owned it</h3><div class="owners">${r.ownership.map(o => `<div><span>${o.from ?? '?'}–${o.to ?? 'now'}</span><span>${esc(o.owner)}${dot(o)}${o.note ? `<span class="n" style="display:block;color:var(--muted);font-size:13px">${esc(o.note)}</span>` : ''}</span></div>`).join('')}</div></section>` : ''}`
+          : '<p class="missing">This maker has not been researched yet.</p>'}
+      </div>
+      <div>
+        ${r?.history?.length ? `<section><h3>The story</h3><ol class="timeline">${r.history.map(h => `<li>${h.year ? `<b>${esc(h.year)}</b>` : ''}${esc(h.fact)}</li>`).join('')}</ol></section>` : ''}
+      </div>
+    </div>
+    <div style="padding:0 28px 24px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Its cars in the game</h3>${miniCars(cars.map(c => ({c, sub: ownerIn(m, c.year) && ownerIn(m, c.year) !== m.name ? 'under ' + ownerIn(m, c.year) : ''})))}</div>
+    ${r ? `<footer class="d-foot"><h3>Sources</h3>${srcList(r)}<p class="missing">Researched ${esc(r.researched_on)}.</p></footer>` : ''}`, '#maker-' + slug);
+}
+function openDesigner(name){
+  const items = DESIGNERS.get(name) || HOUSES.get(name); if (!items) return;
+  const isHouse = !DESIGNERS.has(name);
+  const sorted = [...items].sort((a, b) => a.c.year - b.c.year);
+  showDialog(`<div class="plain-head"><button class="btn d-close" id="d-close">Close</button>
+      <h2 id="d-title">${esc(name)}</h2><p class="meta">${isHouse ? 'Design house' : 'Designer'}, credited for ${items.length} ${items.length === 1 ? 'car' : 'cars'} in the game</p></div>
+    <div style="padding:22px 28px 30px">${miniCars(sorted.map(x => ({c: x.c, sub: x.role})))}
+    <p class="missing">Each credit comes from the sources on that car's page.</p></div>`, '#designer-' + encodeURIComponent(name));
+}
+function renderMakers(){
+  const list = [...MAKERS].sort((a, b) => b.car_ids.length - a.car_ids.length || a.name.localeCompare(b.name));
+  $('#makers').innerHTML = list.map(m => { const r = m.record;
+    const hero = m.car_ids.map(id => BY_ID.get(id)).filter(c => c?.img).sort((a, b) => (+b.pi || 0) - (+a.pi || 0))[0];
+    const line = r ? [fv(r.founded) && 'Founded ' + fv(r.founded), fv(r.origin)].filter(Boolean).join(', ') : 'Not researched yet';
+    return `<button class="mk" data-maker="${m.slug}">${hero ? `<div class="shot">${img(hero)}</div>` : ''}<div class="mb"><span class="cnt">${m.car_ids.length} ${m.car_ids.length === 1 ? 'car' : 'cars'}</span><h3>${esc(m.name)}</h3><p>${line}</p>${r && fv(r.parent_now) ? `<p>Part of ${fv(r.parent_now)}</p>` : ''}</div></button>`; }).join('');
+}
+function renderDesigners(){
+  const block = (title, map) => { const rows = [...map].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    return rows.length ? `<h3 style="margin-top:8px">${title}</h3><ul class="dlist" style="margin-bottom:28px">${rows.map(([n, items]) => `<li><button data-designer="${esc(n)}"><b>${esc(n)}</b><span>${items.length} ${items.length === 1 ? 'car' : 'cars'}</span></button></li>`).join('')}</ul>` : ''; };
+  const none = CARS.filter(c => c.design && !c.design.designers.length && !c.design.design_house?.value).length;
+  const todo = CARS.filter(c => !c.design).length;
+  $('#designers').innerHTML = block('People', DESIGNERS) + block('Design houses', HOUSES) +
+    `<p class="missing">${none} cars have no designer named in the sources found${todo ? `; ${todo} cars are not researched yet` : ''}.</p>`;
 }
 
 // Shared helpers for the extra views
@@ -546,9 +707,9 @@ const viewHash = () => view === 'cars' ? location.pathname + location.search : v
 function setView(v){
   view = v;
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['compare', 'gap', 'records']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords();
+  if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   history.replaceState(null, '', viewHash());
 }
 
@@ -673,9 +834,11 @@ function renderRecords(){
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer]');
   if (!t) return;
   if (t.dataset.view) { setView(t.dataset.view); return; }
+  if (t.dataset.maker) { openMaker(t.dataset.maker); return; }
+  if (t.dataset.designer) { openDesigner(t.dataset.designer); return; }
   if (t.dataset.pick) { addCompare(+t.dataset.pick); renderCompare(); history.replaceState(null, '', viewHash()); document.querySelector('.pick')?.focus(); return; }
   if (t.dataset.unpick) { cmpIds = cmpIds.filter(i => i !== +t.dataset.unpick); renderCompare(); history.replaceState(null, '', viewHash()); return; }
   if (t.dataset.compare) { addCompare(+t.dataset.compare); $('#detail').close(); setView('compare'); window.scrollTo(0, 0); document.querySelector('.pick')?.focus(); return; }
@@ -695,7 +858,9 @@ $('#spin').addEventListener('click', () => { const list = current.length ? curre
 
 feature(pick(featurable)); render();
 const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
-const hv = location.hash.match(/^#(compare|gap|records)(?:=([\d,]+))?$/);
+const hm = location.hash.match(/^#maker-([a-z0-9-]+)$/); if (hm) openMaker(hm[1]);
+const hd = location.hash.match(/^#designer-(.+)$/); if (hd) openDesigner(decodeURIComponent(hd[1]));
+const hv = location.hash.match(/^#(compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
 if (hv) { if (hv[2]) cmpIds = hv[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3); setView(hv[1]); }
 </script>
 </body>

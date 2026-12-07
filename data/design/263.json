@@ -1,0 +1,38 @@
+{
+  "id": 263,
+  "name": "Formula Drift #13 Ford Mustang",
+  "designers": [
+    {
+      "name": "Justin Pawlak",
+      "role": "builder (built the 2016 S550 Roush Mustang drift car; does his own mechanical, fabrication and suspension design)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Formula D's release: 'Pawlak built a brand new S550-chassis Mustang' for 2016. FordMuscle: he developed the front suspension and steering geometry; Hometown Fabricating, Hot Line Performance and Anderson Composites made parts. Roush is credited as sponsor/parts supplier, not as builder."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house; Roush Performance is the main sponsor and supplied engine and bodywork parts (FordMuscle), but neither source says Roush built or designed the car."
+  },
+  "design_note": "Both sources credit Pawlak with building the car himself. No designer of the base S550 Mustang body was looked up; the record covers the drift build only, and the build documented is the 2016 season car.",
+  "sources": [
+    {
+      "url": "https://news.formulad.com/?p=21674",
+      "title": "ROUSH Performance Partners with Formula Drifter Justin Pawlak for 2016 Season",
+      "publisher": "Formula Drift",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.fordmuscle.com/?p=9275",
+      "title": "Justin Pawlak's Roush RS3 S550 Makes Waves On The Drift Scene",
+      "publisher": "FordMuscle",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

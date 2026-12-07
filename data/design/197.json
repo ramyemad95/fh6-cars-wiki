@@ -1,0 +1,50 @@
+{
+  "id": 197,
+  "name": "Ferrari F40",
+  "designers": [
+    {
+      "name": "Pietro Camardella",
+      "role": "designed the body, under Aldo Brovarone's supervision at Pininfarina",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia (F40 article, citing TopClassico, which could not be opened) and Wikipedia's Brovarone article ('with its designer Pietro Camardella'). Same-family sources, so single_source."
+    },
+    {
+      "name": "Aldo Brovarone",
+      "role": "supervised the body design (Pininfarina)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: Camardella designed it 'under the supervision of' Brovarone. Brovarone page: he 'collaborated on the 1987 Ferrari F40'."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: 'an entirely new design by Pininfarina'."
+  },
+  "design_note": "Wikipedia says the F40 body was designed by Pietro Camardella under the supervision of Aldo Brovarone at Pininfarina. Ferrari's own page and the TopClassico source could not be opened, so nothing here is manufacturer-confirmed.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "title": "Ferrari F40",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aldo_Brovarone",
+      "title": "Aldo Brovarone",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

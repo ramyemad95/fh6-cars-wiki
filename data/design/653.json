@@ -1,0 +1,27 @@
+{
+  "id": 653,
+  "name": "Toyota Corolla SR5",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "No individual body designer was found. Toyota names Shiro Sasaki as chief engineer of the second- and third-generation Corolla; Wikipedia lists him in the designer field with '(1967)', but his Toyota title is chief engineer, so he is not recorded as a designer.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/corolla50th/message/sasaki/",
+      "title": "Shiro Sasaki, Chief Engineer for the 2nd and 3rd generation Corolla",
+      "publisher": "Toyota",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E20)",
+      "title": "Toyota Corolla (E20)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

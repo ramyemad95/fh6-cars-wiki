@@ -1,0 +1,47 @@
+{
+  "id": 370,
+  "name": "Lamborghini Miura P400",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "designer of the body at Carrozzeria Bertone ('Credit for the design goes to Marcello Gandini at Carrozzeria Bertone')",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's catalogue text plus Wikipedia infobox (which cites Joe Sackey's Miura Bible)."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Lamborghini: 'The shape of the body, created by Carrozzeria Bertone'; RM Sotheby's lists it 'by Bertone'."
+  },
+  "design_note": "Lamborghini says the Miura's body was created by Carrozzeria Bertone. RM Sotheby's credits Marcello Gandini at Bertone. The mid-engine car itself was conceived by Lamborghini's young engineers working after hours (RM Sotheby's; Wikipedia names Dallara, Stanzani and Wallace).",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/miura",
+      "title": "Miura",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ve13/lots/r115-1967-lamborghini-miura-p400",
+      "title": "1967 Lamborghini Miura P400 by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+      "title": "Lamborghini Miura",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

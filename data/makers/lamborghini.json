@@ -1,0 +1,199 @@
+{
+  "slug": "lamborghini",
+  "name": "Lamborghini",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1963",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Established 7 May 1963 (Lamborghini.com, Wikipedia)."
+  },
+  "founders": {
+    "value": [
+      "Ferruccio Lamborghini"
+    ],
+    "confidence": "verified",
+    "sources": [
+      1,
+      2
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Sant'Agata Bolognese, Italy",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Wikipedia lists Revuelto, Temerario and Urus in production as of 2026."
+  },
+  "parent_now": {
+    "value": "Audi AG (Volkswagen Group)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Lamborghini.com: part of the Audi-Volkswagen Group since 1998; Wikipedia lists Audi AG as owner."
+  },
+  "ownership": [
+    {
+      "owner": "Ferruccio Lamborghini",
+      "from": 1963,
+      "to": 1972,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Sold 51% to Georges-Henri Rossetti in 1972."
+    },
+    {
+      "owner": "Georges-Henri Rossetti and René Leimer",
+      "from": 1972,
+      "to": 1978,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini.com: Ferruccio retired in 1974 and Rossetti and Leimer took over management. Wikipedia: bankrupt in 1978 (its ownership table says 1977)."
+    },
+    {
+      "owner": "Mimran brothers (Jean-Claude and Patrick Mimran)",
+      "from": 1981,
+      "to": 1987,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini.com says the Mimran Group acquired the company in 1981; Wikipedia says receivership under the Mimrans from 1980 and purchased out of receivership by 1984."
+    },
+    {
+      "owner": "Chrysler Corporation",
+      "from": 1987,
+      "to": 1994,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    {
+      "owner": "MegaTech (Indonesian investment fund)",
+      "from": 1994,
+      "to": 1998,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini.com: MegaTech held the majority until 1998. Wikipedia: sold to MegaTech in 1994, then to Mycom Setdco and V'Power in 1995."
+    },
+    {
+      "owner": "Mycom Setdco and V'Power Corporation",
+      "from": 1995,
+      "to": 1998,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia only; Lamborghini.com does not mention them."
+    },
+    {
+      "owner": "Audi AG (Volkswagen Group)",
+      "from": 1998,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1963,
+      "fact": "Ferruccio Lamborghini, already a maker of tractors, boilers and air conditioners, founded Automobili Lamborghini at Sant'Agata Bolognese.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "year": 1963,
+      "fact": "The first car, the Franco Scaglione-designed 350 GTV, debuted at the Turin show; Touring then refined it into the production 350 GT.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "The Miura debuted at the Geneva show and became known as the first supercar.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1972,
+      "fact": "Ferruccio sold 51% to Georges-Henri Rossetti and retired from the business by 1974.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1987,
+      "fact": "Chrysler bought Lamborghini from the Mimran Group, and the Diablo was completed under US management.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "Lamborghini joined the Audi-Volkswagen Group.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Lamborghini was founded in 1963 by tractor maker Ferruccio Lamborghini at Sant'Agata Bolognese. After selling up in the 1970s it passed through several owners, including Chrysler, and has belonged to Audi and the Volkswagen Group since 1998.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/milestones",
+      "title": "History: milestones",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.lamborghini.com/en-en/history/company",
+      "title": "Company history",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini",
+      "title": "Lamborghini",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

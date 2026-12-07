@@ -1,0 +1,45 @@
+{
+  "id": 287,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "Daisuke Tsutamori",
+      "role": "designer (listed as designer of the FK8 Civic Type R)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Only Wikipedia's infobox for the FK8 names him; its Honda citation returned 404 and the evo interview (a Civic hatchback prototype) does not mention the Type R. Wikipedia gives no role word."
+    }
+  ],
+  "design_house": {
+    "value": "Honda R&D Design Center (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Red Dot lists the in-house Honda R&D Design Center, Wako, for the current Type R (a later generation); in-house for FK8 is not independently stated."
+  },
+  "design_note": "Honda's in-house design team made the car. Wikipedia names Daisuke Tsutamori as designer and Hideki Kakinuma as project leader; Kakinuma is a project leader, not a designer, so he is not listed above.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.red-dot.org/project/civic-type-r-64072",
+      "title": "Civic Type R",
+      "publisher": "Red Dot",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic/17352/honda-civic-hatchback-prototype-evo-talks-to-designer-daisuke-tsutamori",
+      "title": "Honda Civic hatchback prototype: evo talks to designer Daisuke Tsutamori",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

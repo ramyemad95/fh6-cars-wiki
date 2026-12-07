@@ -1,0 +1,55 @@
+{
+  "id": 23,
+  "name": "AMG Transport Dynamics M12S Warthog CST",
+  "designers": [
+    {
+      "name": "Marcus Lehto",
+      "role": "creator of the Warthog (Halo franchise vehicle)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed under 'creator' in Wikipedia's Warthog infobox. This credits the original Halo vehicle, not the CST variant."
+    },
+    {
+      "name": "Jaime Griesemer",
+      "role": "creator of the Warthog (Halo franchise vehicle); designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox spells it 'Jamie', its article text 'Jaime'; the text spelling is used. The article calls him 'Designer Jaime Griesemer'."
+    },
+    {
+      "name": "Eric Nylund",
+      "role": "creator of the Warthog (Halo franchise vehicle)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed under 'creator' in Wikipedia's infobox only."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Fictional vehicle; the in-game maker 'AMG Transport Dynamics' is an invented company."
+  },
+  "design_note": "Imaginary vehicle. Wikipedia credits Lehto, Griesemer and Nylund as creators of the Halo Warthog, which began as a tank concept before becoming the jeep. The Forza Horizon 3 release describes the CST as a civilian alternative to the military M12; it names no individual designers of the CST.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Warthog_(Halo)",
+      "title": "Warthog (Halo)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://web.archive.org/web/20161005132154/http://www.forzamotorsport.net:80/en-us/news/FH3_GoneGold",
+      "title": "Forza Horizon 3 Has Gone Gold",
+      "publisher": "Forza Motorsport (archived)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

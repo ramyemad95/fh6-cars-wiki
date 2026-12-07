@@ -1,0 +1,62 @@
+{
+  "id": 6,
+  "name": "Acura NSX Type S",
+  "designers": [
+    {
+      "name": "Michelle Christensen",
+      "role": "exterior design lead / led the exterior styling (second-generation NSX)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Designboom says she 'led the exterior styling for the second-generation Acura NSX'; Wikipedia's infobox lists her for the production version. The Type S keeps this body with changes."
+    },
+    {
+      "name": "Dai Hara",
+      "role": "exterior designer (NSX Type S)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura's Type S release quotes 'exterior designer Dai Hara' on the Type S; Wikipedia's infobox also lists him as Type S exterior."
+    },
+    {
+      "name": "Jun Goto and Toshinobu Minami",
+      "role": "named as designers in Wikipedia infobox (initial design; cited to a US design patent and an Automotive News article, neither opened)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia only; the cited patent was not opened, so the role is not checked."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Honda/Acura. Wikipedia: initial design at Honda's design center in Wako, Japan, then evolved into the production car by the Acura Design Studio in Los Angeles."
+  },
+  "design_note": "Wikipedia says the second-generation NSX's initial design came from Honda's design center in Wako, Japan, and was developed into the production car at the Acura Design Studio in Los Angeles. Acura's release credits exterior designer Dai Hara for the Type S.",
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/nsx-type-s-defined-new-video-highlights-development-of-limited-production-600-hp-acura-supercar",
+      "title": "NSX Type S Defined: New Video Highlights Development of Limited Production 600 hp Acura Supercar",
+      "publisher": "Acura Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.designboom.com/technology/michelle-christensen-acura-nsx-interview-03-31-2015/",
+      "title": "Interview with Acura NSX exterior designer, Michelle Christensen",
+      "publisher": "designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "title": "Honda NSX (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

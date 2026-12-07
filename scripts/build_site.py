@@ -86,6 +86,16 @@ def position(v):
     return 'Unknown'
 
 IMAGES = json.load(open(os.path.join(ROOT, 'data', 'images.json')))
+DESIGN = {}
+for f in glob.glob(os.path.join(ROOT, 'data', 'design', '*.json')):
+    d = json.load(open(f)); DESIGN[d['id']] = d
+MAKER_MAP = json.load(open(os.path.join(ROOT, 'data', 'makers_map.json')))
+MAKE_SLUG = {m: e['slug'] for e in MAKER_MAP for m in e['record_makes']}
+MAKERS = []
+for e in MAKER_MAP:
+    f = os.path.join(ROOT, 'data', 'makers', e['slug'] + '.json')
+    rec = json.load(open(f)) if os.path.exists(f) else None
+    MAKERS.append(dict(slug=e['slug'], name=e['name'], car_ids=e['car_ids'], record=rec))
 RARITY = {'barn': 'Barn Find', 'treasure': 'Treasure Car'}
 def pi_class(pi):
     pi = num(pi)
@@ -123,7 +133,7 @@ for b in base:
         value=b['value_cr'], wiki=b['wiki_url'], ingame=ig, unobtainable=b.get('unobtainable', False),
         img=(IMAGES.get(str(b['id'])) or {}).get('thumb'), img_page=(IMAGES.get(str(b['id'])) or {}).get('page'),
         stats={k: num(v) for k, v in b['fh6_stats'].items() if k != 'pi'},
-        researched=bool(r), record=r,
+        researched=bool(r), record=r, design=DESIGN.get(b['id']), maker=MAKE_SLUG.get(r['make']) if r else None,
         cats=dict(kind=(r['classification']['kind'].replace('_', ' ') if r else 'not researched yet'),
                   engine=et, aspiration=asp, power=power_band(hp), ptw=ptw_band(ptw), drivetrain=dt, position=pos,
                   decade=f"{(b['year'] // 10) * 10}s" if isinstance(b['year'], int) and b['year'] < 2100 else 'Future / fictional',
@@ -136,5 +146,6 @@ for b in base:
 os.makedirs(os.path.join(ROOT, 'site'), exist_ok=True)
 tpl = open(os.path.join(ROOT, 'site', 'template.html')).read()
 html = tpl.replace('/*__DATA__*/null', json.dumps(cars, ensure_ascii=False).replace('</', '<\\/'))
+html = html.replace('/*__MAKERS__*/null', json.dumps(MAKERS, ensure_ascii=False).replace('</', '<\\/'))
 open(os.path.join(ROOT, 'site', 'index.html'), 'w').write(html)
-print(f'{len(cars)} cars, {sum(c["researched"] for c in cars)} researched -> site/index.html')
+print(f'{len(cars)} cars, {sum(c["researched"] for c in cars)} researched, {len(DESIGN)} design records, {sum(1 for m in MAKERS if m["record"])}/{len(MAKERS)} makers -> site/index.html')

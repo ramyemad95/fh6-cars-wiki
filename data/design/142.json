@@ -1,0 +1,55 @@
+{
+  "id": 142,
+  "name": "DeBerti Toyota Tacoma TRD 'The Performance Truck'",
+  "designers": [
+    {
+      "name": "Brad DeBerti",
+      "role": "builder; owner and driver",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Turn 14 calls him owner and driver ('wheelman') of The Performance Truck and says it was 'designed and built in-house by the DeBerti crew'; TFLtruck credits him as builder."
+    },
+    {
+      "name": "Doug DeBerti",
+      "role": "builder (layout design with Brad and the crew)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Turn 14 says Doug and Brad spent six months on the layout design with the crew."
+    }
+  ],
+  "design_house": {
+    "value": "DeBerti (in-house crew)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Turn 14: designed and built in-house by the DeBerti crew; they also designed a wide body kit, which Advanced Fiberworks laid up."
+  },
+  "design_note": "Turn 14 says The Performance Truck was designed and built in-house by the DeBerti crew, with a body kit designed by DeBerti and produced by Advanced Fiberworks. No source found names a designer of the base 2019 Tacoma body.",
+  "sources": [
+    {
+      "url": "https://news.turn14.com/2022/03/10/brad-debertis-widebody-tacoma-unleashes-900hp-of-nascar-v8-fury/",
+      "title": "Brad DeBerti's Widebody Tacoma Unleashes 900hp of NASCAR V8 Fury",
+      "publisher": "Turn 14 Distribution",
+      "type": "other"
+    },
+    {
+      "url": "http://tfltruck.com/2019/11/this-may-be-the-wildest-toyota-tacoma-ever-created-sema/",
+      "title": "This may be the wildest Toyota Tacoma ever created (SEMA)",
+      "publisher": "TFLtruck",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/31647/you-wont-find-a-crazier-toyota-tacoma-than-this-nascar-engined-widebody-show-truck",
+      "title": "You Won't Find a Crazier Toyota Tacoma Than This NASCAR-Engined Widebody Show Truck",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

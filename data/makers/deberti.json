@@ -1,0 +1,96 @@
+{
+  "slug": "deberti",
+  "name": "DeBerti",
+  "kind": "custom_builder",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No founding year found; deberti.com says only that the name goes back 25+ years of one-off machined aluminum parts."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "deberti.com credits Brad and Doug DeBerti as the people behind the brand, but no page opened says who founded it."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No page opened gives the shop's city."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "An April 2026 trade article describes DeBerti Inc. as a custom vehicle builder announcing a new exhaust partner."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent family business; no parent named."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 2022,
+      "fact": "Turn 14 says Doug DeBerti, Brad's father, founded the accessories company Trenz and is known for building unique vehicles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "The DeBerti crew designed and built The Performance Truck, a Tacoma with a TRD NASCAR V8, in-house.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2026,
+      "fact": "A trade article says DeBerti has created custom vehicles featured in the Forza racing franchise.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "Brad and Doug DeBerti are described as co-hosts of the show Twin Turbos; a DeBerti Designs Transformer build appeared at SEMA 2018.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "summary": "DeBerti is a family custom-vehicle builder run by Doug and Brad DeBerti, known for show and drift builds such as The Performance Truck and for cars featured in Forza. Little else about its founding or location was found in the sources opened.",
+  "sources": [
+    {
+      "url": "https://news.turn14.com/2022/03/10/brad-debertis-widebody-tacoma-unleashes-900hp-of-nascar-v8-fury/",
+      "title": "Brad DeBerti's Widebody Tacoma Unleashes 900hp of NASCAR V8 Fury",
+      "publisher": "Turn 14 Distribution",
+      "type": "other"
+    },
+    {
+      "url": "https://theshopmag.com/news/awe-named-official-exhaust-partner-for-custom-vehicle-builder-deberti-inc/",
+      "title": "AWE named official exhaust partner for custom vehicle builder DeBerti Inc.",
+      "publisher": "The SHOP",
+      "type": "press"
+    },
+    {
+      "url": "https://deberti.com/blogs/blog-1",
+      "title": "Our Legacy",
+      "publisher": "DeBerti",
+      "type": "other"
+    },
+    {
+      "url": "https://theengineblock.com/brad-deberti-dream-big-or-go-home/",
+      "title": "Brad DeBerti: Dream Big or Go Home",
+      "publisher": "The Engine Block",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

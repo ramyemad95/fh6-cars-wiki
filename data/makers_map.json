@@ -1,0 +1,1547 @@
+[
+ {
+  "name": "AMG Transport Dynamics",
+  "slug": "amg-transport-dynamics",
+  "record_makes": [
+   "AMG Transport Dynamics"
+  ],
+  "car_ids": [
+   23
+  ]
+ },
+ {
+  "name": "Abarth",
+  "slug": "abarth",
+  "record_makes": [
+   "Abarth"
+  ],
+  "car_ids": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "name": "Acura",
+  "slug": "acura",
+  "record_makes": [
+   "Acura"
+  ],
+  "car_ids": [
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ {
+  "name": "Alfa Romeo",
+  "slug": "alfa-romeo",
+  "record_makes": [
+   "Alfa Romeo"
+  ],
+  "car_ids": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ {
+  "name": "Alumicraft",
+  "slug": "alumicraft",
+  "record_makes": [
+   "Alumicraft"
+  ],
+  "car_ids": [
+   20,
+   21,
+   22
+  ]
+ },
+ {
+  "name": "Apollo",
+  "slug": "apollo",
+  "record_makes": [
+   "Apollo"
+  ],
+  "car_ids": [
+   24
+  ]
+ },
+ {
+  "name": "Ariel",
+  "slug": "ariel",
+  "record_makes": [
+   "Ariel"
+  ],
+  "car_ids": [
+   25,
+   26
+  ]
+ },
+ {
+  "name": "Aston Martin",
+  "slug": "aston-martin",
+  "record_makes": [
+   "Aston Martin"
+  ],
+  "car_ids": [
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ]
+ },
+ {
+  "name": "Audi",
+  "slug": "audi",
+  "record_makes": [
+   "Audi"
+  ],
+  "car_ids": [
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ]
+ },
+ {
+  "name": "Austin-Healey",
+  "slug": "austin-healey",
+  "record_makes": [
+   "Austin-Healey"
+  ],
+  "car_ids": [
+   61
+  ]
+ },
+ {
+  "name": "Autozam",
+  "slug": "autozam",
+  "record_makes": [
+   "Autozam"
+  ],
+  "car_ids": [
+   62
+  ]
+ },
+ {
+  "name": "BAC",
+  "slug": "bac",
+  "record_makes": [
+   "BAC"
+  ],
+  "car_ids": [
+   63
+  ]
+ },
+ {
+  "name": "BMW",
+  "slug": "bmw",
+  "record_makes": [
+   "BMW"
+  ],
+  "car_ids": [
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   260,
+   270
+  ]
+ },
+ {
+  "name": "Bentley",
+  "slug": "bentley",
+  "record_makes": [
+   "Bentley"
+  ],
+  "car_ids": [
+   64,
+   65,
+   66
+  ]
+ },
+ {
+  "name": "Buick",
+  "slug": "buick",
+  "record_makes": [
+   "Buick"
+  ],
+  "car_ids": [
+   97
+  ]
+ },
+ {
+  "name": "Cadillac",
+  "slug": "cadillac",
+  "record_makes": [
+   "Cadillac"
+  ],
+  "car_ids": [
+   98,
+   99,
+   100,
+   101,
+   102
+  ]
+ },
+ {
+  "name": "Can-Am",
+  "slug": "can-am",
+  "record_makes": [
+   "Can-Am"
+  ],
+  "car_ids": [
+   103
+  ]
+ },
+ {
+  "name": "Casey Currie Motorsports",
+  "slug": "casey-currie-motorsports",
+  "record_makes": [
+   "Casey Currie Motorsports"
+  ],
+  "car_ids": [
+   104
+  ]
+ },
+ {
+  "name": "Chevrolet",
+  "slug": "chevrolet",
+  "record_makes": [
+   "Chevrolet"
+  ],
+  "car_ids": [
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   264
+  ]
+ },
+ {
+  "name": "Citroën",
+  "slug": "citroen",
+  "record_makes": [
+   "Citroën"
+  ],
+  "car_ids": [
+   134,
+   135
+  ]
+ },
+ {
+  "name": "Datsun",
+  "slug": "datsun",
+  "record_makes": [
+   "Datsun"
+  ],
+  "car_ids": [
+   136,
+   137,
+   138,
+   139,
+   140,
+   141
+  ]
+ },
+ {
+  "name": "De Tomaso",
+  "slug": "de-tomaso",
+  "record_makes": [
+   "De Tomaso"
+  ],
+  "car_ids": [
+   148
+  ]
+ },
+ {
+  "name": "DeBerti",
+  "slug": "deberti",
+  "record_makes": [
+   "DeBerti"
+  ],
+  "car_ids": [
+   142,
+   143,
+   144,
+   145,
+   146
+  ]
+ },
+ {
+  "name": "DeLorean",
+  "slug": "delorean",
+  "record_makes": [
+   "DeLorean"
+  ],
+  "car_ids": [
+   147
+  ]
+ },
+ {
+  "name": "Dodge",
+  "slug": "dodge",
+  "record_makes": [
+   "Dodge"
+  ],
+  "car_ids": [
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   267
+  ]
+ },
+ {
+  "name": "Eunos",
+  "slug": "eunos",
+  "record_makes": [
+   "Eunos"
+  ],
+  "car_ids": [
+   165
+  ]
+ },
+ {
+  "name": "Exomotive",
+  "slug": "exomotive",
+  "record_makes": [
+   "Exomotive"
+  ],
+  "car_ids": [
+   166
+  ]
+ },
+ {
+  "name": "FIAT",
+  "slug": "fiat",
+  "record_makes": [
+   "FIAT"
+  ],
+  "car_ids": [
+   205
+  ]
+ },
+ {
+  "name": "Ferrari",
+  "slug": "ferrari",
+  "record_makes": [
+   "Ferrari"
+  ],
+  "car_ids": [
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   266
+  ]
+ },
+ {
+  "name": "Ford",
+  "slug": "ford",
+  "record_makes": [
+   "Ford"
+  ],
+  "car_ids": [
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   263
+  ]
+ },
+ {
+  "name": "Ford (FPV)",
+  "slug": "ford-fpv",
+  "record_makes": [
+   "Ford (FPV)"
+  ],
+  "car_ids": [
+   228
+  ]
+ },
+ {
+  "name": "Funco Motorsports",
+  "slug": "funco-motorsports",
+  "record_makes": [
+   "Funco Motorsports"
+  ],
+  "car_ids": [
+   271
+  ]
+ },
+ {
+  "name": "GMC",
+  "slug": "gmc",
+  "record_makes": [
+   "GMC"
+  ],
+  "car_ids": [
+   273,
+   274,
+   275,
+   276
+  ]
+ },
+ {
+  "name": "GR (Toyota Gazoo Racing)",
+  "slug": "gr-toyota-gazoo-racing",
+  "record_makes": [
+   "GR (Toyota Gazoo Racing)"
+  ],
+  "car_ids": [
+   278
+  ]
+ },
+ {
+  "name": "Ginetta",
+  "slug": "ginetta",
+  "record_makes": [
+   "Ginetta"
+  ],
+  "car_ids": [
+   272
+  ]
+ },
+ {
+  "name": "Gordon Murray Automotive",
+  "slug": "gordon-murray-automotive",
+  "record_makes": [
+   "Gordon Murray Automotive"
+  ],
+  "car_ids": [
+   277
+  ]
+ },
+ {
+  "name": "HSV",
+  "slug": "hsv",
+  "record_makes": [
+   "HSV"
+  ],
+  "car_ids": [
+   262,
+   315,
+   316
+  ]
+ },
+ {
+  "name": "Hennessey",
+  "slug": "hennessey",
+  "record_makes": [
+   "Hennessey"
+  ],
+  "car_ids": [
+   279,
+   280,
+   281
+  ]
+ },
+ {
+  "name": "Hillman",
+  "slug": "hillman",
+  "record_makes": [
+   "Hillman"
+  ],
+  "car_ids": [
+   282
+  ]
+ },
+ {
+  "name": "Holden",
+  "slug": "holden",
+  "record_makes": [
+   "Holden"
+  ],
+  "car_ids": [
+   283,
+   284
+  ]
+ },
+ {
+  "name": "Honda",
+  "slug": "honda",
+  "record_makes": [
+   "Honda"
+  ],
+  "car_ids": [
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   683,
+   684
+  ]
+ },
+ {
+  "name": "Hyundai",
+  "slug": "hyundai",
+  "record_makes": [
+   "Hyundai"
+  ],
+  "car_ids": [
+   317,
+   318,
+   319,
+   320,
+   321
+  ]
+ },
+ {
+  "name": "Jaguar",
+  "slug": "jaguar",
+  "record_makes": [
+   "Jaguar"
+  ],
+  "car_ids": [
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331
+  ]
+ },
+ {
+  "name": "Jeep",
+  "slug": "jeep",
+  "record_makes": [
+   "Jeep"
+  ],
+  "car_ids": [
+   332,
+   333,
+   334,
+   335
+  ]
+ },
+ {
+  "name": "Jimco",
+  "slug": "jimco",
+  "record_makes": [
+   "Jimco"
+  ],
+  "car_ids": [
+   336,
+   337
+  ]
+ },
+ {
+  "name": "KTM",
+  "slug": "ktm",
+  "record_makes": [
+   "KTM"
+  ],
+  "car_ids": [
+   345
+  ]
+ },
+ {
+  "name": "Koenigsegg",
+  "slug": "koenigsegg",
+  "record_makes": [
+   "Koenigsegg"
+  ],
+  "car_ids": [
+   338,
+   339,
+   340,
+   341,
+   342,
+   343,
+   344
+  ]
+ },
+ {
+  "name": "Lamborghini",
+  "slug": "lamborghini",
+  "record_makes": [
+   "Lamborghini"
+  ],
+  "car_ids": [
+   346,
+   347,
+   348,
+   349,
+   350,
+   351,
+   352,
+   353,
+   354,
+   355,
+   356,
+   357,
+   358,
+   359,
+   360,
+   361,
+   362,
+   363,
+   364,
+   365,
+   366,
+   367,
+   368,
+   369,
+   370
+  ]
+ },
+ {
+  "name": "Lancia",
+  "slug": "lancia",
+  "record_makes": [
+   "Lancia"
+  ],
+  "car_ids": [
+   371,
+   372,
+   373,
+   374
+  ]
+ },
+ {
+  "name": "Land Rover",
+  "slug": "land-rover",
+  "record_makes": [
+   "Land Rover"
+  ],
+  "car_ids": [
+   375,
+   376,
+   377
+  ]
+ },
+ {
+  "name": "Lexus",
+  "slug": "lexus",
+  "record_makes": [
+   "Lexus"
+  ],
+  "car_ids": [
+   378,
+   379,
+   380,
+   381,
+   382
+  ]
+ },
+ {
+  "name": "Lincoln",
+  "slug": "lincoln",
+  "record_makes": [
+   "Lincoln"
+  ],
+  "car_ids": [
+   383
+  ]
+ },
+ {
+  "name": "Lotus",
+  "slug": "lotus",
+  "record_makes": [
+   "Lotus"
+  ],
+  "car_ids": [
+   384,
+   385,
+   386,
+   387,
+   388,
+   389,
+   390,
+   391
+  ]
+ },
+ {
+  "name": "Lucid",
+  "slug": "lucid",
+  "record_makes": [
+   "Lucid"
+  ],
+  "car_ids": [
+   392
+  ]
+ },
+ {
+  "name": "MG",
+  "slug": "mg",
+  "record_makes": [
+   "MG"
+  ],
+  "car_ids": [
+   456
+  ]
+ },
+ {
+  "name": "MINI",
+  "slug": "mini",
+  "record_makes": [
+   "MINI"
+  ],
+  "car_ids": [
+   457,
+   458,
+   459,
+   460,
+   461
+  ]
+ },
+ {
+  "name": "Maserati",
+  "slug": "maserati",
+  "record_makes": [
+   "Maserati"
+  ],
+  "car_ids": [
+   393,
+   394,
+   395,
+   396
+  ]
+ },
+ {
+  "name": "Mazda",
+  "slug": "mazda",
+  "record_makes": [
+   "Mazda"
+  ],
+  "car_ids": [
+   265,
+   397,
+   398,
+   399,
+   400,
+   401,
+   402,
+   403,
+   404,
+   405,
+   406,
+   407,
+   408,
+   409,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416
+  ]
+ },
+ {
+  "name": "McLaren",
+  "slug": "mclaren",
+  "record_makes": [
+   "McLaren"
+  ],
+  "car_ids": [
+   417,
+   418,
+   419,
+   420,
+   421,
+   422,
+   423,
+   424,
+   425,
+   426,
+   427,
+   428,
+   429
+  ]
+ },
+ {
+  "name": "Mercedes-AMG",
+  "slug": "mercedes-amg",
+  "record_makes": [
+   "Mercedes-AMG"
+  ],
+  "car_ids": [
+   430,
+   431,
+   432,
+   433,
+   434,
+   435,
+   436,
+   437,
+   438,
+   439,
+   440
+  ]
+ },
+ {
+  "name": "Mercedes-Benz",
+  "slug": "mercedes-benz",
+  "record_makes": [
+   "Mercedes-Benz"
+  ],
+  "car_ids": [
+   441,
+   442,
+   443,
+   444,
+   445,
+   446,
+   447,
+   448,
+   449,
+   450,
+   451,
+   452,
+   453
+  ]
+ },
+ {
+  "name": "Meyers Manx",
+  "slug": "meyers-manx",
+  "record_makes": [
+   "Meyers",
+   "Meyers Manx"
+  ],
+  "car_ids": [
+   454,
+   455
+  ]
+ },
+ {
+  "name": "Mitsubishi",
+  "slug": "mitsubishi",
+  "record_makes": [
+   "Mitsubishi"
+  ],
+  "car_ids": [
+   462,
+   463,
+   464,
+   465,
+   466,
+   467,
+   468,
+   469,
+   470,
+   471,
+   472,
+   473,
+   474,
+   475
+  ]
+ },
+ {
+  "name": "Nissan",
+  "slug": "nissan",
+  "record_makes": [
+   "Nissan"
+  ],
+  "car_ids": [
+   258,
+   268,
+   476,
+   477,
+   478,
+   479,
+   480,
+   481,
+   482,
+   483,
+   484,
+   485,
+   486,
+   487,
+   488,
+   489,
+   490,
+   491,
+   492,
+   493,
+   494,
+   495,
+   496,
+   497,
+   498,
+   499,
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511,
+   512,
+   513,
+   514,
+   515,
+   516,
+   517,
+   518,
+   685,
+   686
+  ]
+ },
+ {
+  "name": "Noble",
+  "slug": "noble",
+  "record_makes": [
+   "Noble"
+  ],
+  "car_ids": [
+   519
+  ]
+ },
+ {
+  "name": "Opel",
+  "slug": "opel",
+  "record_makes": [
+   "Opel"
+  ],
+  "car_ids": [
+   520
+  ]
+ },
+ {
+  "name": "Pagani",
+  "slug": "pagani",
+  "record_makes": [
+   "Pagani"
+  ],
+  "car_ids": [
+   521,
+   522,
+   523,
+   524
+  ]
+ },
+ {
+  "name": "Peel",
+  "slug": "peel",
+  "record_makes": [
+   "Peel"
+  ],
+  "car_ids": [
+   525,
+   526
+  ]
+ },
+ {
+  "name": "Penhall",
+  "slug": "penhall",
+  "record_makes": [
+   "Penhall"
+  ],
+  "car_ids": [
+   527
+  ]
+ },
+ {
+  "name": "Peugeot",
+  "slug": "peugeot",
+  "record_makes": [
+   "Peugeot"
+  ],
+  "car_ids": [
+   528,
+   529,
+   530
+  ]
+ },
+ {
+  "name": "Plymouth",
+  "slug": "plymouth",
+  "record_makes": [
+   "Plymouth"
+  ],
+  "car_ids": [
+   531,
+   532,
+   533
+  ]
+ },
+ {
+  "name": "Polaris",
+  "slug": "polaris",
+  "record_makes": [
+   "Polaris"
+  ],
+  "car_ids": [
+   534,
+   535
+  ]
+ },
+ {
+  "name": "Pontiac",
+  "slug": "pontiac",
+  "record_makes": [
+   "Pontiac"
+  ],
+  "car_ids": [
+   536,
+   537
+  ]
+ },
+ {
+  "name": "Porsche",
+  "slug": "porsche",
+  "record_makes": [
+   "Porsche"
+  ],
+  "car_ids": [
+   538,
+   539,
+   540,
+   541,
+   542,
+   543,
+   544,
+   545,
+   546,
+   547,
+   548,
+   549,
+   550,
+   551,
+   552,
+   553,
+   554,
+   555,
+   556,
+   557,
+   558,
+   559,
+   560,
+   561,
+   562,
+   563,
+   564,
+   565,
+   566,
+   567,
+   568,
+   569,
+   570,
+   571,
+   572,
+   687
+  ]
+ },
+ {
+  "name": "RJ Anderson",
+  "slug": "rj-anderson",
+  "record_makes": [
+   "RJ Anderson"
+  ],
+  "car_ids": [
+   586,
+   587
+  ]
+ },
+ {
+  "name": "Radical",
+  "slug": "radical",
+  "record_makes": [
+   "Radical"
+  ],
+  "car_ids": [
+   573
+  ]
+ },
+ {
+  "name": "Ram",
+  "slug": "ram",
+  "record_makes": [
+   "Ram"
+  ],
+  "car_ids": [
+   574
+  ]
+ },
+ {
+  "name": "Reliant",
+  "slug": "reliant",
+  "record_makes": [
+   "Reliant"
+  ],
+  "car_ids": [
+   575
+  ]
+ },
+ {
+  "name": "Renault",
+  "slug": "renault",
+  "record_makes": [
+   "Renault"
+  ],
+  "car_ids": [
+   576,
+   577,
+   578,
+   579,
+   580,
+   581,
+   582,
+   583
+  ]
+ },
+ {
+  "name": "Rimac",
+  "slug": "rimac",
+  "record_makes": [
+   "Rimac"
+  ],
+  "car_ids": [
+   584
+  ]
+ },
+ {
+  "name": "Rivian",
+  "slug": "rivian",
+  "record_makes": [
+   "Rivian"
+  ],
+  "car_ids": [
+   585
+  ]
+ },
+ {
+  "name": "SIERRA Cars",
+  "slug": "sierra-cars",
+  "record_makes": [
+   "SIERRA Cars"
+  ],
+  "car_ids": [
+   593,
+   594,
+   595
+  ]
+ },
+ {
+  "name": "SRT",
+  "slug": "srt",
+  "record_makes": [
+   "SRT"
+  ],
+  "car_ids": [
+   596
+  ]
+ },
+ {
+  "name": "Saleen",
+  "slug": "saleen",
+  "record_makes": [
+   "Saleen"
+  ],
+  "car_ids": [
+   588,
+   589
+  ]
+ },
+ {
+  "name": "Schuppan",
+  "slug": "schuppan",
+  "record_makes": [
+   "Schuppan"
+  ],
+  "car_ids": [
+   590
+  ]
+ },
+ {
+  "name": "Shelby",
+  "slug": "shelby",
+  "record_makes": [
+   "Shelby"
+  ],
+  "car_ids": [
+   591,
+   592
+  ]
+ },
+ {
+  "name": "Subaru",
+  "slug": "subaru",
+  "record_makes": [
+   "Subaru"
+  ],
+  "car_ids": [
+   597,
+   598,
+   599,
+   600,
+   601,
+   602,
+   603,
+   604,
+   605,
+   606,
+   607,
+   608,
+   609,
+   610,
+   611,
+   612,
+   613,
+   614,
+   615,
+   616,
+   688
+  ]
+ },
+ {
+  "name": "TVR",
+  "slug": "tvr",
+  "record_makes": [
+   "TVR"
+  ],
+  "car_ids": [
+   657,
+   658,
+   659
+  ]
+ },
+ {
+  "name": "Toyota",
+  "slug": "toyota",
+  "record_makes": [
+   "Toyota"
+  ],
+  "car_ids": [
+   259,
+   261,
+   269,
+   617,
+   618,
+   619,
+   620,
+   621,
+   622,
+   623,
+   624,
+   625,
+   626,
+   627,
+   628,
+   629,
+   630,
+   631,
+   632,
+   633,
+   634,
+   635,
+   636,
+   637,
+   638,
+   639,
+   640,
+   641,
+   642,
+   643,
+   644,
+   645,
+   646,
+   647,
+   648,
+   649,
+   650,
+   651,
+   652,
+   653,
+   654,
+   655,
+   656,
+   682,
+   689
+  ]
+ },
+ {
+  "name": "Ultima",
+  "slug": "ultima",
+  "record_makes": [
+   "Ultima"
+  ],
+  "car_ids": [
+   660
+  ]
+ },
+ {
+  "name": "Vauxhall",
+  "slug": "vauxhall",
+  "record_makes": [
+   "Vauxhall"
+  ],
+  "car_ids": [
+   661
+  ]
+ },
+ {
+  "name": "Volkswagen",
+  "slug": "volkswagen",
+  "record_makes": [
+   "Volkswagen"
+  ],
+  "car_ids": [
+   662,
+   663,
+   664,
+   665,
+   666,
+   667,
+   668,
+   669,
+   670,
+   671,
+   672,
+   673,
+   674,
+   675,
+   676
+  ]
+ },
+ {
+  "name": "Volvo",
+  "slug": "volvo",
+  "record_makes": [
+   "Volvo"
+  ],
+  "car_ids": [
+   677
+  ]
+ },
+ {
+  "name": "Wuling",
+  "slug": "wuling",
+  "record_makes": [
+   "Wuling"
+  ],
+  "car_ids": [
+   678,
+   679,
+   680
+  ]
+ },
+ {
+  "name": "Zenvo",
+  "slug": "zenvo",
+  "record_makes": [
+   "Zenvo"
+  ],
+  "car_ids": [
+   681
+  ]
+ }
+]

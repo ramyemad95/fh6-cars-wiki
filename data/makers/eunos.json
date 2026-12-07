@@ -1,0 +1,127 @@
+{
+  "slug": "eunos",
+  "name": "Eunos",
+  "kind": "brand",
+  "founded": {
+    "value": "1989",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Mazda established the Eunos dealership channel in April 1989; the Eunos dealer network started business on 1 September 1989."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "A Mazda sales channel and marque; no individual founders named in the sources."
+  },
+  "origin": {
+    "value": "Japan",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Mazda's 100-year timeline: one of two new channels making a five-channel system in Japan (Wikipedia adds Australia from 1992)."
+  },
+  "status": {
+    "value": "brand retired (1996)",
+    "confidence": "verified",
+    "sources": [
+      2,
+      3
+    ],
+    "note": "Mazda: Eunos dealerships integrated into Mazda Anfini or Mazda dealerships in April 1996 (listed under 1996); Wikipedia: merged with Efini to become Mazda Efini in 1996."
+  },
+  "parent_now": {
+    "value": "Mazda",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Eunos was a Mazda marque for its whole life; the brand no longer exists."
+  },
+  "ownership": [
+    {
+      "owner": "Mazda",
+      "from": 1989,
+      "to": 1996,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1989,
+      "fact": "Mazda created the Eunos and Autozam channels to build a five-channel sales system in Japan, Eunos aimed at luxurious cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1989,
+      "fact": "The Eunos Roadster (sold elsewhere as the MX-5 / Miata) launched in September 1989 and was a big hit.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1989,
+      "fact": "Eunos 100 and Eunos 300 compact cars went on sale in November 1989; Eunos dealers also sold the Citroen BX.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "The fourth-generation Eunos Cosmo went on sale with a newly developed three-rotor rotary engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1996,
+      "fact": "Eunos dealerships were folded into Mazda Anfini or Mazda dealerships in April 1996.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "summary": "Eunos was Mazda's marque and dealer channel for Japan launched in 1989, best known for the Eunos Roadster, the Japanese-market MX-5. It was wound up in 1996 and its dealers merged into Mazda's other channels.",
+  "sources": [
+    {
+      "url": "https://www2.mazda.com/en/100th/virtual_museum/history/history006.html",
+      "title": "100 Years Timeline: 1980s",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.mazda.com/en/about/history/1980-1989/",
+      "title": "Mazda history 1980-1989",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.mazda.com/en/about/history/1990-1999/",
+      "title": "Mazda history 1990-1999",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eunos_(automobile)",
+      "title": "Eunos (automobile)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
