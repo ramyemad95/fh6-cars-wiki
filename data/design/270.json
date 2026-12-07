@@ -1,0 +1,47 @@
+{
+  "id": 270,
+  "name": "Formula Drift #98 BMW 325i",
+  "designers": [
+    {
+      "name": "Andy Hateley",
+      "role": "chassis designer and builder",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Hateley Motorsports' own page on the E30: 'Andy designed it [the chassis] to withstand a major crash and still be lightweight and easy to work on'; the page says he learned fabrication from nothing to build it."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "The team's own page says Andy Hateley designed and built the tube-frame chassis himself; it is a team claim, not independent press. No styling credit for the BMW E30 body was researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A one-off Formula Drift race car; no list price exists and none of the pages opened gives a purchase price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale result or valuation for this car or its chassis was found in the pages opened; asking prices and estimates are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hateleymotorsports.com/about-the-e30",
+      "title": "About the E30/E46",
+      "publisher": "Hateley Motorsports",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 269,
+  "name": "Formula Drift #34 Toyota Supra MkIV",
+  "designers": [
+    {
+      "name": "Dan Burkett",
+      "role": "builder (engine, built in his own shop)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "D Sport: 'All built by Dan in his shop, RAD Industries, the 2JZGTE...' with machining by Engine Supply."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "D Sport says Dan Burkett bought a naturally aspirated five-speed JZA80 Supra for $13,000 and built the twin-turbo 3,314 cc 2JZ-GTE himself at RAD Industries. No styling credit for the Supra body was researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A one-off Formula Drift race car; no list price exists. Burkett's $13,000 purchase of the donor road car is a used-car price for a different (naturally aspirated) car and is not used."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale result or valuation for this car or its chassis was found in the pages opened; asking prices and estimates are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://dsportmag.com/the-cars/features/rad-dans-1017-whp-toyota-supra/",
+      "title": "Rad Dan's 1,017 whp Toyota Supra",
+      "publisher": "D Sport",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

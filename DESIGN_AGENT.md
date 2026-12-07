@@ -21,10 +21,12 @@ Accuracy beats coverage: a null or empty list with a note is correct; a guessed 
    Other batches run at the same time: wait at least 5 seconds between requests to the same site (Wikipedia
    included). If a site answers 429 (too many requests), stop using it for this batch and use other sources.
    Write each record as soon as it is done, so finished work survives an interruption.
+   Keep any helper scripts or temp files in a scratch folder named after your batch (e.g. scratchpad/batch33/).
    Aggregators that convert currencies (e.g. The Classic Valuer, classic.com conversions) are not sources for a
    price: open the auction house's own result page and take its figure in its own currency.
    A price must be for the same version as the game car (body style, engine, generation); a different market
-   or model year is fine if `note` says so.
+   or model year is fine if `note` says so. If the game's version is unknown and
+   versions were priced differently, leave null and quote the figures in `note`.
    BMW Group Classic pages (bmwgroup-classic.com) carry an AI-generated notice: usable, but never enough for `verified`.
    Charity auctions are not prices. A person merely quoted or interviewed about a car's design is not its designer
    unless the source credits them; mention them in `design_note` instead.

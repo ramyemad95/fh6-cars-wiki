@@ -1,0 +1,54 @@
+{
+  "id": 259,
+  "name": "Formula Drift #151 Toyota GR Supra",
+  "designers": [
+    {
+      "name": "Papadakis Racing",
+      "role": "builder (team)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota's release says Papadakis Racing was 'one of the first to take on modifying the Supra's B58' engine for Formula Drift and built the car driven by Fredric Aasbo; Formula Drift's release names Stephan Papadakis as engine builder. A team, not an individual designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not a design house; built by Papadakis Racing."
+  },
+  "design_note": "A 2020 Toyota GR Supra (A90) modified by Papadakis Racing for Fredric Aasbo's Formula Drift Pro car, with the engine reworked to over 1,000 hp. The production Supra's designer was not researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car built by a race team, not sold; no price in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found; not a production car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/papadakis-formula-d-gr-supra-surges-toward-sema360-debut/",
+      "title": "Papadakis Formula D GR Supra Surges Toward SEMA360 Debut",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.formulad.com/?p=32339",
+      "title": "Papadakis Racing reveals dyno results for 2020 Toyota GR Supra engine project",
+      "publisher": "Formula Drift",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

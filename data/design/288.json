@@ -1,0 +1,63 @@
+{
+  "id": 288,
+  "name": "Honda S660 Alpha",
+  "designers": [
+    {
+      "name": "Ryo Sugiura",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Only Wikipedia's S660 infobox lists him ('designer = Ryo Sugiura'), citing a Wall Street Journal article (23 Oct 2013) that could not be opened. Honda's launch release and Toyo Keizai name no exterior designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda's release refers only to 'the design team'; no studio is named."
+  },
+  "design_note": "Toyo Keizai names Ryo Mukumoto as the S660's Large Project Leader (the youngest lead developer in Honda's history); as a project leader he is not listed as a designer. Honda's release credits 'the development team' and 'the design team' without names.",
+  "price": {
+    "new": {
+      "value": 2180000,
+      "currency": "JPY",
+      "year": 2015,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda release of 30 Mar 2015 (sales from 2 Apr 2015): S660 alpha, 6MT or CVT, 2,180,000 yen including 8% consumption tax; excludes insurance, other taxes and registration costs. The beta was 1,980,000 yen."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Production ended March 2022; no auction result or later list price for an alpha was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S660",
+      "title": "Honda S660",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/newsroom/news/2015/4150330eng-s660.html",
+      "title": "Honda to Begin Sales of All-New S660 Open-top Sports-type Mini-vehicle",
+      "publisher": "Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyokeizai.net/articles/print-tbt/65468",
+      "title": "Can Honda Make a Comeback with S660?",
+      "publisher": "Toyo Keizai",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

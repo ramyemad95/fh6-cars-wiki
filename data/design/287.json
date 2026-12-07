@@ -39,7 +39,33 @@
       "title": "Honda Civic hatchback prototype: evo talks to designer Daisuke Tsutamori",
       "publisher": "evo",
       "type": "press"
+    },
+    {
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-da358190e5894d52837b0d244072a618-2017-honda-civic-type-r-pricing-and-epa-data",
+      "title": "2017 Honda Civic Type R Pricing and EPA Data",
+      "publisher": "American Honda (Honda News)",
+      "type": "manufacturer"
     }
   ],
-  "researched_on": "2026-12-07"
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 33900,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "Honda release of 14 Jun 2017: MSRP of the 2017 Civic Type R 2.0L Turbo 6-speed manual, excluding tax, license, registration, options and the 875 USD destination charge. Matches the US/Canada-market car the game models."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Recent FK8 auction sales appeared only in aggregator listings (classic.com), which are not accepted sources; no auction house result page for a standard FK8 was opened."
+    }
+  }
 }

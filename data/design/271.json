@@ -1,0 +1,43 @@
+{
+  "id": 271,
+  "name": "Funco Motorsports F9",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named in the sources found"
+  },
+  "design_note": "Funco's own F9 page (archived 2022) does not credit a designer. Wikipedia says Funco was founded by Gilmon 'Gil' George in 1968; he is credited as the founder, not as the F9's designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Funco's archived F9 page lists the car at 0.00 USD (price not published); no other page opened gives a price. The F9 is sold turnkey to order."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale result for a full-size F9 was found; only prices for Traxxas RC replicas turned up, which are not the car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2022/https://funcomotorsports.com/products/f9",
+      "title": "F9 - Funco Motorsports",
+      "publisher": "Funco Motorsports (web.archive.org copy)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Funco_Motorsports",
+      "title": "Funco Motorsports",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

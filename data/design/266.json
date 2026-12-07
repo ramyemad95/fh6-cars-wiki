@@ -1,0 +1,70 @@
+{
+  "id": 266,
+  "name": "Formula Drift #117 599 GTB Fiorano",
+  "designers": [
+    {
+      "name": "FFF Drifting Department",
+      "role": "builder of the drift car",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Top Gear: 'Called Fiorella, it's the work of FFF Drifting Department, and it's the car of professional drifter Federico Sceriffo.'"
+    },
+    {
+      "name": "Jason Castriota",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Road & Track: 'the 599's exterior designer Jason Castriota', working at Pininfarina; credit is for the donor 599 GTB Fiorano body, not for the drift conversion."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      2
+    ],
+    "note": "Base 599 body: Road & Track says Castriota was 'Working at Pininfarina'. The drift car itself is a conversion."
+  },
+  "design_note": "Federico Sceriffo's 'Fiorella' is a one-off drift build by FFF Drifting Department on a Ferrari 599 GTB Fiorano; the donor car's body was drawn by Jason Castriota at Pininfarina per Road & Track.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A one-off drift conversion; no price exists. The donor 599 GTB Fiorano is a different, road-car price that was not matched to this build."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale result or valuation for this car or its chassis was found in the pages opened; asking prices and estimates are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.drivingline.com/articles/meet-the-ferrari-taking-on-formula-drift/",
+      "title": "Meet the Ferrari taking on Formula Drift",
+      "publisher": "DrivingLine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/modified/holy-smoke-its-917bhp-ferrari-drift-car",
+      "title": "Holy smoke, it's a 917bhp Ferrari drift car",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.roadandtrack.com/car-culture/car-design/a32084/ferrari-599-gtb-flying-buttress/",
+      "title": "How the Ferrari 599 GTB Accidentally Changed Car Design",
+      "publisher": "Road & Track",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
