@@ -1,0 +1,85 @@
+{
+  "id": 623,
+  "name": "Toyota GR Yaris",
+  "designers": [
+    {
+      "name": "Shota Ito",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GR Yaris; the infobox cites an Australian design registration, which was not opened."
+    },
+    {
+      "name": "Takeo Okuno",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GR Yaris; same citation."
+    },
+    {
+      "name": "Cho Byung-kang",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GR Yaris; same citation."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named."
+  },
+  "design_note": "",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
+      "title": "Toyota GR Yaris",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://media.toyota.co.uk/pricing-announcement-puts-toyotas-gr-yaris-on-track-for-launch/",
+      "title": "Pricing announcement puts Toyota’s GR Yaris on track for launch",
+      "publisher": "Toyota UK Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/27526/lot/256/property-from-the-collection-of-a-gentleman-driver2021-toyota-yaris-gr-4x4-high-performance-chassis-no-jtdaf4e330a001277/",
+      "title": "2021 Toyota Yaris GR 4x4 High Performance",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 29995,
+      "currency": "GBP",
+      "year": 2020,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "UK launch on-the-road price of the standard GR Yaris (the Circuit Pack was £33,495). The game's output matches the European specification."
+    },
+    "latest": {
+      "value": 40250,
+      "currency": "EUR",
+      "date": "2022-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, 3 February 2022, including buyer's premium: a 2021 car with the Circuit Pack, delivered new to Belgium."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

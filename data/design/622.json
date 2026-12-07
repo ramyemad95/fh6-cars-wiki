@@ -1,0 +1,85 @@
+{
+  "id": 622,
+  "name": "Toyota GR86",
+  "designers": [
+    {
+      "name": "Koichi Matsumoto",
+      "role": "project chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GR86."
+    },
+    {
+      "name": "Kosuke Kubo",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GR86."
+    },
+    {
+      "name": "Kazuhiko Ito",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GR86."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design."
+  },
+  "design_note": "Toyota's project chief designer says the team set out to make the GR86 an exciting car and had great fun developing its design.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/mobility/toyota-brand/toyota-design/gr86/",
+      "title": "GR86 Design Sketches",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.toyota.com/toyota-announces-pricing-on-all-new-2022-gr86/",
+      "title": "Toyota Announces Pricing on All-New 2022 GR86",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2023-toyota-gr86-4/",
+      "title": "2023 Toyota GR86 Premium 6-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 27700,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Base-grade starting MSRP, excluding dealer processing and handling. The Premium grade cost more."
+    },
+    "latest": {
+      "value": 27300,
+      "currency": "USD",
+      "date": "2025-04",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer, no reserve, sold 18 April 2025: a 2023 GR86 Premium manual with 8,000 miles. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

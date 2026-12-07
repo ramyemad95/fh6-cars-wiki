@@ -1,0 +1,51 @@
+{
+  "id": 614,
+  "name": "Subaru Vivio RX-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named in the sources found."
+  },
+  "design_note": "No individual designer of the Vivio is named in the sources found.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/vivio/199203_199811/4501367/",
+      "title": "ＲＸ－Ｒ KK4 ヴィヴィオ price and specs (May 1994 to October 1995)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1996-subaru-vivio/",
+      "title": "1996 Subaru Vivio RX-R",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 1328000,
+      "currency": "JPY",
+      "year": 1994,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Price when new including tax for the RX-R 4WD (KK4), May 1994 to October 1995 version."
+    },
+    "latest": {
+      "value": 7300,
+      "currency": "USD",
+      "date": "2023-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bring a Trailer, no reserve, sold 28 March 2023: a 1996 RX-R (later model year), four-wheel drive, about 169,000 km, lowering springs and other small add-ons. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,80 @@
+{
+  "id": 618,
+  "name": "Toyota Land Cruiser",
+  "designers": [
+    {
+      "name": "Yoshito Watanabe",
+      "role": "project chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Land Cruiser 250 series."
+    },
+    {
+      "name": "Jin Won Kim",
+      "role": "exterior design (Calty Design Research)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Listed under 'Exterior Design, Calty Design Research'."
+    },
+    {
+      "name": "Kosuke Kubo",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Land Cruiser 250 series."
+    },
+    {
+      "name": "Tokiko Hirai",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Land Cruiser 250 series."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house; Toyota's CALTY Design Research studio worked with the global team on the design direction."
+  },
+  "design_note": "Toyota says its North American CALTY studio worked closely with the global development team to set the design direction, with a squared profile that recalls past Land Cruisers.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/mobility/toyota-brand/toyota-design/landcruiser250/",
+      "title": "Land Cruiser 250 Design Sketches",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.toyota.com/the-capable-toyota-land-cruiser-adventures-into-2025/",
+      "title": "The Capable Toyota Land Cruiser Adventures into 2025",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game does not say which grade it models and the two were priced differently. Toyota gave a 2025 starting MSRP of $56,450 (1958 grade, before the $1,450 fee); the page opened states no figure for the 'Land Cruiser' grade."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The grade modelled is unknown, and no completed sale of a 2025 Land Cruiser was found on a page opened."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

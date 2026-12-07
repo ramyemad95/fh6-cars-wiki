@@ -1,0 +1,79 @@
+{
+  "id": 621,
+  "name": "Toyota Camry TRD",
+  "designers": [
+    {
+      "name": "Ian Cartabiano",
+      "role": "studio chief designer, Calty",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Carscoops says he helped design the new (XV70) Camry and made its initial sketch; Wikipedia lists him as concept leader for the US SE/XSE exterior. Covers the 2018 body, not the TRD kit."
+    },
+    {
+      "name": "Ken Kubota",
+      "role": "project chief designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Per Wikipedia's infobox, XV70 Camry."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house; Toyota says its U.S. design studio, Calty, styled the Camry TRD's aero parts."
+  },
+  "design_note": "Cartabiano made the first two-inch sketch of the new Camry in the margin of his calendar journal. Toyota says Calty gave the TRD model its aerodynamic body kit.",
+  "sources": [
+    {
+      "url": "https://www.carscoops.com/2017/09/american-designer-pushing-toyota.html",
+      "title": "American Designer Pushing Toyota Styling Towards New Horizons",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Camry_(XV70)",
+      "title": "Toyota Camry (XV70)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://pressroom.toyota.com/releases/toyota+racing+development+turns+up+heat+camry+avalon.htm",
+      "title": "Toyota Racing Development Turns Up Heat for Camry and Avalon",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.autoguide.com/auto/manufacturers/toyota/2024-toyota-camry-trd-review-the-last-of-us-44609857",
+      "title": "2024 Toyota Camry TRD Review: The Last of Us",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 34580,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2024 model year (the game's car is 2023; same TRD V6), list price including destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Camry TRD is discontinued and no completed auction sale of one was found on a page opened."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

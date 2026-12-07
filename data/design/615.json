@@ -1,0 +1,57 @@
+{
+  "id": 615,
+  "name": "Subaru LEGACY RS",
+  "designers": [
+    {
+      "name": "Kiyoshi Sugimoto",
+      "role": "designer of first-generation Legacy",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Subaru's 2002 release: 'Mr. Sugimoto was responsible for the first generation \"Legacy\" design'. It covers the generation, not the RS grade in particular."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Subaru's own design work; no outside design house is named."
+  },
+  "design_note": "Subaru's maker, Fuji Heavy Industries, states that Kiyoshi Sugimoto was responsible for the first-generation Legacy design. He later headed the Subaru Design Department.",
+  "sources": [
+    {
+      "url": "https://subaru.co.jp/en/news/archives/press/2002/02_03_28b.htm",
+      "title": "Strengthening Subaru Design activity at Fuji Heavy Industries",
+      "publisher": "Fuji Heavy Industries (Subaru)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://221616.com/catalog/subaru/legacy/198902_199310/4501013/",
+      "title": "ＲＳ BC5 レガシィ price and specs (May 1990 to June 1991)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 2272000,
+      "currency": "JPY",
+      "year": 1990,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Price when new including tax for the RS (BC5), May 1990 to June 1991 version."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a Japanese-market RS sedan could be read on an auction house's own page: Bring a Trailer's recent Legacy results show none, and the Iconic Auctioneers lot page for a 1989 RS refused access."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

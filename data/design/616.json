@@ -1,0 +1,41 @@
+{
+  "id": 616,
+  "name": "Subaru BRAT GL",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named in the sources found."
+  },
+  "design_note": "No individual designer of the BRAT is named in the sources found.",
+  "sources": [
+    {
+      "url": "https://bringatrailer.com/listing/1979-subaru-brat-9/",
+      "title": "1979 Subaru BRAT GL 4-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1980 BRAT GL list price was found on any page opened."
+    },
+    "latest": {
+      "value": 17000,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bring a Trailer, sold 13 October 2026: a 1979 BRAT GL (one model year earlier), 1.6 L, four-speed, refurbished and repainted, replacement odometer showing 61,000 miles. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

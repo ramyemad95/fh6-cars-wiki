@@ -1,0 +1,94 @@
+{
+  "id": 619,
+  "name": "Toyota Prius Prime XSE Premium",
+  "designers": [
+    {
+      "name": "Yuji Fujiwara",
+      "role": "project chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Fifth-generation (XW60) Prius, whose body the Prius Prime shares."
+    },
+    {
+      "name": "Manabu Hirokawa",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Fifth-generation Prius."
+    },
+    {
+      "name": "Hideaki Iida",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Fifth-generation Prius."
+    },
+    {
+      "name": "Mario Majdandzic",
+      "role": "exterior design",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Fifth-generation Prius."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design."
+  },
+  "design_note": "Toyota's project chief designer says the team's motto was 'the Hybrid, Reborn' and that they aimed for a 'breathtaking design'.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/mobility/toyota-brand/toyota-design/prius/",
+      "title": "Prius Design Sketches",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.toyota.com/unplug-and-play-2024-toyota-prius-prime-redefines-the-daily-drive/",
+      "title": "Unplug and Play: 2024 Toyota Prius Prime Redefines the Daily Drive",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.toyota.com/2027-toyota-prius-plug-in-hybrid-combines-electrified-performance-and-everyday-efficiency/",
+      "title": "2027 Toyota Prius Plug-in Hybrid Combines Electrified Performance and Everyday Efficiency",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 39370,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "XSE Premium MSRP at launch, excluding dealer processing and handling."
+    },
+    "latest": {
+      "value": 40675,
+      "currency": "USD",
+      "date": "2026-07",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "2027 model year XSE Premium (sold as Prius Plug-in Hybrid) base MSRP, excluding the $1,295 processing and handling fee; same generation, later model year."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 617,
+  "name": "Toyota 4Runner TRD Pro",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Toyota says the 4Runner was designed in Michigan by its own CALTY Design Research studio; this is an in-house studio, not an outside design house."
+  },
+  "design_note": "Toyota says the sixth-generation 4Runner was designed in Michigan by its CALTY Design Research studio, bringing back the wrap-over quarter glass and roll-down rear window of the first and second generations. No individual designer is named in the sources found.",
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/?p=98315",
+      "title": "Five things to know about the all-new 2025 Toyota 4Runner",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2024/12/2025-toyota-4runner-starts-under-41k/",
+      "title": "2025 Toyota 4Runner Starts Under $41,000",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 66900,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "TRD Pro MSRP before the $1,450 destination fee, as announced in December 2024."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 2025 TRD Pro could be opened, and no current Toyota page opened states a TRD Pro price."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

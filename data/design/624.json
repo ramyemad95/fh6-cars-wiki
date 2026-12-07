@@ -1,0 +1,67 @@
+{
+  "id": 624,
+  "name": "Toyota GR Supra",
+  "designers": [
+    {
+      "name": "Nobuo Nakamura",
+      "role": "project chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Toyota: he was given the task of translating the FT-1 concept to the production GR Supra."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house Toyota design."
+  },
+  "design_note": "The look grew from the FT-1 concept created by Toyota's Calty Design Research studio. Project chief designer Nobuo Nakamura gave his team the theme 'Condensed Extreme', describing a short wheelbase with large tyres and a short cabin over a wide track.",
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/thrilling-design-2020-gr-supra-inherits-great-design-genes/",
+      "title": "Design Inspired by Toyota Sports Car Icons",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.toyota.com/supra-is-back-with-starting-msrp-of-49-thousand-990-dollars/",
+      "title": "Supra is Back with Starting MSRP of $49,990",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2020-toyota-supra-45/",
+      "title": "19k-Mile 2020 Toyota GR Supra 3.0 Premium",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 49990,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "3.0 grade MSRP before the $930 delivery fee; 3.0 Premium $53,990 and Launch Edition $55,250."
+    },
+    "latest": {
+      "value": 43000,
+      "currency": "USD",
+      "date": "2025-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer, sold 18 July 2025: a 2020 3.0 Premium automatic with 19,000 miles, lowering springs, aftermarket wheels and aero parts. The page does not say whether the figure includes the buyer's fee."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
