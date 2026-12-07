@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FH6 Garage Guide: every Forza Horizon 6 car, with real specs</title>
+<title>FH6 Real Specs: the real car behind every Forza Horizon 6 car</title>
 <meta name="description" content="All 689 cars in Forza Horizon 6 with their real-world engines and specs, each figure linked to its source.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,9 +31,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .brand{font:italic 800 30px/1 var(--display);letter-spacing:.01em;margin:0}
 .brand span{display:inline-block;background:var(--neon);color:var(--night);padding:2px 8px 0;margin-right:8px;transform:skewX(-8deg)}
 .tag{color:var(--muted);margin:0;font-size:15px}
-.garage-meter{margin-left:auto;display:flex;align-items:center;gap:12px;font:600 18px/1 var(--display)}
-.meter{width:160px;height:8px;background:var(--raised);border-radius:4px;overflow:hidden}
-.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--neon),#ffb26b);width:0;transition:width .4s}
 
 .feature{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;margin:18px 0 26px;
   background:linear-gradient(110deg,var(--deck),#221a4d);border:1px solid var(--line);border-radius:22px;overflow:hidden;min-height:300px}
@@ -113,8 +110,6 @@ main{padding:22px 0 60px}
 .readout dd{margin:0;font:700 19px/1.1 var(--display);font-variant-numeric:tabular-nums}
 .readout .game dd{color:var(--muted);font-style:italic}
 .readout dd small{font-size:12px;color:var(--muted);font-weight:500}
-.fav{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:999px;border:0;background:#000a;display:grid;place-items:center;font-size:18px;line-height:1}
-.fav[aria-pressed=true]{background:var(--neon)}
 .empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted)}
 .empty b{display:block;font:italic 700 30px/1.1 var(--display);color:var(--ink);margin-bottom:8px}
 
@@ -147,7 +142,20 @@ dialog::backdrop{background:#070820cc;backdrop-filter:blur(4px)}
 .conf{display:inline-block;width:9px;height:9px;border-radius:999px;margin-left:6px;vertical-align:middle}
 .conf.verified{background:#4ade80}.conf.single_source{background:#fbbf24}.conf.conflicting{background:#f87171}.conf.inferred{background:#94a3b8}.conf.ingame_only{background:var(--r-epic)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:10px 0 0}
-sup a{color:var(--neon);text-decoration:none;font-size:11px;margin-left:1px}
+.real{margin:18px 28px 0;padding:18px 20px;border-radius:16px;background:linear-gradient(110deg,var(--neon-soft),transparent 70%),var(--night);border:1px solid var(--line)}
+.real h3{font:600 22px/1.1 var(--display);margin:0 0 14px}
+.real .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px}
+.real .nums b{display:block;font:italic 700 clamp(30px,3.4vw,42px)/1 var(--display);font-variant-numeric:tabular-nums}
+.real .nums b small{font-size:.45em;font-style:normal;color:var(--muted);margin-left:3px}
+.real .nums span{color:var(--muted);font-size:14px}
+.real .eng{margin:14px 0 0;font-size:15px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th{font-weight:500;color:var(--muted);text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.cmp td{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.cmp td:first-child{color:var(--muted)}
+.d-foot{padding:4px 28px 30px;border-top:1px solid var(--line);margin-top:4px}
+.d-foot h3{font:600 20px/1.1 var(--display);margin:22px 0 10px}
+.src .for{display:block;color:var(--muted);font-size:12px}
 .facts-list{margin:0;padding-left:20px}
 .facts-list li{margin-bottom:8px}
 .src{margin:0;padding-left:22px;font-size:13px;color:var(--muted)}
@@ -166,7 +174,6 @@ footer a{color:var(--ink)}
   .feature{grid-template-columns:1fr}.feature .shot{min-height:200px}.feature .shot::after{background:linear-gradient(180deg,transparent 60%,#1f1a4b)}
   .feature .copy{padding:0 20px 22px}
   .d-body{grid-template-columns:1fr}
-  .garage-meter{margin-left:0}
   .wrap{padding:0 14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -174,11 +181,8 @@ footer a{color:var(--ink)}
 </head>
 <body>
 <header class="wrap top">
-  <h1 class="brand"><span>FH6</span>Garage Guide</h1>
-  <p class="tag">Every car in Forza Horizon 6, with real-world specs you can check.</p>
-  <div class="garage-meter" title="Cars you've added to your garage (saved in this browser)">
-    <span id="g-count">0 / 689 in your garage</span><div class="meter"><i id="g-bar"></i></div>
-  </div>
+  <h1 class="brand"><span>FH6</span>Real Specs</h1>
+  <p class="tag">Every car in Forza Horizon 6, and what the real one has under the hood.</p>
 </header>
 
 <div class="wrap"><section class="feature" id="feature" aria-live="polite"></section></div>
@@ -192,7 +196,6 @@ footer a{color:var(--ink)}
         <option value="year">Newest first</option><option value="yearAsc">Oldest first</option><option value="name">A to Z</option><option value="value">Most expensive</option>
       </select>
       <button class="btn" id="more" aria-expanded="false" aria-controls="panel">More filters</button>
-      <button class="btn" id="garageOnly" aria-pressed="false">My garage</button>
       <button class="btn hot" id="spin">Random car</button>
     </div>
     <div class="pills" id="classPills" aria-label="Filter by performance class"></div>
@@ -206,7 +209,7 @@ footer a{color:var(--ink)}
 
 <footer class="wrap">
   Unofficial fan project, not affiliated with or endorsed by Microsoft, Xbox Game Studios, Playground Games or any car maker.
-  Real-world figures link to their sources on each car. Car images and in-game data come from the
+  Each car lists the sources for its real-world figures at the bottom of its page. Car images and in-game data come from the
   <a href="https://forza.fandom.com/wiki/Forza_Horizon_6/Cars" target="_blank" rel="noopener">Forza Wiki</a> (CC BY-SA); car images show the cars as they appear in the game.
   Source code and data: <a href="https://github.com/ramyemad95/fh6-cars-wiki" target="_blank" rel="noopener">GitHub</a>.
 </footer>
@@ -227,9 +230,7 @@ const LABEL = {kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-US');
-const sel = {}; let garageOnly = false;
-const garage = new Set(JSON.parse(localStorage.getItem('fh6-garage') || '[]'));
-const saveGarage = () => { localStorage.setItem('fh6-garage', JSON.stringify([...garage])); meter(); };
+const sel = {};
 
 // Placeholder when an image is missing or fails: a drawn silhouette in the car's rarity colour.
 function placeholder(c){
@@ -249,7 +250,6 @@ function matches(c, skip){
     const hay = (c.name + ' ' + c.year + ' ' + c.country + ' ' + c.cats.engine + ' ' + (c.record?.real_specs?.engine?.value || '')).toLowerCase();
     if (!q.split(/\s+/).every(w => hay.includes(w))) return false;
   }
-  if (garageOnly && !garage.has(c.id)) return false;
   for (const k in sel) if (k !== skip && sel[k].size && !sel[k].has(c.cats[k])) return false;
   return true;
 }
@@ -278,7 +278,6 @@ function renderPanel(){
 function renderChips(n){
   const chips = [];
   for (const k in sel) for (const v of sel[k]) chips.push(`<span class="chip">${esc((LABEL[k] || '') + v)}<button data-k="${k}" data-v="${esc(v)}" aria-label="Remove ${esc(v)}">×</button></span>`);
-  if (garageOnly) chips.push(`<span class="chip">In my garage<button data-garage aria-label="Show all cars">×</button></span>`);
   $('#chips').innerHTML = `<span class="count">${n} ${n === 1 ? 'car' : 'cars'}</span>` + chips.join('') +
     (chips.length ? ' <button class="pill plain" id="clear">Clear all</button>' : '');
 }
@@ -300,7 +299,6 @@ function card(c){
         </dl>
       </div>
     </button>
-    <button class="fav" data-fav="${c.id}" aria-pressed="${garage.has(c.id)}" aria-label="${garage.has(c.id) ? 'Remove from' : 'Add to'} my garage" title="${garage.has(c.id) ? 'In your garage' : 'Add to your garage'}">${garage.has(c.id) ? '★' : '☆'}</button>
   </article>`;
 }
 const SORTS = {
@@ -311,12 +309,8 @@ let current = [];
 function render(){
   current = CARS.filter(c => matches(c)).sort(SORTS[$('#sort').value]);
   $('#grid').innerHTML = current.length ? current.map(card).join('') :
-    `<div class="empty"><b>No cars match</b>${garageOnly && !garage.size ? 'Your garage is empty. Tap the star on any car to add it.' : 'Remove a filter or try a shorter search.'}</div>`;
+    `<div class="empty"><b>No cars match</b>Remove a filter or try a shorter search.</div>`;
   renderPills(); renderChips(current.length);
-}
-function meter(){
-  $('#g-count').textContent = `${garage.size} / ${CARS.length} in your garage`;
-  $('#g-bar').style.width = (garage.size / CARS.length * 100) + '%';
 }
 
 // Featured car
@@ -344,21 +338,50 @@ const FIELDS = [['engine','Engine'],['displacement_cc','Displacement (cc)'],['as
   ['transmission','Transmission'],['drivetrain','Drivetrain'],['engine_position','Engine position'],['weight_kg','Weight (kg)'],['zero_100_kmh_s','0–100 km/h (s)'],
   ['zero_60_mph_s','0–60 mph (s)'],['top_speed_kmh','Top speed (km/h)'],['production_years','Built'],['units_built','Units built'],['body_style','Body']];
 const CONF = {verified:'Verified', single_source:'One source', conflicting:'Sources disagree', inferred:'Inferred', ingame_only:'Game figure'};
+const isNum = v => typeof v === 'number' && isFinite(v);
+const nfmt = (v, d = 0) => isNum(v) ? v.toLocaleString('en-US', {maximumFractionDigits: d}) : esc(v);
+const dot = v => v?.confidence ? `<span class="conf ${v.confidence}" title="${CONF[v.confidence]}"></span>` : '';
 function openCar(id){
   const c = BY_ID.get(id); if (!c) return;
-  const r = c.record, ig = c.ingame, k = r?.classification;
-  const cite = ids => (ids || []).map(i => `<sup><a href="#s-${i}">[${i + 1}]</a></sup>`).join('');
+  const r = c.record, ig = c.ingame, k = r?.classification, rs = r?.real_specs || {};
+  const has = f => rs[f]?.value != null;
   const st = c.stats || {};
   const bars = [['Speed', st.speed], ['Handling', st.handling], ['Acceleration', st.acceleration], ['Launch', st.launch], ['Braking', st.braking], ['Offroad', st.offroad]]
     .map(([l, v]) => `<div><span>${l}</span><span class="track"><i style="width:${(v || 0) * 10}%"></i></span><b>${v ?? '–'}</b></div>`).join('');
-  const specs = r ? FIELDS.filter(([f]) => r.real_specs[f]?.value != null).map(([f, label]) => { const v = r.real_specs[f];
-    return `<dt>${label}</dt><dd>${esc(v.value)}${cite(v.sources)}${v.confidence ? `<span class="conf ${v.confidence}" title="${CONF[v.confidence]}"></span>` : ''}${v.note ? `<span class="n">${esc(v.note)}</span>` : ''}</dd>`; }).join('') : '';
-  const missing = r ? FIELDS.filter(([f]) => r.real_specs[f]?.value == null).map(([, l]) => l) : [];
-  const igRows = [['Engine', [ig.displacement_l && ig.displacement_l + ' L', ig.engine_layout, ig.aspiration].filter(Boolean).join(' ') || ig.electric],
-    ['Power', ig.power_hp && ig.power_hp + ' hp'], ['Torque', ig.torque_lbft && ig.torque_lbft + ' lb-ft'], ['Weight', ig.weight_lb && ig.weight_lb + ' lb'],
-    ['Layout', [ig.engine_position, ig.drivetrain].filter(Boolean).join(', ')], ['0–60 mph', ig.zero_60_s && ig.zero_60_s + ' s'],
-    ['Top speed', ig.top_speed_mph && ig.top_speed_mph + ' mph'], ['Price', c.value && c.value + ' CR']].filter(x => x[1]);
+
+  // The real car at a glance: the figures a driver feels.
+  const sprint = has('zero_100_kmh_s') ? ['zero_100_kmh_s', 's', '0–100 km/h'] : has('zero_60_mph_s') ? ['zero_60_mph_s', 's', '0–60 mph'] : null;
+  const glance = [['power_hp', 'hp', 'Power'], ['torque_nm', 'N·m', 'Torque'], ['weight_kg', 'kg', 'Weight'], sprint, ['top_speed_kmh', 'km/h', 'Top speed']]
+    .filter(x => x && has(x[0]))
+    .map(([f, u, l]) => `<div><b>${nfmt(rs[f].value, 1)}<small>${u}</small></b><span>${l}</span>${dot(rs[f])}</div>`).join('');
+  if (has('power_hp') && has('weight_kg') && isNum(rs.power_hp.value) && isNum(rs.weight_kg.value))
+    var ptw = `<div><b>${Math.round(rs.power_hp.value / rs.weight_kg.value * 1000)}<small>hp/t</small></b><span>Power-to-weight</span></div>`;
+  const eng = [rs.engine?.value, rs.transmission?.value, rs.drivetrain?.value].filter(x => x != null).map(esc).join(', ');
+
+  const specs = FIELDS.filter(([f]) => has(f)).map(([f, label]) => { const v = rs[f];
+    return `<dt>${label}</dt><dd>${esc(v.value)}${dot(v)}${v.note ? `<span class="n">${esc(v.note)}</span>` : ''}</dd>`; }).join('');
+  const missing = r ? FIELDS.filter(([f]) => !has(f)).map(([, l]) => l) : [];
+
+  // Game vs real, in the game's units. Real figures are converted only when they are plain numbers.
+  const realIn = (f, mul, d = 0) => !has(f) ? null : isNum(rs[f].value) ? {v: rs[f].value * mul, txt: (mul === 1 ? '' : '≈ ') + nfmt(rs[f].value * mul, d)} : {v: null, txt: esc(rs[f].value) + ' (source unit)'};
+  const g = x => { const m = String(x ?? '').replace(/,/g, '').match(/^\s*(\d+\.?\d*)/); return m ? +m[1] : null; };
+  const cmpRows = [
+    ['Power (hp)', ig.power_hp, realIn('power_hp', 1)],
+    ['Torque (lb-ft)', ig.torque_lbft, has('torque_lbft') ? realIn('torque_lbft', 1) : realIn('torque_nm', 0.7376)],
+    ['Weight (lb)', ig.weight_lb, realIn('weight_kg', 2.2046)],
+    ['0–60 mph (s)', ig.zero_60_s, realIn('zero_60_mph_s', 1, 1)],
+    ['Top speed (mph)', ig.top_speed_mph, realIn('top_speed_kmh', 0.6214)],
+  ].filter(([, gv, rv]) => gv || rv).map(([l, gv, rv]) => {
+    const gn = g(gv), diff = gn != null && rv?.v ? Math.round((gn - rv.v) / rv.v * 100) : null;
+    return `<tr><td>${l}</td><td>${rv ? rv.txt : '–'}</td><td>${esc(gv || '–')}</td><td>${diff == null ? '' : diff === 0 ? 'same' : (diff > 0 ? '+' : '') + diff + '%'}</td></tr>`; }).join('');
+
+  // Sources, each with the figures it backs.
+  const backs = {};
+  for (const [f, label] of FIELDS) for (const i of rs[f]?.sources || []) if (has(f)) (backs[i] ||= []).push(label);
+  for (const u of r?.unique_facts || []) for (const i of u.sources || []) (backs[i] ||= []).includes('facts') || backs[i].push('facts');
+
   const rk = RKEY[c.rarity] || 'common';
+  const real = k?.is_real;
   $('#detail').innerHTML = `
     <div class="d-hero">${img(c)}<button class="btn d-close" id="d-close">Close</button></div>
     <div class="d-head">
@@ -368,47 +391,42 @@ function openCar(id){
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
     </div>
+    ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
+    ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
+      ${glance ? `<div class="nums">${glance}${ptw || ''}</div>` : ''}
+      ${eng ? `<p class="eng">${eng}</p>` : ''}</section>` : ''}
     <div class="d-body">
       <div>
-        <section><h3>In the game</h3><div class="bars" style="--ck:var(--c-${c.cls})">${bars}</div></section>
-        <section><dl class="spec">${igRows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
-          <p class="missing">Game figures from the <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Forza Wiki</a>.${c.img_page ? ` <a href="${esc(c.img_page)}" target="_blank" rel="noopener">Image source</a>.` : ''}</p></section>
-        ${r ? `<section><h3>Game vs real</h3><div class="note-box">${esc(r.ingame_vs_real)}</div></section>` : ''}
+        ${k && real ? `<div class="note-box">${esc(k.real_world_note)}</div>` : ''}
+        ${r ? `<section><h3>${real ? 'Full real-world specs' : 'Published specs'}</h3><dl class="spec">${specs}</dl>
+          <div class="legend"><span><span class="conf verified"></span> Verified</span><span><span class="conf single_source"></span> One source</span><span><span class="conf conflicting"></span> Sources disagree</span><span><span class="conf inferred"></span> Inferred</span>${real ? '' : '<span><span class="conf ingame_only"></span> Game figure</span>'}</div>
+          ${missing.length ? `<p class="missing">No sourced figure found for: ${missing.join(', ')}.</p>` : ''}</section>` : ''}
+        ${r?.unique_facts?.length ? `<section><h3>What makes it special</h3><ul class="facts-list">${r.unique_facts.map(u => `<li>${esc(u.fact)}</li>`).join('')}</ul></section>` : ''}
       </div>
       <div>
-        ${k && !k.is_real ? `<div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div>` :
-          k ? `<div class="note-box">${esc(k.real_world_note)}</div>` : ''}
-        ${r ? `<section><h3>${k.is_real ? 'Real-world specs' : 'Published specs'}</h3><dl class="spec">${specs}</dl>
-          <div class="legend"><span><span class="conf verified"></span> Verified</span><span><span class="conf single_source"></span> One source</span><span><span class="conf conflicting"></span> Sources disagree</span><span><span class="conf inferred"></span> Inferred</span></div>
-          ${missing.length ? `<p class="missing">No sourced figure found for: ${missing.join(', ')}.</p>` : ''}</section>` : ''}
-        ${r?.unique_facts?.length ? `<section><h3>What makes it special</h3><ul class="facts-list">${r.unique_facts.map(u => `<li>${esc(u.fact)}${cite(u.sources)}</li>`).join('')}</ul></section>` : ''}
-        ${r?.notes ? `<section><h3>Notes</h3><p class="missing" style="font-size:14px">${esc(r.notes)}</p></section>` : ''}
-        ${r ? `<section><h3>Sources</h3><ol class="src">${r.sources.map((s, i) => `<li id="s-${i}">${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a></li>`).join('')}</ol>
-          <p class="missing">Researched ${esc(r.researched_on)}.</p></section>` : ''}
-        <div class="row" style="margin-top:22px"><button class="btn hot" data-fav="${c.id}">${garage.has(c.id) ? 'Remove from my garage' : 'Add to my garage'}</button></div>
+        ${real && cmpRows ? `<section><h3>Real car vs the game</h3><table class="cmp"><thead><tr><th></th><th>Real</th><th>Game</th><th>Game vs real</th></tr></thead><tbody>${cmpRows}</tbody></table>
+          <p class="missing">≈ converted from the source's metric figure.</p>
+          ${r.ingame_vs_real ? `<div class="note-box" style="margin-top:12px">${esc(r.ingame_vs_real)}</div>` : ''}</section>` : ''}
+        <section><h3>In the game</h3><div class="bars" style="--ck:var(--c-${c.cls})">${bars}</div>
+          <p class="missing">Game figures from the <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Forza Wiki</a>.${c.img_page ? ` <a href="${esc(c.img_page)}" target="_blank" rel="noopener">Image source</a>.` : ''}</p></section>
       </div>
-    </div>`;
+    </div>
+    ${r ? `<footer class="d-foot">
+      ${r.notes ? `<h3>Notes</h3><p class="missing" style="font-size:14px">${esc(r.notes)}</p>` : ''}
+      <h3>Sources</h3><ol class="src">${r.sources.map((s, i) => `<li>${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>${backs[i] ? `<span class="for">Backs: ${backs[i].map(x => x === 'facts' ? 'what makes it special' : x).join(', ')}</span>` : ''}</li>`).join('')}</ol>
+      <p class="missing">Researched ${esc(r.researched_on)}.</p></footer>` : ''}`;
   const d = $('#detail'); if (!d.open) d.showModal(); d.scrollTop = 0;
   history.replaceState(null, '', '#car-' + c.id);
 }
 
 // Events
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-fav],[data-k],#clear,[data-garage],#d-close,#nextFeature');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature');
   if (!t) return;
   if (t.id === 'd-close') { $('#detail').close(); return; }
   if (t.id === 'nextFeature') { feature(pick(featurable)); return; }
-  if (t.id === 'clear') { for (const k in sel) delete sel[k]; garageOnly = false; $('#garageOnly').setAttribute('aria-pressed', 'false'); $('#q').value = ''; render(); return; }
-  if (t.hasAttribute('data-garage')) { garageOnly = false; $('#garageOnly').setAttribute('aria-pressed', 'false'); render(); return; }
+  if (t.id === 'clear') { for (const k in sel) delete sel[k]; $('#q').value = ''; render(); return; }
   if (t.dataset.open) { openCar(+t.dataset.open); return; }
-  if (t.dataset.fav) {
-    const id = +t.dataset.fav; garage.has(id) ? garage.delete(id) : garage.add(id); saveGarage();
-    if ($('#detail').open) openCar(id);
-    const a = document.querySelector(`.fav[data-fav="${id}"]`);
-    if (a) { const on = garage.has(id); a.setAttribute('aria-pressed', on); a.textContent = on ? '★' : '☆'; a.setAttribute('aria-label', (on ? 'Remove from' : 'Add to') + ' my garage'); }
-    if (garageOnly) render();
-    return;
-  }
   if (t.dataset.k) toggle(t.dataset.k, t.dataset.v);
 });
 $('#detail').addEventListener('close', () => history.replaceState(null, '', location.pathname));
@@ -416,10 +434,9 @@ $('#detail').addEventListener('click', e => { if (e.target === $('#detail')) $('
 $('#q').addEventListener('input', render);
 $('#sort').addEventListener('change', render);
 $('#more').addEventListener('click', () => { const p = $('#panel'); const open = p.classList.toggle('open'); $('#more').setAttribute('aria-expanded', open); if (open) renderPanel(); });
-$('#garageOnly').addEventListener('click', () => { garageOnly = !garageOnly; $('#garageOnly').setAttribute('aria-pressed', garageOnly); render(); });
 $('#spin').addEventListener('click', () => { const list = current.length ? current : CARS; openCar(pick(list).id); });
 
-feature(pick(featurable)); meter(); render();
+feature(pick(featurable)); render();
 const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
 </script>
 </body>

@@ -9,9 +9,9 @@ Unofficial fan project, not affiliated with Microsoft, Playground Games or any c
 
 Open the site (or `site/index.html` locally) to browse every car as a card with its FH6 image, PI class and rarity.
 Filter by class, rarity, engine type, aspiration, power band, power-to-weight, drivetrain, engine position,
-game-vs-real power gap, decade, country and kind (production / race / concept / fictional…). Star cars to build
-"My garage" (saved in your browser). Click a car for its game stats, real specs, sources, confidence per figure,
-and what makes it special. Figures shown on cards that come from the game rather than a real source are marked "(game)".
+game-vs-real power gap, decade, country and kind (production / race / concept / fictional…). Click a car to see
+the real car first (power, torque, weight, 0–100, top speed), then its full real-world specs with a confidence colour per
+figure, a real-vs-game comparison, what makes it special, and its sources at the bottom. Figures shown on cards that come from the game rather than a real source are marked "(game)".
 
 Car images are the FH6 gallery images from the Forza Wiki (CC BY-SA), loaded from its CDN; `data/images.json` maps each
 car to its image (`scripts/fetch_images.py` rebuilds it).
