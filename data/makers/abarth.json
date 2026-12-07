@@ -62,7 +62,7 @@
     {
       "owner": "Fiat (Fiat Group)",
       "from": 1971,
-      "to": null,
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         0
@@ -71,7 +71,7 @@
     },
     {
       "owner": "Stellantis",
-      "from": null,
+      "from": "unknown",
       "to": null,
       "confidence": "single_source",
       "sources": [

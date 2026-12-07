@@ -44,7 +44,7 @@
     {
       "owner": "McLaren Group (McLaren Automotive as wholly owned subsidiary)",
       "from": 2017,
-      "to": null,
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         1

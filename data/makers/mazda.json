@@ -43,7 +43,7 @@
     {
       "owner": "Ford Motor Company (minority stake)",
       "from": 1979,
-      "to": null,
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         0

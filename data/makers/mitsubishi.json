@@ -44,7 +44,7 @@
     {
       "owner": "Mitsubishi Heavy Industries",
       "from": 1970,
-      "to": null,
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         0

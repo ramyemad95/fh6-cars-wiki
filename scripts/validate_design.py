@@ -93,7 +93,8 @@ def check_maker(path, r):
         nm = f'ownership[{j}]'
         if not o.get('owner'): errs.append(f'{nm}: no owner')
         for k in ('from', 'to'):
-            if o.get(k) is not None and not isinstance(o.get(k), int): errs.append(f'{nm}: {k} must be a year (int) or null')
+            if o.get(k) is not None and o.get(k) != 'unknown' and not isinstance(o.get(k), int): errs.append(f'{nm}: {k} must be a year (int), "unknown", or null (to: null = still the owner)')
+        if o.get('from') is None: errs.append(f'{nm}: from is null; use a year or "unknown"')
         if o.get('confidence') not in CONF: errs.append(f'{nm}: bad confidence')
         if not o.get('sources'): errs.append(f'{nm}: no sources')
         idx(nm, o.get('sources', []), n, errs); verified(nm, o, r, errs)

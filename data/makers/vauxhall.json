@@ -1,0 +1,143 @@
+{
+  "slug": "vauxhall",
+  "name": "Vauxhall",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1857",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded as Alex Wilson and Company; built its first car in 1903."
+  },
+  "founders": {
+    "value": [
+      "Alexander Wilson"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Scottish marine engineer."
+  },
+  "origin": {
+    "value": "Vauxhall, London, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded at 90-92 Wandsworth Road, Vauxhall; production moved to Luton in 1905. Now headquartered in Coventry."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Owned by Stellantis since its formation in January 2021."
+  },
+  "ownership": [
+    {
+      "owner": "Independent (Alexander Wilson, then Andrew Betts Brown from 1863)",
+      "from": 1857,
+      "to": 1925,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wilson founded it; Betts Brown bought it in 1863."
+    },
+    {
+      "owner": "General Motors (via Opel)",
+      "from": 1925,
+      "to": 2017,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GM bought Vauxhall on 16 November 1925 for US$2.5 million; Wikipedia says it was a direct subsidiary of Opel."
+    },
+    {
+      "owner": "PSA Group",
+      "from": 2017,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1857,
+      "fact": "Scottish marine engineer Alexander Wilson founded the company in London to build pumps and marine engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1903,
+      "fact": "Vauxhall built its first car, a five-horsepower single-cylinder model.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1925,
+      "fact": "General Motors bought Vauxhall for US$2.5 million when it was making only seventeen cars a week.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1940,
+      "fact": "Vauxhall took the Churchill tank from specification to production in under a year during the Second World War, despite a 1940 bombing raid that killed 39 employees.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1975,
+      "fact": "The Chevette, the first British-built hatchback of its kind, and the Cavalier were launched in 1975.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Vauxhall became part of the PSA Group in 2017, and has been owned by Stellantis since January 2021.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Vauxhall is a British carmaker founded in London in 1857 by Alexander Wilson, which built its first car in 1903. General Motors owned it from 1925 until 2017, when it joined PSA; it is now part of Stellantis and shares most models with Opel.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Motors",
+      "title": "Vauxhall Motors",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

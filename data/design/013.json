@@ -1,0 +1,77 @@
+{
+  "id": 13,
+  "name": "Alfa Romeo 8C Competizione",
+  "designers": [
+    {
+      "name": "Wolfgang Egger",
+      "role": "designer (Alfa Romeo Centro Stile)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 'Designed by Wolfgang Egger and Daniele Gaglione at Centro Stile Alfa Romeo' (2003 concept shown at Frankfurt). RM Sotheby's lot page names Wolfgang Egger of the Alfa Romeo Style Center as the designer."
+    },
+    {
+      "name": "Daniele Gaglione",
+      "role": "designer (Alfa Romeo Centro Stile)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Named with Egger in the Wikipedia sentence on the 2003 concept; the production car is described as very similar to the concept."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Centro Stile Alfa Romeo (Arese); evo: 'designed at Alfa Centro Stile in Arese'."
+  },
+  "design_note": "Shown as a concept at Frankfurt 2003 with lines echoing 1950s-60s Alfas; Wikipedia says the production version is very similar to the concept, the biggest exterior change being the rear-hinged bonnet.",
+  "price": {
+    "new": {
+      "value": 111000,
+      "currency": "GBP",
+      "year": 2007,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo specification table: RRP 'from £111,000' (review dated 12 Dec 2007); the page does not say whether this is the UK market explicitly."
+    },
+    "latest": {
+      "value": 324000,
+      "currency": "USD",
+      "date": "2019-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Amelia Island 2019, lot 128, 2008 coupe with just under 600 miles; page shows '$324,000 USD | Sold' and does not say whether the buyer's premium is included. Later sales (e.g. Gooding 2024) were seen only in search results and could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "title": "Alfa Romeo 8C Competizione",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/alfa-romeo/8c/6562/alfa-romeo-8c-competizione",
+      "title": "Alfa Romeo 8C Competizione",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am19/lots/r0043-2008-alfa-romeo-8c-competizione/",
+      "title": "2008 Alfa Romeo 8C Competizione",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

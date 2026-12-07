@@ -1,0 +1,112 @@
+{
+  "slug": "wuling",
+  "name": "Wuling",
+  "kind": "brand",
+  "founded": {
+    "value": "1982",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The Wuling car brand was established in 1982 by Liuzhou Wuling Automobile; the first model, the LZ110, entered full production in 1984."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The article names the founding company, Liuzhou Wuling Automobile, but no individual founder."
+  },
+  "origin": {
+    "value": "Liuzhou, Guangxi, China",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The SAIC-GM-Wuling joint venture is headquartered in Liuzhou; the article does not state the brand's founding city explicitly."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia describes current models (e.g. G050, G100/EV50)."
+  },
+  "parent_now": {
+    "value": "Guangxi Automotive Group (Wuling Motors); brand shared with the SAIC-GM-Wuling joint venture",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Wuling Motors is a subsidiary of Guangxi Automotive Group and its brand is shared with SAIC-GM-Wuling."
+  },
+  "ownership": [
+    {
+      "owner": "Liuzhou Wuling Automobile / Wuling Group (renamed Guangxi Automobile Group in 2015)",
+      "from": 1982,
+      "to": "unknown",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Corporate restructuring in 2015 made it a corporation named Guangxi Automobile Group."
+    },
+    {
+      "owner": "SAIC-GM-Wuling (joint venture of SAIC Motor, General Motors and Wuling)",
+      "from": 2002,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Responsible for manufacturing all subsequent Wuling brand models, per Wikipedia; Wuling remains a partner."
+    }
+  ],
+  "history": [
+    {
+      "year": 1982,
+      "fact": "The Wuling brand was established by Liuzhou Wuling Automobile to build small delivery vehicles for the Chinese market.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1984,
+      "fact": "Full production of the LZ110, a twin of the third-generation Mitsubishi Minicab built under licence, began in 1984.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "Wuling launched the LZW6370, built under licence from Daihatsu and based on the Daihatsu Zebra.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2002,
+      "fact": "Wuling formed the SAIC-GM-Wuling joint venture with SAIC Motor and General Motors, headquartered in Liuzhou.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2015,
+      "fact": "The Wuling Group restructured into a corporation and renamed itself Guangxi Automobile Group.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Wuling is a Chinese brand launched in 1982 by Liuzhou Wuling Automobile to build small delivery vehicles, at first under Mitsubishi and Daihatsu licences. Since 2002 its cars have been built by the SAIC-GM-Wuling joint venture, while Wuling Motors is a subsidiary of Guangxi Automotive Group.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Motors",
+      "title": "Wuling Motors",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

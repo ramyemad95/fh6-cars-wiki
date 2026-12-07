@@ -121,7 +121,8 @@ Rules:
 - `kind`: `manufacturer`, `brand` (a marque of a larger maker, e.g. Eunos, Autozam, SRT, GR), `tuner` (Hennessey,
   HSV, Saleen…), `race_builder` (off-road/race car constructors, e.g. Jimco, Funco), `coachbuilder`, `custom_builder`
   (DeBerti, Casey Currie Motorsports…), `fictional`.
-- `ownership`: the chain of owners/parents, oldest first, with years. **This is what lets the site say who owned the
+- `ownership`: the chain of owners/parents, oldest first, with years. `from`/`to` are years (int); `"unknown"` when
+  the source gives no year; `to: null` means **still the owner today** and nothing else. **This is what lets the site say who owned the
   maker when a car was built**, so get the years right; if a source gives only "late 1980s", put that in `note`, set
   `from`/`to` to null rather than guessing. Skip the list (empty) if no source gives a history; small independent
   firms often just have the founder.

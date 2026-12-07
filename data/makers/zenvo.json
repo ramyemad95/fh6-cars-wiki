@@ -1,0 +1,115 @@
+{
+  "slug": "zenvo",
+  "name": "Zenvo",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2007",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded as Nordic Sports Car A/S and rebranded Zenvo Automotive in 2009."
+  },
+  "founders": {
+    "value": [
+      "Jesper Jensen",
+      "Troels Vollertsen"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Co-founders."
+  },
+  "origin": {
+    "value": "Præstø, Zealand, Denmark",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia says the company was sold to Czech investors based in Prague in June 2018, without naming a single parent company."
+  },
+  "ownership": [
+    {
+      "owner": "Founders (Jesper Jensen and Troels Vollertsen)",
+      "from": 2007,
+      "to": 2018,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives only the 2018 sale date, so the founders' ownership years are inferred from that sale."
+    },
+    {
+      "owner": "Czech investors based in Prague",
+      "from": 2018,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sold in June 2018."
+    }
+  ],
+  "history": [
+    {
+      "year": 2007,
+      "fact": "Co-founded by Jesper Jensen and Troels Vollertsen as Nordic Sports Car A/S; the name Zenvo was formed from letters of Vollertsen's surname.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "Production of the ST1 began in 2009 after the first prototype was finished in December 2008; only 15 were built and sold.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "The company was sold to Czech investors in June 2018; in the same period a TSR-S was sold to a Danish customer for DKK 10.5 million.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2022,
+      "fact": "The TSR-GT was launched in 2022 with a production run of three units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2023,
+      "fact": "The Aurora Agil and Tur models, with a planned V12 hybrid, were unveiled at The Quail during Monterey Car Week in August 2023.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Zenvo is a Danish supercar maker based in Præstø, founded in 2007 by Jesper Jensen and Troels Vollertsen as Nordic Sports Car. It built the ST1, TS1 and TSR models in very small numbers and has been owned by Czech investors since 2018.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zenvo_Automotive",
+      "title": "Zenvo Automotive",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -92,7 +92,7 @@
     {
       "owner": "Ferrari (Fiat group)",
       "from": 1999,
-      "to": null,
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         0

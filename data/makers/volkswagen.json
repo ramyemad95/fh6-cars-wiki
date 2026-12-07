@@ -1,0 +1,123 @@
+{
+  "slug": "volkswagen",
+  "name": "Volkswagen",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1937",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Established in 1937; Wikipedia says the company was set up as part of the Strength Through Joy program."
+  },
+  "founders": {
+    "value": [
+      "German Labour Front (Deutsche Arbeitsfront)"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "An organisation of the Nazi Party, not a person. Ferdinand Porsche designed the people's car."
+  },
+  "origin": {
+    "value": "Wolfsburg, Lower Saxony, Germany",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters; the factory town was built from 1938 (then Stadt des KdF-Wagens)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Volkswagen Group",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Volkswagen is the founding and namesake member of the Volkswagen Group."
+  },
+  "ownership": [
+    {
+      "owner": "German Labour Front",
+      "from": 1937,
+      "to": 1945,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "British Army control (Major Ivan Hirst)",
+      "from": 1945,
+      "to": "unknown",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says the factory was placed under British control after April 1945; handover year is not given in the text read, so 'to' is left null."
+    }
+  ],
+  "history": [
+    {
+      "year": 1937,
+      "fact": "Established by the German Labour Front to build a people's car; Ferdinand Porsche's team produced the prototype that became the Beetle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1945,
+      "fact": "The bombed factory fell into the British zone; Major Ivan Hirst got a British Army order for 20,000 cars in September 1945 and got production restarted.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1949,
+      "fact": "Volkswagens were first exhibited and sold in the United States in 1949, with only two sold in the first year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1972,
+      "fact": "The Beetle passed the Ford Model T's production record on 17 February 1972, with the 15,007,034th car sold.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2015,
+      "fact": "The diesel emissions scandal ('Dieselgate') began in September 2015 when the US EPA issued a notice of violation.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "Volkswagen announced in 2018 that Beetle (A5) production would end in 2019.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Volkswagen was established in 1937 by the German Labour Front to build a people's car and was restarted after the war under British officer Ivan Hirst. The Beetle became one of the best-selling cars ever, and the company now leads the Volkswagen Group from Wolfsburg.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen",
+      "title": "Volkswagen",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

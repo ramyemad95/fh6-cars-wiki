@@ -1,0 +1,108 @@
+{
+  "slug": "ultima",
+  "name": "Ultima",
+  "kind": "manufacturer",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia gives no founding date for Ultima Sports Ltd; the first Ultima car, the Mk1, was built in 1983 by Lee Noble of Noble Motorsports Ltd, and the Marlows took over the rights in 1992."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia credits Lee Noble with the first Ultima (Mk1, 1983) and Ted and Richard Marlow with buying the rights in 1992; it names no founder of Ultima Sports Ltd itself."
+  },
+  "origin": {
+    "value": "Hinckley, Leicestershire, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current base per Wikipedia."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia describes the company in the present tense, producing the Ultima Evolution."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No parent named in the source."
+  },
+  "ownership": [
+    {
+      "owner": "Lee Noble (Noble Motorsports Ltd)",
+      "from": 1983,
+      "to": 1992,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Built the Mk1 to Mk3; Wikipedia says Mk3 was the last Ultima built by Noble Motorsports."
+    },
+    {
+      "owner": "Ted Marlow and Richard Marlow",
+      "from": 1992,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought the rights to the car in 1992 and started building the Ultima Sport."
+    }
+  ],
+  "history": [
+    {
+      "year": 1983,
+      "fact": "Lee Noble of Noble Motorsports built the first Ultima, the Mk1, with Renault 30 parts; only one was made before the Mk2.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1992,
+      "fact": "Ted and Richard Marlow bought the rights to the car and started building the revised Ultima Sport.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1992,
+      "fact": "The Ultima Sport and its roadster derivative, the Spyder, were built from 1992 to 1999.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "Richard Marlow set performance records in an Ultima GTR640 with an American Speed Chevrolet V8; in 2006 the GTR720 cut the 0-100-0 mph record to 9.4 seconds.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2006,
+      "fact": "An Ultima GTR720 recorded an unofficial 1 min 12.8 s lap of the Top Gear Test Track on road tyres, as the article reports.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Ultima Sports is an English maker based in Hinckley, Leicestershire, of mostly kit-form supercars. The first Ultima was built by Lee Noble in 1983 and the Marlow family took over the car in 1992. It is known for the Ultima GTR and its acceleration records.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ultima_Sports_Ltd",
+      "title": "Ultima Sports Ltd",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

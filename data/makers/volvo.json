@@ -1,0 +1,139 @@
+{
+  "slug": "volvo",
+  "name": "Volvo",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1927",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The first Volvo car, the ÖV 4, left the assembly line on 14 April 1927."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The source read does not use the word founders. It says Assar Gabrielsson was appointed managing director and Gustav Larson technical manager of the new SKF subsidiary in 1927."
+  },
+  "origin": {
+    "value": "Gothenburg, Sweden",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded in Gothenburg; headquartered in Torslanda, Gothenburg."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Geely Holding",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Geely retains majority ownership after Volvo Cars listed on Nasdaq Stockholm in 2021."
+  },
+  "ownership": [
+    {
+      "owner": "SKF (as a subsidiary)",
+      "from": 1927,
+      "to": "unknown",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Company created as a subsidiary of SKF; separation date not given in the text read."
+    },
+    {
+      "owner": "AB Volvo",
+      "from": "unknown",
+      "to": 1999,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Volvo Cars was part of AB Volvo until the 1999 sale; start year not given in the text read."
+    },
+    {
+      "owner": "Ford Motor Company",
+      "from": 1999,
+      "to": 2010,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "AB Volvo sold its car division to Ford for US$6.47 billion; part of Ford's Premier Automotive Group."
+    },
+    {
+      "owner": "Geely Holding",
+      "from": 2010,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ford sold it to Geely for US$1.8 billion, announced 28 March 2010, closed August 2010."
+    }
+  ],
+  "history": [
+    {
+      "year": 1927,
+      "fact": "Volvo was founded in Gothenburg as an SKF subsidiary with safety as its guiding principle; the first car, the ÖV 4, left the line on 14 April 1927.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1947,
+      "fact": "The PV444 entered production in 1947 and became Volvo's most produced car at that time, spearheading its move into the American market.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1959,
+      "fact": "Engineer Nils Bohlin's three-point safety belt became standard on all Volvo cars in 1959, and the patent was opened up in the interest of safety.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "AB Volvo sold Volvo Cars to Ford for US$6.47 billion to concentrate on commercial vehicles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "Ford sold Volvo Cars to Geely Holding for US$1.8 billion, with the deal closing in August 2010.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Volvo Cars was listed on the Nasdaq Stockholm stock exchange in 2021, with Geely still the majority owner.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Volvo Cars is a Swedish carmaker founded in Gothenburg in 1927 as an SKF subsidiary and known for safety, including the three-point seat belt. It was sold by AB Volvo to Ford in 1999 and by Ford to Geely in 2010, and listed on the stock exchange in 2021.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volvo_Cars",
+      "title": "Volvo Cars",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 2,
+  "name": "Abarth 695 Biposto",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house or designer named in the pages opened; the car is a track-oriented Abarth derivative of the Fiat 500."
+  },
+  "design_note": "Auto Express calls the Fiat 500 the donor car; none of the pages opened names a designer for the Biposto or its body.",
+  "price": {
+    "new": {
+      "value": 32955,
+      "currency": "GBP",
+      "year": 2015,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Starting UK price quoted in Auto Express's review; the exact on-sale year and whether it includes on-the-road charges are not stated, other launch-era reports give slightly different figures."
+    },
+    "latest": {
+      "value": 23584,
+      "currency": "GBP",
+      "date": "2025-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2016 Abarth 695 Biposto, 4,434 miles, Collecting Cars sale on 17 Jul 2025 as recorded by The Classic Valuer; buyer's fee inclusion not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.autoexpress.co.uk/abarth/500/89679/abarth-695-biposto-review",
+      "title": "Abarth 695 Biposto review",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/collecting-cars-2025-07-17-fiat-abarth-695-2011-4de43e",
+      "title": "Collecting Cars sale, 2016 Abarth 695 Biposto, 17 Jul 2025",
+      "publisher": "The Classic Valuer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

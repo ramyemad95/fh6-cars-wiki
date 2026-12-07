@@ -1,0 +1,103 @@
+{
+  "id": 1,
+  "name": "Abarth 124 Spider",
+  "designers": [
+    {
+      "name": "Felix Kilbertus",
+      "role": "oversaw exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design: 'Felix Kilbertus oversaw the exterior design' of the Fiat 124 Spider; the Abarth version was developed in parallel from a shared initial sketch."
+    },
+    {
+      "name": "Alberto Dilillo",
+      "role": "design manager (Fiat 124 Spider)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design names him design manager for the 124 Spider."
+    },
+    {
+      "name": "Ruben Wainberg",
+      "role": "Abarth design chief",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design: Abarth design chief, who described the Abarth variant."
+    },
+    {
+      "name": "Virgilio Fernandez",
+      "role": "chief designer, interior",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Both Auto&Design and Automotive Design & Production name him interior design chief at Centro Stile."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Fiat",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Automotive Design & Production names Centro Stile as the design centre; the car is built on Mazda's MX-5 platform."
+  },
+  "design_note": "Styled at Fiat's Centro Stile; the Abarth was developed in parallel with the Fiat 124 Spider from a shared initial sketch, per Auto&Design. The Pininfarina original is from 1966 and is a different car.",
+  "price": {
+    "new": {
+      "value": 28195,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MSRP of the 2017 Fiat 124 Spider Abarth with six-speed manual, plus $995 destination (automatic $29,545), announced 29 April 2016; a reprint of the Fiat release, matches the game's US-market car."
+    },
+    "latest": {
+      "value": 18000,
+      "currency": "USD",
+      "date": "2025-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2017 Abarth 124 Spider, 58,000 miles, Bring a Trailer no-reserve sale as listed by Hypercars.io; buyer's premium inclusion not stated. Other BaT sales around $16,500 not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2016/09/fiat-124-spider-genesi-ri-scoperta-2/",
+      "title": "Fiat 124 Spider: genesi e ri-scoperta",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://adandp.media/?p=1917",
+      "title": "Designing the 2017 Fiat 124 Spider",
+      "publisher": "Automotive Design & Production",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2016/04/29/228023-fiat-announces-pricing-for-all-new-2017-124-spider.html",
+      "title": "Fiat announces pricing for all-new 2017 124 Spider",
+      "publisher": "The Auto Channel (reprint of FCA US release)",
+      "type": "press"
+    },
+    {
+      "url": "https://hypercars.io/listing/2689442",
+      "title": "2017 Fiat 124 Spider Abarth sold listing",
+      "publisher": "Hypercars.io",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -47,8 +47,8 @@
   "ownership": [
     {
       "owner": "British Motor Corporation, later British Leyland",
-      "from": null,
-      "to": null,
+      "from": "unknown",
+      "to": "unknown",
       "confidence": "single_source",
       "sources": [
         0

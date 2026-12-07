@@ -1,0 +1,163 @@
+{
+  "slug": "tvr",
+  "name": "TVR",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1946",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wilkinson bought a Blackpool workshop in 1946 and started the engineering business Trevcar Motors, later renamed TVR Engineering."
+  },
+  "founders": {
+    "value": [
+      "Trevor Wilkinson"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Jack Pickard joined the company in 1947."
+  },
+  "origin": {
+    "value": "Blackpool, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founding workshop on Beverley Grove, Blackpool; the article calls TVR a British manufacturer."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia describes TVR in the present tense; the Griffith was unveiled in 2017 and the brand was reported bought by Charge Holdings in November 2025."
+  },
+  "parent_now": {
+    "value": "Charge Holdings",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: in November 2025 it was reported that Charge Holdings had purchased TVR."
+  },
+  "ownership": [
+    {
+      "owner": "Trevor Wilkinson",
+      "from": 1946,
+      "to": 1962,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says Wilkinson left in 1962; the era list says 1946-1965."
+    },
+    {
+      "owner": "Martin Lilley (with father Arthur Lilley)",
+      "from": 1965,
+      "to": 1981,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Arthur and Martin Lilley bought the assets in late 1965."
+    },
+    {
+      "owner": "Peter Wheeler",
+      "from": 1981,
+      "to": 2004,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Nikolay Smolensky",
+      "from": 2004,
+      "to": 2013,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "TVR Automotive Ltd (syndicate led by Les Edgar and John Chasey)",
+      "from": 2013,
+      "to": 2025,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Charge Holdings",
+      "from": 2025,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "reported November 2025"
+    }
+  ],
+  "history": [
+    {
+      "year": 1946,
+      "fact": "Trevor Wilkinson started the engineering business in Blackpool that became TVR; the name comes from the letters of his first name, Trevor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1965,
+      "fact": "After the Griffith V8 partnership with Jack Griffith fell apart, TVR collapsed in 1965 and the Lilley family bought its assets.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1981,
+      "fact": "Peter Wheeler bought TVR and moved it towards big V8 engines, introducing the Chimaera, Griffith, Cerbera, Tuscan, Tamora, T350, Typhon and Sagaris.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "TVR developed its own AJP8 V8 and later the Speed Six straight-six engine (article dates this only as 'the 1990s').",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2006,
+      "fact": "Production fell and 300 staff were laid off in April 2006; by December 2006 the Blackpool operating company was in administration under owner Nikolay Smolensky.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "The new TVR Griffith, with design work by Gordon Murray and a 5.0 L Ford Cosworth V8, was unveiled at the Goodwood Revival on 8 September 2017.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "TVR is a British sports car maker that began in Blackpool in 1946 under Trevor Wilkinson and took its name from his first name. It passed through several owners, from the Lilley family and Peter Wheeler to Nikolay Smolensky and a syndicate led by Les Edgar, and Wikipedia reports it was bought by Charge Holdings in 2025.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/TVR",
+      "title": "TVR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

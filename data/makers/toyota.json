@@ -1,0 +1,100 @@
+{
+  "slug": "toyota",
+  "name": "Toyota",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1937",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Began trading on 28 August 1937 as Toyota Motor Company Ltd; the Automobile Division of Toyoda Automatic Loom Works was set up in 1933."
+  },
+  "founders": {
+    "value": [
+      "Kiichiro Toyoda"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Spun off from Toyota Industries, the machine maker started by his father Sakichi Toyoda; his brother-in-law Rizaburo Toyoda was first president."
+  },
+  "origin": {
+    "value": "Toyota City, Aichi, Japan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Current headquarters per Wikipedia."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Publicly listed independent company; Wikipedia names no parent. It is part of the Toyota Group."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1937,
+      "fact": "Founded by Kiichiro Toyoda as a spinoff of the loom maker Toyota Industries, after the first Type A engine (1934) and first passenger car (1936).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1955,
+      "fact": "Production of the Toyopet Crown, Toyota's first full-fledged passenger car, started in 1955 after development began in 1952.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1989,
+      "fact": "The Lexus LS flagship sedan debuted in 1989 as the first car of the luxury brand Toyota developed in secret from 1983.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1997,
+      "fact": "The first-generation Prius, the first mass-produced gasoline-electric hybrid car, appeared in December 1997.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2012,
+      "fact": "Toyota became the first automaker to build more than 10 million vehicles in a year and reported its 200 millionth vehicle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "Toyota regained its position as the world's largest automaker, ahead of Volkswagen, with 9.528 million vehicles sold in 2020.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Toyota is a Japanese automaker founded in 1937 by Kiichiro Toyoda as a spinoff of his family's loom business. It built the Crown, Corolla, Lexus and the Prius hybrid, and is now one of the world's largest car makers, with brands including Lexus, Daihatsu and Century.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota",
+      "title": "Toyota",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

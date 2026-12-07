@@ -41,7 +41,7 @@
   "ownership": [
     {
       "owner": "Toyota Motor Corporation",
-      "from": null,
+      "from": "unknown",
       "to": null,
       "confidence": "single_source",
       "sources": [
