@@ -1,0 +1,66 @@
+{
+  "id": 500,
+  "name": "Nissan 240SX",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "180SX project participant",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan's profile says he participated in the Sunny (B12) and Silvia (S13) 180SX projects (printed as '180XS'). Wikipedia says the 240SX shares its front bodywork with the Japanese 180SX. The credit does not name the 240SX."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "Wikipedia's S13 Silvia infobox names Koichiro Kawamura as designer, but the Motor-Fan article it cites calls him the S13's development leader, so he is not listed.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's body style and trim cannot be determined from sources, and they were priced differently. iSeeCars lists the 1993 SE hatchback at 18,025 USD and the base hatchback at 15,825 USD (https://www.iseecars.com/car/1993-nissan-240sx-price)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an unmodified 1993 SE fastback could be opened at an auction house."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_240SX",
+      "title": "Nissan 240SX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.iseecars.com/car/1993-nissan-240sx-price",
+      "title": "1993 Nissan 240SX price and MSRP",
+      "publisher": "iSeeCars",
+      "type": "database"
+    },
+    {
+      "url": "https://motor-fan.jp/article/1264417/",
+      "title": "Silvia S13 exterior design (Japanese)",
+      "publisher": "Motor-Fan",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

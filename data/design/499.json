@@ -1,0 +1,70 @@
+{
+  "id": 499,
+  "name": "Nissan #32 Skyline WTAC 'Xtreme GTR'",
+  "designers": [
+    {
+      "name": "Michele and Mark Guyer",
+      "role": "owners and builders",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters describes the car as the couple's own interpretation, rebuilt by them with their team for the 2018 World Time Attack Challenge."
+    },
+    {
+      "name": "Masato Taguchi",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Former Nissan designer Satoshi Wada writes that for the R32 the proposal of Masato Taguchi, a designer one year his junior, was chosen. The column speaks of the R32 Skyline, not the GT-R's add-on parts."
+    }
+  ],
+  "design_house": {
+    "value": "Topstage Composites",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Made the complete custom carbon-fibre bodywork."
+  },
+  "design_note": "The carbon body keeps close to the original R32 lines. HPAcademy reports that later aero changes came from Sydney Composites.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A privately built time-attack car with no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2019/http://www.speedhunters.com/2018/12/taking-a-gtr-to-the-extreme/",
+      "title": "Taking A GT-R To The Extreme",
+      "publisher": "Speedhunters (archived)",
+      "type": "press"
+    },
+    {
+      "url": "https://response.jp/article/2024/08/28/385587.html",
+      "title": "Satoshi Wada's car design column No.14: Skyline GT-R (Japanese)",
+      "publisher": "Response",
+      "type": "press"
+    },
+    {
+      "url": "https://www.hpacademy.com/blog/how-the-xtreme-gtr-was-built-to-smash-records/",
+      "title": "How The Xtreme GTR Was Built To Smash Records",
+      "publisher": "HPAcademy",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

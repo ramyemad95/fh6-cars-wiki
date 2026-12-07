@@ -1,0 +1,64 @@
+{
+  "id": 497,
+  "name": "Nissan Silvia K's",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "designer, S14 project participant",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan's profile says he participated in projects for the Silvia (S14) from April 1990; Wikipedia's S14 infobox lists him as designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "Hasegawa later became a design director at Nissan.",
+  "price": {
+    "new": {
+      "value": 2398000,
+      "currency": "JPY",
+      "year": 1993,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "K's S14, 5-speed manual, sold Oct 1993-May 1995, list price including tax (239.8 man yen); the 4-speed automatic was 249.5 man yen."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a stock early S14 K's was opened at an auction house. A BH Auction page for a 1996 K's Aero SE shows a yen figure not marked as sold, so it is not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/silvia/199310_199901/1502045/",
+      "title": "K's S14 Silvia (Oct 1993-May 1995) price and specs",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

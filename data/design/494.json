@@ -1,0 +1,81 @@
+{
+  "id": 494,
+  "name": "Nissan NISMO 400R",
+  "designers": [
+    {
+      "name": "Hidetoshi Nishiizumi",
+      "role": "base car design (R33 GT-R)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "In his own interview Nishiizumi says he designed the R33 GT-R, joining at its revised design. Covers the base R33 GT-R, not the Nismo/LM bodywork."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Nismo developed the 400R; no outside design house or 400R body designer named."
+  },
+  "design_note": "Wikipedia says overall development and planning was by Nismo and the engine was engineered and built by REINIK; no source found names a person for the 400R's own aero parts.",
+  "price": {
+    "new": {
+      "value": 12000000,
+      "currency": "JPY",
+      "year": 1995,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Period sale price of 1200 man yen; tax treatment not stated."
+    },
+    "latest": {
+      "value": 995000,
+      "currency": "USD",
+      "date": "2025-08",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        4,
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2025, lot 272, chassis BCNR33-023529, 7,093 km; the lot page shows the figure as Sold and does not say how buyer's premium is counted."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sabukaru.online/articles/hidetoshi-nishiizumi-designing-the-nissan-gtr",
+      "title": "Hidetoshi Nishiizumi: designing the Nissan GT-R",
+      "publisher": "Sabukaru",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://web.motormagazine.co.jp/_ct/17286815",
+      "title": "Nismo 400R, a limited car with an N1 heart (Japanese)",
+      "publisher": "Web Motor Magazine (archived)",
+      "type": "press"
+    },
+    {
+      "url": "https://kuruma-news.jp/post/954928",
+      "title": "Nismo 400R sold at US auction for about 12 times its new price (Japanese)",
+      "publisher": "Kuruma News",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0135-1996-nissan-skyline-gtr-nismo-400r/",
+      "title": "1996 Nissan Skyline GT-R NISMO 400R",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

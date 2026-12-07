@@ -1,0 +1,89 @@
+{
+  "id": 504,
+  "name": "Nissan Pulsar GTI-R",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "design development (N14 Pulsar)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan's profile: handled design development for the Pulsar (N14) from April 1987. Covers the N14 range, not specifically the GTI-R's wing and bonnet parts."
+    },
+    {
+      "name": "Yoshio Maezawa",
+      "role": "designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "English Wikipedia's N14 infobox names him designer; Japanese Wikipedia lists the N14 Pulsar among his works."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "The GTI-R added a large rear wing and bonnet scoop to the N14 hatchback and served as Nissan's Group A rally homologation model.",
+  "price": {
+    "new": {
+      "value": 2270000,
+      "currency": "JPY",
+      "year": 1990,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Standard GTI-R RNN14 sold Aug 1990-Oct 1991, list price including tax (227 man yen); the stripped base version was 212."
+    },
+    "latest": {
+      "value": 20250,
+      "currency": "GBP",
+      "date": "2021-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bonhams online (The Market), 1 March 2021, 1991 JDM GTI-R (RA), about 55,000 miles, imported to the UK in 2002."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Pulsar",
+      "title": "Nissan Pulsar",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/前澤義雄",
+      "title": "Yoshio Maezawa (Japanese)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/pulsar/199008_199501/1502589/",
+      "title": "GTI-R RNN14 Pulsar (Aug 1990-Oct 1991) price and specs",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://carsonline.bonhams.com/en/listings/nissan/pulsar-gti-r/e3b4eee3-2ef0-48f3-828e-2bf2331b9efc",
+      "title": "1991 Nissan Pulsar GTi-R",
+      "publisher": "Bonhams (The Market)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

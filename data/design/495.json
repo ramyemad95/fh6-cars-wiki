@@ -1,0 +1,53 @@
+{
+  "id": 495,
+  "name": "Nissan NISMO GT-R LM",
+  "designers": [
+    {
+      "name": "Hidetoshi Nishiizumi",
+      "role": "base car design (R33 GT-R)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "In his own interview Nishiizumi says he designed the R33 GT-R, joining at its revised design. Covers the base R33 GT-R, not the Nismo/LM bodywork."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house or designer of the wide LM bodywork named in the sources found."
+  },
+  "design_note": "The single road car was built to homologate the rear-drive, widened GT1 race version for the 1995 Le Mans 24 Hours; no person is credited with its bodykit in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One road car, built for homologation and never sold, so there was no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The one road car is not known from these sources to have been sold."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sabukaru.online/articles/hidetoshi-nishiizumi-designing-the-nissan-gtr",
+      "title": "Hidetoshi Nishiizumi: designing the Nissan GT-R",
+      "publisher": "Sabukaru",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

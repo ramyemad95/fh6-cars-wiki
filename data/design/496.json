@@ -1,0 +1,47 @@
+{
+  "id": 496,
+  "name": "Nissan Gloria Gran Turismo",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "No individual designer of the Y33 Gloria was found. Nissan's profile of Hiroshi Hasegawa says he participated in the Cedric (Y33) project, the Gloria's sister car, among others; it does not name the Gloria.",
+  "price": {
+    "new": {
+      "value": 3950000,
+      "currency": "JPY",
+      "year": 1995,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Gran Turismo Ultima HY33 sold Jun 1995-Aug 1996, list price including tax (395 man yen)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house result for a Y33 Gran Turismo Ultima was opened; only aggregator and dealer figures turned up."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/gloria/199506_199908/1500919/",
+      "title": "Gran Turismo Ultima HY33 Gloria (Jun 1995-Aug 1996) price and specs",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

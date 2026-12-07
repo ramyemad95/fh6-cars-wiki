@@ -1,0 +1,103 @@
+{
+  "id": 502,
+  "name": "Nissan Figaro",
+  "designers": [
+    {
+      "name": "Naoki Sakai",
+      "role": "designer (Pike Factory lead)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's infobox lists him as a designer. The Figaro Owners Club says he made a proposal but the production design came from Nissan's in-house team."
+    },
+    {
+      "name": "Shoji Takahashi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "The Figaro Owners Club says he submitted a design that was not the one chosen, and credits him with the Pao."
+    },
+    {
+      "name": "Jun Shimizu",
+      "role": "head of design, chosen proposal",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "The Owners Club says the design proposed by Shimizu went ahead and that the in-house team he led designed it."
+    },
+    {
+      "name": "Yoshiro Kobata",
+      "role": "interior and exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Owners Club: one of the key designers, interior and exterior. Wikipedia spells the first name Yoshio."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Developed within Nissan's Pike Factory project; no outside design house confirmed."
+  },
+  "design_note": "Several designers tabled proposals before the final car was settled, according to the Figaro Owners Club; it was first shown at the 1989 Tokyo Motor Show.",
+  "price": {
+    "new": {
+      "value": 1870000,
+      "currency": "JPY",
+      "year": 1991,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "List price including tax for the 1991-92 Figaro (187 man yen)."
+    },
+    "latest": {
+      "value": 25200,
+      "currency": "USD",
+      "date": "2023-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Bonhams online (The Market), 5 June 2023, US-located 1991 car FK10-019517, about 29,000 km; includes buyer's fees."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Figaro",
+      "title": "Nissan Figaro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.figaroownersclub.com/design-team/",
+      "title": "1988 - The Design Team",
+      "publisher": "Figaro Owners Club",
+      "type": "other"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/figaro/199102_199202/",
+      "title": "Figaro (Feb 1991-Feb 1992) models and prices",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://carsonline.bonhams.com/en/listings/nissan/figaro/749c636c-89be-4c82-9574-8b6276795cef",
+      "title": "1991 Nissan Figaro",
+      "publisher": "Bonhams (The Market)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

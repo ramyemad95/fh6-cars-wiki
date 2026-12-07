@@ -1,0 +1,97 @@
+{
+  "id": 498,
+  "name": "Nissan Fairlady Z Version S Twin Turbo",
+  "designers": [
+    {
+      "name": "Toshio Yamashita",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "English Wikipedia: the Z32 was designed by Isao Sono and Toshio Yamashita. The NTT Data Engineering interview profile lists the Z32 design in his career. Japanese Wikipedia names him among the exterior designers."
+    },
+    {
+      "name": "Isao Sono",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Named for the Z32 by both Wikipedia editions."
+    },
+    {
+      "name": "Yoshio Maezawa",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Japanese Wikipedia names him among the Z32 exterior designers; not named by the English article."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house by Nissan's design department per Japanese Wikipedia."
+  },
+  "design_note": "The Z32 design was approved in final form by Nissan management on 1 October 1986 (English Wikipedia). It moved to a wide, low shape.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's seating and roof version is unknown and they were priced differently. Version S Twin Turbo, Oct 1994-Jan 1997, tax included: 2-seater standard roof 393, 2-seater T-bar 408, 2by2 T-bar 425 man yen (Gulliver catalogue)."
+    },
+    "latest": {
+      "value": 61600,
+      "currency": "USD",
+      "date": "2020",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "US-market 1990 300ZX Twin Turbo (same generation, 300 hp US tune, glass roof panels), 2,566 miles, RM Sotheby's Amelia Island 2020, lot 162. Not a Japanese Version S. Later sales seen were of a UK 2+2 (2022) or a modified car (2024)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nttd-es.co.jp/magazine/backnumber/no38/Special-38-3.html",
+      "title": "Nissan brand design strategy: interview with Toshio Yamashita (Japanese)",
+      "publisher": "NTT Data Engineering Systems",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_300ZX",
+      "title": "Nissan 300ZX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/日産・フェアレディZ",
+      "title": "Nissan Fairlady Z (Japanese)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/前澤義雄",
+      "title": "Yoshio Maezawa (Japanese)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am20/lots/r0149-1990-nissan-300zx-twin-turbo/",
+      "title": "1990 Nissan 300ZX Twin Turbo",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
