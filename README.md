@@ -13,6 +13,12 @@ game-vs-real power gap, decade, country and kind (production / race / concept / 
 the real car first (power, torque, weight, 0–100, top speed), then its full real-world specs with a confidence colour per
 figure, a real-vs-game comparison, what makes it special, and its sources at the bottom. Figures shown on cards that come from the game rather than a real source are marked "(game)".
 
+Three more sections sit next to the car list:
+- **Compare & drag race**: two or three cars side by side as bars of their real figures, plus a drag race run in real
+  time on their sourced 0–60 mph (or 0–100 km/h) times next to the game's 0–60 times.
+- **Game vs real**: the cars whose in-game power is furthest above or below the real car's.
+- **Records**: the extremes among real cars, counting only verified figures.
+
 Car images are the FH6 gallery images from the Forza Wiki (CC BY-SA), loaded from its CDN; `data/images.json` maps each
 car to its image (`scripts/fetch_images.py` rebuilds it).
 
