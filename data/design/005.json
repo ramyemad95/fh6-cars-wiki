@@ -1,0 +1,64 @@
+{
+  "id": 5,
+  "name": "Acura Integra A-Spec",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Wikipedia says only 'Designed in Japan' (Acura/Honda in-house)."
+  },
+  "design_note": "Wikipedia says the 2023 Integra was 'Designed in Japan' and that the production car was nearly identical to the 2021 prototype. Neither Acura's releases opened nor Wikipedia (infobox designer field is empty) name an individual designer.",
+  "price": {
+    "new": {
+      "value": 35800,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "MSRP of the 2023 A-Spec with Technology Package (6-speed manual, same price as CVT), before the $1,095 destination charge; $36,895 including destination."
+    },
+    "latest": {
+      "value": 39200,
+      "currency": "USD",
+      "date": "2026-09",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Acura's 2026 model-year MSRP for the A-Spec with Technology Package (CVT or 6-speed manual), before the $1,395 destination charge ($40,595 with it). 2026 facelift model, not the 2023 car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/2023-acura-integra-set-for-early-june-arrival-pricing-announced",
+      "title": "2023 Acura Integra Set for Early June Arrival; Pricing Announced",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/news/582682/2023-acura-integra-price-31895-manual-36895/",
+      "title": "2023 Acura Integra Price Starts At $31,895, Six-Speed Stick Is $36,895",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fac3-2026-acura-integra-pricing-and-epa-ratings-september",
+      "title": "2026 Acura Integra Pricing and EPA Ratings",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acura_Integra_(2023)",
+      "title": "Acura Integra (2023)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
