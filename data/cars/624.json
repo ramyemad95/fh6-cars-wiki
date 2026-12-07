@@ -1,0 +1,226 @@
+{
+  "id": 624,
+  "name": "Toyota GR Supra",
+  "year": 2020,
+  "make": "Toyota",
+  "model": "GR Supra",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real 2020 fifth-generation Supra (J29/DB, marketed as A90), the 3.0 B58 six-cylinder, US/Canada spec (DB43). Not the 2.0 four-cylinder."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW B58B30C 3.0 L turbocharged inline-6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia engine table lists B58B30C for US/Canada 2020 (DB43); Motor1 says 'turbocharged 3.0-liter inline-six'"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "inline-six"
+    },
+    "displacement_cc": {
+      "value": 2998,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists the engines under 'Petrol'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid system)"
+    },
+    "power_hp": {
+      "value": 335,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US/Canada 2020 3.0: Motor1 states 335 horsepower; Wikipedia lists 250 kW for this variant (kW-to-hp conversion = 335)"
+    },
+    "power_kw": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia table, 2020 US/Canada 3.0"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 495,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 365 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 365,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "8-speed ZF 8HP automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel drive layout"
+    },
+    "weight_kg": {
+      "value": 1541,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3,397 lb; Motor1 spec sheet gives 'Weight 3,397 Pounds' without saying curb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota's claim as quoted by Motor1, not a measured figure"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "March 2019 - March 2026 (model years 2020-2026)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "whole GR Supra run, not just 2020"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3-door liftback / fastback coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Developed jointly with BMW (shares platform and many parts with the G29 Z4) and built by Magna Steyr in Graz, Austria; Toyota uses the 'A90/A91' codes only for marketing continuity.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The first 1,500 US cars (2020 model year) were 'Launch Edition' variants.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia reports Sport Auto set a 7:52.17 Nordschleife lap with a 2020 GR Supra on factory tyres.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 335 hp, 365 lb-ft, RWD, 8-speed auto, 3,397 lb all equal the US-spec 3.0 figures. In-game is the 3.0 (not the 2.0) and the US/Canada output (250 kW).",
+  "notes": "Wikipedia's 'hp' values come from template conversion of kW. Motor1 0-60 is Toyota's claim. Toyota press pages 404/403; Autoblog and Car and Driver could not be fetched. Special editions (Launch Edition etc.) not separately researched. Wikipedia's 2021+ 3.0 (B58B30O1) is 285 kW / 368 lb-ft, not the 2020 car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Supra",
+      "title": "Toyota GR Supra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/405043/2020-toyota-supra-coupe-review/",
+      "title": "2020 Toyota Supra Coupe Review",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

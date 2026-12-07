@@ -1,0 +1,193 @@
+{
+  "id": 535,
+  "name": "Polaris RZR Pro XP Factory Racing Limited Edition",
+  "year": 2021,
+  "make": "Polaris",
+  "model": "RZR Pro XP Factory Racing Limited Edition",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Based on Polaris RZR Factory Racing's RZR Pro XP built for the 2021 Dakar Rally T4 (SSV) class, unveiled 10 Nov 2020. 'Limited Edition' is the in-game name; the press release calls it the RZR Factory Racing RZR Pro XP and gives no edition or unit count. Distinct from the road-going UTV (id 534)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Stock Pro Star 925 cc 4-stroke fuel-injected DOHC turbocharged twin-cylinder, Motec ECU",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press release: 'powered by a 4-stroke fuel-injected, DOHC, turbocharged, twin-cylinder 925cc engine'; stock Pro Star engine, intercooler, turbo."
+    },
+    "engine_layout": {
+      "value": "twin-cylinder",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 925,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The press release gives no power output; the stock Pro XP is 181 hp but the race ECU is a custom Motec so output is not confirmed."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Press release says the stock Pro XP transmission is used; type not described there."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 130,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim ('capable of a top speed of 130 KPH (80.77 MPH)'), not a measured result."
+    },
+    "production_years": {
+      "value": "2020 (unveiled 10 Nov 2020 for the 2021 Dakar)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "Dakar T4/SSV-class side-by-side race vehicle, FIA-homologated Jimco chassis",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Polaris's first trip to the Dakar Rally: three factory drivers raced it in the SSV (T4) class of the 2021 Dakar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built from as many stock Pro XP parts as possible; chassis is an FIA-homologated Jimco Racing design, with 96 in wheelbase, 74 in stance and +1.5 in suspension travel over stock.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Carries a 130 L fuel cell, 30 in BFGoodrich tires on 15 in Method beadlock wheels and four-corner hydraulic disc brakes with driver-adjustable bias.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 181 hp equals the stock Pro XP road car's rating (id 534), but the race car's actual output is not published in the sources opened, so the game figure is unverifiable for this variant. Game drivetrain AWD, 120 lb-ft torque and 2,060 lb weight could not be checked against any source (press release gives none). Game top speed 91.8 mph is above the claimed 80.77 mph.",
+  "notes": "Race spec is for the 2021 Dakar. The 'Limited Edition' name and any production count were not found in the press release. Dakar result (13th best finish) appears only on the Forza Wiki, not on a source I opened, so it is omitted.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://www.polaris.com/en-us/off-road/rzr-racing/news/press-releases/polaris-rzr-factory-racing-unveils-rzr-pro-xp-for-dakar/",
+      "title": "Polaris RZR Factory Racing Unveils RZR Pro XP Race Vehicle for Dakar (10 Nov 2020; Wayback copy)",
+      "publisher": "Polaris Off Road",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polaris_RZR",
+      "title": "Polaris RZR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

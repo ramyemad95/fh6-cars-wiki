@@ -1,0 +1,229 @@
+{
+  "id": 507,
+  "name": "Nissan PAO",
+  "year": 1989,
+  "make": "Nissan",
+  "model": "PAO (PK10)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Japan-only retro hatchback from Nissan's Pike Factory, built on the March (Micra) platform; sold by reservation only via Nissan Cherry Stores and sold out within three months."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "MA10 987 cc 4-cylinder in-line OHC (MA10S, 1-barrel carburettor)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: MA10 (4-cyl. in line, OHC), 987 cc; Wikipedia: MA10S, water-cooled inline-4, 1-bbl carburettor."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 987,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Wikipedia: 1-barrel carburettor engine with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: unleaded regular fuel."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 51,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 52 PS (x0.9863). Nissan: 38 kW (52 PS) / 6,000 rpm net; Wikipedia agrees."
+    },
+    "power_kw": {
+      "value": 38,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 38 kW (52 PS)."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 75,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 75 Nm (7.6 kgm) / 3,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 55,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 75 Nm; Wikipedia gives lb-ft conversion."
+    },
+    "transmission": {
+      "value": "3-speed automatic (floor shift)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage car; Wikipedia says a 5-speed manual was also offered."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Wikipedia's statement that the Pao uses the March's 1.0 L MA10S engine and is related to the FWD March/Figaro platform; no sentence explicitly states 'front-wheel drive' in the pages opened."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Wikipedia's rack-and-pinion/MacPherson-strut-and-4-link chassis description on the March platform; not stated in words."
+    },
+    "weight_kg": {
+      "value": 760,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (Nissan Heritage car, canvas-top); Wikipedia gives 720-760 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1989-1991",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan: rolled out Jan 1989."
+    },
+    "units_built": {
+      "value": 31352,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, citing GTR-Registry VIN table; Nissan says 'exceeded 30 thousand units'."
+    },
+    "body_style": {
+      "value": "3-door hatchback with canvas top",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: Heritage car equipped with canvas top; Wikipedia: three-door hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Exhibited at the 1987 Tokyo Motor Show, rolled out in January 1989 as the second Pike Car after the Be-1; Nissan says production exceeded 30 thousand.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sold by reservation from 15 January to 14 April 1989 with 51,657 applications, sold out in 3 months.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Design borrowed the Mini's external door hinges, the Citroen 2CV's flap-up windows and the Austin A40 Farina's split tailgate.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 51 hp (52 PS converted), 55 lb-ft (75 Nm), 1.0 L I4 NA, FWD, 3-speed and 1,676 lb (760 kg) all match Nissan's Heritage figures.",
+  "notes": "Nissan Heritage page opened with curl; Wikipedia via raw API. Drivetrain and engine position are inferences (not stated in words in either page).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/Pao.html",
+      "title": "Nissan Heritage Collection: No.128 Nissan PAO (1989: PK10)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Pao",
+      "title": "Nissan Pao",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

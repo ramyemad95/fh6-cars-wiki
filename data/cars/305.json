@@ -1,0 +1,228 @@
+{
+  "id": 305,
+  "name": "Honda CR-X SiR",
+  "year": 1991,
+  "make": "Honda",
+  "model": "CR-X SiR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (EF8) Honda CR-X SiR, the Japan-market model with the B16A DOHC VTEC engine. Speedhunters: the US-market CR-X never got the SiR's B16A; Europe got the 150 PS 1.6i-VT. Not the first-generation CR-X (see id 309) and not the del Sol."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "B16A 1.6 L DOHC VTEC inline-4, PGM-FI",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda archive: 4-cylinder in-line; Wikipedia: B16A VTEC I4."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1595,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: 1,595 cc (81.0 x 77.4 mm)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the pages opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Pages say PGM-FI fuel injection; fuel type not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": 158,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 160 PS (net, Honda); Speedhunters and Wikipedia both give 158 hp (160 PS)."
+    },
+    "power_kw": {
+      "value": 118,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 118 kW (160 PS)"
+    },
+    "power_rpm": {
+      "value": "7600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 152,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Honda's 15.5 kg-m @ 7,000 rpm; Wikipedia: 152 N-m"
+    },
+    "torque_lbft": {
+      "value": 112,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 112 lb-ft @ 7,000 rpm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda archive lists 5-speed manual for the SiR."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: front-engine, front-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda's archive page (1992 model) shows a range of roughly 970-1,040 kg by equipment, and the text was partly garbled in extraction; Wikipedia gives 820-1,000 kg for the whole generation. No single figure for a 1991 SiR was read, so null."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "production_years": {
+      "value": "B16A SiR from Sept 1989 (Wikipedia); Honda archive lists the E-EF8 line as Sept 1987 - Feb 1992",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's engine table: 1989-1992 for the SiR; Honda's page header dates the whole E-EF8 listing differently, so the SiR start date is uncertain."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "body_style": {
+      "value": "3-door liftback / hatchback",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia: the CR-X was the second car to receive a DOHC VTEC engine, shortly after the Integra XSi.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "160 PS from 1.6 L is 100 PS per litre, as Speedhunters points out.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Europe's 1.6i-VT version made 150 PS (B16A1), 10 hp less than the JDM SiR.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 158 hp / 112 lb-ft / FWD equal the JDM SiR figures (160 PS = 158 hp; 152 N-m = 112 lb-ft). In-game weight 2,161 lb (980 kg) is within Honda's roughly 970-1,040 kg range but no exact source figure was used.",
+  "notes": "JDM spec (EF8, B16A). The Honda page is for the 1992 model year (information as of Feb 1992), used because it is the manufacturer's own spec page for the E-EF8. Honda quotes PS: 160 PS -> 158 hp (x0.9863).",
+  "sources": [
+    {
+      "url": "https://www.honda.co.jp/auto-archive/cr-x/1992/sir_sy.html",
+      "title": "CR-X SiR (E-EF8), 1992 model - Honda auto archive",
+      "publisher": "Honda Motor Co. (auto archive)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "title": "Honda CR-X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20250712063653/https://www.speedhunters.com/2018/07/back-to-basics-driving-a-stock-honda-cr-x-sir/",
+      "title": "Back to Basics: Driving A Stock Honda CR-X SiR",
+      "publisher": "Speedhunters",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

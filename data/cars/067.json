@@ -1,0 +1,237 @@
+{
+  "id": 67,
+  "name": "BMW M4 CS",
+  "year": 2025,
+  "make": "BMW",
+  "model": "M4 CS",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "G82 generation. Track-focused, lighter, more powerful G82 M4 (successor to the M4 CSL). C/D reports the run is rumored to end after one year; BMW gives no official unit cap on the opened page."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbocharged inline-6 (24 valves, two mono-scroll turbochargers, direct injection), S58-based, uprated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2993,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: 2,993 cc; C/D: 2993 cm3."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated on the opened pages."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric assistance mentioned; conventional engine."
+    },
+    "power_hp": {
+      "value": 543,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US figure, 543 hp at 6,250 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the opened sources."
+    },
+    "power_rpm": {
+      "value": "6250-7200",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: maximum power 543 hp at 6,250-7,200 rpm; C/D lists 6250."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in Nm on the opened sources."
+    },
+    "torque_lbft": {
+      "value": 479,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: 2,750-5,950 rpm; C/D: at 2750 rpm."
+    },
+    "transmission": {
+      "value": "8-speed M Steptronic automatic with Drivelogic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (M xDrive, rear-biased, 2WD mode selectable)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C/D: front-engine; Wikipedia infobox layout: front-engine."
+    },
+    "weight_kg": {
+      "value": 1770,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Curb weight 3,902 lb per BMW (converted to kg). C/D estimates 3850 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW claim: 0 to 62 mph (100 km/h) in 3.4 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW estimate 3.2 s; C/D estimate 2.7 s. Both are estimates, not measurements."
+    },
+    "top_speed_kmh": {
+      "value": 303,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 188 mph; electronically limited with the standard M Driver's Package (BMW)."
+    },
+    "production_years": {
+      "value": "from July 2024",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: production begins at Plant Dingolfing in July 2024; the 2025 model year. End date not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW page gives no unit count. C/D says only that the run will 'as rumored' end after one year and 2000 units; rumor, not recorded."
+    },
+    "body_style": {
+      "value": "2-door coupé (4 seats)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "BMW recorded an official, notarized Nordschleife lap of 7:21.99 for the M4 CS.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "BMW says the CS is 77 lb lighter than the M4 Competition Coupe with M xDrive.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver notes the CS beats the rear-drive M4 CSL (limited to 1000 units) to 60 mph on BMW's figures, 3.2 s vs 3.6 s, thanks to standard all-wheel drive.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 543 hp / 479 lb-ft, 3902 lb curb weight, AWD, 8 gears and front engine all match BMW's figures. In-game 0-60 (3.017 s) is the game's own; BMW estimates 3.2 s.",
+  "notes": "G82 generation only. Price at launch per C/D: $124,675. Wikipedia quotes MSRP $123,500 (cites BMW); not used.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-m4-cs",
+      "title": "The new 2025 BMW M4 CS",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a60847180/2025-bmw-m4-cs-drive/",
+      "title": "2025 BMW M4 CS: Progress Is a Fickle Thing",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "title": "BMW M4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

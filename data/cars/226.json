@@ -1,0 +1,237 @@
+{
+  "name": "Ford Mustang Shelby GT350R",
+  "year": 2016,
+  "make": "Ford",
+  "model": "Mustang Shelby GT350R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused, lighter version of the first-generation modern Shelby GT350 (sixth-generation S550 Mustang), built 2015 (debut) to 2020 with the 5.2 L flat-plane-crank 'Voodoo' V8. Not related to the 1965 GT350R."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L flat-plane-crank DOHC V8, aluminium block and heads, twin independent variable cam timing",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5163,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ford spec sheet: 5,163 cc; bore x stroke 94.0 x 93.0 mm."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened (the Ford spec sheet lists no supercharger or turbo, but that is not an explicit statement)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford: premium unleaded recommended."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid; no electric component."
+    },
+    "power_hp": {
+      "value": 526,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ford: 526 @ 7,500 rpm (identical for GT350 and GT350R)."
+    },
+    "power_kw": {
+      "value": 392,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 392 kW / 533 PS"
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 582,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 582 N·m (converted from 429 lb-ft)"
+    },
+    "torque_lbft": {
+      "value": 429,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ford: 429 lb-ft @ 4,750 rpm."
+    },
+    "transmission": {
+      "value": "Tremec TR-3160 6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford: rear-wheel drive with Torsen limited-slip differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia (sixth-gen Mustang): rear-wheel drive layout with engine at the front"
+    },
+    "weight_kg": {
+      "value": 1658,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from Ford's 3,655 lb (base GT350R). 3,703 lb with Electronics Package. GT350 is 3,760 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No GT350R-specific figure in the sources opened (Wikipedia gives 4.2 s for the GT350 only)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No GT350R-specific figure in the sources opened."
+    },
+    "production_years": {
+      "value": "2015-2020 (GT350R; this is the 2016 model year)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: GT350R introduced 2015, GT350 line ended after 2020."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives a first-year count that is unclear; not used."
+    },
+    "body_style": {
+      "value": "2-door fastback coupe",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford: body style Fastback; 2 seats (rear seat deleted)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Carbon fibre wheels from Carbon Revolution were standard, said to be the first fitted to a mass-production road car; each weighs about 18 lb versus about 33 lb for an equivalent aluminium wheel (Wikipedia).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Ford lists the GT350R at 3,655 lb curb versus 3,760 lb for the GT350: Wikipedia says air conditioning, stereo, rear seats, carpet and backup camera could be deleted for a saving of about 130 lb.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The GT350R won Road & Track's 2016 Performance Car of the Year and was on Car and Driver's 2016 10Best list.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A race-only derivative, the GT350R-C built by Multimatic, won the 2016 Continental Tire SportsCar Challenge drivers' and manufacturers' titles.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 526 hp / 429 lb-ft / RWD / 6-speed equal Ford's figures. In-game 3,660 lb is within 5 lb of Ford's 3,655 lb curb weight.",
+  "notes": "Ford spec sheet read from a web.archive.org copy. 0-60 and top speed left null because the only figures found (Wikipedia 4.2 s / 172 mph) are for the non-R GT350.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://media.ford.com/content/dam/fordmedia/North%20America/US/2015/08/24/gt350-gt350r-tech-specs.pdf",
+      "title": "2016 Ford Shelby GT350 Mustang / Ford Shelby GT350R Mustang tech specs (archived PDF)",
+      "publisher": "Ford Media Center",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_Mustang",
+      "title": "Shelby Mustang",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation)",
+      "title": "Ford Mustang (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 226,
+  "researched_on": "2026-12-07"
+}

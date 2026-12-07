@@ -1,0 +1,241 @@
+{
+  "id": 286,
+  "name": "Honda e",
+  "year": 2022,
+  "make": "Honda",
+  "model": "e",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Battery-electric supermini sold in Japan and Europe 2020-2024. In-game figures match the 100 kW entry grade, not the 113 kW Advance."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Single rear-mounted permanent-magnet brushless electric motor (MCF5), 100 kW / 136 PS in the entry grade",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "MCF5 designation from Wikipedia; Honda press kit lists motor 100 kW [136 PS], 315 Nm."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric - not applicable."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric - not applicable."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric - not applicable."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric - not applicable."
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Press kit: engine type BEV."
+    },
+    "electric": {
+      "value": "1 motor; 35.5 kWh lithium-ion battery; CCS2 DC fast charge to 80% in 30 min; WLTP range 137 miles (entry grade, 16-in wheels)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 134,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from Honda's 136 PS (100 kW) x 0.9863, entry-level grade. Advance grade: 154 PS / 113 kW."
+    },
+    "power_kw": {
+      "value": 100,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 232,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Converted from 315 Nm."
+    },
+    "transmission": {
+      "value": "single-speed fixed reduction gear",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "rear (rear-mounted motor)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Honda: power delivered through the rear wheels from a dedicated EV platform; Wikipedia: rear-motor layout."
+    },
+    "weight_kg": {
+      "value": 1514,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Kerb weight, entry grade (Advance 1,527/1,542 kg). Auto Express lists 1,513 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 9.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda states 0-62 mph (about 100 km/h) in 9.0 s for the entry grade; Advance 8.3 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda quotes 0-62 mph, not 0-60 mph."
+    },
+    "top_speed_kmh": {
+      "value": 145,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from Honda's 90 mph maximum speed."
+    },
+    "production_years": {
+      "value": "October 2020 - January 2024",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 12500,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Approximate global sales over about 3 years (Wikipedia)."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First Honda built on a dedicated EV platform, with the battery under the floor for a 50:50 weight distribution.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Uses small side-camera cameras with screens instead of door mirrors (Side Camera Mirror System).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Production ended in January 2024 after roughly 12,500 sales worldwide, with no successor planned at the time.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match to the entry-level 100 kW grade. In-game 134 hp equals 136 PS (100 kW); 232 lb-ft equals 315 Nm; RWD and single-speed gear match; 3,336 lb equals the 1,513-1,514 kg kerb weight. The in-game top speed (94 mph) is above Honda's 90 mph, and 0-60 mph in-game 8.8 s vs Honda's 9.0 s to 62 mph (game values).",
+  "notes": "Specs are from the 2020 European press kit; the 2022 model year used the same powertrain per the sources opened (no separate 2022 spec sheet opened).",
+  "sources": [
+    {
+      "url": "https://hondanews.eu/gb/en/cars/media/documenttext/199613/2020-honda-e-press-kit-1",
+      "title": "2020 Honda e Press Kit",
+      "publisher": "Honda Motor Europe (newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/183624/all-new-honda-e-platform-engineered-to-deliver-exceptional-urban-driving-experience",
+      "title": "All-new Honda e platform engineered to deliver exceptional urban driving experience",
+      "publisher": "Honda Motor Europe (newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/honda/e/prices-specs/92657/100kw-36kwh-5dr-auto",
+      "title": "Honda e Hatchback 100kW 36kWh 5dr Auto - prices and specs",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_e",
+      "title": "Honda e",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

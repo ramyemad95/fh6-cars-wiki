@@ -1,0 +1,234 @@
+{
+  "id": 335,
+  "name": "Jeep Wrangler Rubicon",
+  "year": 2012,
+  "make": "Jeep",
+  "model": "Wrangler Rubicon",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Rubicon trim of the JK-generation Wrangler (built August 2006 to April 2018). 2012 was the first model year with the 3.6 L Pentastar V6. The game does not say whether it models the 2-door or 4-door Unlimited; the in-game 4,132 lb is not confirmed by any source I opened."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L (220 cu in) Pentastar V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 220 CID (3,604 cc); TTAC and MotorWeek: 3.6 L Pentastar V6."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3604,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 220 CID (3,604 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "No forced induction mentioned for the Pentastar in the sources; not stated in words."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Not stated in words; follows from the Pentastar V6 being the gasoline engine in the cited model."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 285,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia 285 hp (209 kW); TTAC 285 HP; MotorWeek 285 hp."
+    },
+    "power_kw": {
+      "value": 209,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 209 kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "torque_nm": {
+      "value": 353,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 353 Nm."
+    },
+    "torque_lbft": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "5-speed automatic (Mercedes W5A580) or 6-speed manual (Chrysler NSG370)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia lists both for 2012; TTAC's tester had the automatic."
+    },
+    "drivetrain": {
+      "value": "4WD (part-time; Rock-Trac with 4:1 low range)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Rubicon uses Rock-Trac, a version of the NV241 with 4:1 low range; electronic locking front and rear axles. Real car is part-time 4WD, not full-time AWD."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Not stated in words; the Wrangler is a conventional front-engine 4x4."
+    },
+    "weight_kg": {
+      "value": 1724,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3,800 lb; TTAC curb weight of its tested 2012 Rubicon (body style not stated, likely 2-door). Wikipedia gives only a 1,252-1,515 kg range for the whole JK line."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in opened sources."
+    },
+    "zero_60_mph_s": {
+      "value": 7.27,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "TTAC measured 7.27 s with the automatic; MotorWeek 7.8 s (Sahara 2-door, 5-speed auto)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in opened sources."
+    },
+    "production_years": {
+      "value": "2006-2018 (JK generation); 2012 model year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in opened sources."
+    },
+    "body_style": {
+      "value": "2-door or 4-door SUV/convertible",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists 2-door and 4-door (Unlimited) bodies."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2012 Wrangler was the first with the 3.6 L Pentastar V6, rated 285 hp and 260 lb-ft.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Rubicon uses front and rear Dana 44 axles with electric lockers and a Rock-Trac 4:1 low-range transfer case.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Rubicons add an electrically disconnecting sway bar, 4.10 axle gearing and a 32-spline rear axle.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 285 hp and 260 lb-ft match the real 2012 figures. In-game AWD simplifies the real part-time 4WD. In-game 6 gears matches the manual; the real car also came with a 5-speed automatic. In-game weight 4,132 lb is heavier than TTAC's 3,800 lb curb weight (body style unknown).",
+  "notes": "Forza Wiki's text says 280 hp; Wikipedia, TTAC and MotorWeek all say 285 hp.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JK)",
+      "title": "Jeep Wrangler (JK)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://thetruthaboutcars.com/2012/02/review-2012-jeep-wrangler-rubicon/",
+      "title": "Review: 2012 Jeep Wrangler Rubicon",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorweek.org/reviews/road_tests/2012_jeep_wrangler",
+      "title": "2012 Jeep Wrangler road test",
+      "publisher": "MotorWeek",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

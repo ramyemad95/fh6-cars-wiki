@@ -1,0 +1,201 @@
+{
+  "id": 455,
+  "name": "Meyers Manx",
+  "year": 1971,
+  "make": "Meyers",
+  "model": "Manx",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Sold as a fibreglass body kit (about 6,000 original kits) for a shortened Volkswagen Beetle pan, so engine and power depended on the donor VW and the buyer; no single factory spec exists."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Volkswagen Type 1 flat-four (donor VW engine)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists 1.2, 1.3, 1.5 and 1.6 L sizes depending on model; no source states the in-game car's own size"
+    },
+    "engine_layout": {
+      "value": "flat-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "varies by donor VW engine (1.2-1.6 L); no single value"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "depends on donor VW engine/tuning; sources opened gave no stock figure for a 1971 car (RM Sotheby's example is a modified 1,914 cc engine ~100 hp)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "4-speed manual transaxle",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RR layout Beetle pan"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1964-1971",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "B. F. Meyers & Co. manufacture"
+    },
+    "units_built": {
+      "value": 6000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "approximate original kits"
+    },
+    "body_style": {
+      "value": "open fibreglass dune buggy, 2-seat",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won the inaugural 1967 Mexican 1000, beating motorcycles, trucks and other cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Approximately 6,000 original kits were made, but an estimated quarter of a million copies were built worldwide.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wheelbase is 14 1/4 in (36 cm) shorter than a Beetle's.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 1.5 L flat-4, 60 hp, RWD, rear engine matches the layout; 1.5 L is one of several listed VW sizes, not confirmed for this car; the 60 hp and 1,235 lb figures could not be checked against any source (varies by donor).",
+  "notes": "Wikipedia has no 1971-specific model; the company ceased operation in 1971. An RM Sotheby's 1970 Manx used a 1,914 cc Powerhaus VW flat-four, roughly 100 hp, on Beetle underpinnings (modified, not stock).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meyers_Manx",
+      "title": "Meyers Manx",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0002-1970-meyers-manx/",
+      "title": "1970 Meyers Manx",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

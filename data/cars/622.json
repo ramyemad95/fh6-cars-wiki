@@ -1,0 +1,222 @@
+{
+  "id": 622,
+  "name": "Toyota GR86",
+  "year": 2022,
+  "make": "Toyota",
+  "model": "GR86",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation Toyota 86 (ZN8), twin of the Subaru BRZ. Figures are US-market (hp/lb-ft) as quoted by Toyota USA."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "FA24D 2.4 L naturally aspirated horizontally opposed 4-cylinder (Subaru FA24D)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota USA: '2.4L naturally aspirated, horizontally opposed four-cylinder boxer'; code FA24D from Wikipedia"
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2387,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly in pages opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 228,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota USA: 228 hp; Wikipedia: 231-235 PS (228-232 hp) at 7,000 rpm"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_nm": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 250 N·m (184 lb·ft) at 3,700 rpm"
+    },
+    "torque_lbft": {
+      "value": 184,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota USA 184 lb-ft; peak at 3,700 rpm per both"
+    },
+    "transmission": {
+      "value": "6-speed manual or automatic",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota USA"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engined, rear-wheel-drive"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Toyota states only 'just over 2,800 lbs' curb; no kg figure opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 6.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota claim, manual; automatic 6.6 s"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found; Wikipedia says the BRZ is electronically limited to 225 km/h (140 mph)"
+    },
+    "production_years": {
+      "value": "introduced April 2021 as 2022 model year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2+2 coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Per Wikipedia, the roof, bonnet and front wings are aluminium to lower the centre of gravity, and the car adopts elements of the Subaru Global Platform with a claimed 50% more torsional rigidity.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Output rose from 205 hp / 156 lb-ft on the previous manual 86 to 228 hp / 184 lb-ft.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Toyota gave each buyer a complimentary one-year NASA membership with the car.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power 228 hp and torque 184 lb-ft match Toyota's US figures. RWD and front-engine match. Game weight 2811 lb vs Toyota's 'just over 2,800 lbs' is consistent. Game 0-60 5.3 s is a game result, not Toyota's claimed 6.1 s.",
+  "notes": "US-market figures. Car and Driver's BRZ test (0-60 in 5.4 s per Wikipedia) is for the Subaru twin. toyota brochure/Edmunds/C&D pages were blocked or not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia (via API extract)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://pressroom.toyota.com/drivers-rejoice-toyota-debuts-all-new-gr-86/",
+      "title": "Track-tested, pro-driver approved, the all-new 2022 GR 86 earns a Gazoo Racing badge",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

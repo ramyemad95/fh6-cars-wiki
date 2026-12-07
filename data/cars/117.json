@@ -1,0 +1,211 @@
+{
+  "id": 117,
+  "name": "Chevrolet Impala Super Sport",
+  "year": 1996,
+  "make": "Chevrolet",
+  "model": "Impala SS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final model year (1996) of the 1994-96 B-body Impala SS, a performance version of the Caprice built at Arlington, Texas."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.7 L (350 cu in) LT1 V8, cast-iron heads, 2-bolt mains",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia only."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 5700,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "nominal 5.7 L (350 cu in)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists a plain 5.7 L small-block with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Small-block V8 described with 'LT1' Corvette-derived engine; no fuel stated explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "also 264 PS per Wikipedia; retuned from the prototype's 300 hp"
+    },
+    "power_kw": {
+      "value": 194,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 447,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 447 N m"
+    },
+    "torque_lbft": {
+      "value": 330,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "4-speed automatic (4L60-E)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive (Impala 1957-1996)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia layout: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1915,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 4,221 lb; Wikipedia infobox figure cited to Car and Driver June 1994 (a 1994 car, not opened directly)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1994-1996",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Production Feb 14 1994 to Dec 13 1996"
+    },
+    "units_built": {
+      "value": 41941,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "1996 model year; 69,768 for 1994-96 total"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1994 Impala SS was essentially a high-performance Caprice 9C1 police-package car: sport suspension, four-wheel discs, transmission cooler, dual exhaust.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its LT1 was derived from the Corvette's but had iron heads and a torque-biased cam; output was retuned from the prototype's 300 hp to 260 hp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The last Impala SS was built on December 13, 1996 as GM closed the B-body line at Arlington to free capacity for SUVs.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "1996 was the only year with a tachometer, analog speedometer and console shifter.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 260 hp / 330 lb-ft, RWD and V8 equal the Wikipedia figures; in-game 4,037 lb is lighter than the 4,221 lb Wikipedia quotes for a 1994 car; no 1996-specific weight was found in an opened source. In-game 4 gears matches the 4L60-E.",
+  "notes": "Single Wikipedia article used; Hagerty, Car and Driver and other pages blocked (403) so not opened. Wikipedia's Impala article is wikipedia type, so no verified values.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Impala",
+      "title": "Chevrolet Impala (seventh generation, Impala SS 1994-1996)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

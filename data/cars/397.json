@@ -1,0 +1,232 @@
+{
+  "id": 397,
+  "name": "Mazda MX-5 Miata RF",
+  "year": 2022,
+  "make": "Mazda",
+  "model": "MX-5 Miata RF",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2022 model year MX-5 Miata RF (retractable fastback), US specification. 2022 added Kinematic Posture Control."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L SKYACTIV-G DOHC inline-four",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, 2019-on North American 2.0 L engine. Mazda gives only 2.0 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 181,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US: 181 hp at 7,000 rpm."
+    },
+    "power_kw": {
+      "value": 135,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, 2019+ 2.0 L."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 205,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives 205 N·m; equals 151 lb-ft converted."
+    },
+    "torque_lbft": {
+      "value": 151,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 4,000 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (6-speed automatic available on Grand Touring)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No RF-specific curb weight found in an opened source. Wikipedia only says the RF adds 50 kg over the base ND1 (990 kg 1.5 L manual)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a 6.5-7.9 s range for 2019+ models (all trims), not an RF figure."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found in an opened source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found in an opened source."
+    },
+    "production_years": {
+      "value": "RF launched late 2016; 181 hp engine from 2019; 2022 model year",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found."
+    },
+    "body_style": {
+      "value": "2-door retractable fastback (RF)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The RF roof opens or closes in about 13 seconds (Mazda).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Brembo BBS Recaro RF has a hand-painted black roof.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "2022 brought Kinematic Posture Control, which brakes the inside rear wheel in fast corners to reduce body roll; Motor1 says the upgraded suspension adds no weight.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The RF was announced in late 2016.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 2.0 L I4 NA, 181 hp, 151 lb-ft, RWD, front engine and 6 gears match Mazda's US figures. No real RF weight, 0-60 or top speed was found to compare with the game's 2,452 lb, 6.8 s and 146.3 mph.",
+  "notes": "The game car is the US 181 hp spec (Mazda), not the 1.5 L engine (Motor1 calls it the standard engine in the Japanese launch).",
+  "sources": [
+    {
+      "url": "https://news.mazdausa.com/vehicles-2022-mx-5",
+      "title": "2022 MX-5 Miata",
+      "publisher": "Mazda North American Operations (news.mazdausa.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/554906/2022-mazda-mx5-specs-photos-jdm/",
+      "title": "2022 Mazda MX-5 Revealed With Revised Suspension, Lighter 990S Version",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,253 @@
+{
+  "id": 188,
+  "name": "Ferrari 458 Italia",
+  "year": 2009,
+  "make": "Ferrari",
+  "model": "458 Italia",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard production berlinetta, the 488 GTB's predecessor. Not the track-focused 458 Speciale (id 185). Unveiled at the 2009 Frankfurt Motor Show."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.5 L (4,497 cc) 90-degree naturally aspirated V8, direct injection, flat-plane crank",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari: first Ferrari direct-injection engine to be mid-rear-mounted; C/D: flat-plane-crank V8 with direct injection, 4497 cc. Ferrari's table also prints '4.523 L', inconsistent with its own '4497 cc' headline."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 4497,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari page headline, C/D and Wikipedia; Ferrari's US spec table says 4.523 L (apparent typo)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D: 'naturally aspirated piston engine'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: petrol engine, no electric drive"
+    },
+    "power_hp": {
+      "value": 562,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari US page: 562 bhp at 9000 rpm (incl. 5 CV ram effect); metric 419 kW (570 CV). C/D and Wikipedia 562 hp."
+    },
+    "power_kw": {
+      "value": 419,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 540 N·m at 6000 rpm; Ferrari's US page gives lb-ft only."
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 6000 rpm."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (F1)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the 458 range: rear mid-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "mid (rear-mid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari: 'mid-rear-engine V8'."
+    },
+    "weight_kg": {
+      "value": 1565,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "curb; converted from C/D's tested 3,451 lb (US-spec, as-tested with options); Wikipedia 1,565 kg. Ferrari's dry weight: 3,042 lb (1,380 kg, converted) with forged wheels and racing seats."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari claim ('3,4 sec' / <3.4 s to 62 mph)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test (2010); quarter mile 11.5 s at 125 mph."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "claimed '>202 mph' / 'over 325 km/h' (a minimum)."
+    },
+    "production_years": {
+      "value": "2009-2015",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, for the 458 range; unveiled at the 2009 Frankfurt show."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia only gives a 2010 recall count (1,248 cars sold at the time), not a production total."
+    },
+    "body_style": {
+      "value": "2-door berlinetta",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the 458 range."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its 4.5 L V8 was the first Ferrari direct-injection engine mounted mid-rear (Ferrari).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver put it second behind the Porsche 911 Turbo S in a 2010 five-car test, but the clear winner on the Reno-Fernley road course.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Early cars were recalled for a heat shield under the rear fender after some caught fire (C/D); Wikipedia mentions a 2010 recall of 1,248 cars.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "C/D reports Ferrari's claim of a naturally-aspirated per-litre output record of 125 hp/litre.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque (562 hp / 398 lb-ft), mid engine, RWD, 7-speed DCT. Weight: in-game 3,274 lb (1,485 kg) matches neither Ferrari's dry 3,042 lb nor C/D's tested 3,451 lb. In-game 219.7 mph exceeds the >202 mph claim.",
+  "notes": "458 Italia only. Ferrari page via web.archive.org (US version, lb-ft/bhp), C/D via curl, Wikipedia via WebFetch (first 100k chars).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2013/http://auto.ferrari.com/en_US/sports-cars-models/past-models/458-italia/",
+      "title": "Ferrari 458 Italia (archived auto.ferrari.com past-models page, specifications)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/comparison-test/a15128938/european-supercar-comparison-test/",
+      "title": "2011 European Supercar Super Test",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "title": "Ferrari 458",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

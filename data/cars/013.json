@@ -1,0 +1,229 @@
+{
+  "id": 13,
+  "name": "Alfa Romeo 8C Competizione",
+  "year": 2007,
+  "make": "Alfa Romeo",
+  "model": "8C Competizione",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Limited-run production coupe: 500 coupes (2007-2009), plus 329 Spiders, 829 total per Wikipedia. Front-mid-engined, rear-drive, carbon-fibre body on a steel chassis."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.7 L (4,691 cc) 32-valve 90-degree V8, Ferrari/Maserati F136 derived",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": 4691,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither opened source states the aspiration explicitly."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable / not stated"
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 450 PS (Wikipedia: 331 kW / 450 PS / 444 hp). evo quotes 450 bhp, which equals the PS figure."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 480,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 480 N·m at 4,750 rpm"
+    },
+    "torque_lbft": {
+      "value": 354,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4,750 rpm"
+    },
+    "transmission": {
+      "value": "6-speed automated manual (paddle shift) transaxle",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "front-mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front mid-engine; evo: transaxle sits just ahead of the rear axle."
+    },
+    "weight_kg": {
+      "value": 1585,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "coupe; evo says kerb, Wikipedia unspecified (3,494 lb)"
+    },
+    "zero_100_kmh_s": {
+      "value": 4.2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed; evo quotes 4.2 s claimed but labels it 0-60 in its table and 0-62 mph in the text"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "evo's 4.2 s is ambiguously labelled 0-60/0-62; not recorded as a 0-60 figure."
+    },
+    "top_speed_kmh": {
+      "value": 292,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 292 km/h (181 mph) official; evo: 181 mph claimed, 186 mph reached at Nardo; Road & Track estimated about 306 km/h (190 mph) per Wikipedia."
+    },
+    "production_years": {
+      "value": "2007-2009",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "coupe; Spider 2008-2010"
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "coupes; 329 Spiders (829 total) per Wikipedia"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production car was limited to 500 coupes; over 1,200 customers ordered after the 2006 Paris debut and the run sold out more than twice over within 14 days (evo). Wikipedia reports over 1,400 orders.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Engine is a Ferrari-built 4.7 L V8 sharing its basic design with the Maserati Quattroporte/GranTurismo unit, bored and stroked.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Steel central floor with bonded carbon-fibre passenger cell; body panels are carbon fibre; the six-speed transaxle sits just ahead of the rear axle.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The concept debuted at the 2003 Frankfurt Motor Show; the name refers to the 1948 6C 2500 Competizione.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 450 hp, 354 lb-ft, RWD, front engine and 3,495 lb (about 1,585 kg) match the real figures (450 PS / 444 hp). In-game 4.2 s 0-60 equals the claimed 4.2 s. In-game top speed 193.4 mph is above the claimed 181 mph and above Road & Track's about 190 mph estimate.",
+  "notes": "Forza Wiki text mentions F136 YC; Wikipedia infobox says F136 YC while its body says F136 Y. Aspiration and fuel not recorded because neither opened source states them. Spider specs: 1,675 kg (Wikipedia).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_8C_Competizione",
+      "title": "Alfa Romeo 8C Competizione",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/alfa-romeo/8c/6562/alfa-romeo-8c-competizione",
+      "title": "Alfa Romeo 8C Competizione",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

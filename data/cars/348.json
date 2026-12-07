@@ -1,0 +1,260 @@
+{
+  "id": 348,
+  "name": "Lamborghini Huracán Sterrato",
+  "year": 2023,
+  "make": "Lamborghini",
+  "model": "Huracán Sterrato",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Off-road special edition of the Huracan (LP 610-4 Sterrato), limited to 1,499 cars; the last Huracan variant using the V10 per Goodwood and Motor1."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated V10 (90 degrees)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Goodwood and Motor1 describe a 5.2-litre V10 with no forced induction mentioned; Wikipedia agrees (via Huracan page)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a 5.2 L V10 engine with no electric component listed on the Lamborghini page."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 602,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 610 CV (Lamborghini); Motor1 also gives 602 hp."
+    },
+    "power_kw": {
+      "value": 449,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "@ 6,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 413,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1; converted equivalent of 560 Nm."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (LDF)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Haldex Gen V electronically controlled AWD with mechanical self-locking rear differential."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia Huracan infobox: longitudinal, mid-engine, four-wheel-drive layout including the LP 640-4 Sterrato."
+    },
+    "weight_kg": {
+      "value": 1470,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DRY weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini 260 km/h; Motor1 162 mph, Goodwood 160 mph (limited for aero and tyre reasons)."
+    },
+    "production_years": {
+      "value": "2023-2024",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 1499,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Goodwood: 'Just 1,499 ... to be made'; Motor1 and Wikipedia agree. Special versions: Alpha (50, 2023), Ad Personam (12, 2024) per Wikipedia."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ride height is 44 mm higher than the Huracan EVO, and track is wider by 30 mm front / 34 mm rear.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Lamborghini describes a dedicated LDVI calibration with Strada, Sport and a new Rally mode for low-grip conditions.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Top speed is limited to 260 km/h; Goodwood calls it the slowest Huracan ever.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Production of 1,499 cars was due to start in February 2023.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 602 hp matches 610 CV converted; 413 lb-ft matches 560 Nm; AWD, V10 NA, 7 gears and mid engine match. In-game weight 3,593 lb (1,630 kg) is above the 1,470 kg dry weight (kerb vs dry). The game gives no 0-60 or top speed to compare.",
+  "notes": "Weight is dry. Torque rpm 6,500 and power rpm 8,000 from Lamborghini.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/huracan/huracan-sterrato",
+      "title": "Lamborghini.com model page (technical data)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/road/news/2022/11/lamborghini-huracan-sterrato-is-the-ultimate-off-road-supercar/",
+      "title": "Lamborghini Huracan Sterrato is the ultimate off-road supercar",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/624167/lamborghini-huracan-sterrato-debut/",
+      "title": "Lamborghini Huracan Sterrato Debuts With 1.7-inch Lift, Rally Drive Mode",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

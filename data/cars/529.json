@@ -1,0 +1,237 @@
+{
+  "id": 529,
+  "name": "Peugeot 205 Rallye",
+  "year": 1991,
+  "make": "Peugeot",
+  "model": "205 Rallye",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Stripped-out homologation special for Group N/A rallying, built by Peugeot-Talbot Sport 1988-1992 and sold only in certain mainland European markets. Wikipedia counts 30,111 built against an expected 5,000, so 'limited' is relative; classed as a special series. The in-game 1991 car is the 1.3 L French-spec Rallye, not the 1.9 L German-market version or the 1992 UK 'Rallye' trim."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.3 L (1294 cc) inline-4, 8-valve, twin Weber 40 sidedraught carburettors (TU family, 72 x 69 mm)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Evo: bored and stroked from the 1124 cc TU engine to 72x69 mm, 1294 cc, Weber 40 carbs; zeperfs: 1,294 cm3, 4 cylinders, 8 valves."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1294,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from Evo's description of the engine as fed by Weber carburettors with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from the carburettor-fed engine described by Evo."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 102,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "bhp. Evo: 102 bhp at 6800 rpm; zeperfs: 103 PS (76 kW) / 102 bhp. Wikipedia's sources do not give the 1.3 figure."
+    },
+    "power_kw": {
+      "value": 76,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "zeperfs lists 76 kW."
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Evo."
+    },
+    "torque_nm": {
+      "value": 120,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "zeperfs: 120 Nm (89 lb-ft)."
+    },
+    "torque_lbft": {
+      "value": 88,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Evo: 88 lb-ft at 5000 rpm; zeperfs: 89 lb-ft (rounding of 120 Nm)."
+    },
+    "transmission": {
+      "value": "manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "zeperfs lists manual; number of gears not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "zeperfs: front-wheel drive; Wikipedia describes the base 205 as front-engine FWD. [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "zeperfs: transverse front-mounted."
+    },
+    "weight_kg": {
+      "value": 793,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Evo: 793 kg, described as 'the official figure' (stored). Others: zeperfs 790 kg claimed DIN / 865 kg EU; Wikipedia 'no more than 794 kg'. Weight type unspecified. Reviewer: value chosen as the source-described official figure, not to match the game (in-game 1,742 lb = 790 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "zeperfs value was unreadable and no other opened source gave one."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened for the 1.3 Rallye."
+    },
+    "top_speed_kmh": {
+      "value": 190,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "zeperfs: 190 km/h (118 mph) per manufacturer; measured 185 km/h."
+    },
+    "production_years": {
+      "value": "1988-1992",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "units_built": {
+      "value": 30111,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 30,111 Rallyes in total (all versions) vs about 5,000 planned. Includes the ~1,000 German 1.9 L cars."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Peugeot expected to build about 5,000 Rallyes but 30,111 were produced between 1988 and 1992.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Peugeot-Talbot Sport stripped almost all soundproofing and electrical equipment, bringing the weight down to no more than 794 kg.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1.3 L engine was bored and stroked from the 1124 cc TU to 72 x 69 mm, to stay just under rallying's 1.3-litre class limit.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The 1992 UK-market 'Rallye' was essentially a sticker pack on the 75 bhp 1.4 L XT, with a quarter less power than the French car.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch in power: in-game 99 hp vs 102 bhp / 103 PS real (Evo, zeperfs); the Forza description itself says '100hp'. Torque in-game 87 lb-ft vs 88-89 real: effectively a match. Weight in-game 1,742 lb = 790 kg, matching zeperfs' DIN figure. FWD, front engine, NA 1.3 L I4 and 5 gears match as far as sources state (gear count not confirmed).",
+  "notes": "Spec chosen: French-market 1.3 L Rallye (1988-1992). Wikipedia notes a separate 1.9 L German-only version (105 bhp, ~150 kg heavier) and the 1992 UK 1.4 L trim; neither is the in-game car. The Auto Express page cited by the Forza wiki no longer carries the article and was not used. Evo URL is the www.evo.co.uk equivalent of the cdn1 link surfaced by search.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205",
+      "title": "Peugeot 205",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://zeperfs.com/en/fiche949-peugeot-205-rallye.htm",
+      "title": "Peugeot 205 Rallye 103 PS (1988-1992) technical specifications",
+      "publisher": "zeperfs.com",
+      "type": "database"
+    },
+    {
+      "url": "https://www.evo.co.uk/peugeot/16471/just-looking-peugeot-205-rallye",
+      "title": "Just looking - Peugeot 205 Rallye",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

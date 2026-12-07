@@ -1,0 +1,243 @@
+{
+  "id": 99,
+  "name": "Cadillac CT4-V Blackwing",
+  "year": 2022,
+  "make": "Cadillac",
+  "model": "CT4-V Blackwing",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2022 model-year Cadillac CT4-V Blackwing, the twin-turbo V6 compact super sedan that replaced the ATS-V sedan. Not the 325 hp 2.7 L CT4-V."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L twin-turbocharged and intercooled DOHC 24-valve V6 (evolution of Cadillac 3.6L twin-turbo), direct injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3564,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D: 218 in3 / 3564 cm3."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: the last gasoline-powered V models; C/D lists EPA mpg for a gasoline V6."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric/hybrid system."
+    },
+    "power_hp": {
+      "value": 472,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE rating."
+    },
+    "power_kw": {
+      "value": 352,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 603,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 445,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "C/D: @ 3500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (standard) or 10-speed automatic (optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1747,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, measured: 3,851 lb (C/D, manual; converted). Automatic test car: 3,904 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 4.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D test, manual. Cadillac claims 4.1 s manual / 3.9 s automatic."
+    },
+    "top_speed_kmh": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed: 189 mph on track (Cadillac states 304 km/h)."
+    },
+    "production_years": {
+      "value": "2022 model year (on sale 2021)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: on sale early 2021; production of the CT4 ended June 2026."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total production figure found; the first 250 Collector Series builds sold out (Cadillac)."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Cadillac says it is the most powerful and fastest-ever Cadillac subcompact and its carbon aero package gives the highest downforce in V-Series production history.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The first 250 CT4-V Blackwings were Collector Series cars with signed sill plates.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 0-60 in 4.0 s and a 12.4 s quarter mile at 114-116 mph.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Replaced the ATS-V sedan.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 472 hp / 444 lb-ft (official text 445) equals Cadillac's 472 hp / 445 lb-ft; V6 twin-turbo, 3.6 L, RWD, 6 gears (manual) match. In-game 3,860 lb is close to C/D's 3,851 lb (manual).",
+  "notes": "Cadillac newsroom, C/D and Wikipedia opened with curl / API. The game's 6 gears points to the manual.",
+  "sources": [
+    {
+      "url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2021/aug/0810-blackwing.html",
+      "title": "The V-Series Blackwings Have Landed",
+      "publisher": "Cadillac Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/cadillac/ct4-v-blackwing",
+      "title": "2022 Cadillac CT4-V Blackwing review, pricing and specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_CT4",
+      "title": "Cadillac CT4 (CT4-V Blackwing section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

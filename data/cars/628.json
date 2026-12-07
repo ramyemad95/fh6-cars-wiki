@@ -1,0 +1,236 @@
+{
+  "id": 628,
+  "name": "Toyota JPN Taxi",
+  "year": 2017,
+  "make": "Toyota",
+  "model": "JPN Taxi",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production car: purpose-built Japanese taxi (LPG hybrid MPV), launched Oct 2017."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1NZ-FXP 1.5 L inline-4 LPG, Toyota Hybrid System II, 2LM electric motor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1496,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota spec sheet: 1.496 L"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "LPG hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota global: 'newly developed LPG hybrid'; spec sheet fuel LPG"
+    },
+    "electric": {
+      "value": "45 kW (61 PS) 2LM AC synchronous motor; NiMH battery",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 73,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "ENGINE ONLY, converted from 74 PS (54 kW) net at 4,800 rpm (Toyota spec sheet, March 2019). Combined hybrid system output not stated in any page opened."
+    },
+    "power_kw": {
+      "value": 54,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "engine only, net"
+    },
+    "power_rpm": {
+      "value": "4800",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "engine only"
+    },
+    "torque_nm": {
+      "value": 111,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "engine only, net, 111 N·m (11.3 kgf·m) at 2,800-4,400 rpm"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "electronic CVT (power-split hybrid)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota spec: 電気式無段変速機; Wikipedia infobox lists 1-speed planetary"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine, front-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 1410,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "vehicle weight (curb) of Takumi grade; Nagomi 1,390 kg; March 2019 spec sheet"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2017-present",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "launched 23 Oct 2017 (Toyota global)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "5-door MPV",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Launched 23 October 2017 at Toyota and Toyopet dealers in Japan with a monthly sales target of 1,000 units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Has a left-side sliding rear door 720 mm wide and a 320 mm floor height for wheelchair/easy access; 5 seats (3 with a wheelchair).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Runs on LPG, rated 19.4 km/L (JC08).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sold in Hong Kong as the Toyota Comfort Hybrid (from Jan 2019) and proposed for Thailand; about 10% of Tokyo taxis by May 2018.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: in-game 98 hp and 397 lb-ft do not match the real engine figures (74 PS / 54 kW, 111 N·m = ~82 lb-ft; combined system output not published in pages opened). FWD matches; 3109 lb (~1410 kg) matches the Takumi 1,410 kg vehicle weight.",
+  "notes": "Toyota's Japanese spec PDF read with pdftotext (saved by WebFetch). Hybrid system total output not found.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/detail/19173376",
+      "title": "Toyota launches JPN TAXI (news release)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/pages/contents/jpntaxi/001_b_001/pdf/spec/jpntaxi_spec_201903.pdf",
+      "title": "JPN TAXI main specifications (March 2019)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_JPN_Taxi",
+      "title": "Toyota JPN Taxi",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

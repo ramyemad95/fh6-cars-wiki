@@ -1,0 +1,261 @@
+{
+  "id": 667,
+  "name": "Volkswagen Scirocco R",
+  "year": 2011,
+  "make": "Volkswagen",
+  "model": "Scirocco R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation Scirocco R, 265 PS EU-market version (2009-2014)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L TSI turbocharged 4-cylinder, 1,984 cc, 16-valve, direct injection (EA113 per Wikipedia)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "up to 1.2 bar boost, intercooled"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "VW release quotes consumption in litres of super unleaded"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 261,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 265 PS (x0.9863); Autoblog headlines it '265-horsepower' (the PS number). Figures apply to German-market cars per the VW release. 2015 facelift: 280 PS."
+    },
+    "power_kw": {
+      "value": 195,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "195 kW / 265 PS"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "at 2,500-5,000 rpm per VW release"
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Autoblog: 350 N·m (258 lb-ft)"
+    },
+    "transmission": {
+      "value": "6-speed manual or 6-speed DSG",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "game car: 6-speed"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "with XDS electronic transverse differential lock"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia Scirocco infobox: front-engine, front-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 1344,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "VW release: 'lightweight 1,344 kilogram Scirocco R'; kerb/DIN basis not specified"
+    },
+    "zero_100_kmh_s": {
+      "value": 6.0,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dec 2009 VW release: 6.0 s manual, 5.8 s DSG; May 2009 launch release (via Autoblog) said 6.5 s 0-62 mph manual"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "VW gives 0-100 km/h"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "electronically limited"
+    },
+    "production_years": {
+      "value": "2009-2014 (265 PS version)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia engine table; R updated to 280 PS for 2015-2017"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "3-door hatchback coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Scirocco R's engine was derived from the Scirocco GT24 race car; VW said it took the 2.0 L turbo class at the 2009 Nurburgring 24 Hours.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was the first R model with a four-cylinder: the 2.0 TSI made 15 PS and 30 N·m more than the six-cylinder of the last Golf R32.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "XDS electronic transverse differential lock, first used on the Golf GTI, was standard to counter understeer; the car was world-premiered at the 2009 Nurburgring 24 Hours.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The Scirocco name was dropped in 2017 and the final update was the Scirocco R with up to 276 hp (280 PS).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 261 hp = 265 PS converted; 258 lb-ft = 350 N·m; 2963 lb = 1,344 kg matches the VW weight; FWD and 6-speed match.",
+  "notes": "Match is the 265 PS pre-facelift car (2011). VW newsroom/press-kit pages (media.vw.com, vwpress.co.uk) were unreadable (JS shell or no archive); the VW press-release text is read via Autoblog's archived reproductions. The 2014 facelift raised output to 280 PS (Wikipedia; Autoblog 2017 says 276 hp).",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20230603030250/https://www.autoblog.com/2009/12/10/more-pics-aplenty-vw-plays-up-scirocco-r-with-new-pics-detai/",
+      "title": "(More) Pics Aplenty: VW plays up Scirocco R with new pics, details (reproduces VW press release 'The Scirocco R International Driving Presentation, Nice 2009')",
+      "publisher": "Autoblog (archived)",
+      "type": "press"
+    },
+    {
+      "url": "http://web.archive.org/web/20230320123524/https://www.autoblog.com/2009/05/20/officially-official-volkswagen-scirocco-r/",
+      "title": "Officially Official: Volkswagen Scirocco R (reproduces VW press release of 20 May 2009)",
+      "publisher": "Autoblog (archived)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Scirocco",
+      "title": "Volkswagen Scirocco - Scirocco R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://web.archive.org/web/20230629033156/https://www.autoblog.com/2017/10/12/volkswagen-ends-production-scirocco/",
+      "title": "Volkswagen ends production of the Scirocco 43 years after it began",
+      "publisher": "Autoblog (archived)",
+      "type": "press"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Scirocco_R",
+      "title": "Volkswagen Scirocco R",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

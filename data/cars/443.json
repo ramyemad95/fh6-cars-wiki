@@ -1,0 +1,212 @@
+{
+  "id": 443,
+  "name": "Mercedes-Benz Unimog U5023",
+  "year": 2014,
+  "make": "Mercedes-Benz",
+  "model": "Unimog U 5023",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Series 437.4 heavy off-road Unimog (U 4023/U 5023 designations from 2014), Euro VI OM 934 LA engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "OM 934 LA 5.1 L turbo-diesel inline-4 (Euro VI)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "displacement_cc": {
+      "value": 5132,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "turbo not explicitly stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'Dieselmotor'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 228,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 231 PS / 170 kW; two wiki sources only"
+    },
+    "power_kw": {
+      "value": 170,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not given"
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,200-1,600 rpm; two wiki sources only"
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 900 Nm; two wiki sources only"
+    },
+    "transmission": {
+      "value": "UG 100E-8/9,57-0,74 GPA (8-speed) gearbox",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (rear fixed, front engageable)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "two wiki sources only"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "curb weight not given; permissible gross weight 12.5-14.1 t (de.wikipedia)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable/not found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "de.wikipedia table ambiguous (90 km/h likely); not recorded"
+    },
+    "production_years": {
+      "value": "from 2013/2014",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wikibooks: since 2013; de.wikipedia: designations U 4023/U 5023 from 2014"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "chassis/truck; not stated"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Euro VI OM 934 LA four-cylinder diesel delivers 900 Nm at 1,200-1,600 rpm.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Permissible gross weight 12.5-14.1 t, with rear axle permanently driven and front axle selectable.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 228 hp matches 231 PS (228 hp) real; in-game 663 lb-ft matches 900 Nm (664 lb-ft); AWD matches. In-game 5.1 L I4 turbo matches. In-game 15432 lb weight not verified against a real curb weight.",
+  "notes": "Power: 231 PS converted at 0.9863 to 228 hp.",
+  "sources": [
+    {
+      "url": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Mercedes-Benz_U_5023_(Unimog-Baureihe_437.4)",
+      "title": "Traktorenlexikon: Mercedes-Benz U 5023 (Unimog-Baureihe 437.4)",
+      "publisher": "Wikibooks",
+      "type": "other"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Unimog_437.4",
+      "title": "Unimog 437.4",
+      "publisher": "Wikipedia (de)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

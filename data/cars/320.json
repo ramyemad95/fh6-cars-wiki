@@ -1,0 +1,259 @@
+{
+  "id": 320,
+  "name": "Hyundai i30 N",
+  "year": 2020,
+  "make": "Hyundai",
+  "model": "i30 N",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Hot-hatch version of the Hyundai i30, built in Europe (the facelift is built at Nosovice, Czech Republic per Hyundai). The game's Forza text describes the 2020/21 facelift (8-speed DCT), but its numbers (271 hp, 6 gears) match the pre-facelift 275 PS Performance with the 6-speed manual, so that is the variant recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged in-line 4 (Theta II T-GDi)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo: 'turbocharged inline-4'; Wikipedia: inline-four"
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        3,
+        2
+      ],
+      "note": "evo and auto-data: 1998 cc; Wikipedia: 1,999 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the 'T-GDI' engine designation used in Hyundai's press kit (gasoline direct injection turbo); no source page states 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric assistance; conventional ICE."
+    },
+    "power_hp": {
+      "value": 271,
+      "confidence": "verified",
+      "sources": [
+        2,
+        1,
+        3
+      ],
+      "note": "converted from 275 PS (Wikipedia: 275 PS = 271 hp at 6,000 rpm; evo: 271bhp; auto-data: 275 hp metric). Pre-facelift i30 N Performance. Facelift (2021+) is 280 PS; base 250 PS (Hyundai)."
+    },
+    "power_kw": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, for the 275 PS rating."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "275 PS version. (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "torque_nm": {
+      "value": 353,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "353 N·m at 1,450/1,500-4,500/4,700 rpm depending on source (auto-data 1450-4500; Wikipedia 1,500-4,000 or -4,700). Facelift Performance is 392 Nm (Hyundai). (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "torque_lbft": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo, 2017 i30 N Performance."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo lists 6-speed manual for the 2017 Performance; an 8-speed wet DCT (N DCT) arrived with the facelift (Hyundai, Motor1)."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo: drive to the front wheels via an electronically controlled limited-slip differential; Wikipedia: front-wheel drive layout (model-wide)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the i30 range: front-engine, front-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": 1429,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "kerb (evo, Performance); auto-data gives 1429-1509 kg by equipment."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.1,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "claimed, 275 PS manual (Wikipedia 6.1 s; auto-data 6.1 s; evo 0-62 mph 6.1 s). Facelift Performance: 5.9 s manual / 5.4 s DCT (Hyundai). (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-62 mph / 0-100 km/h figures found."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "electronically limited; 155 mph (evo)."
+    },
+    "production_years": {
+      "value": "2017-2024 (i30 N range, incl. 2020-21 facelift)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo's range heading; Wikipedia gives the third-generation i30 as December 2016-present."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found for the 2020 model; Hyundai says the original i30 N sold over 28,000 units in Europe."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        3,
+        0
+      ],
+      "note": "Hyundai also offers an i30 Fastback N."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 'N' stands for Namyang (Hyundai's R&D centre in Korea) and the Nurburgring, where Hyundai's European test centre is located.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Hyundai's durability testing on the Nordschleife involves at least 480 laps per car; the N DCT alone did about 1,350 laps.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The i30 N was the first Hyundai mass-production car with 19-inch forged wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A BTCC version, the i30 Fastback N Performance, debuted in 2020; Tom Ingram won the BTCC drivers' title with it in 2022 and 2025.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 271 hp matches 275 PS (271 hp). Game 279 lb-ft does NOT match: real torque is 353 Nm = 260 lb-ft. Game weight 3,150 lb (~1,429 kg) matches the 1,429 kg kerb weight. FWD, front engine and 6 gears match the 6-speed manual car. The game's official description text (8-speed DCT, 250 km/h, 6.1 s) mixes facelift and pre-facelift details.",
+  "notes": "FH6 stats and description are the game's; real record is the 275 PS pre-facelift car. Motor1 and Hyundai describe the facelift: 280 PS, 392 Nm, 5.9 s manual, 5.4 s with N DCT, 250 km/h.",
+  "sources": [
+    {
+      "url": "https://www.hyundai.news/eu/models/performance/i30-n/press-kit/the-new-hyundai-i30-n-focused-on-dynamic-performance.html",
+      "title": "The new Hyundai i30 N focused on dynamic performance (press kit)",
+      "publisher": "Hyundai Motor Europe",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/reviews/19371/hyundai-i30-n-performance-review-uk-road-track-test",
+      "title": "Hyundai i30 N Performance review (spec summary 2017-2024)",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_i30",
+      "title": "Hyundai i30",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/compare&carId1=30086&carId2=&carId3=",
+      "title": "Hyundai i30 III N Performance 2.0 T-GDI (275 hp) specs",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.motor1.com/news/445602/2021-hyundai-i30-n/",
+      "title": "2021 Hyundai i30 N Debuts With Sharper Exterior And Eight-Speed DCT",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

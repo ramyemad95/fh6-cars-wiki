@@ -1,0 +1,237 @@
+{
+  "id": 390,
+  "name": "Lotus Elise Series 1 Sport 190",
+  "year": 1999,
+  "make": "Lotus",
+  "model": "Elise Series 1 Sport 190",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused Elise S1 conversion by Lotus Special Vehicle Operations (later Lotus Sport), built Feb 1998 to early 2000 with the hand-built VHPD engine. Not type-approved: each car was sold as a standard Elise and converted."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L Rover K-series VHPD (Very High Performance Derivative) DOHC 16-valve in-line 4, hand-built, transverse mid-mounted",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Brochure copy: modified head, valves, pistons, crankshaft, flywheel, solid lifters, 8,000 rpm limit."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1796,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "1796 cc (brochure copy; elises.co.uk gives 1796 cc for the standard K-series)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Sources describe a tuned K-series with no turbo or supercharger mentioned; follows from dohc 16-valve description."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Brochure: fuel grade 98 RON minimum."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 190,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        1
+      ],
+      "note": "Supercar Nostalgia and elises.co.uk: 190 bhp. The Lotus brochure copy says 190 PS (88 kW typo; 140 kW), which would be about 187 hp."
+    },
+    "power_kw": {
+      "value": 140,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Brochure copy: 190 PS (140 kW)."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree: 7,000 rpm (Supercar Nostalgia) vs 7,500 rpm (brochure copy, elises.co.uk)."
+    },
+    "torque_nm": {
+      "value": 189,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "139 lb ft (189 Nm) @ 5,600 rpm, brochure copy."
+    },
+    "torque_lbft": {
+      "value": 139,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Brochure copy 139 lb-ft; Supercar Nostalgia 140 lb-ft @ 5,600 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual (close-ratio)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "transversely mid-mounted."
+    },
+    "weight_kg": {
+      "value": 670,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "dry weight in lightest possible specification (Supercar Nostalgia); elises.co.uk also says 670 kg. Standard Elise 755 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Brochure copy: 0-100 km/h 4.4 s."
+    },
+    "zero_60_mph_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Brochure copy; Supercar Nostalgia says 0-62 mph 4.4 s."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Brochure copy says '145mph (202km/h) (estimated)', which is internally inconsistent (145 mph = about 233 km/h); Supercar Nostalgia says about 150 mph."
+    },
+    "production_years": {
+      "value": "Feb 1998 - early 2000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 55,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'A believed 55 examples'; three had carbonfibre clamshells."
+    },
+    "body_style": {
+      "value": "2-seat roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Open-top two-seater (Elise S1); source text says 'composite body panels with detachable clamshells'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Not type-approved: each Sport 190 was sold as a standard Elise and then converted by Lotus Special Vehicle Operations, and cost around 40% more than the standard car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its hand-built VHPD engine lifted output from 118 bhp to 190 bhp and the rev limit to 8,000 rpm via solid valve lifters.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Lightest-spec dry weight was 670 kg against 755 kg for the standard Elise; 0-62 mph dropped from 5.8 s to 4.4 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The VHPD unit had no catalytic converter and was supplied as a competition engine without the normal warranty.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 190 hp, 140 lb-ft, 1.8 L I4 NA, mid engine, RWD and 5 gears match the real car. In-game weight 1,477 lb (about 670 kg) matches the dry weight. In-game 0-60 3.97 s is quicker than the quoted 4.3 s; top speed 146.8 mph is in line with the brochure's 145 mph estimate.",
+  "notes": "Sources are a hobbyist history blog, a fan-hosted copy of the Lotus Engineering Sport 190 brochure (source 1; not a manufacturer-hosted page, so typed 'other'), and an Elise fan site. No press or auction page was opened, so nothing is 'verified'.",
+  "sources": [
+    {
+      "url": "https://supercarnostalgia.com/blog/lotus-elise-s1-sport-190",
+      "title": "Guide: Lotus Type 111 Elise S1 Sport 190",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://lotusespritworld.com/LotusModels/LotusElise190.html",
+      "title": "Lotus Elise Sport 190 (reproduction of Lotus Engineering brochure text)",
+      "publisher": "Lotus Esprit World",
+      "type": "other"
+    },
+    {
+      "url": "https://elises.co.uk/models/s1/index.html",
+      "title": "Elise Series 1",
+      "publisher": "elises.co.uk",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

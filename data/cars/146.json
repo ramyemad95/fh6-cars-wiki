@@ -1,0 +1,179 @@
+{
+  "id": 146,
+  "name": "DeBerti Jeep Wrangler Unlimited",
+  "year": 2018,
+  "make": "DeBerti",
+  "model": "Jeep Wrangler Unlimited",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real budget-built rock-crawler Wrangler Unlimited by Doug and Brad DeBerti, built on an episode of their TV show Twin Turbos. DeBerti's blog calls the base a 2008 Wrangler Unlimited; Forza uses 2018/2013 years."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Hellcat engine ('707 horsepower Hellcat engine')",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "builder blog; displacement and supercharging not stated there"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 707,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "builder claim"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "production_years": {
+      "value": "2008 base vehicle; build appeared in Forza summer 2019",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "builder dates the Jeep as 2008"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "single build; no count stated"
+    },
+    "body_style": {
+      "value": "Wrangler Unlimited (4-door) modified for rock crawling: long-travel suspension",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'Unlimited' implies the four-door body; not otherwise described"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built on an episode of the TV show Twin Turbos as a 'budget build' rock crawler.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Has long-travel suspension, a 'bulletproof drivetrain' and a 707 hp Hellcat engine, per the DeBerti blog.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 707 hp matches the builder's 707 hp claim. 6.2 L supercharged, 650 lb-ft, AWD, 3 gears and 4,650 lb could not be checked; DeBerti does not publish them.",
+  "notes": "Only one source found: the builder's blog (no press, SEMA or Jeep coverage located; searches returned unrelated Hellcat Wranglers). Year conflict: builder says 2008 Wrangler Unlimited; Forza wiki says 2013 in earlier games and 2018 here. Most real_specs null for lack of sources.",
+  "sources": [
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles (March 13, 2020)",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

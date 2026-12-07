@@ -1,0 +1,262 @@
+{
+  "id": 7,
+  "name": "Acura RSX Type S",
+  "year": 2002,
+  "make": "Acura",
+  "model": "RSX Type S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market name of the fourth-generation Honda Integra (DC5); 2002 Type-S with the 200 hp K20A2 engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L DOHC 16-valve i-VTEC in-line 4-cylinder (K20A2)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        5
+      ],
+      "note": "Acura: 2.0-liter 16-valve DOHC i-VTEC. Engine code K20A2 from Wikipedia (K engine table)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: 122.1 cu in (1998 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Acura spec lists only a PGM-FI i-VTEC 2.0 L four, no turbo/supercharger."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: premium unleaded fuel recommended."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Plain petrol engine in Acura spec sheet; no electric components."
+    },
+    "power_hp": {
+      "value": 200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE net, 200 hp @ 7,400 rpm. 2005-06 Type-S got the K20Z1 with higher output (Wikipedia: 210 hp); not this car."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states kW."
+    },
+    "power_rpm": {
+      "value": "7400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 193,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 142 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 142,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "142 lb-ft @ 6,000 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: front engine, front-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: transverse-mounted, front engine."
+    },
+    "weight_kg": {
+      "value": 1260,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; Acura 2,778 lb (1,260 kg), 6-speed manual Type-S, 63/37 front/rear. Auto Channel lists 2,767 lb for its test car."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 6.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MotorWeek test; quarter mile 15.4 s @ 94 mph. Other testers' figures not opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2001 (July) - 2006 (model years 2002-2006); Type-S",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: DC5 produced July 2001 - August 2006; K20A2 Type-S 2002-2004, K20Z1 from 2005."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Type-S-specific production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "3-door liftback coupe",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia; Acura calls it a 'sports coupe'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The RSX replaced the Integra in the US: it went on sale 2 July 2001, with the Type-S priced at US$23,170.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "MotorWeek noted the Type-S's 200 hp / 142 lb-ft beat the earlier Integra Type R by 5 hp and 12 lb-ft, with a flatter, less peaky power band.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Outside North America the same car was sold as the Honda Integra (DC5).",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The Type-S was only offered with a close-ratio 6-speed manual, and had a Bose system with a subwoofer in the spare-tire well.",
+      "sources": [
+        2,
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 200 hp / 142 lb-ft, FWD, front engine and 6 gears match Acura. Mismatches: in-game weight 2,820 lb vs Acura's 2,778 lb (Auto Channel 2,767 lb); in-game front weight 61% vs Acura's 63%. In-game 0-60 6.7 s is faster than MotorWeek's 6.9 s.",
+  "notes": "US 2002 model-year spec. Other tests report 0-60 times from about 6.0 to 6.9 s but those pages were not opened. Several pages (cars.com) blocked access and were not used.",
+  "sources": [
+    {
+      "url": "https://hondanews.com/en-US/releases/release-adb0454bed14c263063cd9004c34c7d6-2002-acura-rsx-and-rsx-type-s-specifications",
+      "title": "2002 Acura RSX and RSX Type-S Specifications",
+      "publisher": "Honda/Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://hondanews.com/en-US/honda-corporate/releases/release-f0ae40e3dd11bf33c569ac004c34c82c-acura-announces-pricing-for-rsx-sports-coupe",
+      "title": "Acura Announces Pricing for RSX Sports Coupe",
+      "publisher": "Honda/Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2002_acura_rsx_program_2046",
+      "title": "2002 Acura RSX Program #2046",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2002/03/10/036932.html",
+      "title": "New Car Review: 2002 Acura RSX Type S",
+      "publisher": "The Auto Channel (Carey Russ)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra_(fourth_generation)",
+      "title": "Honda Integra (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_K_engine",
+      "title": "Honda K engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

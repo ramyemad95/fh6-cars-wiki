@@ -1,0 +1,251 @@
+{
+  "id": 395,
+  "name": "Maserati MC12",
+  "year": 2004,
+  "make": "Maserati",
+  "model": "MC12",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The MC12 Stradale road car: 50 units built 2004-2005 to homologate the MC12 GT1 for FIA GT racing. Distinct from the track-only MC12 Versione Corse (12 customer cars, 2006-2007) and from the MC12 GT1 race car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,998 cc) 65-degree V12, 4 valves per cylinder, DOHC, dry sump; Enzo Ferrari-derived",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "RM Sotheby's (Corse listing) describes the Enzo-derived engine as naturally aspirated; Wikipedia lists no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source says petrol in words; not recorded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component."
+    },
+    "power_hp": {
+      "value": 621,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Converted from 630 PS (Wikipedia: 630 PS; 621 hp). Maserati's page says 630hp @ 7,500 rpm and RM Sotheby's says 630 bhp, both the same 630 figure."
+    },
+    "power_kw": {
+      "value": 463,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 652,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 652 N·m (481 lb·ft) @ 5,500 rpm. Not found on a manufacturer or auction page."
+    },
+    "torque_lbft": {
+      "value": 481,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "transmission": {
+      "value": "6-speed automated manual (Maserati Cambiocorsa), rear-mounted",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RWD is not stated in words on any page opened (Maserati says transaxle, mid-engine); left null."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1335,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Kerb weight 1,335 kg (Maserati); RM Sotheby's gives a curb weight of 2,943 lb, the same mass."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 3.8 s (Motor Trend 3.7 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's states 0-60 mph in 3.8 s (a quoted figure)."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Maserati: 330 km/h; RM Sotheby's: in excess of 205 mph."
+    },
+    "production_years": {
+      "value": "2004-2005",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 50,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Road cars only: 25 in 2004 and 25 in 2005 (Wikipedia). Race cars (MC12 GT1) and the 12 Versione Corse are separate."
+    },
+    "body_style": {
+      "value": "2-seater mid-engine coupé with removable hard top (targa-style)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Maserati calls it the fastest Maserati road car ever made, with a top speed above 205 mph.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 50 were built, 2004-2005, as the road-going homologation version for the MC12 GT1 FIA GT race car.",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "It is built on the Ferrari Enzo's chassis and engine design, but is longer and wider (wheelbase lengthened by about 15 cm, overall length by over 44 cm per RM Sotheby's).",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Between 2004 and 2008 the MC12 race cars took 15 victories and eight titles, including two manufacturers' cups and two successive Spa 24 Hours wins.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 624 hp is within 3 hp of 630 PS (= 621 hp); 480 lb-ft matches Wikipedia's 481; V12 NA, mid engine, 6 gears and 41% front weight match (Wikipedia: 41/59). Mismatches: in-game weight 3,375 lb (about 1,531 kg) is heavier than the real kerb weight of 1,335 kg (2,943 lb); in-game top speed 228.6 mph is far above Maserati's 330 km/h (205 mph); in-game 0-60 of 3.65 s vs quoted 3.8 s. In-game RWD not confirmed by an opened source.",
+  "notes": "Maserati quotes CV/'hp' of 630, treated as 630 PS and converted. The MC12 Stradale page was read from a web.archive.org copy (Nov 2023). Wikipedia's 'Gearbox: 6-speed' and 41/59 weight split used as given. The Wikipedia MC12 article also contains GT1 figures, which are not used here.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20231129131149/https://www.maserati.com/us/en/brand/maserati-classic-cars/specials/mc12",
+      "title": "MC12 (Stradale) classic cars page, archived copy",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r165-2005-maserati-mc12/",
+      "title": "2005 Maserati MC12 (Monterey 2015)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am19/lots/r0149-2005-maserati-mc12-versione-corse/",
+      "title": "2005 Maserati MC12 Versione Corse (Amelia Island 2019)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC12",
+      "title": "Maserati MC12",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

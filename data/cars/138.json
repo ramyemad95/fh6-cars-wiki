@@ -1,0 +1,183 @@
+{
+  "id": 138,
+  "name": "Datsun #46 V-Sport 1600 WTAC",
+  "year": 1971,
+  "make": "Datsun",
+  "model": "#46 V-Sport 1600 WTAC",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real Open-class time-attack 1971 Datsun 1600 (510) built by V-Sport Australia for owner/driver John Healey; ran as #46 'V-Sport by Compfriction' at World Time Attack Challenge 2024. The game's exact livery/name is Forza's."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Nissan SR20, turbocharged, head work; bottom end as purchased secondhand",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "25 psi (1.7 bar) boost"
+    },
+    "fuel_or_energy": {
+      "value": "E85",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a wheel-power figure is published (see notes); no crank figure found."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a wheel-power figure is published (see notes); no crank figure found."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on opened pages"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "one-off build"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sources disagree (wagon vs sedan) and the opened pages did not state it"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Entered as car #46 in the Open class at World Time Attack Challenge 2024, fastest lap 1:39.4770, 11th in class.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Built by V-Sport Australia with owner/driver John Healey around a Nissan SR20.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 2.0 L turbo I4 matches SR20 and #46 identity; game 552 hp cannot be compared: only a wheel figure of 470 hp (350 kW) is published, and no crank figure; game 6-speed, 400 lb-ft, 2280 lb not verifiable.",
+  "notes": "Results page lists the car only as Datsun 1600, V-Sport by Compfriction. Power is at the wheels. The Street Machine car (Dylan Auton, 6.0 L VK56 V8, 1000 kg) is a different car and is not used. Other WTAC years' figures not researched. Builder/HP Academy quote: 350 kW (470 hp) at the wheels on E85, 25 psi. This is wheel power, not engine power; no crank figure was found, so power_hp/power_kw are null.",
+  "sources": [
+    {
+      "url": "https://www.hpacademy.com/blog/is-this-the-fastest-brick-youve-ever-seen/",
+      "title": "Field Report: Is this the fastest 'brick' you've ever seen?",
+      "publisher": "HP Academy",
+      "type": "press"
+    },
+    {
+      "url": "https://www.hpacademy.com/blog/wtac-2024-results/",
+      "title": "WTAC 2024 results",
+      "publisher": "HP Academy",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

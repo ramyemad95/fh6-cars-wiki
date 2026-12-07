@@ -1,0 +1,270 @@
+{
+  "id": 60,
+  "name": "Audi Sport quattro",
+  "year": 1983,
+  "make": "Audi",
+  "model": "Sport quattro (B2)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Short-wheelbase road-going homologation special for Group B, shown at Frankfurt in September 1983 and delivered from May 1984; a special series limited to 214 vehicles. This is the road car, not the S1 E2 rally car (id 59)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.1 L turbocharged all-alloy DOHC 20-valve inline-five, KKK K27 turbo, Bosch fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Audi: 2.1-liter four-valve engine; details from RM Sotheby's and Ultimatecarpage."
+    },
+    "engine_layout": {
+      "value": "I5",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 2133,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Audi: displacement limited to a maximum of 2,133 cc by the rules."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 'five-cylinder gasoline engine'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; no electrification"
+    },
+    "power_hp": {
+      "value": 302,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "converted from Audi's 306 PS (Audi's English text says '225 kW (306 hp)'); RM Sotheby's (2015) quotes 302 hp, Ultimatecarpage 302 bhp. The in-game 306 is the metric figure."
+    },
+    "power_kw": {
+      "value": 225,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "power_rpm": {
+      "value": "6700",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "@ 3,700 rpm."
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Audi gives 258.15 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "quattro permanent all-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Front, longitudinally mounted (Ultimatecarpage)."
+    },
+    "weight_kg": {
+      "value": 1298,
+      "confidence": "conflicting",
+      "sources": [
+        3
+      ],
+      "note": "Ultimatecarpage: 1,298 kg (2,862 lb); AutoZine lists 1,273 kg (= in-game 2,807 lb). Type unspecified in both."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 4.8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "RM Sotheby's and Ultimatecarpage both state 4.8 s; AutoZine says Autocar-tested."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "limited; Ultimatecarpage 250 km/h (155 mph). AutoZine gives 154 mph."
+    },
+    "production_years": {
+      "value": "shown Sept 1983; deliveries from May 1984",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 214,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Audi and RM Sotheby's: 214. Conflicts: Wikipedia and Ultimatecarpage say 224. RM says only 161 (London) or 164 were road versions."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body style not explicitly stated in the sources opened (Ultimatecarpage: Kevlar panels on a steel unitary chassis)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wheelbase cut by 320 mm (12.6 in) versus the standard quattro coupé, with Kevlar/fibreglass/aluminium panels saving almost 180 kg.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Built to homologate Group B: a special series limited to 214 vehicles; displacement was cut to 2,133 cc so the turbo engine fell into the 3-litre class.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Michèle Mouton won the 1985 Pikes Peak hill climb in a Sport quattro, setting a record (per Wikipedia).",
+      "sources": [
+        5
+      ]
+    },
+    {
+      "fact": "RM Sotheby's sold a 1984 car with 8,300 km at Arizona 2015 for US$401,500 and another at Arizona 2025 for US$758,500; the cars were not officially imported to the US.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 306 hp matches Audi's 306 PS (302 hp converted); 258 lb-ft, AWD, I5 2.1 L turbo and 5 gears match; weight 2,807 lb = 1,273 kg matches AutoZine but not Ultimatecarpage's 1,298 kg. In-game 0-60 blank on the wiki; real 4.8 s.",
+  "notes": "Road car spec, not the competition cars. Wheelbase: Ultimatecarpage 2,224 mm. Audi's English labels PS as 'hp'. Audi photo page used as the primary manufacturer source; the audi.com history page cited by the Forza wiki was not opened.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/images/detail/audi-sport-quattro-b2-model-year-1984-37236",
+      "title": "Audi Sport quattro (B2), model year 1984",
+      "publisher": "Audi (audi.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az15/lots/r192-1984-audi-sport-quattro/",
+      "title": "1984 Audi Sport quattro (Arizona 2015, lot 247)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf16/lots/r107-1986-audi-sport-quattro/",
+      "title": "1986 Audi Sport quattro (London 2016, lot 114)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/26/Audi-Sport-quattro.html",
+      "title": "1983 - 1984 Audi Sport quattro specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://autozine.org/Archive/Audi/classic/Sport_Quattro.html",
+      "title": "Audi Sport Quattro",
+      "publisher": "AutoZine",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_Quattro",
+      "title": "Audi Quattro (Sport Quattro section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

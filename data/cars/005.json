@@ -1,0 +1,255 @@
+{
+  "id": 5,
+  "name": "Acura Integra A-Spec",
+  "year": 2023,
+  "make": "Acura",
+  "model": "Integra A-Spec",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fifth-generation Integra (DE4), a US-built five-door liftback revealed in production form on 10 March 2022 for model year 2023. 'A-Spec' is the real Acura sport appearance trim; the game car matches the A-Spec with Technology Package and 6-speed manual."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.5 L turbocharged DOHC 16-valve VTEC in-line 4-cylinder, direct injection (shared with Honda Civic Si)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Acura spec table: in-line 4 with turbocharger, 16-valve DOHC VTEC, direct injection; C/D and Wikipedia: engine borrowed from the Civic Si."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1498,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C/D spec box: 91 in3 / 1498 cm3. Acura gives only '1.5 liters'."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: recommended fuel premium unleaded, 91 octane."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Acura spec sheet lists a plain turbocharged petrol engine and no hybrid/electric components."
+    },
+    "power_hp": {
+      "value": 200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "SAE net, 200 hp @ 6,000 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states kW."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 192 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 192,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "192 lb-ft @ 1,800-5,000 rpm (Acura)."
+    },
+    "transmission": {
+      "value": "6-speed manual (CVT standard on other trims)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Game car is the 6-speed manual (6 gears in game; weight matches the A-Spec with Technology Package 6MT)."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox: front-engine, front-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1394,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from 3,073 lb (Acura, A-Spec with Technology Package, 6-speed manual; 60/40 front/rear). Other trims 3,084-3,150 lb (Acura). C/D measured its test cars at 3,062 lb (6MT) and 3,144 lb (CVT)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 7.0,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver test, A-Spec 6-speed manual (1-ft rollout omitted); CVT car 7.1 s. 0-100 mph 17.3 s (6MT)."
+    },
+    "top_speed_kmh": {
+      "value": 217,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 135 mph, Car and Driver estimate (not measured)"
+    },
+    "production_years": {
+      "value": "2022-present (model year 2023 on)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: production May 2022 - present; on sale June 2022 (C/D)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door liftback (hatchback)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Acura: 'five-door liftback'; C/D: hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1.5 L turbo makes this the first factory-turbocharged Integra.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "First Integra to be built in America: assembled at the Marysville Auto Plant in Ohio on the same line as the TLX.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "The 2021 prototype's Indy Yellow Pearl paint was a homage to Phoenix Yellow, offered on the 2000-2001 Integra Type R.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 2023 Integra revived a nameplate that Acura/Honda had not used outside China since 2006, and replaced the ILX.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 200 hp / 192 lb-ft equals Acura's figures; FWD, front engine, 6 gears and 60/40 weight distribution match. In-game 3,073 lb equals Acura's curb weight for the A-Spec with Technology Package (6MT). In-game 0-60 6.9 s is close to C/D's 7.0 s; in-game top speed 155.3 mph is well above C/D's 135 mph estimate.",
+  "notes": "US-market spec. Acura newsroom pages and C/D were opened with curl. Wikipedia lists the Type S (DE5, 320 hp) separately; it is not this car.",
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/2023-integra-specifications-features",
+      "title": "2023 Acura Integra Specifications & Features",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://acuranews.com/en-US/releases/release-85e836ba81006fbb5bf861e76e07f58d-new-acura-integra-prototype-makes-global-debut-previews-a-premium-sport-compact-for-a-new-generation",
+      "title": "New Acura Integra Prototype Makes Global Debut; Previews a Premium Sport Compact for a New Generation",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/acura/integra-2023",
+      "title": "2023 Acura Integra Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acura_Integra_(2023)",
+      "title": "Acura Integra (2023)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,238 @@
+{
+  "id": 169,
+  "name": "Ferrari 296 GTB",
+  "year": 2022,
+  "make": "Ferrari",
+  "model": "296 GTB",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Ferrari's first series-production road car with a six-cylinder engine under its own badge (Dino-badged cars aside); a plug-in hybrid with a 120-degree V6 and an electric motor between engine and gearbox. Unveiled 24 June 2021."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2,992 cc twin-turbo 120-degree V6 (F163 BC) plus one electric motor, plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: V6 120 degrees, 2992 cc, plug-in electric motor. Engine code F163 BC from Wikipedia only."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "V6"
+    },
+    "displacement_cc": {
+      "value": 2992,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: twin-turbo V6. The Ferrari page opened does not state the aspiration in the text I read."
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: plug-in (PHEV) electric motor, 65 l fuel tank."
+    },
+    "electric": {
+      "value": "1 electric motor, 167 cv, 7.45 kWh high-voltage battery, 25 km electric range",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari spec table; Wikipedia agrees on 167 PS and 7.45 kWh."
+    },
+    "power_hp": {
+      "value": 819,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 830 CV combined hybrid output (x0.9863 = 818.6). ICE alone 663 CV; electric 167 CV."
+    },
+    "power_kw": {
+      "value": 610,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 830 PS (610 kW); Ferrari quotes CV only."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Combined output rpm not stated by Ferrari. Wikipedia gives 8,000 rpm for the V6 alone (663 PS); max revs 8,500 rpm (Ferrari)."
+    },
+    "torque_nm": {
+      "value": 740,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined, at 6,250 rpm (Ferrari)."
+    },
+    "torque_lbft": {
+      "value": 546,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 740 Nm; Wikipedia states 546 lb-ft"
+    },
+    "transmission": {
+      "value": "8-speed F1 dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: mid-rear-engined berlinetta."
+    },
+    "weight_kg": {
+      "value": 1470,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry weight (Ferrari), 1.77 kg/cv dry weight-to-power. Kerb weight not found. Weight distribution 40.5% front / 59.5% rear."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claim; Wikipedia gives the same."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari quotes 0-100 km/h only; no independent 0-60 mph test opened."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: >330 km/h (over 205 mph)."
+    },
+    "production_years": {
+      "value": "2022-present",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: built since 2022."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in sources opened."
+    },
+    "body_style": {
+      "value": "2-door mid-engined berlinetta (coupe)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First Ferrari series-production model with six cylinders under the Ferrari badge; earlier V6 cars (Dino 206/246) were sold as Dinos.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its 120-degree V6 makes 221 cv per litre of combined output (830 cv from 2,992 cc), and it can run on electric power alone up to 135 km/h.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari says the active rear spoiler adds up to 100 kg of downforce in High Downforce mode, and quotes a Fiorano lap of 1:21.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The name 296 reads as 2.9 L displacement and 6 cylinders, echoing the Dino 206/246 naming.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 818 hp matches the converted 830 CV (819 hp). In-game 663 lb-ft does NOT match: Ferrari's combined torque is 740 Nm (546 lb-ft); 663 is the PS figure of the engine alone, mislabelled. In-game weight 3,472 lb (about 1,575 kg) is higher than Ferrari's 1,470 kg dry. RWD, mid engine and 41% front weight (Ferrari 40.5%) match. 8 gears match.",
+  "notes": "Ferrari quotes CV; power_hp converted. Ferrari weight is dry. The Ferrari page was read from a web.archive.org copy because ferrari.com returns 403 to curl. The spec table is embedded JSON in that page. Assetto Fiorano package, GTS and Speciale variants exist; base 296 GTB specified.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.ferrari.com/en-EN/auto/296-gtb",
+      "title": "Ferrari 296 GTB (archived)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_296",
+      "title": "Ferrari 296",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

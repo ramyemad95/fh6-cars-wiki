@@ -1,0 +1,244 @@
+{
+  "id": 56,
+  "name": "Audi RS 4",
+  "year": 2006,
+  "make": "Audi",
+  "model": "RS 4",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (B7, Typ 8E) RS 4 saloon built by quattro GmbH; the in-game 'Audi RS 4' is the sedan (Forza Wiki: sports sedan), not the later Avant."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.2 L FSI V8, 32-valve (4,163 cc)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Audi: 4.2-litre direct-injection (FSI) V8, 4163 cc."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 'eight-cylinder'."
+    },
+    "displacement_cc": {
+      "value": 4163,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "C&D (RS5 first drive) calls the RS4 V8 naturally aspirated; Wikipedia says it was the only naturally aspirated RS Audi until the RS5."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Audi: gasoline injected directly; Wikipedia: 98 RON super-unleaded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional petrol engine; no electric drive mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 420,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "As stated: Audi's English release says '420 bhp' (309 kW per Wikipedia citing Audi tech data, i.e. 420 PS; converted would be about 414 hp); C&D quotes 420 hp for the US car."
+    },
+    "power_kw": {
+      "value": 309,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia citing Audi technical data."
+    },
+    "power_rpm": {
+      "value": "7800",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "At 5,500 rpm; 90% of peak from 2,250-7,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 317,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 430 Nm."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro with Torsen centre differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: V8 'hangs well ahead of the front axle'."
+    },
+    "weight_kg": {
+      "value": 1680,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Kerb weight per Wikipedia (Audi tech data). C&D measured US-spec curb weight 3,980 lb (about 1,805 kg, converted); Audi's release quotes 3.93 kg per hp power-to-weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Audi saloon figure; 0-200 km/h in 16.6 s."
+    },
+    "zero_60_mph_s": {
+      "value": 4.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D test (US-spec, corrected); Wikipedia cites R&T 4.5 s."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Electronically limited."
+    },
+    "production_years": {
+      "value": "2006-2008",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: B7 RS 4 production run (unveiled Feb 2005; European sales mid-2006)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's ~10,000 is tagged 'citation needed'; not recorded."
+    },
+    "body_style": {
+      "value": "4-door saloon (sedan)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Audi's 2005 release introduces it as a saloon; Avant and Cabriolet followed."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Audi's first car with a high-revving (8,250 rpm) engine and the first with the asymmetric/dynamic Torsen quattro drive, per Audi's 2005 release.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unveiled in February 2005 at Audi's 'quattro Night' in Ingolstadt.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Won World Performance Car at the 2007 World Car of the Year awards.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 420 hp matches Audi's/C&D's stated 420 (the PS-based figure, about 414 mechanical hp); 317 lb-ft matches 430 Nm; 6 gears and AWD match. Game weight 3,638 lb (=1,650 kg) is lighter than Wikipedia's 1,680 kg and C&D's US 3,980 lb. Game 0-60 4.64 s and 190.6 mph are simulated (real 250 km/h limiter).",
+  "notes": "Saloon, not Avant. hp is the PS-equivalent figure; the C&D US-spec test car (2007 MY) is also quoted at 420 hp.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20110716120252/http://www.vwvortex.com/cgi-bin/artman/exec/view.cgi?archive=7&num=1225&printer=1",
+      "title": "Geneva Motor Show: Audi RS4 - The Sports Car for 365 Days a Year (Audi AG press release, 1 Mar 2005; archived copy)",
+      "publisher": "Audi AG (official press release; archived copy via VWVortex / web.archive.org)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2017/http://www.caranddriver.com/reviews/2007-audi-rs-4-quattro-road-test-review",
+      "title": "2007 Audi RS 4 Quattro Road Test (Sept 2006; archived copy)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2017/http://www.caranddriver.com/reviews/2011-audi-rs5-first-drive-review",
+      "title": "2011 Audi RS5 First Drive Review (Apr 2010; archived copy)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4",
+      "title": "Audi RS 4 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

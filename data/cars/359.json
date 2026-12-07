@@ -1,0 +1,228 @@
+{
+  "id": 359,
+  "name": "Lamborghini Centenario LP 770-4",
+  "year": 2016,
+  "make": "Lamborghini",
+  "model": "Centenario LP 770-4",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Aventador SV-based car celebrating Ferruccio Lamborghini's 100th birthday; 40 built (20 coupés, 20 roadsters). Figures below are for the coupé; the game does not say which."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L V12, 60°, MPI, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 759,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 770 CV (770 x 0.9863). Top Gear: 760 bhp."
+    },
+    "power_kw": {
+      "value": 566,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 690,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "@ 5,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 507,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Top Gear: 507 'torques'."
+    },
+    "transmission": {
+      "value": "7-speed ISR automated manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Haldex gen. IV with rear self-locking differential."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 1520,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry; Wikipedia: coupé 1,520 kg dry / 1,675 kg with fluids; roadster 1,570 kg dry."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; Wikipedia says 2.9 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed '>350 km/h' (>217 mph)."
+    },
+    "production_years": {
+      "value": "2016-2017",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Unveiled at Geneva 2016; deliveries from 2017 (Lamborghini)."
+    },
+    "units_built": {
+      "value": 40,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "20 coupés and 20 roadsters."
+    },
+    "body_style": {
+      "value": "2-door coupé (roadster also built)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first Lamborghini with rear-wheel steering.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its active rear wing and large diffuser produce 227 kg of downforce at 174 mph.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Lamborghini quotes 0-300 km/h in 23.5 s and 100-0 km/h braking in 30 m.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 40 were built, 20 coupés and 20 roadsters, to mark Ferruccio Lamborghini's 100th birthday.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 759 hp (converted from 770 CV), 508 lb-ft (about 507), AWD, 7 gears, mid engine. In-game weight 3,693 lb (about 1,675 kg) equals Wikipedia's coupé weight with fluids, not the 1,520 kg dry figure. In-game 43% front weight matches the 43/57 split. In-game 0-60 of 2.8 s and 229 mph top speed: top speed is above the >350 km/h (217 mph) claim.",
+  "notes": "Lamborghini page is a Feb 2018 archive copy (under 'One Off'). Aspiration left null because no opened source states it.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20180203025448/https://www.lamborghini.com/en-en/models/one-off/centenario",
+      "title": "Lamborghini Centenario - Technical Specifications (archived 2018)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topgear.com/car-reviews/centenario/first-drive",
+      "title": "Review: Lamborghini's 760bhp, £1.7m Centenario",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Centenario",
+      "title": "Lamborghini Centenario",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

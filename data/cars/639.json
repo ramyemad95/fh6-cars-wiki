@@ -1,0 +1,236 @@
+{
+  "id": 639,
+  "name": "Toyota Starlet Glanza V",
+  "year": 1996,
+  "make": "Toyota",
+  "model": "Starlet Glanza V",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real JDM car: the Glanza V (EP91), the turbocharged sports version of the fifth-generation (P90) Starlet, sold in Japan only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4E-FTE 1.3 L turbocharged inline-4, 16-valve DOHC, intercooled",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Toyota catalogue gives engine code 4E-FTE and 1331 cc; turbo/intercooler/16V from the car-listing site (source 3) and Wikipedia"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1331,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: Glanza V powered by turbocharged 4E-FTE"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated explicitly in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid/electric system)"
+    },
+    "power_hp": {
+      "value": 133,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 135 PS (99 kW) at 6400 rpm"
+    },
+    "power_kw": {
+      "value": 99,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 156.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "16.0 kgf·m at 4800 rpm as printed by Toyota"
+    },
+    "torque_lbft": {
+      "value": 115.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 156.9 N·m"
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened for this trim"
+    },
+    "weight_kg": {
+      "value": 920,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb mass, 5-speed manual, Jan 1996 model; Dec 1997 model is 950 kg (source 1)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found (Japanese 180 km/h limiter not checked in any opened source)"
+    },
+    "production_years": {
+      "value": "1996-1999",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: Glanza V 1996-1999; Toyota catalogue shows Jan 1996 - Jul 1999 entries"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production figure for this trim in sources opened"
+    },
+    "body_style": {
+      "value": "hatchback (P90 Starlet)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: P90 Starlet three- or five-door hatchback; trim-specific door count not stated"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Glanza V used the turbocharged 1.3 L 4E-FTE making 135 PS at 6,400 rpm; the Starlet was the first Japanese subcompact to offer a high-performance variant.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "A viscous-coupling limited-slip differential and a rear performance rod or strut bar were factory options for the Glanza V.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "A lightweight Glanza V without air conditioning and electric windows was also offered, intended for competitive use.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 133 hp / 115 lb-ft / FWD / 5-speed / I4 turbo match Toyota's 135 PS (133 hp converted) and 156.9 N·m (115.7 lb-ft converted). In-game weight 2094 lb = 950 kg equals the Dec 1997 model; the Jan 1996 model matching the in-game year is 920 kg (Forza's own text says 920 kg).",
+  "notes": "Toyota catalogue Jan 1996 (5MT) and Dec 1997 (5MT) entries agree on power and torque. The listing site 221616.com (source 3, a used-car data site) shows the 4E-FTE as a water-cooled DOHC 16-valve intercooled turbo; it gives 1300 cc as rounded displacement while Toyota's own page says 1331 cc. Forza's blurb says '115 horsepower [sic]', which is actually the torque in lb-ft.",
+  "sources": [
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-STARLET/199601/1003647/",
+      "title": "Starlet Glanza V (Jan 1996, 5MT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-STARLET/199712/1003803/",
+      "title": "Starlet Glanza V (Dec 1997, 5MT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Starlet",
+      "title": "Toyota Starlet - Fifth generation (P90), Glanza",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/toyota/starlet/199601_199907/1003647/",
+      "title": "Starlet Glanza V EP91 catalogue data",
+      "publisher": "221616.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

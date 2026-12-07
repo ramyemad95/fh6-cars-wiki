@@ -1,0 +1,223 @@
+{
+  "name": "Nissan Fairlady Z 432",
+  "year": 1969,
+  "make": "Nissan",
+  "model": "Fairlady Z432 (PS30)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Japan-only high-performance Fairlady Z with the S20 twin-cam engine from the Skyline 2000GT-R; about 420 built."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "S20 2.0 L 4-valve DOHC inline-6, 3 carburetors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'432' = 4 valves, 3 carburetors, 2 camshafts"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1989,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan 1,989 cc; Wikipedia infobox 1990 cc"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "3 carburetors, no forced induction mentioned"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "carburetted engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 158,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 160 PS (Nissan 118 kW/160 ps at 7,000 rpm; Wikipedia: 160 PS JIS = 158 hp). Game 160 equals the PS figure."
+    },
+    "power_kw": {
+      "value": 118,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 177,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 177 Nm (18.0 kgfm) at 5,600 rpm"
+    },
+    "torque_lbft": {
+      "value": 131,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 177 Nm; game says 133"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the sources opened"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: S30 rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1040,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the Z432 specifically; Wikipedia: S30 line built 1969-1978"
+    },
+    "units_built": {
+      "value": 420,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: approximately 420"
+    },
+    "body_style": {
+      "value": "3-door coupe (2-seat)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its S20 engine is the same as the third-generation Skyline 2000GT-R (PGC10).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sticker price was 1.85 million yen, almost double the basic Z.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Standard equipment included an LSD and magnesium wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A stripped Z432R homologation special weighed about 100 kg less; fewer than 50 are thought built.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 160 hp equals Nissan's 160 PS (158 hp), 2.0 L I6 RWD match; torque 133 vs 131 lb-ft (177 Nm) and weight 2,308 lb (1,047 kg) vs 1,040 kg are within rounding.",
+  "notes": "Japanese ps figure (JIS, gross era). The in-game 5-speed was not verified.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/fairlady_z_432.html",
+      "title": "Fairlady Z432 (1969: PS30)",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Fairlady_Z_(S30)",
+      "title": "Nissan Fairlady Z (S30)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 518,
+  "researched_on": "2026-12-07"
+}

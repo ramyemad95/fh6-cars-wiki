@@ -1,0 +1,222 @@
+{
+  "id": 541,
+  "name": "Porsche 911 Rallye",
+  "year": 2023,
+  "make": "Porsche",
+  "model": "911 Rallye (Porsche 911 Dakar)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The game's \"911 Rallye\" is Porsche's 911 Dakar, a rally-raid-styled lifted 992 limited to 2,500 units, unveiled in November 2022. The name \"Rallye\" is the game's; Porsche calls the car 911 Dakar (the Rallye Design Package is an option on the Dakar). It is a production car, not a race car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbo flat-six (biturbo boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "F6 (flat-six / boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche states only \"3.0-litre\"; no cc figure found."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened for this record."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not electrified."
+    },
+    "power_hp": {
+      "value": 473,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 480 PS (Porsche); Wikipedia also gives 473 hp."
+    },
+    "power_kw": {
+      "value": 353,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Power rpm not stated; torque plateau is 2,300-5,000 rpm."
+    },
+    "torque_nm": {
+      "value": 570,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 420,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 420 lb-ft from 2,300-5,000 rpm; equals 570 N.m (Porsche)."
+    },
+    "transmission": {
+      "value": "8-speed PDK dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Rear-biased all-wheel drive."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly on the pages opened."
+    },
+    "weight_kg": {
+      "value": 1605,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: \"empty\" weight; the standard is not named (unspecified). Only 10 kg more than a Carrera 4 GTS with PDK."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": 240,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Limited by the all-terrain tyres (Porsche)."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Premiered at the Los Angeles Auto Show, November 2022; production dates not stated."
+    },
+    "units_built": {
+      "value": 2500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Limited to 2,500 examples."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche press kit does not name a body style; it has no rear seats."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Limited to 2,500 examples worldwide.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Pays homage to Porsche's first overall Paris-Dakar Rally win in 1984, which also marked the birth of all-wheel drive in the 911.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ground clearance is 50 mm higher than a Carrera on sports suspension, and the standard lift system adds another 30 mm (usable up to 170 km/h).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "At 1,605 kg it is only 10 kg heavier than the 911 Carrera 4 GTS with PDK, despite the extra off-road equipment.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 473 hp / 420 lb-ft / AWD / 8 gears match the real 480 PS (473 hp) / 570 N.m (420 lb-ft) AWD 8-speed PDK. In-game 3,552 lb (about 1,611 kg) is close to Porsche's 1,605 kg empty weight. The game's 0-60 and top speed fields are empty.",
+  "notes": "Identification: matched on the 3.0 L biturbo flat-six at 480 PS, AWD, and the Forza Wiki's own note that the Rallye is the Porsche 911 Dakar (not independently verified beyond this).",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:905f5c95-eb8c-4861-88d9-3a39b119a028/PAG-Porsche-911-Dakar-EN.pdf.PDF",
+      "title": "Press kit: Porsche 911 Dakar (PAG-Porsche-911-Dakar-EN)",
+      "publisher": "Porsche Newsroom (Porsche AG)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992) - 911 Dakar section",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,224 @@
+{
+  "id": 202,
+  "name": "Ferrari 275 GTB4 Spider",
+  "year": 1967,
+  "make": "Ferrari",
+  "model": "275 GTB4 Spider",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The game car is the 1967 275 GTB/4S N.A.R.T. Spider, a road car with open Scaglietti bodywork. Ten were built, ordered by Ferrari's North American importer Luigi Chinetti (RM Sotheby's, Wikipedia). 'NART' was never the official factory designation, per Wikipedia; the game's name omits it."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.3 L four-overhead-camshaft (two per bank) 60-degree V12 (Tipo 226) with six Weber 40 DCN carburettors",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's lot: '3,286 cc four overhead-camshaft V-12'. Tipo 226, six Webers and 60-degree layout from Wikipedia's 275 GTB/4 section (the NART Spider's base car)."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3286,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: 3,286 cc; Wikipedia: 3,285.72 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Wikipedia: six Weber carburettors as standard, no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the carburettor fuel feed in Wikipedia's engine description."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: 300 bhp; Wikipedia: 'claimed 300 hp (220 kW)' for the 275 GTB/4 engine. Claimed figure. Reviewer: Wikipedia pairs 300 hp with 220 kW, and 220 kW is 295 SAE hp / 300 PS, so the 300 figure may be metric. Marked conflicting."
+    },
+    "power_kw": {
+      "value": 220,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 220 kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the Spider in the sources listed."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened for the Spider."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened for the Spider."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's: five-speed manual transmission."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: the 275 series are front-engined V12 grand tourers."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight is stated for the Spider in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 6.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Road & Track road test of a NART Spider, September 1967, as reported by Wikipedia (the R&T article itself was not opened)."
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Road & Track test as reported by Wikipedia: 155 mph (249 km/h, as given by Wikipedia)."
+    },
+    "production_years": {
+      "value": "1967-1968",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia says '10 were built in 1967' in one sentence and 'in 1967 and 1968' in the next; RM says the example sold was bought new in 1968."
+    },
+    "units_built": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: one of only ten N.A.R.T. Spiders; Wikipedia: ten built (Chinetti planned 25)."
+    },
+    "body_style": {
+      "value": "2-door spider (open two-seater)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM lot title/text: N.A.R.T. Spider by Scaglietti; Wikipedia: two-seater spider."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 10 were built; Luigi Chinetti had intended to order 25 but low sales stopped it. Chinetti paid about $8,000 per car and listed them at $14,400.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Chassis 10709 sold for $27.5 million at RM Sotheby's Monterey 2013 (Wikipedia: $25 million hammer plus commission); it was a one-owner car bought new by Eddie Smith Sr. of North Carolina.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Road & Track called the NART Spider 'the most satisfying sports car in the world' in a September 1967 road test.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The first car built (chassis 09437) was entered in the 1967 12 Hours of Sebring (2nd in class) and later appeared in The Thomas Crown Affair.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch on power: in-game 330 hp vs 300 bhp (claimed) in the sources. In-game 240 lb-ft and 2,624 lb cannot be checked (no torque or weight in the sources). In-game 0-60 of 6.7 s equals the Road & Track test; in-game top speed 166.2 mph (267 km/h) is above R&T's 155 mph. Front engine and 3.3 L V12 match; RWD is not stated in the sources.",
+  "notes": "Variant: the NART Spider (275 GTB/4S), not the 275 GTB/4 coupe. Engine figures are those of the 275 GTB/4 engine as applied to the Spider. RM page read with plain curl.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo13/lots/r197-1967-ferrari-275-gtb4s-nart-spider-by-scaglietti",
+      "title": "1967 Ferrari 275 GTB/4*S N.A.R.T. Spider by Scaglietti (chassis 10709), Monterey 2013",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_275",
+      "title": "Ferrari 275 (section 275 GTB/4S NART Spider)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

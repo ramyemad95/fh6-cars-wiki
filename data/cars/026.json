@@ -1,0 +1,231 @@
+{
+  "id": 26,
+  "name": "Ariel Atom 500 V8",
+  "year": 2013,
+  "make": "Ariel",
+  "model": "Atom 500 V8",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: limited run of 25 V8 Atoms, announced 2010. In-game year 2013 is the game's; sources found cover the 2010 announced spec."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L flat-plane-crank 32-valve naturally aspirated V8 built by Hartley, derived from two Suzuki Hayabusa engines",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "PistonHeads: normally aspirated, DOHC 4 valves/cyl, dry sump, 8 throttle bodies; evo: derived from a pair of Hayabusa motorcycle engines."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '3.0-litre'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "PistonHeads: '3-litre normally aspirated'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in opened pages (sequential fuel injection only)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; no electrification mentioned"
+    },
+    "power_hp": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "bhp, claimed by Ariel; PistonHeads says 'over 500bhp'; Wikipedia 373 kW (500 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "10600",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "evo; PistonHeads says the engine revs to 10,500 rpm."
+    },
+    "torque_nm": {
+      "value": 385,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 284 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 284,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "evo, peak at 7,750 rpm; claimed."
+    },
+    "transmission": {
+      "value": "Sadev 6-speed sequential (hydraulic/paddle air-shift)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": 550,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed by Ariel; type unspecified. PistonHeads and Wikipedia also quote 550 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 2.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed by Ariel ('we haven't verified the performance yet'); 0-100 mph claimed 5.4 s; PistonHeads: less than 2.3 s."
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed 200 mph, converted."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Announced Sept 2010 with deliveries due by end of 2011 (evo); exact production years not found."
+    },
+    "units_built": {
+      "value": 25,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Limited edition of 25."
+    },
+    "body_style": {
+      "value": "open-wheel two-seater (Atom family)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 25 Atom V8s were to be built, priced at GBP 124,850 plus VAT; 20 were already sold at the 2010 announcement.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The engine is derived from a pair of Suzuki Hayabusa motorcycle engines, giving peak power at 10,600 rpm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ariel claimed 0-60 mph in 2.3 s and 0-100 mph in 5.4 s, which would beat the Bugatti Veyron's times evo recorded (2.8 s / 5.8 s).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "On 23 January 2011 it set a Top Gear test-track lap record of 1:15.1, the fastest for a road-legal car until the Pagani Huayra in 2013.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 475 hp / 268 lb-ft / 1433 lb (~650 kg) differ from Ariel's claimed 500 bhp / 284 lb-ft / 550 kg; the game's 6 gears and sequential gearbox are consistent. Drivetrain and engine position not sourced.",
+  "notes": "Figures are Ariel's launch claims relayed by evo/PistonHeads (2010), not independent tests. Ariel Atom 500 introduced Feb 2008 per Wikipedia, with the production V8 changed during development. Most drivetrain fields null because no opened source states them.",
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/ariel/atom/11329/ariel-atom-500-v8",
+      "title": "Ariel Atom 500 V8 (6 Sep 2010)",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/default.asp?storyId=22426",
+      "title": "V8 Ariel Atom Gets 900bhp Per Tonne (8 Sep 2010)",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ariel_Atom",
+      "title": "Ariel Atom",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

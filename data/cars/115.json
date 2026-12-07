@@ -1,0 +1,219 @@
+{
+  "id": 115,
+  "name": "Chevrolet Corvette ZR1",
+  "year": 2009,
+  "make": "Chevrolet",
+  "model": "Corvette ZR1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top-performance C6-generation Corvette (model year 2009 is its first); the in-game 2009 car is the regular production ZR1."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged LS9 V8, Roots-type supercharger with four-lobe rotors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: LS9 V8."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "From V8."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 6.2 L (6.2 liters) only; exact cc not stated."
+    },
+    "aspiration": {
+      "value": "supercharged (Roots-type, 2.3 L, max 10.5 psi boost, water-to-air intercooler)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Boost and rotor details from GM release; intercooler per Wikipedia (which notes it was from a development mule)."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric drive; conventional engine"
+    },
+    "power_hp": {
+      "value": 638,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM SAE-certified rating, 638 hp (476 kW); Wikipedia also gives 647 PS."
+    },
+    "power_kw": {
+      "value": 476,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 819,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 604,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: at 3,800 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "GM release: six-speed manual with race-hardened gears and dual-disc clutch. Wikipedia lists the C6 generally as 6-speed manual (Tremec TR6060) or 6-speed automatic and does not tie either to the ZR1."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": 1520,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted/stated by Wikipedia as 3,350 lb (1,520 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor Trend, October 2008, as cited by Wikipedia; quarter mile 11.2 s at 130.5 mph."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed: Wikipedia says 'engineered to reach speeds up to 205 mph (330 km/h)'; GM release says over 200 mph (322 km/h). Not a tested figure."
+    },
+    "production_years": {
+      "value": "2009 (model year the ZR1 was added to the C6 line)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "End year of the ZR1 not in the pages opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No ZR1-specific count in the sources opened (Wikipedia gives only the 2009 Corvette total, 16,956)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Carbon-fibre roof, hood, fenders; polycarbonate window in hood."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Carbon-fibre roof, hood, front splitter and rocker moldings, with a clear polycarbonate window in the hood over the supercharger.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "GM's release called the LS9's four-lobe Roots-type supercharger the industry's first production application of that design (2.3 L, up to 10.5 psi).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Motor Trend measured 0-60 mph in 3.3 s and the quarter mile in 11.2 s at 130.5 mph.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 638 hp / 604 lb-ft equals GM's rating; weight 3,350 lb equals Wikipedia's curb weight; 6.2 L supercharged V8 matches. In-game RWD/front-engine/52% front weight not checked against the sources opened.",
+  "notes": "WebFetch of Wikipedia (the C6 article and its ZR1 redirect return the same text) and The Auto Channel's reprint of GM's April 2008 release. Several other pages (Motor Authority, Corvette Action Center, Hagerty, C&D) returned 403 or were blocked, so most values are single_source.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)",
+      "title": "Chevrolet Corvette (C6)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.theautochannel.com/news/2008/04/27/085323.html",
+      "title": "Chevrolet Announces Certified Power Ratings For The New Chevrolet Corvette ZR1: 638 Hp From The Supercharged LS9 V-8",
+      "publisher": "The Auto Channel (reprint of GM press release)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,232 @@
+{
+  "id": 265,
+  "name": "Formula Drift #99 Mazda RX-8",
+  "year": 2009,
+  "make": "Mazda",
+  "model": "RX-8 Formula Drift car, #99 (Kyle Mohan Racing)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Kyle Mohan Racing's #99 Formula Drift RX-8 in its turbo three-rotor (20B) form, as shown in the Forza car's 2020-season livery. The 2009 in-game year is the base-car year: PASMAG's 'Kyle Mohan's 2009 Mazda RX-8' feature covers the same chassis when it still had a 13B two-rotor."
+  },
+  "unique_facts": [
+    {
+      "fact": "Mohan competed in the no. 99 Mazdatrix Mazda RX-8; for 2014 the car was re-engineered with a Mazdatrix-built 20B three-rotor, announced as 'in excess of 800hp'.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "By 2020 the turbo 20B was reported at 1000+ hp at the wheels using a large Precision turbocharger, Nitrous Express nitrous, ethanol fuel and a Haltech Elite 2500 ECU.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The 2009-era car used a street/drift-ported 13B twin-rotor with a Turbonetics GTK-550 turbo making 470 whp and 349 lb-ft, with the car weighing 2,580 lb with driver; it was built in four months with Mazdatrix.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Kyle Mohan Racing rebuilt the car as the 'Green Monster' for 2024: a turbo 20B quoted at 830-1000+ hp depending on boost, on E98 fuel with twin-stage nitrous.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power roughly matches the 2020 build: in-game 1,000 hp equals the 1000+ whp claimed by Kyle Mohan Racing (via Engine Swap Depot/HotCars; the in-game figure is likely the claim, a wheel-hp number). In-game 3-rotor, turbo, RWD and 5 gears (HGT 5-speed in the 2024 write-up; the 2020 write-up gives no gear count) fit. In-game 566 lb-ft torque, 2,824 lb weight and '2.0 L' displacement could not be checked: no sources state them. In-game year 2009 is the base RX-8, while the engine is the later 20B swap. Reviewer: the 1000+ figure is wheel horsepower, so real crank power is unknown; the game's 1,000 hp cannot be confirmed.",
+  "notes": "Build chosen: the 2020 turbo 20B (the in-game livery is the 2020 FD season per Forza's wiki, not independently verified). The Forza wiki's 'Series JC Cosmo engine', 'Precision 7275' and '70 hp nitrous shot' details were not found in any opened source and are not recorded. The 2009-era 13B build (470 whp) and the 2024 build (830-1000+ hp) are different states of the same car; Mohan also ran an MX-5 from 2016 (not covered). Both 1000+ hp reports derive from Kyle Mohan Racing's own posts, so they are not independent: claimed, single_source. The Mazda Motorsports and Haltech pages that surfaced in search were not opened. Power (moved here from power_hp by reviewer, was 1000): Claimed: 'over 1,000 horsepower' at the wheels on the dyno per Kyle Mohan Racing posts; stored as 1,000 (a floor). Earlier 20B: 'in excess of 800hp' (2014 release); 2024 rebuild 830-1000+ hp depending on boost. Both 2020 reports share one origin.",
+  "sources": [
+    {
+      "url": "https://engineswapdepot.com/?p=58842",
+      "title": "Mazda RX-8 with a 1000+ hp Turbo 20B Three-Rotor",
+      "publisher": "Engine Swap Depot (21 Jul 2020; cites Kyle Mohan Racing)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.hotcars.com/watch-turbo-3-rotor-mazda-rx-8-hit-dyno/",
+      "title": "Watch A Turbo 3-Rotor Mazda RX-8 Hit The Dyno",
+      "publisher": "HotCars",
+      "type": "press"
+    },
+    {
+      "url": "https://news.formulad.com/2014/fd-news/formula-drift-veteran-kyle-mohan-joins-gt-radial-team/",
+      "title": "Formula DRIFT Veteran Kyle Mohan Joins GT Radial Team",
+      "publisher": "Formula DRIFT news (28 Mar 2014)",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.gtradial.com/news/kyle-mohan-scores-the-first-top-16-for-gt-radial-in-long-beach",
+      "title": "Kyle Mohan Scores the First top-16 for GT Radial in Long Beach",
+      "publisher": "GT Radial (11 Apr 2014)",
+      "type": "press"
+    },
+    {
+      "url": "https://pasmag.com/features/vehicle-features/magic-trix-kyle-mohan-2009-mazda-rx8",
+      "title": "Magic Trix: Kyle Mohan's 2009 Mazda RX-8",
+      "publisher": "PASMAG",
+      "type": "press"
+    },
+    {
+      "url": "https://engineswapdepot.com/?p=114147",
+      "title": "KMR's Mazda RX-8 with a Turbo 20B 3-Rotor",
+      "publisher": "Engine Swap Depot (12 Apr 2024; cites Kyle Mohan Racing)",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "Turbocharged 20B three-rotor (Kyle Mohan Racing build), large Precision turbo, Nitrous Express nitrous, Haltech Elite 2500 ECU",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "2020 build. 2024 rebuild: Series 4 NA rotors, large street port, dry sump, twin-stage nitrous [5]."
+    },
+    "engine_layout": {
+      "value": "3-rotor rotary",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced '20B three-rotor'."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine; no cylinder count."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (20B displacement not given)."
+    },
+    "aspiration": {
+      "value": "turbocharged plus nitrous",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "ethanol",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'Running on ethanol' (HotCars); 2024 build uses E98 [5]."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV; no electric component mentioned."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wheel-horsepower rule: the quoted figure is at the wheels (or of unstated basis alongside a wheel figure), not crank power, so power_hp is null. See notes."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found for the 20B build."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found for the 20B build."
+    },
+    "transmission": {
+      "value": "HGT sequential gearbox, Exedy triple-disc clutch, Sikky Pro 1000 Winters quick-change 10-inch rear end",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2024 write-up says HGT five-speed sequential [5]."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced HGT sequential gearbox sending power to a Winters quick-change rear end."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Sources place the 20B 'under the hood' / in the engine bay."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight for the 20B build (2,580 lb with driver was for the 2009-era 13B car, PASMAG)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off competition car; 20B first fitted 2014 (GT Radial/Formula DRIFT releases)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off competition car."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

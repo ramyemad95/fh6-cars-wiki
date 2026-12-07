@@ -1,0 +1,246 @@
+{
+  "id": 200,
+  "name": "Ferrari Dino 246 GT",
+  "year": 1969,
+  "make": "Ferrari",
+  "model": "Dino 246 GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Dino-branded mid-engined V6 coupe that replaced the 206 GT in 1969 (steel body vs aluminium). The in-game year 1969 matches the first, L-series cars."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.4-litre DOHC V6 (Dino 65-degree), mid-mounted, three Weber 40 DCN F/7 carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Wikipedia: Dino 65 degree V6; RM Sotheby's 2,418 cc DOHC V6 with three Weber carburettors (1972 car)."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 2418,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "RM Sotheby's (two lots) 2,418 cc; Wikipedia 2,419.20 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from a carburettor-fed engine (three Webers) with no forced induction mentioned in RM Sotheby's lot text."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from carburettors."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 192,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Wikipedia: 195 PS (143 kW; 192 hp) at 7,600 rpm, European spec. RM Sotheby's lots say '195 bhp'/'195 hp', i.e. the PS number. 192 hp = converted from 195 PS."
+    },
+    "power_kw": {
+      "value": 143,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "7600",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque in the sources opened. In-game 165 lb-ft."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque in the sources opened."
+    },
+    "transmission": {
+      "value": "5-speed manual (transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's 1972 lot: five-speed manual sending power to the rear wheels."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's 1972 lot: mid-mounted 2.4-litre V6."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight in the sources opened. In-game 2,380 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not in the sources opened."
+    },
+    "production_years": {
+      "value": "1969-1974",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "units_built": {
+      "value": 3569,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 2,295 GT + 1,274 GTS = 3,569. RM Sotheby's (Miami 2026 lot) says 3,761 in total. L-series 357 (RM Sotheby's)."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe); GTS targa-top variant",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Three series were built: L (March 1969-Oct 1970, 357 cars, centre-lock wheels), M and E.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Replaced the 2.0-litre 206 GT; the body changed from aluminium to steel and the wheelbase grew by 60 mm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: 2,295 GT coupes and 1,274 GTS targas were built.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1969 L-series car (chassis 00512) sold for $566,000 at RM Sotheby's Miami 2026.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 195 hp matches the PS figure (195 PS = 192 hp; RM Sotheby's calls it 195 bhp). RWD, mid engine, 5 gears match. Torque and weight cannot be compared: in-game 165 lb-ft and 2,380 lb have no real counterpart in the opened sources.",
+  "notes": "Wikipedia gives power for the European specification only; no US-spec figure found. Dino engine-code and torque not found. No manufacturer source opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dino_246",
+      "title": "Dino 246",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0073-1969-ferrari-dino-246-gt-lseries-by-scaglietti",
+      "title": "1969 Ferrari Dino 246 GT 'L-Series' by Scaglietti (Miami 2026)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa15/lots/r150-1970-ferrari-dino-246-gt-lseries",
+      "title": "1970 Ferrari Dino 246 GT 'L-Series' (Paris 2015)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r248-1972-ferrari-dino-246-gt/",
+      "title": "1972 Ferrari Dino 246 GT (Monterey 2015)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi24/lots/r0093-1972-ferrari-dino-246-gt-by-scaglietti/",
+      "title": "1972 Ferrari Dino 246 GT by Scaglietti (Miami 2024)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

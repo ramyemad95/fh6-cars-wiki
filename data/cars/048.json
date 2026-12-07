@@ -1,0 +1,221 @@
+{
+  "id": 48,
+  "name": "Audi R8 Coupé V10 plus 5.2 FSI quattro",
+  "year": 2013,
+  "make": "Audi",
+  "model": "R8 Coupé V10 plus 5.2 FSI quattro",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "New top model of the facelifted first-generation R8 (Type 42), introduced in July 2012 as a coupé only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated FSI V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: V10 with 5,204 cc displacement, naturally aspirated."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FSI (fuel stratified injection) V10."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: conventional petrol engine, no hybrid or electric component stated in the sources."
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from Audi's 404 kW / 550 PS (Audi writes '550 hp' for metric hp)."
+    },
+    "power_kw": {
+      "value": 404,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 550 PS at 8,000 rpm."
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 6,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 540 Nm (398.28 lb-ft)."
+    },
+    "transmission": {
+      "value": "7-speed S tronic dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "New 7-speed S tronic; a manual was also offered."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: propeller shaft runs to the front axle with a viscous coupling (quattro), ~15% torque to front in normal driving."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia categorises the R8 as rear mid-engine, all-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1570,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 1,570 kg (3,461 lb) unladen; Wikipedia calls it dry weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "With S tronic; 3.8 s with manual."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (Audi gives 0-100 km/h)."
+    },
+    "top_speed_kmh": {
+      "value": 317,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "With S tronic (196.97 mph); 319 km/h with manual."
+    },
+    "production_years": {
+      "value": "2012-2015",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: V10 plus introduced 2012; Type 42 production ended August 2015; US models on sale April 2013 as MY2014. Plus-specific end date not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure for this variant found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: V10 plus available only as a coupé."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced in July 2012 as the new top model of the R8 line, with a new 7-speed S tronic for all variants.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unladen weight of 1,570 kg; CFRP mirror housings, side blades, front splitter and diffuser, plus standard ceramic brakes and bucket seats.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Audi's 3.5 s 0-100 km/h time for the V10 plus is 0.1 s quicker than the standard R8 V10 with S tronic (3.6 s) in the same release.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 542 hp / 398 lb-ft / AWD match Audi's 550 PS (542 hp) and 540 Nm (398 lb-ft). In-game weight 3682 lb (about 1670 kg) is higher than Audi's 1,570 kg unladen.",
+  "notes": "Variant matched: facelift R8 Coupé V10 plus 5.2 FSI quattro (2012 on; Forza lists 2013). Audi PS converted to mechanical hp. Press release read via web.archive.org copy.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20130801id_/https://www.audi-mediaservices.com/publish/ms/content/en/public/pressemitteilungen/2012/07/25/still_more_acuity.standard.gid-oeffentlichkeit.html",
+      "title": "Still more acuity for the super sports car (25 Jul 2012)",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_42)",
+      "title": "Audi R8 (Type 42)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

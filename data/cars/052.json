@@ -1,0 +1,232 @@
+{
+  "id": 52,
+  "name": "Audi RS 3 Sportback",
+  "year": 2011,
+  "make": "Audi",
+  "model": "RS 3 Sportback",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (8P) RS 3 Sportback, introduced Nov 2010, deliveries from 2011."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5 TFSI turbocharged five-cylinder with FSI direct injection, vermicular-graphite cast-iron crankcase",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I5",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: straight-5 / 5-cylinder; Audi says 'five cylinders'"
+    },
+    "cylinders": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2480,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "up to 1.2 bar boost"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "'Like all Audi gasoline turbos, the 2.5 TFSI...'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric component"
+    },
+    "power_hp": {
+      "value": 335,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 340 PS (250 kW); Audi's English release writes '340 hp' for the PS figure"
+    },
+    "power_kw": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "power rpm not on opened pages (revs to 6,800 rpm per Audi)"
+    },
+    "torque_nm": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,600-5,300 rpm"
+    },
+    "torque_lbft": {
+      "value": 332,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 331.90 lb-ft"
+    },
+    "transmission": {
+      "value": "7-speed S tronic dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "quattro permanent all-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia A3-family infobox: front-engine"
+    },
+    "weight_kg": {
+      "value": 1575,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 'weighing in at only 1,575 kilograms'; curb/with-driver basis not specified"
+    },
+    "zero_100_kmh_s": {
+      "value": 4.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-60 figure from an opened source; Audi quotes 4.6 s to 100 km/h"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "electronically limited"
+    },
+    "production_years": {
+      "value": "2011-2012",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia heading RS 3 Sportback (2011-2012); first deliveries early 2011"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "body_style": {
+      "value": "5-door hatchback (Sportback)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first Audi RS 3, developed by quattro GmbH; Audi quoted 4.6 s 0-100 km/h as unrivaled among competitors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Audi says it was the first car maker to use vermicular-graphite cast iron in a gasoline-engine crankcase.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its 2.5 TFSI is the engine already used in the TT RS and was named International Engine of the Year; Audi traces five-cylinder RS heritage to the 1994 RS 2.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Carbon fiber reinforced plastic (CFRP) front fenders, 19-inch wheels as standard.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 335 hp / 332 lb-ft match Audi's 340 PS (=335 hp) and 450 Nm (331.9 lb-ft); AWD, front I5 and 3,472 lb (=1,575 kg) match exactly. In-game 0-60 4.88 s vs Audi's 4.6 s to 100 km/h are not directly comparable.",
+  "notes": "Audi press release read via web.archive.org copy.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20120305230846/http://www.audi.com/com/brand/en/company/news/models_and_services.detail.2010~11~big_performance_in.html",
+      "title": "Big performance in a small package: the Audi RS 3 Sportback (22 Nov 2010), archived copy",
+      "publisher": "Audi AG",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A3",
+      "title": "Audi A3 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

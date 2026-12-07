@@ -1,0 +1,226 @@
+{
+  "id": 659,
+  "name": "TVR Cerbera Speed 12",
+  "year": 1998,
+  "make": "TVR",
+  "model": "Cerbera Speed 12",
+  "classification": {
+    "kind": "one_off",
+    "is_real": true,
+    "real_world_note": "The 1996 'Project 7/12' concept was designed to FIA GT1 rules and became the Speed 12 GTS race car (raced a few times in the 1998 British GT GT1 class) plus a later GT2 racer. A road version was planned with orders and deposits taken, but production plans were cancelled and deposits returned. TVR eventually built a single road-going car (completed c. 2000-2003; sold at auction 20 May 2023 for GBP 601,500). Wikipedia's infobox says '3 produced', which conflicts with auction-era reports of one road car. The game depicts the road-going 7.7 L V12 version."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Speed 12 7.7 L V12 (two TVR AJP6 straight-sixes on one crankshaft)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 7,730 cc, steel block; Motor1: 7.7-liter V12"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 7730,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 840,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer estimate/claim, never officially measured. Wikipedia: concept claim over 800 hp, road car about 800 then 'around 840 hp' (626 kW); a dyno broke, each bank gave 480 hp, TVR estimated ~960 hp total. Carscoops: ~960 hp (715 kW) before, ~840 hp after detuning. Motor1: tuned to 830 hp per a 2010 evo report"
+    },
+    "power_kw": {
+      "value": 626,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "matches the 840 hp claim"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 1,000 kg in specifications and 1,100 kg kerb in infobox; Motor1 says allegedly below 1,000 kg - sources disagree"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed 0-97 km/h; unverified"
+    },
+    "top_speed_kmh": {
+      "value": 386,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer estimate (240 mph per Wikipedia), never verified; Carscoops: about 240 mph with rear wing removed"
+    },
+    "production_years": {
+      "value": "1996-1998 (road car completed 2000)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 1996-1998; text says completed as Cerbera Speed 12 in 2000"
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        1
+      ],
+      "note": "Motor1 and Carscoops: single road-going car; Wikipedia infobox: 3 produced"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nearly all orders were refunded: TVR cancelled production after Peter Wheeler judged the car 'unusable on the road' (per Wikipedia).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Priced at GBP 245,000, which Wikipedia says made it the most expensive TVR ever.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The single road car sold at Silverstone Auctions on 20 May 2023 for GBP 601,500, a record for a TVR (Carscoops, Wikipedia).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "A dyno test broke the dynamometer's input shaft, so each bank was tested separately (480 hp per bank, ~960 hp estimated).",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 800 hp, 649 lb-ft, 7.7 L V12, RWD, 6-speed: engine and layout match; 800 hp is the early claim (later claims ~840 hp, estimates up to ~960 hp). Torque not found in real sources. Game's 2,150 lb (~975 kg) is near the claimed ~1,000 kg.",
+  "notes": "Numbers are TVR claims/estimates, not measured. Iconic Auctioneers, Top Gear and Hagerty pages returned 403 so the auction listing was not read. Road-car count sourced only from Motor1 / Carscoops / Wikipedia; Carscoops says 'the only ... intended for road use to still exist'.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "title": "TVR Cerbera Speed 12",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2023/06/tvr-cerbera-speed-12-sets-new-auction-record-for-the-brand-at-601500/",
+      "title": "TVR Cerbera Speed 12 Sets New Auction Record For The Brand At 601,500",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/658979/only-tvr-cerbera-speed-12-road-model-for-auction/",
+      "title": "Only TVR Cerbera Speed 12 road model for auction",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

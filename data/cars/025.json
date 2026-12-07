@@ -1,0 +1,240 @@
+{
+  "id": 25,
+  "name": "Ariel Nomad",
+  "year": 2016,
+  "make": "Ariel",
+  "model": "Nomad",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Road-legal off-road buggy from Ariel Motor Company (Crewkerne, Somerset), introduced January 2015 at Autosport International, using a 2.4 L Honda engine. Evo priced it from 33,000 GBP."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.4 L naturally aspirated 4-cylinder Honda engine (K24 per evo), from the Accord, tuned by Ariel",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo unveil: 'a 2.4-litre Honda engine taken from the Accord'; evo review: American-spec Honda K24."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources say 'four-cylinder' but not inline/flat in words."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Sources give '2.4-litre' only; 2400 cc is that figure, not a measured capacity."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; the original Nomad has no electric drive (Wikipedia mentions a later Nomad EV project)."
+    },
+    "power_hp": {
+      "value": 235,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "bhp, as quoted; 235 bhp at 7,200 rpm (evo)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW figure in sources opened."
+    },
+    "power_rpm": {
+      "value": "7200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 221 lb-ft (x1.3558)"
+    },
+    "torque_lbft": {
+      "value": 221,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "evo review: tight H-pattern manual."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states RWD/AWD in words."
+    },
+    "engine_position": {
+      "value": "rear (mounted over the rear axle)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 670,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "unspecified basis; 'as little as' 670 kg in road trim incl. off-road tyres, suspension and full rollover bars; 750 kg in off-road spec (evo review)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not quoted in km/h."
+    },
+    "zero_60_mph_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Claimed (not tested); evo and Auto Express repeat the same claim, so they are not independent. Auto Express also gives 0-100 mph in 8.7 s."
+    },
+    "top_speed_kmh": {
+      "value": 216,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from evo's 134 mph; Auto Express says 125 mph (201 km/h)."
+    },
+    "production_years": {
+      "value": "introduced January 2015 (Autosport International)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "End of production not established from sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production number in sources opened."
+    },
+    "body_style": {
+      "value": "road-legal off-road buggy",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia's description of the Nomad in the Ariel Motor Company article."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ariel quotes as little as 670 kg in road trim, or 750 kg in off-road spec with off-road tyres and suspension and full rollover bars.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Off-road set-up has 250 mm of suspension travel and 300 mm of ground clearance, on Yokohama Geolander all-terrain tyres.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Introduced in January 2015 at the Autosport International show.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "In 2023 Ariel received 370,000 USD from the Niche Vehicle Network and the Advanced Propulsion Centre to build the Nomad EV.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly matches. In-game 235 hp / 221 lb-ft equal the quoted 235 bhp / 221 lb-ft; 6 gears match the 6-speed manual; 1,477 lb equals 670 kg (the light road-trim weight; off-road trim is 750 kg); rear engine position matches. Drivetrain (RWD) is not stated in sources opened.",
+  "notes": "Top speed conflicts between sources (134 vs 125 mph). The Ariel North America page (arielna.com/nomad1), cited by the Forza Wiki, returned HTTP 401 and was not used; Wikipedia has no standalone Ariel Nomad article, so the company article is cited. Top Gear and The Engineer pages were blocked and not used. Wikipedia text on the Nomad is brief.",
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/ariel/14896/ariel-nomad-2015-unveiled-pictures-specifications-and-more-confirmed",
+      "title": "Ariel Nomad 2015 unveiled: pictures, specifications and more confirmed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/ariel/16586/ariel-nomad-review-on-road-and-off-road-in-the-craziest-car-of-2015",
+      "title": "Ariel Nomad review: on-road and off-road in the craziest car of 2015",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ariel/nomad/91263/ariel-nomad-review-pictures",
+      "title": "Ariel Nomad review",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ariel_Motor_Company",
+      "title": "Ariel Motor Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

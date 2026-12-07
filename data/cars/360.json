@@ -1,0 +1,248 @@
+{
+  "id": 360,
+  "name": "Lamborghini Huracán LP 610-4",
+  "year": 2014,
+  "make": "Lamborghini",
+  "model": "Huracán LP 610-4",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The original all-wheel-drive Huracán coupé, successor to the Gallardo, shown at the March 2014 Geneva Motor Show. 'LP 610-4' = Longitudinale Posteriore, 610 PS, four-wheel drive."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated V10, 90 degrees, IDS+MPI dual injection, dry sump",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: 'Naturally aspirated V10 engine with 5.2-liter displacement'"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "Wikipedia: 'direct and indirect gasoline injections'; the press pack describes direct plus indirect injection."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric motor; the powertrain is a V10 petrol engine only (not a hybrid)."
+    },
+    "power_hp": {
+      "value": 602,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 610 PS (x 0.9863). Lamborghini writes '449 kW / 610 hp'; Wikipedia gives 602 hp (610 PS)."
+    },
+    "power_kw": {
+      "value": 449,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "press pack table also reads 448 kW in the narrative text"
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "at 6,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 413,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "converted from 560 Nm"
+    },
+    "transmission": {
+      "value": "7-speed LDF dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electrohydraulic multi-plate clutch all-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Press pack: 'mid-engine concept'; Wikipedia agrees."
+    },
+    "weight_kg": {
+      "value": 1422,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "dry weight, manufacturer. Wikipedia separately lists a 1,553 kg (3,424 lb) kerb weight without naming a source."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer-claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lamborghini quotes only 0-100 km/h (3.2 s) and 0-200 km/h (9.9 s). Wikipedia lists a '2.5 s 0-97 km/h' road-test figure with no source named."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini says 'more than 325 km/h'; 325 is the stated lower bound."
+    },
+    "production_years": {
+      "value": "2014-2019",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia dates for the LP 610-4 Coupé; market launch Q2 2014."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia heading: 'Huracán LP 610-4 Coupé (2014-2019)'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia says it was the first V10 engine to combine direct and multi-point fuel injection (Lamborghini's IDS).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Lamborghini says the chassis is a hybrid of carbon fibre and aluminium, giving a dry weight of 1,422 kg.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "More than 1,000 orders were taken before the official launch; 700 came in the first month of the preview period (Wikipedia).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "It replaced the Gallardo, using a new 7-speed dual-clutch transmission (LDF) instead of the Gallardo's e-gear.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game values match the real car: 602 hp vs 602 hp (converted from 610 PS), 413 lb-ft vs 413 lb-ft (converted from 560 Nm), AWD, 7 gears and mid engine all agree. In-game weight 3,422 lb (about 1,552 kg) is close to Wikipedia's 1,553 kg kerb weight but well above the manufacturer's 1,422 kg dry figure. In-game front weight 43% vs Lamborghini's 42% front. In-game top speed 212.0 mph is above Lamborghini's 'more than 325 km/h' (>202 mph).",
+  "notes": "Lamborghini's brochure calls 610 'hp' but the car is rated 610 PS (449 kW), hence the 602 hp conversion. Distinct from the STO (RWD, 640 PS) and EVO (640 PS, all-wheel steering).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://media.lamborghini.com/english/models/hurac-n-coup-/s/bb218c78-ed43-4ddf-a8af-4ecdbac62144",
+      "title": "Lamborghini Huracán LP 610-4: The Start of a New Legend (March 2014; archived copy)",
+      "publisher": "Automobili Lamborghini Media Center",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://preview.thenewsmarket.com/Previews/lamb/DocumentAssets/321603.pdf",
+      "title": "Lamborghini Huracán LP 610-4: The Start of a New Legend (press kit PDF with technical data)",
+      "publisher": "Automobili Lamborghini (press kit)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/general-pistonheads/lamborghini-huracan--full-press-pack/29540",
+      "title": "Lamborghini Huracán full press pack (technical presentation, Feb 2014, reproduced verbatim)",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracán",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

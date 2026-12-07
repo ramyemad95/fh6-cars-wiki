@@ -1,0 +1,205 @@
+{
+  "id": 329,
+  "name": "Jaguar Lightweight E-Type",
+  "year": 1964,
+  "make": "Jaguar",
+  "model": "Lightweight E-Type",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Factory competition version of the E-Type, 12 built 1963-1964. Output of a race car like this varies by tune; figures are Jaguar-era claims."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L Jaguar XK inline-six, aluminium block, wide-angle aluminium head, dry sump, Lucas fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Girardo: straight six."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only 3.8 litres."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Girardo: fuel-injected 3.8 six with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Girardo: Lucas fuel injection (petrol)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 300 bhp; Girardo: \"in excess of 300\" bhp. Works figure, no rpm stated. (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "transmission": {
+      "value": "4- or 5-speed close-ratio manual, limited-slip differential",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total weight stated; Girardo says body about 250 lb lighter than the road E-Type."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "production_years": {
+      "value": "1963-1964",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Girardo example finished July 1963; last car June 1964. (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "units_built": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 12 built, original plan 18. (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "body_style": {
+      "value": "open competition roadster (aluminium monocoque, aluminium hardtop available)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 12 were built, against an original plan of 18.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Aluminium body panels on an aluminium monocoque make the body about 250 lb lighter than the road E-Type.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Girardo's chassis won the 1964 Prix de Paris outright at Montlhery and the Grand Prix de Limbourg ended 2nd overall.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 340 hp / 314 lb-ft is above the sourced ~300 bhp. Game weight 2,292 lb has no real figure to compare. 4 gears matches the 4-speed option; I6 NA 3.8 L matches. Drivetrain RWD not stated in real sources opened.",
+  "notes": "Aluminium block was a common cracking failure (Girardo). No exact weight, torque or rpm found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type",
+      "title": "Jaguar E-Type",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://girardo.com/car/1963-jaguar-e-type-lightweight-0",
+      "title": "1963 Jaguar E-Type Lightweight Competition",
+      "publisher": "Girardo & Co.",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

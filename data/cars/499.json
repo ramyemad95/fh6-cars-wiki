@@ -1,0 +1,231 @@
+{
+  "id": 499,
+  "name": "Nissan #32 Skyline WTAC 'Xtreme GTR'",
+  "year": 1993,
+  "make": "Nissan",
+  "model": "#32 Skyline WTAC 'Xtreme GTR'",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real time-attack car 'Xtreme GTR' built by Michele and Mark Guyer on a BNR32 Skyline GT-R, shown at the 2018 World Time Attack Challenge (Sydney Motorsport Park). The 1993 year is the game's; the sources do not give the base car's year. Figures below are the 2018 build."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "RB26-based 2.8 L stroker turbocharged inline-six: Bullet billet block, Nitto stroker crank, Carrillo rods, Maatouks RB26 race head, Precision 6870 turbo",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Built by PMC Race Engines (Engine Swap Depot). HPA calls it an RB28."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "inline-six"
+    },
+    "displacement_cc": {
+      "value": 2800,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "stated as 2.8 L; nominal"
+    },
+    "aspiration": {
+      "value": "turbocharged (single Precision 6870)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Speedhunters/ESD: turbocharged; HPA: 6870 Precision Turbo. Game says single turbo too."
+    },
+    "fuel_or_energy": {
+      "value": "ethanol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "HPA: 950 whp 'on ethanol fuel'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only wheel horsepower is published: 950 whp at 32 psi on ethanol (HPA 2018); later 'over 1000 whp' (Engine Swap Depot); Speedhunters '>1,000 hp at all four wheels'. No crank figure, so null. Game's 1000 hp is not a sourced crank figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "Albins ST6-I 6-speed sequential",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan transfer case retained for 4WD"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "base BNR32 layout (Wikipedia); builders do not say the engine was moved"
+    },
+    "weight_kg": {
+      "value": 1340,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'1340kg wet' (HPA); Engine Swap Depot repeats it, citing HPA"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2018 (build shown at WTAC)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "single owner-built car"
+    },
+    "body_style": {
+      "value": "2-door coupe (BNR32)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "base-car body; dry-carbon panels by Topstage per HPA"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The car was nearly destroyed by fire at WTAC 2017, then rebuilt and unveiled in the Open Class at the 2018 World Time Attack Challenge.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Every panel is dry carbon, built by Topstage Composites, giving a wet weight of 1,340 kg.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Engine reportedly made 950 whp at 32 psi on ethanol, later over 1,000 whp.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power cannot be compared: game 1000 hp vs sources' wheel-hp only (950 -> 1000+ whp). Game 2.8 L, turbo I6, AWD, 6-speed match. Game weight 3,197 lb (~1,450 kg) is above the stated 1,340 kg wet.",
+  "notes": "Clean-build specs mix 2018 and later updates; the fastest-lap claim from a search snippet was not verified and is omitted. Speedhunters is read from the speedhunters-archive mirror.",
+  "sources": [
+    {
+      "url": "https://www.hpacademy.com/blog/rb28-950hp-at-32-psi-worlds-lightest-time-attack-r32-xtreme-gtr-tech-tour",
+      "title": "RB28 950HP At 32 PSI Worlds Lightest Time Attack R32? | Xtreme GTR [TECH TOUR]",
+      "publisher": "High Performance Academy",
+      "type": "press"
+    },
+    {
+      "url": "https://engineswapdepot.com/?p=35003",
+      "title": "Nissan R32 GTR with a 1000+ whp Turbo 2.8 L Inline-Six",
+      "publisher": "Engine Swap Depot",
+      "type": "press"
+    },
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2018/12/taking-a-gtr-to-the-extreme/",
+      "title": "Taking A GT-R To The Extreme",
+      "publisher": "Speedhunters (archive mirror)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,233 @@
+{
+  "id": 204,
+  "name": "Ferrari 250 GT Berlinetta Lusso",
+  "year": 1962,
+  "make": "Ferrari",
+  "model": "250 GT Berlinetta Lusso",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Luxury grand tourer, the last of the 250 GT series; about 350 built (RM Sotheby's) / 351 (Wikipedia) from 1962 to 1964. Shown at the 1962 Paris Motor Show."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L Colombo V12, single overhead camshaft per bank, two valves per cylinder, three twin-choke Weber 36 DCS carburettors",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia. RM Sotheby's agrees on 2,953 cc V12 with three Webers (one lot says SOHC, the other DOHC; Wikipedia says single overhead cam)."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2953,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM: 2,953 cc; Wikipedia: 2,953.21 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from RM's 'three Weber carburetors' with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the Weber carburettor fuel feed."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 250,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM Sotheby's, two lots: 250 bhp. Wikipedia: 240 hp (180 kW) at 7,500 rpm. Neither source says if hp is SAE or metric."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Wikipedia's 180 kW (tied to 240 hp) is stated, which conflicts with RM's 250 bhp."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Wikipedia states 7,500 rpm, for its 240 hp figure."
+    },
+    "torque_nm": {
+      "value": 242,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 242 Nm at 5,500 rpm (goes with its 240 hp figure)."
+    },
+    "torque_lbft": {
+      "value": 178,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 178 lbf-ft at 5,500 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's, both lots: four-speed manual gearbox."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened (RM lists a live rear axle)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from Wikipedia: the interior is spacious 'made possible by the forward position of the engine'."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a range, 1,020-1,310 kg depending on equipment; no source states the in-game version's own figure."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a range, 7 to 8 seconds."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 240,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 240 km/h (150 mph)."
+    },
+    "production_years": {
+      "value": "1962-1964",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 1962 to August 1964; RM: introduced at the 1962 Paris Motor Show, production ended in late 1964."
+    },
+    "units_built": {
+      "value": 350,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM Sotheby's: approximately/just 350; Wikipedia: 351."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe), two-seater",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Pininfarina design, Scaglietti-built steel body with aluminium bonnet, doors and boot lid (RM, Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced at the 1962 Paris Motor Show; it was the last of the 250 GT line, built to about 350 examples before the 275 GTB replaced it.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia says it was the first Ferrari with an integrated small rear spoiler, and that Steve McQueen owned one and sold it in 1967 after smoke and vibration complaints.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Rear-suspension developments from the 250 GTO were adopted: concentric springs on the shock absorbers and a Watts linkage.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 254 hp is above both RM's 250 bhp and Wikipedia's 240 hp; the sources disagree with each other. In-game 215 lb-ft is above Wikipedia's 178 lbf-ft. In-game weight 2,249 lb (1,020 kg) equals the low end of Wikipedia's 1,020-1,310 kg range. In-game top speed 150.9 mph matches Wikipedia's ~150 mph. Front engine and 3.0 L V12 match; RWD is not stated outright; in-game 5 gears vs RM's four-speed manual is a mismatch.",
+  "notes": "Wikipedia is the only source for torque, top speed and weight range. The Ferrari archive pages for the Lusso could not be retrieved (HTTP 404). RM pages read with plain curl.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r149-1963-ferrari-250-gtl-berlinetta-lusso-by-scaglietti",
+      "title": "1963 Ferrari 250 GT/L Berlinetta 'Lusso' by Scaglietti (chassis 4393GT), Monterey 2015",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo14/lots/r225-1963-ferrari-250-gtl-lusso-berlinetta-by-scaglietti/",
+      "title": "1963 Ferrari 250 GT/L 'Lusso' Berlinetta by Scaglietti (chassis 5179GT), Monterey 2014",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "title": "Ferrari 250 GT Lusso",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,239 @@
+{
+  "id": 341,
+  "name": "Koenigsegg Regera",
+  "year": 2016,
+  "make": "Koenigsegg",
+  "model": "Regera",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Hybrid grand-touring megacar; 80 built per Koenigsegg, using Koenigsegg Direct Drive (no multi-speed gearbox)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L twin-turbo V8 + three axial-flux electric motors (one on crank, one per rear wheel) + 800 V 4.5 kWh battery",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Koenigsegg gives '5.0-liter (5,000 cc)' only in rounded terms; no exact cc found."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1.6 bar boost."
+    },
+    "fuel_or_energy": {
+      "value": "petrol/E85 plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Koenigsegg: 1,100 hp on premium gasoline, 1,500 hp on E85 (ICE figures in its spec sheet's output line)."
+    },
+    "electric": {
+      "value": "3 motors, 700 hp (up to 900 Nm); 800 V 4.5 kWh battery",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_hp": {
+      "value": 1500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Combined ICE + electric 'over 1,500 hp (E85)' or 1.11 MW. The ICE alone makes 1,100 hp on premium gasoline at 7,800 rpm; Koenigsegg does not give a petrol-only combined figure."
+    },
+    "power_kw": {
+      "value": 1110,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Combined, E85 ('1.11 MW')."
+    },
+    "power_rpm": {
+      "value": "7800",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "ICE only, gasoline; redline 8,250 rpm."
+    },
+    "torque_nm": {
+      "value": 2000,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Combined ICE + electric, 'over 2000 Nm'. ICE alone: 1,280 Nm at 4,100 rpm."
+    },
+    "torque_lbft": {
+      "value": 1475,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia lists 1,475 lb-ft for 2,000 Nm."
+    },
+    "transmission": {
+      "value": "Koenigsegg Direct Drive (single fixed ratio, hydraulic coupling)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: single-speed fixed gear 2.73:1."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Direct drive to the rear axle."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: longitudinal mid-engine."
+    },
+    "weight_kg": {
+      "value": 1590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Curb, including all fluids and a full tank; dry 1,420 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Koenigsegg claim as cited by Wikipedia."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "production_years": {
+      "value": "2016-2022",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox."
+    },
+    "units_built": {
+      "value": 80,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Koenigsegg: 80 in total; Wikipedia infobox 80 (its text says 85)."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat targa",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First car in the world with an 800 V production battery (2015), 4.5 kWh, 66 kg with cooling fluids.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Has no conventional gearbox: Koenigsegg Direct Drive links the engine directly to the rear axle.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "First car to operate all body closures automatically ('Autoskin').",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A Regera set the production-car 0-400-0 km/h record of 31.49 s on 23 Sep 2019 and 28.81 s in June 2023 (Wikipedia).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 1,500 hp and 1,474 lb-ft match the combined E85 hybrid figures (1,500 hp; 2,000 Nm = 1,475 lb-ft). RWD, V8, three electric motors and one gear match. Game 3,589 lb (about 1,628 kg) is about 38 kg heavier than Koenigsegg's 1,590 kg curb weight.",
+  "notes": "E85 vs petrol: 1,500 hp is the E85 combined figure; ICE alone makes 1,100 hp on petrol. Combined output on petrol not published in opened pages.",
+  "sources": [
+    {
+      "url": "https://www.koenigsegg.com/model/regera",
+      "title": "Regera",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.koenigsegg.com/technical-specifications-regera",
+      "title": "Technical specifications: Regera",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Regera",
+      "title": "Koenigsegg Regera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

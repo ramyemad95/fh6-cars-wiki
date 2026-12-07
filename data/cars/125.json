@@ -1,0 +1,266 @@
+{
+  "id": 125,
+  "name": "Chevrolet Chevelle Super Sport 454",
+  "year": 1970,
+  "make": "Chevrolet",
+  "model": "Chevelle Super Sport 454",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1970 Chevelle with the RPO Z15 SS 454 package and, for the in-game 450 hp figure, the LS6 version of the 454 big-block (the LS5 was rated 360 hp)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "454 cu in (7.4 L) LS6 'Turbo-Jet' V8, solid lifters, 11.25:1 compression, single Holley 4-barrel",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "RPO LS6, sold with SS 454 package RPO Z15. Bore x stroke 4.25 x 4.00 in (Wikipedia big-block article); Over-Drive's table prints 4.126 x 4.00."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 7440,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 454 cu in (sources give 454 cu in / 7.4 L only)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Follows from a single Holley four-barrel carburetor and no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Follows from carburetor fuelling."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric component (1970 petrol V8)."
+    },
+    "power_hp": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE gross, advertised, at 5,600 rpm. Wikipedia gives 450 bhp (456 PS); 'gross' not net."
+    },
+    "power_kw": {
+      "value": 336,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: 336 kW"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 678,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: 678 N-m (gross)"
+    },
+    "torque_lbft": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "at 3,600 rpm, gross"
+    },
+    "transmission": {
+      "value": "4-speed manual (M22 Muncie) or Turbo Hydra-Matic 400 3-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Over-Drive: SS 454 package with either the M40 Turbo-Hydramatic or any four-speed manual; RM Sotheby's: LS6 with M22 four-speed or TH400. In-game car has 4 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists FR layout (front engine, rear drive) for the Chevelle; Over-Drive lists rear axle ratios."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight for the 1970 SS 454 stated in the pages opened (Over-Drive and Old Cars Weekly do not give one)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found."
+    },
+    "zero_60_mph_s": {
+      "value": 5.4,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Old Cars Weekly: unnamed test car, Turbo-Hydra-Matic, 3.77:1 axle; not confirmed to be an LS6 test by a named magazine. Quarter mile 13.81 s at 103.8 mph."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top-speed figure in the pages opened."
+    },
+    "production_years": {
+      "value": "1970 (model year); LS6 offered in 1970 only",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: LS6 announced for 1971 but dropped early, no 1971 LS6 cars recorded."
+    },
+    "units_built": {
+      "value": 4475,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "LS6 Chevelles built (Wikipedia 'There were 4,475 LS6 Chevelles produced'; RM Sotheby's 'about 4,475 buyers'). Old Cars Weekly gives two conflicting figures (3,773 / 3,733) for all SS-454 cars."
+    },
+    "body_style": {
+      "value": "2-door hardtop sport coupe or convertible (Malibu)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Over-Drive: Z15 offered on Malibu V8 Sport Coupe or Convertible; the in-game body is not specified in baseline. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The LS6 454 was rated 450 gross hp at 5,600 rpm and 500 lb-ft at 3,600 rpm, versus 360 hp for the hydraulic-lifter LS5 454; it used 11.25:1 compression, solid lifters and a Holley 4-barrel.",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Only about 4,475 LS6 Chevelles were built in 1970; the $263.30 LS6 option was well under 10 percent of Chevelle SS production per RM Sotheby's.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The LS6 was announced as a 1971 option but was dropped early; no official records show any 1971 Chevelle built with it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "An unnamed test car (TH400, 3.77:1 axle) reported by Old Cars Weekly ran 0-60 mph in 5.4 s and the quarter mile in 13.81 s at 103.8 mph.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match for the LS6 option: in-game 450 hp / 500 lb-ft equals the advertised gross LS6 rating (not the 360 hp LS5); 7.4 L V8, front engine, RWD and 4-speed all match. In-game weight (3,799 lb) could not be checked against a source.",
+  "notes": "Gross (pre-1972) SAE ratings, not net. Wikipedia's Chevelle article is the only source for the 4,475 LS6 count besides RM Sotheby's lot text. Wikipedia pages were read through WebFetch summaries and the API extract.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Chevelle",
+      "title": "Chevrolet Chevelle",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/02/23/1970-chevrolet-mid-size-cars-fact-sheet/",
+      "title": "1970 Chevelle Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0721/lots/r0039-1970-chevrolet-chevelle-ss-ls6/",
+      "title": "1970 Chevrolet Chevelle SS LS6",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_big-block_engine",
+      "title": "Chevrolet big-block engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.oldcarsweekly.com/features/car-of-the-week-1970-chevelle-ls6",
+      "title": "Car of the Week: Long live the King, the 1970 LS6 Chevelle",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

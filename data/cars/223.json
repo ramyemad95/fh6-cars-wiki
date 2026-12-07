@@ -1,0 +1,239 @@
+{
+  "id": 223,
+  "name": "Ford M-Sport Fiesta RS",
+  "year": 2017,
+  "make": "Ford",
+  "model": "M-Sport Fiesta RS",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Treated as the 2017 M-Sport Ford Fiesta WRC, the fourth-generation World Rally Car built to the 2017 regulations. Wikipedia notes the earlier 2011-2016 car was the 'Fiesta RS WRC' (1.6 L, 1,200 kg, 30 mm-class restrictors, different spec); the game's 2017 year points to the new car, but the game's 'RS' name is the older badge. Output is restrictor-dependent."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ford EcoBoost 1.6 L direct-injection turbo I4, 16 valves, Garrett turbocharger with 36 mm inlet restrictor (developed by M-Sport and Ford)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia lists I4; Ford says 'four cylinders'."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 1596,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 1,596 cc; Ford calls it '1600cc'."
+    },
+    "aspiration": {
+      "value": "turbocharged (single Garrett turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "380 bhp (manufacturer figure) with the 36 mm restrictor of the 2017 regulations; restrictor/regulation-dependent. Ford's text says 'producing'; the Jalopnik piece quotes the same."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 332,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stated by Jalopnik (332 lb-ft); equals Ford's 450 Nm. Ford does not quote lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed sequential (M-Sport/Ricardo), hydraulic shift; multi-disc clutch (M-Sport/AP Racing); active centre differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ford: 'Permanent four-wheel drive'. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1190,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox, unspecified type (WRC minimum-weight car). Not stated by Ford in the text opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2017-2021 (WRC from 2017 Monte Carlo; last event 2021 Rally Monza)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; the car is based on the 2017 Fiesta road car (Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "M-Sport said 95 percent of the 2017 Fiesta WRC was designed from scratch, with a CFD-designed aerodynamic body and a new 6-speed sequential gearbox.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It won first time out, the 2017 Monte Carlo Rally.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Sebastien Ogier and Julien Ingrassia won the 2017 drivers' and co-drivers' world titles in it, and M-Sport won the 2017 manufacturers' title, its first since 2007.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "It was unveiled in December 2016 (FIA news dated 12 Dec 2016).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power mismatch is minor: in-game 375 hp vs. Ford's 380 bhp; torque matches (332 lb-ft = 450 Nm); AWD matches; 6 gears match; weight in-game 2,800 lb (1,270 kg) vs 1,190 kg (2,623 lb) listed by Wikipedia for the WRC car (game is heavier).",
+  "notes": "Race car, restrictor/regulation-dependent: 380 bhp is for the 2017 36 mm-restrictor spec. The in-game name 'Fiesta RS' matches the 2011-2016 'Fiesta RS WRC' (1.6 EcoBoost, 1,200 kg per Wikipedia; 30/33 mm-class restrictors; its power not stated in the sources opened), but year 2017 and 375 hp / 332 lb-ft match the 2017 car, so the 2017 spec is recorded. Wikipedia also lists the 2017 car's debut win and titles.",
+  "sources": [
+    {
+      "url": "https://fordeurope.blogspot.com/2016/12/m-sport-introduce-ecoboost-powered-ford.html",
+      "title": "M-Sport introduce the EcoBoost powered Ford Fiesta WRC",
+      "publisher": "Ford of Europe blog (press release, Dec 2016) (blogspot site reproducing the M-Sport/Ford release; ownership not confirmed as an official Ford channel)",
+      "type": "other"
+    },
+    {
+      "url": "https://jalopnik.com/the-fastest-baddest-ford-fiesta-wrc-rally-car-is-extre-1789936063",
+      "title": "The Fastest, Baddest Ford Fiesta WRC Rally Car Is Extremely Happy To See You",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Fiesta_WRC",
+      "title": "Ford Fiesta WRC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.fia.com/news/2017-ford-fiesta-wrc-unveiled-0",
+      "title": "The 2017 Ford Fiesta WRC unveiled",
+      "publisher": "FIA",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Fiesta_RS_WRC",
+      "title": "Ford Fiesta RS WRC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,201 @@
+{
+  "id": 104,
+  "name": "Casey Currie Motorsports #4402 Ultra 4 'Trophy Jeep'",
+  "year": 2019,
+  "make": "Casey Currie Motorsports",
+  "model": "#4402 Ultra 4 'Trophy Jeep'",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real Ultra4 / Hammer Truck Jeep-bodied race buggy of Casey Currie Motorsports. The 2019 year is the game's; press found covers its 2017 and 2018 SCORE Baja 1000 outings. Press numbers it #4422, the game says #4402."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "LS-based crate GM engine (rebuilt for 2017 Baja)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Forza's official description says LS-based Crate GM; press says rebuilt motor, no displacement given"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 800,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "OffRoadXtreme (2017 Baja prep): Casey says 800 hp; Forza official description claims 850 hp. Builder/team claims, not dyno."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "Turbo 400 automatic (Atlas transfer case)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2017 Baja build"
+    },
+    "drivetrain": {
+      "value": "4WD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Currie: 4WD in Ultra4 cars helps go fast"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "Unlimited Hammertruck / Ultra4 Jeep-bodied race truck",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won the 2017 SCORE Baja 1000 (50th) Hammer Truck class.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "In the 2018 51st Baja 1000 it finished in 19 h 43 min, 24th overall, driven by Casey then brother Cody, for the Hammertruck class win (by default after rivals retired); 40-in Nitto tires with no flats.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Forza's description credits 19 in of spring travel and fully hydraulic IFS steering (game publisher claim).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 850 hp vs press 800 hp (2017). 7.4 L, 650 lb-ft, 4,850 lb, mid engine and 3 gears are not stated by any source opened. AWD matches 4WD.",
+  "notes": "Rule 2 applied: displacement, torque, weight not recorded. Source 0 is Forza's own description (publisher claims). Jeep body/chassis make-up of the 2019 car not documented in sources opened.",
+  "sources": [
+    {
+      "url": "https://forza.net/news/forza-horizon-5-rally-adventure",
+      "title": "Forza Horizon 5 - Rally Adventure",
+      "publisher": "forza.net",
+      "type": "game"
+    },
+    {
+      "url": "https://www.offroadxtreme.com/event-coverage/baja-1000-hammer-class-winner-casey-currie-and-the-trophy-jeep/",
+      "title": "Baja 1000: Hammer Class Winner Casey Currie And The Trophy Jeep",
+      "publisher": "Off Road Xtreme",
+      "type": "press"
+    },
+    {
+      "url": "https://www.drivingline.com/articles/trophy-hunting-baja-style-casey-currie-dominates-the-51st-baja-1000/",
+      "title": "Trophy hunting Baja style: Casey Currie dominates the 51st Baja 1000",
+      "publisher": "DrivingLine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

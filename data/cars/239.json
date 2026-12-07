@@ -1,0 +1,236 @@
+{
+  "id": 239,
+  "name": "Ford Mustang SVT Cobra R",
+  "year": 2000,
+  "make": "Ford",
+  "model": "Mustang SVT Cobra R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The 2000 SVT Cobra R: a 300-unit, track-focused special from Ford's Special Vehicle Team (fourth-generation 'New Edge' Mustang), and the only Cobra sold for model year 2000. Not the same car as the 1993 Cobra R (separate record, id 242), which is a 5.0 L Fox-body."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.4 L DOHC V8 (iron block, aluminum heads), port fuel injection, hand-built SVT engine",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D spec table and text; Wikipedia agrees on 5,409 cc DOHC V8."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5409,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D: 330 cu in / 5409 cc; Wikipedia 5,409 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D: 'naturally aspirated 5.4-liter V-8'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: 9.6:1 compression, 'premium gas is required'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 385,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Rated 385 hp @ 5,700 rpm (SAE net per era). Wikipedia notes independent dyno tests suggest it may be underrated."
+    },
+    "power_kw": {
+      "value": 287,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists 287 kW / 390 PS."
+    },
+    "power_rpm": {
+      "value": "5700",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 522,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 522 N·m; same as 385 lb-ft converted."
+    },
+    "torque_lbft": {
+      "value": 385,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 4,500 rpm."
+    },
+    "transmission": {
+      "value": "Tremec T-56 6-speed manual (B&M Ripper shifter), 3.55:1 final drive",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Gerodisc limited-slip differential per Wikipedia."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1624,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from C/D's 3,580 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D test. Also C/D: 0-100 mph 11.0 s, quarter mile 13.2 s @ 110 mph, 1.02 g skidpad, 70-0 mph in 160 ft."
+    },
+    "top_speed_kmh": {
+      "value": 282,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 175 mph, C/D measured, drag-limited. Wikipedia quotes a rated 177 mph (about 285 km/h, converted)."
+    },
+    "production_years": {
+      "value": "2000 (model year only)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D: no plans for a 2001 model."
+    },
+    "units_built": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 300 were built for model year 2000, all painted Performance Red with a Dark Charcoal interior, with no rear seat, air conditioning or stereo.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 0-60 mph in 4.7 s and the quarter mile in 13.2 s at 110 mph, and called it the fastest Mustang built to that time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It became the only Cobra of model year 2000 after the standard Cobra was cancelled following the 1999 Cobra horsepower shortfall controversy.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its cylinder heads were later (slightly modified) used on the 2005-2006 Ford GT, per Wikipedia.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 385 hp / 385 lb-ft, RWD, front V8, 6-speed and 5.4 L NA all equal the real car. In-game weight 3,589 lb is close to C/D's 3,580 lb curb. In-game 0-60 of 4.36 s is quicker than C/D's measured 4.7 s (game-physics figure).",
+  "notes": "Market: US. 'Fastest Mustang' is C/D's subtitle claim, not a verified record. Top speed: C/D measured 175 mph drag-limited; Wikipedia quotes 177 mph rated.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a15140269/ford-svt-mustang-cobra-r-road-test/",
+      "title": "Tested: 2000 Ford SVT Mustang Cobra R Is a Bright Red Rocket Ship",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_SVT_Cobra",
+      "title": "Ford Mustang SVT Cobra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

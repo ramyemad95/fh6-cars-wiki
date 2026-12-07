@@ -1,0 +1,237 @@
+{
+  "id": 475,
+  "name": "Mitsubishi Starion ESI-R",
+  "year": 1988,
+  "make": "Mitsubishi",
+  "model": "Starion ESI-R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Widebody, intercooled top version of the Starion (badged ESI-R, or Chrysler Conquest TSi in the US), 1986-89."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.6 L Astron G54B SOHC turbocharged, intercooled inline-4, electronic fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: widebody ESI-R/Conquest TSi are intercooled; US cars use the 2.6 L G54B with TD05 turbo. Listing: '2.6 liter inline-four ... big intercooler and more boost'."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2555,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "AutoZine gives 2555 cc for the 2.6 Turbo (1989-90); Wikipedia and the listing say '2.6 L' only."
+    },
+    "aspiration": {
+      "value": "turbocharged, intercooled",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia: electronic fuel injection, and emissions rules on 'lead in fuels' drove the engine change."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 188,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "1988 US-market-style ESi-R figure: eBay Motors blog '1988 version had 188 horses'; ClassicCars listing '188 horsepower'. Both are non-manufacturer, no factory sheet opened. Conflicting figures exist: AutoZine gives 155 hp for the 1989-90 Europe 2.6 Turbo and 180 hp for the 2.0 Turbo; Wikipedia gives the JDM widebody GSR-VR (2.6 L) as 175 PS (about 173 hp, converted)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 234 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 234,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "eBay Motors blog: '234 pound-feet of torque' for the 1988 version. AutoZine gives 209 lb-ft for the 1989-90 2.6 Turbo."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 5-speed manual standard in most models (4-speed auto optional in some markets); AutoZine lists 5M for all variants."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source states the 1988 widebody 2.6 weight. AutoZine: 1300 kg (widebody 2.0 Turbo, 1985-89) and 1320 kg (2.6 Turbo 1989-90); Wikipedia: 1340 kg widebody."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "AutoZine: 6.9 s (Autocar test, widebody 2.0 Turbo) and 7.8 s (2.6 Turbo, 1989-90) - not this variant."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1982-1989 (Starion); ESI-R widebody 1986-1989",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives annual totals for all Starion/Conquest (e.g. 10,655 in 1988) but none for the ESI-R."
+    },
+    "body_style": {
+      "value": "3-door fastback coupe (2+2)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "One of the first modern Japanese turbocharged performance cars with electronic fuel injection.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Team Mitsubishi Starions with turbo 2.6 L G54B engines won the Longest Day of Nelson Ledges 24-hour race four years running, 1984-1987.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A Group B all-wheel-drive Starion prototype (under 1,000 kg) was built but never homologated before Group B was banned.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Jackie Chan drove a Starion in the 1984 film Cannonball Run II.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 188 hp / 234 lb-ft / 2.6 L turbo I4 / RWD / 5-speed matches the 1988 figures in the eBay and ClassicCars sources (US-style ESi-R). It does NOT match the Japan-market widebody GSR-VR (2.6 L, 175 PS per Wikipedia). Game weight 3,087 lb (1,400 kg) is not confirmed by any source.",
+  "notes": "Market chosen: the 188 hp / 234 lb-ft figures match the export (ESi-R / US Conquest TSi) car, not the JDM GSR-VR. The user brief called the in-game car the 'JDM widebody'; the sources opened do not support JDM figures of 188 hp. Wikipedia: widebody cars were labelled ESI-R or Conquest TSi in most markets.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Starion",
+      "title": "Mitsubishi Starion",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autozine.org/Archive/Mitsubishi/classic/Starion.html",
+      "title": "Mitsubishi Starion (1982)",
+      "publisher": "AutoZine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ebay.com/motors/blog/forgotten-80s-classic-mitsubishi-starion-chrysler-conquest",
+      "title": "Mitsubishi Starion: The Story of a Forgotten 80s Classic",
+      "publisher": "eBay Motors blog",
+      "type": "press"
+    },
+    {
+      "url": "https://classiccars.com/listings/view/2061403/1988-mitsubishi-starion-for-sale-in-lutz-florida-33559",
+      "title": "1988 Mitsubishi Starion for sale (Lutz, Florida)",
+      "publisher": "ClassicCars.com listing",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

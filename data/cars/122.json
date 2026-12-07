@@ -1,0 +1,213 @@
+{
+  "id": 122,
+  "name": "Chevrolet Corvette ZR-1",
+  "year": 1970,
+  "make": "Chevrolet",
+  "model": "Corvette ZR-1 (LT-1 option package)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "1970 C3 Corvette with the ZR1 special engine package: an LT-1 350 small-block with solid lifters plus heavy-duty four-speed, power brakes, aluminium radiator and revised suspension. Only 25 built in 1970 (8 convertibles), 53 for 1970-1972. Unrelated to the C4 ZR-1 (id 118)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "350 cu in (5.7 L) LT-1 small-block V8, 11:1 compression, solid lifters (ZR1 package)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(two Wikipedia articles, not independent: single_source)"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Small-block V8."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 350 cu in / 5.7 L only."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric drive; conventional engine"
+    },
+    "power_hp": {
+      "value": 370,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "gross, at 6,000 rpm (276 kW) (two Wikipedia articles, not independent: single_source)"
+    },
+    "power_kw": {
+      "value": 276,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "gross (two Wikipedia articles, not independent: single_source)"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 515,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "gross, as stated by Wikipedia (515 N-m)"
+    },
+    "torque_lbft": {
+      "value": 380,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "gross, at 4,000 rpm; the LT-1 article gives a 379-392 lb-ft range across years."
+    },
+    "transmission": {
+      "value": "heavy-duty 4-speed manual (ZR1 package)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Automatic not offered with the LT1."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1970 ZR1 weight in the sources opened; Wikipedia lists only a generation-wide curb weight of 3,520 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1970-1972",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "53 ZR1/ZR2 package cars in total."
+    },
+    "units_built": {
+      "value": 25,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1970 only, including 8 convertibles; 1,287 Corvettes had the LT1 in 1970. (two Wikipedia articles, not independent: single_source)"
+    },
+    "body_style": {
+      "value": "2-door coupe or convertible",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Package built as both (8 convertibles in 1970); the in-game car's body is not specified."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 25 ZR1s were built in 1970 (8 of them convertibles); 53 across 1970-1972.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The ZR1 option was a $1,221 package available only with the LT1 and could not be combined with power windows, power steering, air conditioning, rear defogger or radio.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The LT-1 was rated at 370 hp (gross) in the Corvette, 1,287 cars got it in 1970.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 370 hp / 380 lb-ft equals Wikipedia's gross ratings; four-speed matches. In-game 3,373 lb, RWD, front weight not checked against sources opened. Note these are gross, not net, figures.",
+  "notes": "Wikipedia C3 and LT-1 articles opened; Super Chevy/Motor Trend, Mecum and GM Authority were blocked. Only Wikipedia was usable, so most values are single_source. Auction listings cited in search results were not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)",
+      "title": "Chevrolet Corvette (C3)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_LT-1",
+      "title": "Chevrolet LT-1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

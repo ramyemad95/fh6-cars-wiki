@@ -1,0 +1,221 @@
+{
+  "id": 634,
+  "name": "Toyota Celica Sport Specialty II",
+  "year": 2003,
+  "make": "Toyota",
+  "model": "Celica Sport Specialty II",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Seventh-generation Celica liftback (ZZT231), Japanese-market SS-II grade, the one with the 2ZZ-GE engine (the SS-I has the 1ZZ-FE). 'Sport Specialty II' is the game's rendering of the SS-II name; the Forza Wiki gives the engine as 2ZZ-GE, matching the SS-II."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2ZZ-GE 1.8 L in-line 4-cylinder DOHC (VVTL-i)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1795,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota table for SS-II"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "no forced induction in the sourced description of the 2ZZ-GE; inferred, not stated"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 187,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 190 PS (Toyota table, SS-II, 7600 rpm). Wikipedia gives 192 hp (195 PS) for the 2ZZ-GE in Europe and Japan; the manufacturer grade figure is used."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7600",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota"
+    },
+    "torque_nm": {
+      "value": 180,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 180 N·m (133 lb-ft) at 6,800 rpm for the US-market GT-S, which uses the same 2ZZ-GE; no JDM SS-II torque found"
+    },
+    "torque_lbft": {
+      "value": 133,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, US GT-S figure"
+    },
+    "transmission": {
+      "value": "5-speed manual, 6-speed manual or 4-speed automatic offered across the range",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota does not say which applies to the SS-II"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota: front-wheel-drive platform; Wikipedia: no AWD option"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1120,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, SS-II (1140 kg with Super-strut package)"
+    },
+    "zero_100_kmh_s": {
+      "value": "6.5-7.0",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, approximate range for SS-II, not a measured test"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1999-2006",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "launched 20 Sep 1999; last car built 21 April 2006"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3-door liftback coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The seventh-generation Celica was the last Celica; production ended on 21 April 2006 after 36 years.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Toyota says it was 60-90 kg lighter than comparable previous-generation grades, and was front-wheel drive only.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The 2ZZ-GE was co-developed with Yamaha and uses variable valve lift in addition to variable timing.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power: game 187 hp = 190 PS converted (Toyota SS-II). Torque 133 lb-ft matches the US GT-S figure; JDM figure not found. Weight 2560 lb (~1161 kg) is above Toyota's 1,120 kg. FWD matches; game lists 6 gears while Toyota's page does not assign a gearbox to the grade.",
+  "notes": "Market: JDM SS-II (not the US GT-S or Australian SX/ZR, though those also use the 2ZZ-GE per Wikipedia). Wikipedia says 195 PS for Europe and Japan versus Toyota's 190 PS table.",
+  "sources": [
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010173/index.html",
+      "title": "Celica Liftback (Toyota 75 years vehicle lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Celica",
+      "title": "Toyota Celica",
+      "publisher": "Wikipedia (via API extract)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

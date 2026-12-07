@@ -1,0 +1,239 @@
+{
+  "id": 313,
+  "name": "Honda S800",
+  "year": 1970,
+  "make": "Honda",
+  "model": "S800",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final evolution of Honda's S-series sports cars (S500/S600/S800), built 1966-1970 as a roadster and coupe. The in-game car is the later conventional live-axle (not chain-drive) roadster."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "791 cc DOHC (twin-cam) inline-4, Keihin carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CAR: 198 cc per cylinder, two valves each, twin cams, Keihin carbs; Wikipedia: 791 cc I4."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 791,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from CAR's description of the engine breathing through Keihin carburettors with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from CAR's description of carburettors (Keihin carbs)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": 70,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia '70 hp (52 kW) at 8000 rpm'; CAR '70bhp'. Gross/net basis not stated. No PS figure opened."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 66,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 49 lb-ft (CAR)."
+    },
+    "torque_lbft": {
+      "value": 49,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR: 49 lb ft at 6000 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: all-synchromesh."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia FR layout; CAR: drive sent rearwards via propshaft (the later live-axle layout)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: FR layout; CAR: four-cylinder engine up front."
+    },
+    "weight_kg": {
+      "value": 771,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CAR: kerbweight 771 kg (roadster test car); Wikipedia infobox: curb weight 782 kg. Value is CAR's."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": 13.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR, quoted alongside Honda's power-to-weight claim; likely a manufacturer figure, not independently tested."
+    },
+    "top_speed_kmh": {
+      "value": 161,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 100 mph (CAR)."
+    },
+    "production_years": {
+      "value": "1966-1970",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: production ended May 1970."
+    },
+    "units_built": {
+      "value": 11536,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 11,536 S800s produced (all bodies)."
+    },
+    "body_style": {
+      "value": "2-door roadster (a coupe was also built)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CAR road-tested a roadster; Wikipedia: roadster or coupe. The in-game car is described as a roadster only by the Forza wiki (not a real-world source)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda's first car able to exceed 100 mph (160 km/h).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "At the 1968 12 Hours of Suzuka, an RSC-run S800 finished 3rd overall and won the GT-1 class.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Early cars used rear chain drive (752 roadsters and 242 coupes); Honda then switched to a live axle with propshaft, and 11,536 S800s were built in all.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Each cylinder is only 198 cc; the engine revs to an 8,500 rpm redline, and 1,548 cars were sold in the UK between 1967 and 1970.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and drivetrain match: in-game 70 hp, RWD, front engine, 4 gears all agree with Wikipedia/CAR. In-game torque 48 lb-ft vs CAR's 49 lb-ft (close, 1 lb-ft). In-game weight 1,565 lb (about 710 kg) is lighter than the real kerb weight of 771 kg (CAR) / 782 kg (Wikipedia).",
+  "notes": "Honda quotes PS in Japan but no PS figure was found in opened sources, so 70 hp is as printed by Wikipedia/CAR. Only the two sources were opened successfully (other candidates such as conceptcarz/encycarpedia/automobile-catalog blocked or were not opened). Torque: CAR only. Gross vs net not stated by any source.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S800",
+      "title": "Honda S800",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carmagazine.co.uk/car-reviews/honda/s800/",
+      "title": "Honda S800 retro road test: the godfather of VTEC",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,206 @@
+{
+  "id": 308,
+  "name": "Honda Civic Si",
+  "year": 1986,
+  "make": "Honda",
+  "model": "Civic Si",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market third-generation Civic Si hatchback (91 hp, 1.5 L fuel-injected). The Japanese-market Si of the same generation was a different DOHC car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.5 L SOHC 12-valve 4-cylinder with PGM-FI fuel injection (EW4 / D15A4)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine code and 12-valve SOHC from Wikipedia; 1.5 L and PGM-FI from Barn Finds."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 4-cylinder (inline layout not stated in the text)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1488,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 1,488 cc for the CRX Si engine and says the Civic Si hatchback has the same powertrain."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 91,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market Si (SAE). The JDM Civic Si was a different DOHC 120 PS car and the European 1.5i GT 100 PS."
+    },
+    "power_kw": {
+      "value": 68,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 68 kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the sources opened (game's 93 lb-ft unsourced)."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the Si hatchback in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight figure in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "introduced 1986 (hatchback Si); end year not stated in the sources opened",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "'Si' stands for Sport Injected: Honda's PGM-FI fuel injection lifted the base 1.5 L from 76 to 91 hp.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Si badge reached the US Civic hatchback in 1986, adding a removable glass sunroof, five-speed manual, tilt steering and a roof spoiler.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In Japan the Civic Si used a DOHC 120 PS engine, a different car from the US 91 hp Si.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches the real US-market Si (91 hp). In-game 93 lb-ft, 1,955 lb, FWD and 5 gears could not be checked: no source opened states torque or weight, and drivetrain is null for the Si.",
+  "notes": "US spec chosen because the game's 91 hp / 1.5 L matches it. Second source (Barn Finds) is a car blog used as press. Autoblog, Hagerty and automobile-catalog pages were blocked and not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(third_generation)",
+      "title": "Honda Civic (third generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://barnfinds.com/1986-honda-civic-si-hatchback/",
+      "title": "Sport Injected: 1986 Honda Civic Si Hatchback",
+      "publisher": "Barn Finds",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

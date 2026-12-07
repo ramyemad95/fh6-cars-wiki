@@ -1,0 +1,214 @@
+{
+  "id": 471,
+  "name": "Mitsubishi Eclipse GSX",
+  "year": 1995,
+  "make": "Mitsubishi",
+  "model": "Eclipse GSX",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top AWD turbo trim of the second-generation (2G, D30-series) Eclipse, built by Diamond-Star Motors in Normal, Illinois, and twin of the Eagle Talon TSi AWD."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L DOHC 16-valve turbocharged and intercooled inline-4 (Mitsubishi 4G63T)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: turbo 4G63 with Garrett T25 at 12 psi, 8.5:1 compression."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jalopnik: 'turbocharged 4-cylinder'."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources state 2.0 L only, no cc figure."
+    },
+    "aspiration": {
+      "value": "turbocharged (single Garrett T25, 12 psi, intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: all second-generation motors were four-cylinder gasoline engines."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 210,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "210 hp @ 6,000 rpm (manual; 205 hp with automatic) per Wikipedia; Jalopnik: 'The car's 210 horsepower'. US-market figure; JDM 4G63 equivalents differ per Wikipedia."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 214 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 214,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "@ 3,000 rpm (manual; 220 lb-ft with automatic)"
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jalopnik's example is a 5-speed manual."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GSX adds permanent all-wheel drive to GS-T."
+    },
+    "engine_position": {
+      "value": "front (transverse)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 1456,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "unspecified; converted from 3,210 lb (Wikipedia infobox GSX, second generation)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sourced test figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sourced figure found."
+    },
+    "production_years": {
+      "value": "1994-1999 (model years 1995-1999)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Second generation."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 906,876 for the entire 1989-2011 Eclipse line; no GSX figure."
+    },
+    "body_style": {
+      "value": "3-door liftback coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Second-generation turbo cars raised output to 210 hp from the first generation's 195 hp, using a smaller Garrett T25 turbo at 12 psi to reduce lag.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Jalopnik describes the GSX as a manual, all-wheel-drive, turbocharged four-cylinder with a powertrain practically identical to the Japanese Lancer Evolution's.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Mitsubishi recalled all 1990-1998 Eclipse GSX models in March 1998 over transfer-case lubrication (24,275 vehicles).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 210 hp / 214 lb-ft, I4 turbo, AWD, 5-speed and front engine match the US-spec figures. In-game weight 3,199 lb vs Wikipedia 3,210 lb (GSX). 0-60/top speed in game not compared (no sourced real figures).",
+  "notes": "US-market spec used (US 4G63T figures). Autoblog page returned no readable text; Wikipedia API and Jalopnik read with curl.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse",
+      "title": "Mitsubishi Eclipse (second generation section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.jalopnik.com/heres-how-i-bought-a-super-rare-stock-mitsubishi-eclips-1675243105/",
+      "title": "Here's How I Bought A Super Rare Stock Mitsubishi Eclipse GSX",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

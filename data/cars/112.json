@@ -1,0 +1,220 @@
+{
+  "id": 112,
+  "name": "Chevrolet Camaro ZL1",
+  "year": 2017,
+  "make": "Chevrolet",
+  "model": "Camaro ZL1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The first-year (2017 model year) sixth-generation Camaro ZL1, the pre-facelift car (the game's 2024 ZL1 is the facelifted car, and the 1LE is the track package). Not a Forza Edition."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L LT4 supercharged V8 (Small Block)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '6.2 L' (LT4) is stated in the sources opened; no cc figure found."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor (conventional petrol powertrain)."
+    },
+    "power_hp": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market SAE. Chevrolet's archived 2016 reveal text says 'estimated 640 hp' in the body but the same page's headline caption says 650-horsepower; Wikipedia gives 650 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Chevrolet's page gives 477 kW only for the earlier 640 hp estimate; no kW figure for 650 hp opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Peak-power rpm not stated in the 2017 sources opened."
+    },
+    "torque_nm": {
+      "value": 881,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 650 lb-ft (Wikipedia converts to 881 Nm); Chevrolet's page quotes 868 Nm for its earlier 640 lb-ft estimate"
+    },
+    "torque_lbft": {
+      "value": 650,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; Chevrolet's archived reveal page text gives 'estimated' 640 lb-ft"
+    },
+    "transmission": {
+      "value": "6-speed manual (Active Rev Match) or 10-speed automatic (10L90)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sixth-gen Camaro layout: front-engine, rear-wheel drive (Wikipedia infobox)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox layout"
+    },
+    "weight_kg": {
+      "value": 1760,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "unspecified type; converted from 3,880 lb (Wikipedia infobox)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chevrolet claim for the 650 hp coupe; quarter mile 11.4 s @ 127 mph (same page)"
+    },
+    "top_speed_kmh": {
+      "value": 319,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 198 mph 'official top speed' (Wikipedia, citing Top Gear)"
+    },
+    "production_years": {
+      "value": "2017 model year onward (sixth-gen ZL1 built until the end of 2023 production; final model year 2024)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No ZL1 production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "2+2 coupé",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Chevrolet: '2+2 coupe'; a convertible ZL1 also existed later"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Chevrolet described the 650 hp ZL1 coupe as going 0-60 mph in 3.5 s and through the quarter mile in 11.4 s at 127 mph.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First Chevrolet application of the new 10-speed automatic, developed with Ford; Chevrolet said GM would use it in eight models by the end of 2018.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Chevrolet claims 11 heat exchangers for powertrain cooling, with track capability standard (no option package needed).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Starting price quoted at $62,135 for the 2017 coupe; Chevrolet said it weighed about 200 lb less than its predecessor with about 60 hp and 80 lb-ft more.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on 650 hp / 650 lb-ft, RWD, front engine, 6-speed. In-game 3,883 lb is close to Wikipedia's 3,880 lb. In-game 50% front weight not checked against a source.",
+  "notes": "Same name as id 106 (2024 ZL1); distinguished by year: id 112 is the 2017 car, id 106 the 2024 facelift. Chevrolet's archived 2016 reveal text contains stale 640 hp estimates but the page caption says 650. Chevrolet pages were opened via web.archive.org copies with curl (live site blocked WebFetch).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2017/http://media.chevrolet.com/media/us/en/chevrolet/home.detail.html/content/Pages/news/us/en/2016/mar/nyas/chevrolet/0316-camaro-zl1.html",
+      "title": "2017 Camaro ZL1 vs. Everybody (archived)",
+      "publisher": "Chevrolet Pressroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "title": "Chevrolet Camaro (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

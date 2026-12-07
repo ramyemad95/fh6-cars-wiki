@@ -1,0 +1,197 @@
+{
+  "id": 387,
+  "name": "Lotus Scura Motorsports Exige WTAC",
+  "year": 2018,
+  "make": "Lotus",
+  "model": "Scura Motorsports Exige WTAC",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "A real K-swapped, 1,000 hp-class Lotus Exige built by Scura Motorsport (Australia) for the World Time Attack Challenge (WTAC), owned by Matt Plowman. CarBuzz covered it for the 2023 WTAC Pro-Am class; no opened source confirms a 2018 entry, so the in-game year could not be verified. Classified as a time-attack build (not a factory race car)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Honda K20 stroked to 2.2 L with Garrett G35 turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Honda K-series is a four-cylinder inline engine (Wikipedia)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2200,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "nominal, from \"stroked to 2.2 liters\"."
+    },
+    "aspiration": {
+      "value": "turbocharged (Garrett G35)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_hp": {
+      "value": 1000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed \"about 1,000 hp\"; CarBuzz does not say whether crank or wheel horsepower."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the opened sources."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "weight_kg": {
+      "value": 998,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 2,200 lb; weight type (curb/dry) unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off build, owned by Matt Plowman; CarBuzz (June 2023) says it is a project over a decade in the making. No source states a 2018 WTAC entry."
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "one car (owner Matt Plowman, built by Scura Motorsport)."
+    },
+    "body_style": {
+      "value": "Lotus Exige-based time attack car, full carbon-fibre body",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Scura Motorsport takes its name from the Italian \"scuro\", meaning to wear dark colours; the carbon body has a black translucent layer in its clear coat.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The aero was designed by Andrew Brilliant of AMB Aero Design.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Exige's original engine was replaced by a Honda K20 stroked to 2.2 L with a Garrett G35 turbo.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game: 2.2 L turbo I4, 1,000 hp, 1,830 lb (about 830 kg), RWD, 6-speed. Real: 2.2 L K20 turbo, about 1,000 hp, about 2,200 lb (CarBuzz), so the game car is about 370 lb lighter than the reported weight. Game 543 lb-ft torque, RWD and 6-speed are not stated in the opened sources.",
+  "notes": "Source depth is thin: only one press article (CarBuzz, 2023) plus Wikipedia for K-series layout. Searched WTAC results pages but they returned 403 or lacked Scura data. Power is described only as \"about 1,000 hp\", not whp.",
+  "sources": [
+    {
+      "url": "https://carbuzz.com/news/k-swapped-lotus-exige-is-a-big-winged-time-attack-monster-with-1000-hp/",
+      "title": "K-Swapped Lotus Exige Is A Big-Winged Time Attack Monster With 1,000 HP",
+      "publisher": "CarBuzz",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_K_engine",
+      "title": "Honda K engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

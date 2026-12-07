@@ -1,0 +1,247 @@
+{
+  "name": "Mercedes-AMG GT 63 4MATIC+",
+  "year": 2024,
+  "make": "Mercedes-AMG",
+  "model": "GT 63 4MATIC+",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (C192) AMG GT in 4.0 L twin-turbo V8 GT 63 4MATIC+ form; unlike the first-generation GT, it is a 2+2 built on the SL's platform (The Drive; Wikipedia)."
+  },
+  "unique_facts": [
+    {
+      "fact": "The second-generation GT shares its chassis and drivetrain with the SL roadster, and offers 2 or 4 seats where the first generation was a strict two-seater.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Motor1 lists a 4,343 lb curb weight, a figure The Drive describes as European-spec.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The related GT 63 S E Performance plug-in hybrid makes 805 hp (816 PS) and 1,047 lb-ft, 0-100 km/h in 2.8 s.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on the headline numbers: in-game 577 hp, 590 lb-ft and AWD equal the real GT 63 4MATIC+, and in-game 4,343 lb equals the quoted curb weight. In-game 0-60 (2.933 s) is quicker than the claimed 3.1 s and in-game top speed (214.6 mph) exceeds the real 196 mph limit; these are game-measured values.",
+  "notes": "Real-world top speed 315 km/h/196 mph. Wikipedia fetched in summarised form; engine code M177 is stated for the GT 55/63 V8 family rather than tied to this row. Motor1 base price $175,900; The Drive $177,050. Several wiki pages (Car and Driver, Edmunds, Motor Authority, Autoblog) returned 403 or were not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/724664/2024-mercedes-amg-gt63-review/",
+      "title": "2024 Mercedes-AMG GT63 review",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/car-reviews/2024-mercedes-amg-gt-first-drive-review-specs-price-options-impressions",
+      "title": "2024 Mercedes-AMG GT first drive review",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (M177)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: M177 4.0 L twin-turbo V8 in the GT 55 and GT 63; Motor1/The Drive: 4.0 L twin-turbo V8."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 4.0 L only; no cc figure for this model on the pages opened."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists the plain GT 63 (V8, no electric motor) separately from the GT 63 S E Performance plug-in hybrid; the 4MATIC+ has no hybrid system."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: the GT 63 4MATIC+ has no electric motor (the plug-in hybrid is the separate GT 63 S E Performance, Wikipedia)."
+    },
+    "power_hp": {
+      "value": 577,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 430 kW (577 hp; 585 PS) at 5,500-6,500 rpm; Motor1 and The Drive: 577 hp. Wikipedia's 585 PS is the metric figure."
+    },
+    "power_kw": {
+      "value": 430,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5500-6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 800 N.m at 2,500-5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "9-speed automatic (AMG Speedshift MCT 9G-Tronic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "4MATIC+; The Drive: rear-biased fully variable AWD."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Front-engine layout not stated on the pages opened."
+    },
+    "weight_kg": {
+      "value": 1970,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Converted from 4,343 lb curb weight (Motor1; The Drive says European-spec). Wikipedia gives only a generation-wide range of 1,775-1,970 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; manufacturer-claimed figure."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Both outlets quote 3.1 s (not independently measured on the pages opened)."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "196 mph per Motor1/The Drive (315 km/h per Wikipedia)."
+    },
+    "production_years": {
+      "value": "2023-present (model years 2024-)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: calendar 2023-present, model years 2024-present."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure stated."
+    },
+    "body_style": {
+      "value": "2-door coupe, 2+2 (2 or 4 seats)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Drive: seating 2 or 4."
+    }
+  },
+  "id": 430,
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,239 @@
+{
+  "name": "Mercedes-AMG SL 63",
+  "year": 2021,
+  "make": "Mercedes-AMG",
+  "model": "SL 63 4MATIC+ (R232)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Seventh-generation SL (R232) in the 4.0 L V8 SL 63 4MATIC+ form. Unveiled 28 October 2021 and produced from 2022; the game's 2021 year reflects the reveal."
+  },
+  "unique_facts": [
+    {
+      "fact": "The R232 SL was unveiled on 28 October 2021.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Built in Bremen, Germany as a 2-door 2+2 roadster.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia gives a 3.6 s 0-100 km/h time and 315 km/h top speed for the SL 63.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 577 hp, 590 lb-ft, AWD and 9 gears equal the real SL 63 4MATIC+. In-game weight 4,305 lb cannot be checked (no model-year-correct curb weight opened). Game 0-60 is blank in the baseline.",
+  "notes": "Wikipedia SL 63 4MATIC+ spec block was fetched in summarised form. The mbusa.com page opened is a 2027 model-year listing and was used only for hp/torque/transmission/drive, which match. Ultimatecarpage torque band is 2,500-4,500 rpm versus Wikipedia 2,500-5,000 rpm, so torque rpm is omitted.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R232)",
+      "title": "Mercedes-Benz SL-Class (R232)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/txt/8010/2/Mercedes-AMG-SL-63-4MATIC-.html",
+      "title": "2022 Mercedes-AMG SL 63 4MATIC+",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.mbusa.com/en/vehicles/model/sl/roadster/sl63r4",
+      "title": "AMG SL 63 Roadster (2027 model-year page)",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (M177 DE40 LA)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: M177 DE40 LA; Ultimatecarpage: 4.0 L twin-turbo V8."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Plain M177 biturbo V8 with no electric motor listed for the SL 63 4MATIC+."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: SL 63 4MATIC+ has no hybrid system (the later SL 63 S E Performance is a separate model)."
+    },
+    "power_hp": {
+      "value": 577,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 430 kW (585 PS; 577 bhp); mbusa.com lists 577 hp. Ultimatecarpage: 430 kW (585 hp, metric)."
+    },
+    "power_kw": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5500-6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "9-speed automatic (AMG Speedshift MCT 9G-Tronic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "AMG Performance 4MATIC+."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only the R232 range 1,735-2,195 kg; the mbusa.com page opened is for the 2027 model (4,376 lb), not this year."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "mbusa.com's 3.5 s is for the 2027 model year; not used."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "196 mph per mbusa.com, electronically limited."
+    },
+    "production_years": {
+      "value": "2022-present",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; unveiled 28 October 2021."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "body_style": {
+      "value": "2-door 2+2 roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "id": 433,
+  "researched_on": "2026-12-07"
+}

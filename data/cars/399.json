@@ -1,0 +1,235 @@
+{
+  "id": 399,
+  "name": "Mazda MX-5",
+  "year": 2016,
+  "make": "Mazda",
+  "model": "MX-5",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (ND1) MX-5 Miata, first model year for North America. The in-game 2.0 L engine with 155 hp is the US/Canada specification; Wikipedia also lists a 1.5 L engine for the ND, which this game car does not use."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L SKYACTIV-G (PE-VPS) DOHC inline-four",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mazda: 2.0-liter SKYACTIV-G, the only engine in North America. 'PE-VPS' code and DOHC from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, pre-2019 US/Canada 2.0 L. Mazda gives only 2.0 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: direct-injection petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 155,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "US/North America: 155 hp at 6,000 rpm. The 1.5 L engine sold in other markets is not this car. Wikipedia's spec table also lists 158 hp (160 PS) for 2015-2018."
+    },
+    "power_kw": {
+      "value": 116,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia overview: 116 kW."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 201,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia overview gives 201 N·m; equals 148 lb-ft converted. Its spec table lists 200 N·m."
+    },
+    "torque_lbft": {
+      "value": 148,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "At 4,600 rpm (Mazda)."
+    },
+    "transmission": {
+      "value": "6-speed manual (standard) or 6-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia layout: front mid-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mazda curb weight: 2,332 lb with manual, 2,381 lb with automatic (AutoGuide cites the same Mazda figures). In-game 2,310 lb does not match either, and the game car's transmission is not given, so no value is picked."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's 7.3 s is for the 2.0 L convertible 2015-2018 as a range of years, not a specific test; not used."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found in an opened source."
+    },
+    "production_years": {
+      "value": "2015-2018 (ND1 2.0 L, 2016-2018 model years)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: production began 4 March 2015 at Hiroshima, North American model years from 2016; 2019 brought the revised 181 hp engine."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure for the 2016 model year found."
+    },
+    "body_style": {
+      "value": "2-door roadster (soft top)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mazda mentions the Sport's cloth top."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The all-new 2016 MX-5 started at $24,915 in the US, in Sport, Club and Grand Touring trims.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Mazda put the 2016 car about 150 pounds lighter than its predecessor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Production started on 4 March 2015 at Hiroshima, and the MX-5 won World Car of the Year on 24 March 2016.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 2.0 L I4, 155 hp, 148 lb-ft, RWD, front engine and 6 gears match Mazda's North American figures. In-game weight 2,310 lb is about 22 lb below Mazda's lightest 2,332 lb figure.",
+  "notes": "Market checked: in-game 155 hp / 2.0 L = US/Canada. The 1.5 L engine (listed by Wikipedia) is a different spec. Mazda's August 2015 release does not give weight; weights come from the March 2015 Club-edition release.",
+  "sources": [
+    {
+      "url": "https://news.mazdausa.com/2015-08-06-2016-mazda-lineup",
+      "title": "2016 Mazda lineup",
+      "publisher": "Mazda North American Operations (news.mazdausa.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.mazdausa.com/2015-03-23-2016-Mazda-MX-5-Miata-Club-Edition-to-Debut-at-New-York-International-Auto-Show",
+      "title": "2016 Mazda MX-5 Miata Club Edition to Debut at New York International Auto Show",
+      "publisher": "Mazda North American Operations (news.mazdausa.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autoguide.com/auto-news/2015/03/2016-mazda-mx-5-miata-curb-weight-released.html",
+      "title": "2016 Mazda MX-5 Miata Curb Weight Released",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

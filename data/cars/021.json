@@ -1,0 +1,199 @@
+{
+  "id": 21,
+  "name": "Alumicraft #122 Class 1 Buggy",
+  "year": 2021,
+  "make": "Alumicraft",
+  "model": "#122 Class 1 Buggy",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "A SCORE-style Class 1 unlimited open-wheel desert buggy. Alumicraft sells Class 1 buggies (one RWD, one AWD) to teams who choose their own engine; Forza fitted the popular Chevy LS3. I could not find any real team, driver or race entry carrying #122; the number appears to be a game designation."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No real-world source; only the game publisher (forza.net) gives a figure — see notes."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither source opened states the LS3's layout in words; Forza's text names only 'Chevy LS3'."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No real-world source; only the game publisher (forza.net) gives a figure — see notes."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No real-world source; only the game publisher (forza.net) gives a figure — see notes."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No real-world source; only the game publisher (forza.net) gives a figure — see notes."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened (Alumicraft publishes no spec sheet; engine is customer's choice)."
+    },
+    "body_style": {
+      "value": "Class 1 open-wheel desert buggy (one or two seats)",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "SCORE class description: Class 1 is unlimited open-wheel vehicles with one or two seats."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Alumicraft's Class 1 buggies have 22 in of front and 23 in of rear wheel travel.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Alumicraft says it offers two Class 1 buggies (one RWD, one AWD) and customers choose the engine.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "SCORE Class 1 is an unlimited class; per Wikipedia engines are normally aspirated, usually V8, 500 bhp and greater, dry weight 3,500 lb, 125 in wheelbase and 22 in travel on 37 in tyres.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Roughly matches Forza's own text: in-game 495 hp / 3,750 lb / RWD vs approximately 500 hp, 3,748 lb, rear-wheel drive in the Forza description. In-game torque (450 lb-ft), 6.2 L displacement, 6 gears and rear engine position are not confirmed by any source opened. Forza's text is not independent real-world evidence.",
+  "notes": "No real team, driver or race series for car number #122 could be found in any page opened (Forza's own description, LSX Magazine, SCORE and Wikipedia pages do not name one); the number appears to be a game designation. Class 1 rules per Wikipedia (2011-2015 rule book, may be outdated): dry weight 3,500 lb, 125 in wheelbase, 22 in travel. Alumicraft's Class 1 Spec buggy uses a 6.2 L LS376 making 525 hp (LSX); this #122 is the LS3-powered non-spec car in Forza's description. Reviewer: removed values sourced only from forza.net (game publisher, not a real-world source) from real_specs. Forza's description claims: engine=Chevrolet LS3 V8 (Forza's chosen option; customers choose the engine); power_hp=500; drivetrain=RWD; weight_kg=1700.",
+  "sources": [
+    {
+      "url": "https://forza.net/news/forza-horizon-5-rally-adventure",
+      "title": "Forza Horizon 5 - Rally Adventure (official car descriptions)",
+      "publisher": "Forza Horizon / forza.net",
+      "type": "game"
+    },
+    {
+      "url": "https://www.lsxmag.com/?p=2173",
+      "title": "Play In The Dirt With LS-Powered Off-Roaders From AlumiCraft",
+      "publisher": "LSX Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SCORE_Class_1",
+      "title": "SCORE Class 1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SCORE_International",
+      "title": "SCORE International",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

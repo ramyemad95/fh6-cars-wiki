@@ -1,0 +1,223 @@
+{
+  "id": 532,
+  "name": "Plymouth Barracuda Formula S",
+  "year": 1968,
+  "make": "Plymouth",
+  "model": "Barracuda Formula S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (A-body, 1967-69) Barracuda in Formula S trim. The in-game 300 hp / 6.3 L car is the 383 Super Commando option; the Formula S package was also sold with the 340 (275 hp)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "383 cu in (6.3 L) 'B' big-block V8 'Super Commando', 4-barrel Carter AVS carburettor, 10.0:1 compression",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 383 cu in / 6.3 L only; exact cc not stated."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the single 4-barrel Carter AVS carburettor described by Over-Drive with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the carburettor-fed V8 described by Over-Drive."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "bhp, SAE-gross era. Wikipedia: restrictive A-body exhaust manifolds limited the 383 to 300 bhp (224 kW); Over-Drive: 300 hp at 4,400 rpm (its factoid lists 4,200). [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "power_kw": {
+      "value": 224,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "4400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive; the same page's factoid says 4,200 rpm."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source gives lb-ft only; conversion not stored."
+    },
+    "torque_lbft": {
+      "value": 400,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive: 400 at 2,400 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual (floor shift) or automatic",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive: 4-speed with heavy-duty clutch, or specially prepared automatic."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1967-1969 (second generation); 383 Formula S engine in this form from 1968",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Formula S or 383 production count in the sources opened. Over-Drive gives 22,575 fastbacks, 19,997 hardtops and 2,840 convertibles for 1968 across all trims."
+    },
+    "body_style": {
+      "value": "2-door; Formula S offered on fastback, hardtop and convertible",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "RM Sotheby's: all three bodystyles; the in-game car is described as a fastback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1968 383 Super Commando received the intake, camshaft and heads of the Road Runner and Super Bee, but restrictive A-body exhaust manifolds limited it to 300 bhp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1968 Chrysler also made about fifty fastback Barracudas with the 426 Hemi for Super Stock drag racing, assembled by Hurst Performance.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Barracuda debuted on April 1, 1964 as a fastback version of the Valiant.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Formula S package added $251 with the 383 in 1968 and included heavy-duty suspension, stabilizer bar, Firm-Ride shocks and hood louvers.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 300 hp / 400 lb-ft / 6.3 L V8 equal the 383 Super Commando's figures (Wikipedia, Over-Drive). The Forza description's '338 hp' does not match the real 300 hp. Drivetrain, engine position, weight and the 4-speed could not be checked against the sources (transmission option matches).",
+  "notes": "Only values stated on pages opened are used. Curbsideclassic, autoevolution and uniquecarsandparts pages were blocked or missing, so weight stays null. RPM for peak power is inconsistent within Over-Drive (4,400 vs 4,200).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Barracuda",
+      "title": "Plymouth Barracuda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/09/10/1968-plymouth-barracuda-fact-sheet/",
+      "title": "1968 Plymouth Barracuda Fact Sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af15/lots/r0080-1968-plymouth-barracuda/",
+      "title": "1968 Plymouth Barracuda (Formula S, 383)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,233 @@
+{
+  "id": 345,
+  "name": "KTM X-Bow GT4",
+  "year": 2018,
+  "make": "KTM",
+  "model": "X-Bow GT4",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Customer GT4-class race car built with Reiter Engineering; Wikipedia says it debuted in 2015 and was upgraded in 2018 for durability and performance. This record covers the 2018 (MY2018) spec; output is set by Balance of Performance."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Audi-derived 2.0 L turbocharged TFSI inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "From ultimatecarpage's 2010 GT4 entry (same 2.0 TFSI engine family); not a 2018-specific source."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 calls it a gasoline engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 360,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: up to 360 hp at 7,200 rpm depending on specification; BoP-dependent. Earlier cars: evo 316 bhp (2014 plan), Wikipedia: 2019 Evo 375 hp (380 PS) under BoP."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_rpm": {
+      "value": "7200",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at the up-to-360 hp figure."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No engine torque figure for the 2018 car found; Motor1's 700 Nm is a transmission rating, not engine torque."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "See torque_nm."
+    },
+    "transmission": {
+      "value": "6-speed sequential (Holinger), new unit for 2018",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes the X-Bow family as rear mid-engine; engine placement for the GT4 not specified separately."
+    },
+    "weight_kg": {
+      "value": 999,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: as little as 999 kg (2,202 lb), track-only; BoP-dependent. The 2010 GT4 was 825 kg (ultimatecarpage)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "production_years": {
+      "value": "2018 model year (GT4 on sale from 2015)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motor1: 15 cars planned for spring 2018 and 'more than 60 cars' competing worldwide; no definitive build count."
+    },
+    "body_style": {
+      "value": "open-top-style track car with closed canopy cockpit, 2-seat",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: closed cockpit to comply with class rules."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Starting price for the 2018 model was EUR 152,360 before tax, with a planned 15 cars built for spring 2018.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 2018 update introduced a new Holinger gearbox with doubled service life (5,000 to 10,000 km).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Brett Sandberg won the 2016 Pirelli World Challenge GTS championship with the X-Bow GT4.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 326 hp is below the up-to-360 hp 2018 BoP maximum but near evo's 316 bhp for the original GT4. In-game 295 lb-ft: no real source. In-game 2,352 lb (about 1,067 kg) is above Motor1's 999 kg minimum. RWD, 6 gears, I4 turbo and mid layout match.",
+  "notes": "GT4 output depends on BoP; sources give 316 bhp (2014 plan), up to 360 hp (2018), 375 hp (2019 Evo). KTM's own spec pages could not be opened with figures, so no manufacturer-source figures.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/KTM_X-Bow",
+      "title": "KTM X-Bow",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/225516/2018-ktm-x-bow-gt4/",
+      "title": "2018 KTM X-Bow GT4 Gets Sinister Looks, Increased Durability",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "http://www.evo.co.uk/ktm/14830/hardcore-ktm-x-bow-set-for-gt4-racing",
+      "title": "Hardcore KTM X-Bow set for GT4 racing",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/4279/KTM-X-Bow-GT4.html",
+      "title": "KTM X-Bow GT4 (2010 spec)",
+      "publisher": "ultimatecarpage.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

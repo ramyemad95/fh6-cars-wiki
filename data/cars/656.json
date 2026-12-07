@@ -1,0 +1,250 @@
+{
+  "id": 656,
+  "name": "Toyota Sports 800 Fanta Edition",
+  "year": 1965,
+  "make": "Toyota",
+  "model": "Sports 800 Fanta Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the 1965 Toyota Sports 800, is real. 'Fanta Edition' is a Forza Horizon 6 creation: a Fanta-themed livery variant awarded as a promotional reward (QR code on Fanta products). Specs below are for the real Sports 800."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "790 cc air-cooled horizontally opposed 2-cylinder (2U)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-2",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 790,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Lane: 'two carburetors' tuned, no forced induction mentioned"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "follows from carburetors"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 44,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia: 44 hp / 45 PS / 33 kW; Autozine and Lane quote '45 hp' (likely the PS figure). 44 is the Wikipedia hp figure"
+    },
+    "power_kw": {
+      "value": 33,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 2U made 45 PS at 5,400 rpm"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": 49,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 580,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia 'curb'; others unspecified"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 13,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "top_speed_kmh": {
+      "value": 154,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 96 mph, claimed (Autozine); Lane gives 95 mph"
+    },
+    "production_years": {
+      "value": "1965-1969",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "April 1965 - October 1969"
+    },
+    "units_built": {
+      "value": 3131,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not clearly stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by Kanto Auto Works, about 3,131 units, April 1965 to October 1969.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "About 300 were left-hand drive, mainly for Okinawa.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Lightweight (about 580 kg) with aluminum on selected body panels; Wikipedia says the engine could take it to about 160 km/h (100 mph) on a race track.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 44 hp / 49 lb-ft / 4-speed / RWD match the real Sports 800 (same as the base car). The Fanta livery and pre-tuned status are game-only.",
+  "notes": "Variant status taken from the Forza Wiki page text in data/wiki_pages.json (game info only, source 0); not independently verified. Note that the wiki text cites a Coca-Cola promo page I did not open.",
+  "sources": [
+    {
+      "url": "https://forza.fandom.com/wiki/Toyota_Sports_800_Fanta_Edition",
+      "title": "Toyota Sports 800 Fanta Edition",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sports_800",
+      "title": "Toyota Sports 800",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autozine.org/Archive/Toyota/classic/S800.html",
+      "title": "A trio of small sports cars (Toyota Sports 800)",
+      "publisher": "Autozine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.lanemotormuseum.org/collection/cars/item/toyota-sports-800-1967/",
+      "title": "Toyota Sports 800 (1967)",
+      "publisher": "Lane Motor Museum",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

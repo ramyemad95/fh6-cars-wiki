@@ -1,0 +1,217 @@
+{
+  "id": 462,
+  "name": "Mitsubishi Lancer Evolution X GSR",
+  "year": 2008,
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution X GSR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 2008 Evolution X GSR with 5-speed manual (US figures 291 hp / 300 lb-ft). The in-game 305 hp / 315 lb-ft does not match this US spec."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L 4B11T MIVEC turbo inline-4, aluminium block",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: 4B11T I4-T (petrol)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 291,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market figure: MotorWeek 291 hp; Wikipedia 295 PS (291 hp) at 6,500 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 407,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia North American models: 407 N·m (300 lb-ft) at 4,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (S-AWC)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, all-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a 1,420-1,650 kg range for the whole Evo X line (3,131-3,638 lb); no GSR-specific figure in sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 5.2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MotorWeek test"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2007-2016 (series; US sales from 2008)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Oct 2007 - May 2016 for the Evolution X overall."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "MotorWeek: the all-new 4B11 2.0 L turbo makes 291 hp and 300 lb-ft, a gain of 14 hp and 11 lb-ft over the previous engine,.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Evo X introduced the S-AWC all-wheel-control system and, in the US, was sold as GSR (5-speed manual) and MR (6-speed TC-SST).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: in-game 305 hp / 315 lb-ft vs real US GSR 291 hp / 300 lb-ft (Wikipedia notes 303 hp / 305 lb-ft only for the 2015 Final Edition). In-game AWD, front engine, 2.0 L I4 turbo, 6 gears vs real 5-speed manual: gear count also differs.",
+  "notes": "Market decided as US from the 'GSR' name and 5-speed. The 'first aluminium-block Evo' claim from Forza Wiki was not used. Aluminium all-aluminium engine wording is from Wikipedia.",
+  "sources": [
+    {
+      "url": "https://motorweek.org/road_tests/2008_mitsubishi_lancer_evolution_gsr",
+      "title": "2008 Mitsubishi Lancer Evolution GSR",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution_X",
+      "title": "Mitsubishi Lancer Evolution X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

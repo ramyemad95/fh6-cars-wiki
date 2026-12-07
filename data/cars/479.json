@@ -1,0 +1,218 @@
+{
+  "id": 479,
+  "name": "Nissan 370Z Nismo",
+  "year": 2019,
+  "make": "Nissan",
+  "model": "370Z NISMO",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "NISMO grade of the Z34 generation 370Z, US-market 2019 model year (Fairlady Z Version NISMO in Japan)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VQ37VHR 3.7 L DOHC V6 with VVEL (NISMO tune)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 3.7-liter DOHC V6 with Variable Valve Event and Lift; code VQ37VHR (NISMO Version) from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3696,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 3,696 cc; Nissan states 3.7 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced 3.7 L DOHC V6 VVEL description with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Nissan press kit quotes EPA mpg for a gasoline engine; no alternative fuel mentioned."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no electrification."
+    },
+    "power_hp": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US 2019 rating 350 hp @ 7,400 rpm (Nissan; standard 370Z 332 hp). Wikipedia: 355 PS. European NISMO listed 349 PS / 344 hp."
+    },
+    "power_kw": {
+      "value": 261,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 261 kW"
+    },
+    "power_rpm": {
+      "value": "7400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 374,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 374 N·m"
+    },
+    "torque_lbft": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 5,200 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual or 7-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: NISMO available with either."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: front mid-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front mid-engine layout (engine behind front axle)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives a 370Z range 1,547-1,607 kg (3,410-3,542 lb) across variants; no NISMO-specific figure found, so not picked from the range."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure for the NISMO in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia lists 4.6-4.9 s for the 370Z coupe/roadster range, not NISMO-specific."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No NISMO top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2009-2020 (NISMO 370Z, model years)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: NISMO 370Z 2009-2020."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production total found."
+    },
+    "body_style": {
+      "value": "2-door fastback coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The NISMO adds 18 hp over the standard 2019 370Z (350 vs 332 hp) with Recaro co-developed seats and NISMO-tuned suspension.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan's press kit calls it the 'iconic' model that stands above the rest of the 370Z range; the NISMO version dates from the 2009 model year.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "A later facelift (unveiled May 2014 as a 2015 model) added NISMO red accents and restyled bumpers.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 350 hp / 276 lb-ft equals the US Nissan rating; RWD, front engine and V6 match. In-game 6 gears corresponds to the 6-speed manual. Weight (3,389 lb) not verified.",
+  "notes": "US MY2019 NISMO chosen. Z34 generation (not the 2024 RZ34).",
+  "sources": [
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-370z-coupe-press-kit",
+      "title": "2019 Nissan 370Z Coupe Press Kit (incl. 370Z NISMO overview)",
+      "publisher": "Nissan USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "title": "Nissan 370Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

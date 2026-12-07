@@ -1,0 +1,254 @@
+{
+  "id": 505,
+  "name": "Nissan S-Cargo",
+  "year": 1989,
+  "make": "Nissan",
+  "model": "S-Cargo Forza Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 'Forza Edition' name, V6 mid-engine layout and time-attack body kit are a Forza creation; no such factory or real-world car is documented in the sources opened. The base car (1989 Nissan S-Cargo, G20) is real and specified here."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "E15S 1,487 cc 4-cylinder in-line OHC",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1487,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan; Lane Motor Museum rounds to 1500 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Nissan lists the E15S as plain OHC with no turbo/supercharger; Wikipedia lists a 1.5 L E15 I4 with no forced induction. Not stated in words."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Nissan E15S passenger-car-derived engine; not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 72,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 73 PS (Nissan: 54 kW (73PS) @ 5,600 rpm)."
+    },
+    "power_kw": {
+      "value": 54,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 116,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 116 Nm (11.8 kgm) @ 3,200 rpm"
+    },
+    "torque_lbft": {
+      "value": 86,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 116 Nm (85.6 lb-ft)"
+    },
+    "transmission": {
+      "value": "3-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Lane Motor Museum: front-engine, front-wheel drive; Wikipedia: FF layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 950,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "curb (Nissan No.230, canvas-top car; No.129 is 970 kg). Wikipedia: 2,097-2,141 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 129,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 80 mph (Lane Motor Museum)"
+    },
+    "production_years": {
+      "value": "1989-1991",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Lane Motor Museum says 1989-1992."
+    },
+    "units_built": {
+      "value": 8000,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Nissan Heritage: 8,000 in two years; Lane: ~8,000; Wikipedia: 10,685 (variously reported as 12,000)."
+    },
+    "body_style": {
+      "value": "2-door small van (Pike Factory retro commercial vehicle)",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: 2-/3-door van."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Styled after the Citroen 2CV Fourgonnette; the name is a pun on 'S-Cargo' (small cargo) and 'escargot', the French word for snail.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The only commercial vehicle among Nissan's Pike Factory cars and the only one not badged externally as a Nissan.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Introduced at the Tokyo Motor Show alongside the PAO and launched in January 1989; its cargo room is 1,230 mm high.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "MISMATCH by design: game is a pre-tuned 3.0 L turbo V6 mid-engine RWD car, 346 hp / 288 lb-ft, 6-speed, 1,770 lb. The real S-Cargo is a 1.5 L naturally aspirated front-engine FWD I4, 72 hp (73 PS) / 86 lb-ft, 3-speed automatic, about 950 kg (2,094 lb).",
+  "notes": "Real-world values on this record describe the standard 1989 S-Cargo, not the game's Forza Edition (a fictional pre-tuned variant, a Forza creation). Production-count conflict (8,000 vs 10,685) noted in units_built.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/s_cargo_129.html",
+      "title": "Nissan Heritage Collection: S-Cargo No.129 (1989: G20)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/s_cargo_230.html",
+      "title": "Nissan Heritage Collection: S-Cargo No.230 (1989: G20)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_S-Cargo",
+      "title": "Nissan S-Cargo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.lanemotormuseum.org/collection/cars/item/nissan-s-cargo-1989/",
+      "title": "Nissan S-Cargo - 1989",
+      "publisher": "Lane Motor Museum",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

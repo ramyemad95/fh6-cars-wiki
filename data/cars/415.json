@@ -1,0 +1,221 @@
+{
+  "id": 415,
+  "name": "Mazda RX-3",
+  "year": 1973,
+  "make": "Mazda",
+  "model": "RX-3",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The RX-3 is the export name of the rotary-powered Mazda Savanna (Japan), largely identical to the piston-engined Grand Familia. Engines differ by market: 982 cc 10A in Japan, Australia and Europe; 1,146 cc 12A in North America. The in-game car (1.1 L, 4-speed) corresponds to the 12A US-market car; the figures below are for that variant where a source gives them."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Mazda 12A two-rotor Wankel, 1,146 cc (US-market RX-3)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia, Silodrome and Barn Finds all give the 12A for US cars (Wikipedia: North American markets got the 12A; Japan, Australia and Europe got the 982 cc 10A). Not independent enough for verified (no manufacturer/press/auction source)."
+    },
+    "engine_layout": {
+      "value": "2-rotor Wankel (rotary)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine (2 rotors); no cylinder count applies."
+    },
+    "displacement_cc": {
+      "value": 1146,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "2 x 573 cc chambers (12A). The 10A used in Japan/Europe/Australia is 982 cc (2 x 491 cc)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives one clear 1973 12A figure. Barn Finds: 'around 110 hp' (12A); Silodrome: 12A 125 hp (10A 109 hp @ 7,000 rpm); Wikipedia: Savanna GT 12A 125 PS (Japan, Sept 1972), later single-distributor 12A 130 PS (Japan), 10A 105 PS, US federalised cars 90 hp @ 6,000 rpm (R&T 1975). Left null rather than choosing one to match the game."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources differ by engine/market: 10A 100 lb-ft (Wikipedia), 96 lb-ft (Silodrome); 12A 115 lb-ft / 156 Nm (Japan 1974 single-distributor, Wikipedia); US federalised 94 lb-ft @ 4,000 rpm (1975). No figure for a 1973 US 12A."
+    },
+    "transmission": {
+      "value": "4-speed manual (or automatic)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: North American markets got the 12A with a four-speed manual or automatic."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Grand Familia (which the RX-3/Savanna is largely identical to): front-engine, rear-wheel-drive; categorised rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox: front-engine."
+    },
+    "weight_kg": {
+      "value": 930,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Silodrome: curb weight 2,050 lb (930 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 10A figures found: 10.8 s (Wikipedia, 10A and also 12A Series II in Japan form), 'just over 10 s' (Motor Sport, 1973 UK 10A test). None for a 1973 US 12A."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only the 1973 Motor Sport 10A test: 'up to 109 mph' (about 175 km/h, converted). Not the in-game 12A car."
+    },
+    "production_years": {
+      "value": "1971-1978 (Savanna, Japan); 1972-1978 (US)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Savanna on sale Sept 1971; US sales 1972 through 1978."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia/Silodrome give about 930,000 for all pre-RX-7 rotary cars of which the RX-3 was the most popular; no RX-3-only figure found."
+    },
+    "body_style": {
+      "value": "2-door coupe (also sedan and wagon)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Savanna/RX-3 debuted with a win at the September 1971 Fuji 500 race.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "At the 1972 'Fuji Masters 250' Yoshimi Katayama drove an RX-3 to beat Nissan's 'Hakosuka' GT-R, ending Nissan's streak of 50 straight wins.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 1972 RX-3/Savanna Sports Wagon was the world's first rotary-powered station wagon.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In Japan the rotary engine kept the car under the 1.5 L road-tax bracket while giving more power than the piston engines of that class.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Engine layout and displacement (12A, 1.1 L), 4 gears, RWD, front engine and weight (2,060 lb vs 2,050 lb / 930 kg curb) match the US-market 12A RX-3. In-game 110 hp is close to Barn Finds' 'around 110 hp' but other sources give 90 to 130 hp depending on market and year, so it is not confirmed. In-game 100 lb-ft equals the 10A's torque (Wikipedia), not any 12A figure found.",
+  "notes": "Real 1973 power depends heavily on market and emissions tuning (90 hp federalised US in 1975 up to 130 PS Japan), so no single figure is claimed. 1973 Motor Sport tested the 10A: 0-60 'just over 10 s', quarter mile 17.5 s, 109 mph, 19.8 mpg, 60 L tank, 1,635 pounds De Luxe in the UK.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Grand_Familia",
+      "title": "Mazda Grand Familia (section: Rotary engine: Mazda Savanna/RX-3)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://silodrome.com/history-mazda-rx-3/",
+      "title": "The Mazda RX-3 - An Introduction",
+      "publisher": "Silodrome",
+      "type": "other"
+    },
+    {
+      "url": "https://barnfinds.com/nicest-one-left-1973-mazda-rx-3",
+      "title": "Nicest One Left? 1973 Mazda RX-3",
+      "publisher": "Barn Finds",
+      "type": "other"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/page/march-1973/36",
+      "title": "RX-3 - The wankel-engined Mazda (March 1973)",
+      "publisher": "Motor Sport Magazine archive",
+      "type": "archive"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

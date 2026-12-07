@@ -1,0 +1,195 @@
+{
+  "id": 192,
+  "name": "Ferrari F50 GT",
+  "year": 1996,
+  "make": "Ferrari",
+  "model": "F50 GT",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "Race derivative of the F50 for the BPR Global GT Series, co-developed with Dallara and Michelotto (Wikipedia). Never raced: Ferrari cancelled it. Six chassis were planned and three complete chassis (001-003) were sold. Not the F50 road car (separate record). Classified prototype because it was an unraced, cancelled development programme; it is not a production or race-entered car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Tuned version of the F50's Tipo F130B V12",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: engine 'tuned' to about 750 bhp; displacement of the GT version is not stated."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia: the GT's engine is a tuned version of the F50's V12."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Number not stated as such for the GT; not derived."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Displacement of the GT engine is not stated in the sources opened; the road car's 4,698 cc is not borrowed."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the GT in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 750,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: roughly 750 bhp (760 PS; 559 kW) at 10,500 rpm; claimed/approximate, single source."
+    },
+    "power_kw": {
+      "value": 559,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "10500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 520,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "about 520 N.m at 7,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 380,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "380 lb-ft at 7,500 rpm"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Weight is not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1996",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: a 1996 test was reported; cars sold afterwards. No build-year range given."
+    },
+    "units_built": {
+      "value": 3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Six chassis planned; three complete chassis (001, 002, 003) sold, bodies fitted to 002 and 003; remaining three tubs reportedly destroyed. Wikipedia gives no final count."
+    },
+    "body_style": {
+      "value": "fixed-roof coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: fixed roof, large rear wing, new front spoiler."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Developed with Dallara and Michelotto for the BPR Global GT Series, with a fixed roof, big rear wing and new front spoiler.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1996 test reportedly showed it was faster than the 333 SP prototype.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari cancelled the project after the BPR series folded and it objected to the FIA admitting homologation specials such as the Porsche 911 GT1; only three complete chassis were sold.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 750 hp matches Wikipedia's roughly 750 bhp and in-game 383 lb-ft is close to Wikipedia's 380 lb-ft; V12 and 4.7 L cannot be checked for the GT. In-game weight 2,002 lb (about 908 kg) is not confirmed by any source opened. Drivetrain and layout not checked.",
+  "notes": "Only one source (Wikipedia) was usable for the GT: searches surfaced only database pages, so everything is single_source. Several fields left null on purpose rather than borrowing the road car's values.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/F50_GT",
+      "title": "Ferrari F50 (F50 GT section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

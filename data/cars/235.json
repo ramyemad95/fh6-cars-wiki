@@ -1,0 +1,231 @@
+{
+  "id": 235,
+  "name": "Ford GT",
+  "year": 2005,
+  "make": "Ford",
+  "model": "GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation Ford GT (2005-2006 model years), a retro-styled homage to the GT40 built for Ford's centennial; 4,038 produced."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.4 L supercharged Ford Modular DOHC 32-valve V8, Eaton 2300 Lysholm screw-type supercharger",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "follows from V8"
+    },
+    "displacement_cc": {
+      "value": 5409,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo: 5409 cc; Wikipedia gives 5.4 L (329.5 cu in)."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel type."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 550 hp (410 kW; 558 PS) at 6,500 rpm; evo: 550bhp at 6,500 rpm."
+    },
+    "power_kw": {
+      "value": 410,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 678,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 500 lb-ft (678 N·m)."
+    },
+    "torque_lbft": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Peak at 4,500 rpm per Wikipedia; evo says 3,750 rpm (conflict on rpm only)."
+    },
+    "transmission": {
+      "value": "6-speed Ricardo manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 1581,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; Wikipedia 3,485 lb (1,581 kg); evo 1,583 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened (evo gives 0-62 mph 3.9 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver test, January 2004 (via Wikipedia); other magazines were slower."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 205 mph (Wikipedia gives 330 km/h)."
+    },
+    "production_years": {
+      "value": "2004-2006 (model years 2005-2006)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: June 2004 - September 2006."
+    },
+    "units_built": {
+      "value": 4038,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; evo also gives 4,038."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Designed by Camilo Pardo under J Mays; the left headlight cluster reads '100' for Ford's centenary (per the sources opened for Wikipedia).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The frame uses superplastic-formed aluminium with friction-stir-welded centre tunnel, and a 'ship-in-a-bottle' fuel tank.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A total of 346 Heritage Edition cars wore a Gulf Oil-inspired livery honouring the 1968-69 Le Mans wins.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Original MSRP was US$139,995 but some early cars sold for as much as US$100,000 over that.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and drivetrain match: in-game 550 hp / 500 lb-ft, RWD, mid engine, 6-speed match. In-game weight 3,390 lb is below the real curb weight of about 3,485 lb (1,581 kg).",
+  "notes": "Wikipedia read as HTML via curl; evo review via WebFetch. Ford press pages were not opened. The 'headlight reads 100' fact comes from the WebFetch summary of Wikipedia and was not independently re-checked in the raw text.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_GT",
+      "title": "Ford GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/13406/ford-gt-2005-2006-review-one-of-the-all-time-great-supercars",
+      "title": "Ford GT (2005-2006) review",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

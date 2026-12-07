@@ -1,0 +1,210 @@
+{
+  "id": 332,
+  "name": "Jeep JT",
+  "year": 2020,
+  "make": "Jeep",
+  "model": "Gladiator (JT)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Forza lists it as 'Jeep JT' (JT is the Gladiator's chassis code); earlier Forza titles called it Gladiator Rubicon. Per the fan-wiki text the game models the Rubicon trim with the 3.6 L V6 and 8-speed automatic, so the Rubicon is recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L Pentastar V6 (gasoline)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give '3.6 L' only; no exact cc found."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the aspiration in words; not recorded."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: gasoline Pentastar; the diesel (3.0 L EcoDiesel, 260 hp / 442 lb-ft) was a separate option (Motor1)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 285,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_kw": {
+      "value": 213,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 285 hp (213 kW; 289 PS). Motor1 gives 212 kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither source states the rpm."
+    },
+    "torque_nm": {
+      "value": 353,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "transmission": {
+      "value": "8-speed automatic (ZF 8HP); 6-speed manual also offered",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Game car uses the 8-speed automatic."
+    },
+    "drivetrain": {
+      "value": "4WD (Rock-Trac on Rubicon)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Rubicon: Rock-Trac with 4.0:1 low range, front and rear electric lockers. Wikipedia says part-time 4x4 is standard and full-time optional."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a 4,650-5,072 lb (2,109-2,301 kg) range for the whole Gladiator line; no Rubicon-specific figure found. Motor1 does not state weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives a 0-100 km/h time."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives a 0-60 mph time."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives a top speed."
+    },
+    "production_years": {
+      "value": "2019-present (production started April 2019; 2020 model year)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total production figure found (Rubicon Launch Edition was limited to 4,190 units)."
+    },
+    "body_style": {
+      "value": "4-door pickup (removable roof and doors)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2019 Rubicon Launch Edition was limited to 4,190 units with an MSRP of $62,310.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Rubicon gear: Rock-Trac 4.0:1 low range, electric front and rear lockers and an electronic sway-bar disconnect; approach/breakover/departure angles 43.6/20.3/26 degrees.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Built at the Toledo Complex in Ohio; the frame is 31 in longer and the wheelbase 19.4 in longer than the Wrangler four-door.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 285 hp, 260 lb-ft, V6 3.6 L, 8 gears and 4WD match. Game weight 5,073 lb sits at the very top of Wikipedia's 4,650-5,072 lb range for the Gladiator line (not a verified Rubicon figure). Game 0-60 7.05 s is game data; no real figure was found.",
+  "notes": "Trim (Rubicon) taken from the Forza wiki text, not a real-world source.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)",
+      "title": "Jeep Gladiator (JT)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/279521/2020-jeep-gladiator-debut/",
+      "title": "2020 Jeep Gladiator Debuts: Wrangler Truck With Off-Road Chops",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

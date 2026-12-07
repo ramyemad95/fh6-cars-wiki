@@ -1,0 +1,224 @@
+{
+  "id": 19,
+  "name": "Alfa Romeo Giulia Sprint GTA Stradale",
+  "year": 1965,
+  "make": "Alfa Romeo",
+  "model": "Giulia Sprint GTA Stradale",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Lightweight homologation version of the Giulia Sprint GT built with Autodelta; 500 GTA 1600s were built 1965-1968. 'Stradale' is the name later given to cars in factory (road) trim."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L (1,570 cc) inline-4, twin-ignition head, Weber 45DCOE carburettors",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Engine codes 00502/A or 00532/A (Wikipedia, Giulia Sprint GT article)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1570,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "bore x stroke 78 x 82 mm; base engine is called '1600' elsewhere"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "follows from carburettors (Weber 45DCOE) with no forced induction mentioned"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "follows from carburettors"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 113,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Stradale: 115 PS (85 kW; 113 hp) at 6,000 rpm, converted from 115 PS per Wikipedia. Corsa version: 164 PS at 7,800 rpm (table) or up to 170 PS."
+    },
+    "power_kw": {
+      "value": 85,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 142,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 3,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 105,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 142 N·m"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "weight_kg": {
+      "value": 820,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Stradale per Wikipedia table (mapping of the weight column to versions is unclear; unspecified kerb/dry). Design section gives about 740 kg dry for the 1600 GTA."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "top_speed_kmh": {
+      "value": 185,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Stradale (115 mph); racing version 220 km/h"
+    },
+    "production_years": {
+      "value": "1965-1969",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "RM Sotheby's: 500 GTA 1600s built 1965-1968, then 490 GTA 1300/GTAm cars"
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GTA 1600s for homologation, road and race"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "'A' in GTA stands for 'Alleggerita' (lightweight); outer panels are aluminium over thinner steel inner panels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Of the first 15 cars produced, only three were Stradale versions; six were Autodelta Works cars and six Corsa Autodelta-prepared.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia says practically all GTAs made were used in competition; unmodified factory-trim cars became known as 'GTA Stradale' though few were sold that way.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "500 GTA 1600s were built 1965-1968, followed by 490 GTA 1300 and GTAm derivatives.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 115 hp matches the quoted 115 PS (113 hp); 105 lb-ft matches 142 N·m; 1.6 L I4 matches; 115 mph top speed matches 185 km/h. In-game weight 1,676 lb (about 760 kg) is lighter than the 820 kg Stradale figure (closer to the ~740 kg dry figure). RWD and 5-speed gearbox are not sourced.",
+  "notes": "Transmission, drivetrain and engine position not stated in opened pages. Hagerty/Drouot pages were not opened. Corsa figures differ greatly from the Stradale.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTA",
+      "title": "Alfa Romeo GTA",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa21/lots/r0061-1965-alfa-romeo-giulia-sprint-gta-by-bertone",
+      "title": "1965 Alfa Romeo Giulia Sprint GTA by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_Sprint_GT",
+      "title": "Alfa Romeo Giulia Sprint GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

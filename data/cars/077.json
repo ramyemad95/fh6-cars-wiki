@@ -1,0 +1,239 @@
+{
+  "name": "BMW Z4 Roadster",
+  "year": 2019,
+  "make": "BMW",
+  "model": "Z4 Roadster (Z4 M40i)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation Z4 (G29), a soft-top roadster built by Magna Steyr in Graz and developed alongside the Toyota Supra. The in-game 382 hp / 369 lb-ft are the US-rated figures of the six-cylinder Z4 M40i, not the four-cylinder sDrive30i (255 hp)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L turbocharged inline-6 (B58)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW USA: B58 inline-six, 3.0 L; BMW also sells a 2.0 L four (sDrive30i), which is not this car."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 'B58 turbocharged I6'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened; no hybrid assistance is mentioned in them."
+    },
+    "power_hp": {
+      "value": 382,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US rating, 5,000-6,500 rpm. BMW global quotes 250 kW / 340 hp (metric) for the same engine in Europe; Motor1 quotes 335 hp for European models."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW's only kW figure opened (250 kW) is the European 340 PS rating, not the US 382 hp rating."
+    },
+    "power_rpm": {
+      "value": "5000-6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 369 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 369,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,600-4,500 rpm."
+    },
+    "transmission": {
+      "value": "8-speed automatic (Steptronic Sport, ZF 8HP)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": 1562,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Curb weight, converted from BMW USA's 3,443 lb for the M40i (sDrive30i 3,287 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure for the M40i found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA official figure for the M40i. At launch BMW had given 'under 4.4 s (estimated)' (via Motor1)."
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 155 mph, electronically limited; BMW USA claim."
+    },
+    "production_years": {
+      "value": "2018-2026",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: G29 production 2018-2026; US sales started spring 2019 (sDrive30i) and Q2 2019 (M40i) per BMW USA via Motor1."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Developed together with the fifth-generation Toyota Supra and shares the Toyota-BMW joint sports-car architecture; assembled by Magna Steyr in Graz, Austria.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Premiered at the Pebble Beach Concours d'Elegance on 23 August 2018 and returned the soft top to the Z-series.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The US-rated M40i makes 382 hp, 42 hp more than the 340 hp BMW quotes for the same engine in Europe.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 382 hp and 369 lb-ft match the US Z4 M40i rating exactly (so this is the M40i, not the sDrive30i); RWD, front I6 3.0 L turbo and 8 gears match. In-game weight 3,252 lb is lighter than BMW's 3,443 lb M40i curb weight (closer to the sDrive30i's 3,287 lb). In-game 0-60 4.295 s is slower than BMW's 3.9 s claim; in-game top speed 182.6 mph is well above the real 155 mph limiter.",
+  "notes": "US-market M40i specs. BMW's global release gives 340 hp (250 kW) for the European version; Europe also offered the 2.0 L sDrive30i (255 hp US).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-z4",
+      "title": "The new BMW Z4 (BMW USA; updated with official 0-60 and curb weight)",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/news/266562/2019-bmw-z4-technical-specifications/",
+      "title": "2019 BMW Z4 technical specifications",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-z4_20260722124243045",
+      "title": "The new BMW Z4 (global release)",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_Z4_(G29)",
+      "title": "BMW Z4 (G29) (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/263355/2019-bmw-z4-debut/",
+      "title": "2019 BMW Z4 debut",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "id": 77,
+  "researched_on": "2026-12-07"
+}

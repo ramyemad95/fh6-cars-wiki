@@ -1,0 +1,244 @@
+{
+  "id": 29,
+  "name": "Aston Martin DBX",
+  "year": 2021,
+  "make": "Aston Martin",
+  "model": "DBX",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Aston Martin's first SUV, launched 2020 and built at the new St Athan, Wales plant. The game car is the original V8 DBX (not the later DBX707, DBX S or China-only inline-six)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbocharged V8 (Mercedes-AMG M177 based)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: '4.0-litre V8 Twin Turbo'; M177 code from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: 'Engine capacity: 3,982cm³'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Petrol is not stated in any opened source (engine described only as twin-turbo V8)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric drive mentioned in the sources; not applicable to this V8 model."
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Aston Martin: 550PS (542bhp / 405kW) @ 6,500 rpm; Motor1: 542 hp. bhp figure is the PS figure converted."
+    },
+    "power_kw": {
+      "value": 405,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin spec table."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: 700Nm @ 2,200-5,000 rpm; Wikipedia also 700 Nm."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Aston Martin: 516 lb ft; Motor1: 516 lb-ft."
+    },
+    "transmission": {
+      "value": "9-speed automatic (Mercedes 9G-Tronic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Name 9G-Tronic from Wikipedia."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: all-wheel drive with active differentials."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox layout: front-engine, four-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 2245,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Kerb weight (DIN) per Aston Martin: 2,245 kg (4,940 lb); Motor1 quotes 4,940 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: 0-62 mph (0-100 km/h) in 4.5 s; claimed."
+    },
+    "zero_60_mph_s": {
+      "value": 4.3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Aston Martin: 0-60 mph in 4.3 s (claimed); Motor1 also 4.3 s."
+    },
+    "top_speed_kmh": {
+      "value": 291,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: 181 mph / 291 km/h (claimed); Wikipedia lists 292 km/h (CAR Magazine)."
+    },
+    "production_years": {
+      "value": "2020-present (standard V8 DBX dropped for 2025 model year; DBX707 continues)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: July 2020-present."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Annual sales given in Wikipedia (FY2020 1,516 ... FY2025 1,717, all DBX variants combined, per Aston Martin annual reports); no per-variant total found."
+    },
+    "body_style": {
+      "value": "5-door luxury crossover SUV (swan-hinged doors)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The DBX is the first Aston Martin SUV and the first car made at the company's new St Athan, Wales facility.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "In 2021 the DBX became an official Formula One Medical Car; from the 2023 season the DBX707 replaced it.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "It uses swan-hinged doors and the largest front grille ever fitted to an Aston Martin.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 543 hp / 516 lb-ft / AWD / V8 twin-turbo / 9 gears matches real (542 bhp, 516 lb-ft). In-game weight 4,949 lb vs Aston Martin kerb 4,940 lb (2,245 kg): essentially equal. In-game top speed 178.4 mph is below the claimed 181 mph.",
+  "notes": "Variant: original 2020-21 V8 DBX, 550 PS. Aston Martin quotes 0-60 4.3 s and 0-62 4.5 s. Wikipedia quotes 550 PS / 700 Nm and 292 km/h top speed; Aston Martin 291 km/h.",
+  "sources": [
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2020/7/23/aston-martin-unveils-dbx-an-suv-with-the-soul-of-a-sports-car",
+      "title": "Aston Martin unveils DBX, an SUV with the soul of a sports car (23 Jul 2020)",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBX",
+      "title": "Aston Martin DBX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/383278/2021-aston-martin-dbx-debuts/",
+      "title": "2021 Aston Martin DBX Debuts With 542-HP V8, $192,986 Starting Price",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

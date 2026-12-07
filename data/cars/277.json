@@ -1,0 +1,241 @@
+{
+  "id": 277,
+  "name": "Gordon Murray Automotive T.50",
+  "year": 2022,
+  "make": "Gordon Murray Automotive",
+  "model": "T.50",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "100-car production run, built early 2023 to July 2025 (Top Gear). Announced 2020, first revealed as a successor in spirit to the McLaren F1. The track-only T.50s Niki Lauda (25 cars) is a separate variant, not the road car in the game."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Cosworth-built 3.994 L naturally aspirated 65-degree V12, 12,100 rpm redline",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3994,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": "48 V integrated starter-generator and 11 hp rear fan motor only; no hybrid propulsion",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Top Gear: 'No e-motor assistance'."
+    },
+    "power_hp": {
+      "value": 654,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0,
+        2
+      ],
+      "note": "evo spec table 654 bhp @ 11,500 rpm (= 663 PS, converted); evo text and Top Gear quote 664 'bhp' (PS); Car and Driver 661 hp @ 11,000 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "11,500",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "evo; Car and Driver gives 11,000."
+    },
+    "torque_nm": {
+      "value": 467,
+      "confidence": "conflicting",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia/evo reveal figure 467 Nm (345 lb-ft @ 9,000) - converted from evo's 345 lb-ft; Car and Driver/Top Gear 353 lb-ft @ 8,000."
+    },
+    "torque_lbft": {
+      "value": 345,
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "evo 345 lb-ft @ 9,000 rpm; Car and Driver and Top Gear 353 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed manual (Xtrac)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 997,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "Top Gear 'kerb weight of 997kg'; evo 987 kg kerb (986 kg target); Car and Driver est. 2,400 lb (1,089 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver estimate (not tested)."
+    },
+    "top_speed_kmh": {
+      "value": 364,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 226 mph; C/D estimate; Top Gear also quotes 226 mph."
+    },
+    "production_years": {
+      "value": "2023-2025",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Top Gear: 100-car run began early 2023, ending July 2025."
+    },
+    "units_built": {
+      "value": 100,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "body_style": {
+      "value": "2-door coupe, 3 seats (central driver)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Central driving seat with a passenger either side, like the McLaren F1; the rear fan allows a steeper diffuser angle without stalling the air.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The V12 revs to 12,100 rpm and weighs about 178 kg (evo); each engine takes roughly 140 hours to build by hand (Car and Driver).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Priced from 2.36 million GBP before taxes (evo); all 100 cars were sold out since the 2020 announcement (Car and Driver).",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close match. In-game 655 hp equals 663 PS (654 hp) and sits between the sources' 654 and 661 hp; 344 lb-ft matches the 345 lb-ft (467 Nm) figure (C/D/Top Gear say 353); RWD matches. In-game weight 2,242 lb (1,017 kg) is a little above the 997 kg kerb figure. Game year 2022 vs production from 2023.",
+  "notes": "Gordon Murray's own press page could not be opened; Wikipedia's 663 PS / 467 Nm are the reveal figures citing evo. Power and torque flagged 'conflicting' because sources mix PS and bhp. Fuel type not stated in opened sources, left null.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a62884601/2025-gordon-murray-automotive-t50-first-ride/",
+      "title": "2025 Gordon Murray T.50 Returns to Center",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/news/22743/gordon-murray-automotive-t50-revealed-the-real-mclaren-f1-successor",
+      "title": "GMA T.50 enters production - Gordon Murray signs off 12,100rpm supercar",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercars/a-moment-silence-please-production-gma-t50-ending-july",
+      "title": "A moment of silence, please: production of the GMA T.50 is ending in July",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_T.50",
+      "title": "Gordon Murray Automotive T.50",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

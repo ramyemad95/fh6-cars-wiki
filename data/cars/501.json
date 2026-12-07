@@ -1,0 +1,240 @@
+{
+  "id": 501,
+  "name": "Nissan Skyline GT-R",
+  "year": 1992,
+  "make": "Nissan",
+  "model": "Skyline GT-R (BNR32)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard BNR32 (R32) Skyline GT-R, JDM; the game's 1992 car is the base GT-R, not the V-Spec. Production ran 1989-1994."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "RB26DETT 2.6 L (2,568 cc) in-line 6, DOHC, twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2568,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 280 PS (206 kW) at 6,800 rpm; Wikipedia also gives 276 hp"
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 353,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "36 kgm at 4,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 353 N·m (260 lb-ft)"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "ATTESA E-TS"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1430,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; V-Spec was 1,480 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1989-1994",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Nissan: GT-R launched August 1989; production ceased November 1994"
+    },
+    "units_built": {
+      "value": 43937,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "all R32 GT-R variants"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The R32 GT-R won all 29 races it entered in the Japan Touring Car Championship, taking the title every year 1990-1993.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Its ATTESA E-TS torque-split 4WD and RB26DETT revived the GT-R name after a 16-year absence.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Production of 43,937 ended in November 1994.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match (276 hp / 260 lb-ft = 280 PS / 353 N·m). AWD, 5-speed, front engine match. Game weight 3,263 lb equals the V-Spec's 1,480 kg, not the base car's 1,430 kg (3,153 lb).",
+  "notes": "Nissan's page is titled '1989: BNR32' base GT-R; no separate 1992 base-car page was used. 0-60 and top speed not found in sources opened.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/skyline_gt-r_1989.html",
+      "title": "Nissan Skyline GT-R (1989: BNR32), No.210",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_(R32)",
+      "title": "Nissan Skyline (R32)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

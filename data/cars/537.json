@@ -1,0 +1,189 @@
+{
+  "id": 537,
+  "name": "Pontiac Firebird Trans Am",
+  "year": 1977,
+  "make": "Pontiac",
+  "model": "Firebird Trans Am",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1977 model year of the second-generation Pontiac Firebird Trans Am. The Forza car wears the black-and-gold Special Edition look (Y82 appearance package) made famous by Smokey and the Bandit; Wikipedia describes the Y82 option as the black and gold decals, gold wheels and trim package."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Pontiac V8, 6.6 L (400 cu in) in the Trans Am; the 1977 Trans Am was offered with three 6.6 L V8s (Pontiac L78 400, Pontiac W72 400 'T/A 6.6', Oldsmobile L80 403)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Which of the three the Y82 Special Edition car carried is not stated in the source."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source gives 400 cu in / 6.6 L (403 cu in for the Oldsmobile engine), not cc; not converted."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced fact that the engines were fed by a Rochester Quadrajet four-barrel carburetor with no forced induction mentioned (turbo only appears from 1980)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced fact that the engine uses a carburetor (Rochester Quadrajet)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; not an electrified car."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives a range for the 1977 Trans Am: 180 hp for the standard L78 400, 200 bhp (203 PS, 149 kW) @ 3,600 rpm for the optional W72 400 'T/A 6.6'; the L80 403 figure is not stated. No source opened states which engine the Special Edition modelled in game has, so no single value is recorded."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Range only: W72 400 is 325 lb-ft @ 2,400 rpm (441 N-m) per Wikipedia; torque for the L78 and L80 is not stated, and the in-game car's engine is not stated."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the 1977 Trans Am in the source opened (Wikipedia mentions options only for other years)."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1977 model year (second-generation Firebird: see source)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes the 1977 Firebird as a facelift with four rectangular headlamps."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (T-tops are mentioned as an option)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1977 Trans Am Y82 Special Edition gained its fame from its film debut in Smokey and the Bandit, which Wikipedia says drove a sharp increase in Firebird sales in the following years.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The optional W72 400 was badged 'T/A 6.6': Pontiac fitted a tuned 800 cfm Rochester Quadrajet and rated it at 200 bhp and 325 lb-ft, against 180 hp for the regular '6.6 Litre' 400.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "From mid-1977 GM began sourcing other V8s for Firebirds, and the Trans Am gained the Oldsmobile-built L80 403 as a third engine option.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot be matched exactly. The game's 201 hp / 325 lb-ft / 6.6 L V8 / 4 gears equals the optional W72 'T/A 6.6' (200 bhp, 325 lb-ft) as stated by Wikipedia, but no source opened says the Special Edition car modelled in game had the W72, and Wikipedia lists three engines for the 1977 Trans Am, so real power and torque are left null. RWD is the game's value; no source opened states the drivetrain.",
+  "notes": "Only one source was usable: Hagerty, Barrett-Jackson and Brightwells returned 403 to automated fetches; the RM Sotheby's lot page opened gave no power figures. All values are therefore single_source (Wikipedia) or null. The game description itself (official Forza text) calls it the 1977 black-and-gold Trans Am.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac_Firebird",
+      "title": "Pontiac Firebird",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,207 @@
+{
+  "id": 134,
+  "name": "Citroën Ami",
+  "year": 2025,
+  "make": "Citroën",
+  "model": "Ami",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real electric quadricycle (Citroën Ami). Figures are from Citroën's French spec sheet (earlier edition, 5.5 kWh) and Wikipedia; 2025 Phase II revisions not confirmed."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "single electric motor, 6 kW",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "fuel_or_energy": {
+      "value": "electric",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "5.5 kWh battery stated"
+    },
+    "electric": {
+      "value": "1 motor, 6 kW; 5.5 kWh battery; 75 km WMTC range",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 8.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 6 kW (Wikipedia also gives 8.0 hp / 8.2 PS)"
+    },
+    "power_kw": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sheet gives only wheel torque (625 Nm); motor torque not stated"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "single-speed with D/N/R selector",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-motor, front-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 471,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Citroën sheet: unladen incl. battery 471 kg; Wikipedia 485 kg (1,069 lb) with 5.5 kWh battery"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 45,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "limited as a quadricycle (about 28 mph)"
+    },
+    "production_years": {
+      "value": "2020-present",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door quadricycle",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Top speed is limited to 45 km/h and Citroën quotes 0-45 km/h in 10 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built at Stellantis Kenitra, Morocco; about 65,000 sold as of October 2024.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "8 hp matches (6 kW). Top speed 28.5 mph matches 45 km/h limit. FWD matches. Game 1,065 lb (483 kg) vs 471/485 kg. 29 lb-ft torque not verifiable.",
+  "notes": "0-45 km/h in 10 s is the only acceleration figure; 0-100 and 0-60 not applicable. Sheet is an older edition. Citroën 'Couple à la roue 625 Nm' is wheel torque.",
+  "sources": [
+    {
+      "url": "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/ami/0617_2_2206151_CT_AMI_FR.pdf",
+      "title": "Citroën AMI fiche technique",
+      "publisher": "Citroën",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Ami_(electric_vehicle)",
+      "title": "Citroën Ami (electric vehicle)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

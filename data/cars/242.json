@@ -1,0 +1,259 @@
+{
+  "id": 242,
+  "name": "Ford Mustang SVT Cobra R",
+  "year": 1993,
+  "make": "Ford",
+  "model": "Mustang SVT Cobra R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The first SVT Cobra R: a ~107-unit, race-oriented special on the Fox-body (third-generation) Mustang, all Vibrant Red. Not the 2000 Cobra R (5.4 L, id 239) or the 1995 Cobra R (5.8 L)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L (302 cu in) OHV 16-valve Windsor V8, same as the standard 1993 SVT Cobra (GT-40 heads and intake)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: Cobra R used the same engine as the regular Cobra. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 4942,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio 4,942 cc; Wikipedia and MustangSpecs give 302 cu in (4.9/5.0 L) only."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from carfolio's 'naturally aspirated petrol' engine type."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 235,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "235 hp (238 PS / 175 kW) @ 4,600 rpm, SAE net. Same as standard Cobra; no extra power. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "power_kw": {
+      "value": 175,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 175 kW."
+    },
+    "power_rpm": {
+      "value": "4600",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "torque_nm": {
+      "value": 380,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio lists 380 Nm (280 lb-ft)."
+    },
+    "torque_lbft": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 4,000 rpm. Wikipedia's third-generation article gives 285 lb-ft for the base 1993 Cobra; the Cobra R pages and two other sources say 280. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio; Wikipedia says the Cobra used an upgraded Borg-Warner T-5."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1401,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb; converted from MustangSpecs' 3,089 lb. Wikipedia says the deletions saved 450 lb (partly offset by competition hardware)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 5.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SVT's figure per Wikipedia; also listed by carfolio and MustangSpecs. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from SVT's stated 140 mph."
+    },
+    "production_years": {
+      "value": "1993 (model year only)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": 107,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "107 per Wikipedia, Carfolio and MustangSpecs; Car and Driver (2000 article) says 109."
+    },
+    "body_style": {
+      "value": "2-door hatchback coupé",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Carfolio: 2-door coupé; MustangSpecs: 3-door hatchback (counting the hatch)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only about 107 were built, all Vibrant Red, with no radio, air conditioning, fog lights, rear seat or sound deadening.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The Cobra R used the same 235 hp 5.0 L as the regular Cobra; the changes were Koni adjustable dampers, stiffer Eibach springs, 13-inch front vented brakes, and oil and power-steering coolers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ford announced it on April 7, 1993 as a 'best of the last' send-off for the Fox-body Mustang.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Several raced in IMSA's Firestone Grand Sport series and SCCA World Challenge Class B.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch in labels only. In-game 235 hp matches the real 235 hp; in-game 280 lb-ft matches. In-game displacement is listed as 4.9 L (real: 5.0 L / 302 cu in, 4,942 cc). RWD and 5-speed match. In-game weight 3,125 lb is about 36 lb above MustangSpecs' 3,089 lb curb. In-game 0-60 is blank in the baseline; SVT claimed 5.7 s.",
+  "notes": "US market. MustangSpecs is a non-manufacturer enthusiast site (type 'other'). Unit count conflicts: 107 vs 109.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_SVT_Cobra",
+      "title": "Ford Mustang SVT Cobra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carfolio.com/ford-mustang-svt-cobra-r-637538",
+      "title": "1993 Ford Mustang SVT Cobra R: detailed specifications, performance and economy data",
+      "publisher": "Carfolio",
+      "type": "database"
+    },
+    {
+      "url": "https://www.mustangspecs.com/1993-ford-mustang-svt-cobra-r/",
+      "title": "1993 Ford Mustang SVT Cobra R: Ultimate Guide",
+      "publisher": "MustangSpecs",
+      "type": "other"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a15140269/ford-svt-mustang-cobra-r-road-test/",
+      "title": "Tested: 2000 Ford SVT Mustang Cobra R Is a Bright Red Rocket Ship",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

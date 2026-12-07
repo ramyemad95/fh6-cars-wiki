@@ -1,0 +1,231 @@
+{
+  "id": 380,
+  "name": "Lexus RC F",
+  "year": 2015,
+  "make": "Lexus",
+  "model": "RC F",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Performance version of the Lexus RC coupe, shown at the 2014 Detroit show; figures are for the US-market 2015 model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L 2UR-GSE V8, runs on the Atkinson cycle at cruising speeds",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4969,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 4,969 cc."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lexus pages opened say '5.0-liter V8' but do not say 'naturally aspirated'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid system on the RC F pages opened."
+    },
+    "power_hp": {
+      "value": 467,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Up 51 hp (Lexus). Wikipedia also gives 473 PS / 348 kW."
+    },
+    "power_kw": {
+      "value": 348,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "7100",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 467 bhp at 7,100 rpm. Lexus says only that the engine revs to 7,100 rpm."
+    },
+    "torque_nm": {
+      "value": 527,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 527 N.m."
+    },
+    "torque_lbft": {
+      "value": 389,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 389 lb-ft at 4,800-5,600 rpm. The Lexus pages I opened give no torque figure."
+    },
+    "transmission": {
+      "value": "8-speed Sports Direct Shift (SPDS) automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Jan 2014 release: 'Rear Wheel Drive'."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Re-checked: Lexus pressroom spec table (Jan 2014 reveal) lists only 'Targets less than 3,968 lbs.'; the Sep 2014 and 2016 releases give no weight. Left null (target, not a measured figure)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lexus gave no figure; only that it targeted faster than the IS F."
+    },
+    "top_speed_kmh": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from an estimated 168 mph (electronically limited), a Jan 2014 pre-production estimate."
+    },
+    "production_years": {
+      "value": "2014-2025",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: US sales began November 2014 as a 2015 model; RC and RC F production ended November 2025."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production total found."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lexus raised the V8's output by 51 hp over the earlier version of the engine to 467 hp, and it revs to 7,100 rpm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "An optional electronically controlled Torque Vectoring Differential sends torque to each rear wheel.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "RC F carbon-fibre option parts were made at the Aichi plant after LFA production ended (Wikipedia).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The RC F GT3 racer won the 2023 IMSA GTD Pro Manufacturers' title (Wikipedia).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 467 hp and 8 gears and RWD match Lexus. Game torque 388 lb-ft is 1 lb-ft under Wikipedia's 389 (single source). Game weight 3,957 lb is just under Lexus's 'less than 3,968 lb' target, but no confirmed figure exists in my sources. Game top speed of 183 mph exceeds Lexus's estimated 168 mph limited speed.",
+  "notes": "Torque rests on Wikipedia alone because the Lexus pages opened (sept 2014 product news, 2016 release, Jan 2014 reveal) give no torque figure; the Jan 2014 reveal's 450 hp+/383 lb-ft+ were pre-production estimates.",
+  "sources": [
+    {
+      "url": "https://pressroom.lexus.com/2015-lexus-rc-f-product-news/",
+      "title": "The F Strikes Again: Lexus Unleashes the 2015 RC F, A 467 hp Firestorm on Forged Alloy Wheels (4 Sep 2014)",
+      "publisher": "Lexus USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://pressroom.lexus.com/releases/2016+lexus+rc+f+track.htm",
+      "title": "2016 Lexus RC F Effortlessly Rumbles the Street... (RC F release)",
+      "publisher": "Lexus USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.lexus.com/2014-naias-lexus-rc-f-coupe-elevates-driving-experience/",
+      "title": "Faster, Sharper, Lower, Wider: All-New Lexus RC F (Jan 2014 reveal)",
+      "publisher": "Lexus USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus_RC",
+      "title": "Lexus RC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,248 @@
+{
+  "id": 11,
+  "name": "Alfa Romeo 4C",
+  "year": 2014,
+  "make": "Alfa Romeo",
+  "model": "4C",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Mid-engined, carbon-fibre-tub sports car built at Maserati's Modena plant; coupe 2013-2019, Spider 2015-2020 (Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.75 L (1750 TBi) turbocharged all-aluminium direct-injection inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 1742,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: \"1750 cc turbo petrol engine with direct injection\" (reviewer fix)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 237,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 240 PS (177 kW; 237 hp) at 6,000 rpm; Autozine lists 240 hp at 6,000 rpm (the PS figure). Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "power_kw": {
+      "value": 177,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 350 N-m at 2,100-3,750 rpm"
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Autozine: 258 lb-ft at 2,200-4,250 rpm; Wikipedia 258 lb-ft Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "transmission": {
+      "value": "6-speed dual dry-clutch (TCT)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "rear mid-engine Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "weight_kg": {
+      "value": 895,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "dry weight (Alfa claim, Autozine and Auto Express); wet 925 kg per Autozine; Wikipedia coupe curb 940 kg EU / 1,118 kg US. In-game 2,072 lb = ~940 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Alfa claim per Wikipedia"
+    },
+    "zero_60_mph_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test as reported by Autozine; Alfa claim 4.3 s. 0-100 mph 10.7 s (C&D, via Autozine)"
+    },
+    "top_speed_kmh": {
+      "value": 258,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; 160 mph Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "production_years": {
+      "value": "coupe 2013-2019 (Spider 2015-2020)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 9,117 but flags it as needing a citation; not used"
+    },
+    "body_style": {
+      "value": "2-door coupe (also Spider roadster)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Central carbon-fibre monocoque weighs 65 kg, with aluminium front and rear subframes; total chassis weight 107 kg.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Quoted dry weight 895 kg (925 kg wet).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "First mass-produced Alfa Romeo sold in the US since the 164 sedan in 1995; launched in the US at the 2014 New York Auto Show.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built at Maserati's plant in Modena and has no power steering.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 240 hp is the metric (PS) figure; real SAE hp is 237. In-game torque 238 lb-ft differs from real 258 lb-ft. Mid-engine RWD and 6-speed match. In-game weight 2,072 lb matches Wikipedia's EU curb 940 kg (2,070 lb); US-spec curb 1,118 kg.",
+  "notes": "Variants differ: EU curb ~940 kg vs US 1,118 kg (extra crash bracing). Nurburgring 8:04 (Quattroruote, per Wikipedia). Autoblog and Stellantis pages were inaccessible. Wikipedia sole source for kW, Nm, 0-100.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_4C",
+      "title": "Alfa Romeo 4C",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autozine.org/Archive/Alfa/old/4C.html",
+      "title": "Alfa Romeo 4C",
+      "publisher": "Autozine",
+      "type": "database"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/alfa-romeo/4c/64376/alfa-romeo-4c-weighs-just-895kg-pictures",
+      "title": "Alfa Romeo 4C weighs just 895kg",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

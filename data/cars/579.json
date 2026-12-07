@@ -1,0 +1,238 @@
+{
+  "id": 579,
+  "name": "Renault Sport Spider",
+  "year": 1998,
+  "make": "Renault",
+  "model": "Sport Spider",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Lightweight mid-engined roadster built in Dieppe at the Alpine factory, 1996-1999, the first road car badged Renault Sport; also the basis of a one-make race series. The in-game 2,127 lb (965 kg) matches the full-windscreen version; the early aeroscreen/wind-deflector car is lighter."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L naturally aspirated 16-valve inline-4 (F7R), transverse, shared with the Clio Williams",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 148,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 150 PS (Wikipedia: 150 PS (110 kW; 148 hp)); evo quotes 148bhp at 6000rpm. Race version 193 bhp is not used."
+    },
+    "power_kw": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from evo 136 lb-ft @ 4500 rpm. Wikipedia lists 184.4 Nm only for the race specification, so not used as road-car evidence."
+    },
+    "torque_lbft": {
+      "value": 136,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo road-car spec: 136lb ft @ 4500rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 965,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "windscreen version per Wikipedia (930 kg for the wind-deflector version; in-game 2,127 lb = 965 kg). evo lists 930 kg for the windscreen UK car, so sources disagree."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo: 0-62mph 6.5 s (claimed)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 211,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from evo 131 mph."
+    },
+    "production_years": {
+      "value": "1996-1999",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 1640,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: approximately 1,640 road cars plus around 80 race-only; evo: 1,685 built 1996-1999."
+    },
+    "body_style": {
+      "value": "2-door roadster, no roof (scissor doors)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Spider was the first road car badged Renault Sport.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Early left-hand-drive cars had an aeroscreen like the race cars; a full glass windscreen with wiper became available in 1997 and the UK only received the windscreen version (evo: all 96 UK cars).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Jason Plato won 11 of 14 races in the first UK Spider Cup season; in 1999 Andy Priaulx won all 13 races.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The aluminium chassis carries a plastic composite body, and the engine and gearbox are mounted on an oscillating hinge to cut vibration.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match: in-game 145 hp vs 148 hp (150 PS); 137 lb-ft vs 136 lb-ft; 5-speed, mid engine and RWD match. Weight 2,127 lb equals the 965 kg windscreen version.",
+  "notes": "The brief asked about windscreen vs saute-vent: Wikipedia says 965 kg (windscreen) vs 930 kg (deflector), the game weight corresponds to the windscreen car. evo disagrees (930 kg for a windscreen car). Wikipedia text on 0-100/top speed refers only to the race car and was not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_Sport_Spider",
+      "title": "Renault Sport Spider",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/renault/13382/renault-sport-spider",
+      "title": "Renault Sport Spider (1996-1999) review",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

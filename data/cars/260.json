@@ -1,0 +1,207 @@
+{
+  "id": 260,
+  "name": "Formula Drift #91 BMW M2",
+  "year": 2020,
+  "make": "BMW",
+  "model": "M2 (Drift Force #91 Formula Drift car)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Formula Drift competition car: a BMW 2 Series (F22) 'Eurofighter' built by Latvian tuner HGK Motorsport with a V8 swap; entered as #91 by team Drift Force (driver Yves Meyer, rounds 1-4 of 2020, Achilles tyres). Not a production BMW."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Mast Motorsports RHS466 V8 (HGK Eurofighter build, 2017 press); BMW straight-six removed",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Top Gear and Jalopnik describe the HGK Eurofighter M2 as Mast RHS466 V8-powered. These 2016-17 articles describe HGK's car; no source opened ties the 2020 Meyer car's engine to this build, though Wikipedia lists the #91 as a BMW F22."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "V8 stated."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 820,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Builder claim for the HGK Eurofighter: Top Gear '820bhp at 7,000rpm'; Jalopnik '820 horsepower at 7,000 RPM'. Jalopnik cites Speedhunters, so not independent. Whether Meyer's 2020 car made the same is not stated."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "five-speed sequential (Samsonas)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Top Gear, HGK Eurofighter."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1200,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Top Gear: 'apparently weights just 1,200kg'; unspecified type; HGK Eurofighter car."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "HGK's M2 Eurofighter is mostly Kevlar and carbon fibre, with a handbuilt Mast Motorsports RHS466 V8 making a claimed 820 bhp at 7,000 rpm.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "It was the 2016-17 Latvian HGK Motorsport build; Top Gear says HGK stripped the car back to bare metal on buying it.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia's 2020 Formula D season roster lists Drift Force's #91 BMW F22 on Achilles tyres, driven by Yves Meyer in rounds 1-4.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial. In-game 822 hp is close to the 820 hp claimed for the HGK Eurofighter (Top Gear / Jalopnik). In-game 6.2 L LS7 V8 differs from the real engine named in the sources, a Mast Motorsports RHS466 V8 (displacement not read from an opened page). In-game 6-speed vs. real five-speed sequential; in-game 2,849 lb (~1,292 kg) vs. 1,200 kg quoted by Top Gear. Torque and drivetrain not stated in the opened sources.",
+  "notes": "Classified race (competition drift car). Only the 2016-17 HGK Eurofighter build was found in opened sources; no opened page documents the specific 2020 Yves Meyer car's engine or power, so figures apply to HGK's M2 and may differ from Meyer's car. Aspiration and engine position left null (not stated in words). Torque (678 lb-ft appeared in a search snippet only), displacement and fuel left null.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2020_Formula_D_season",
+      "title": "2020 Formula D season",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/motorsport/look-kevlar-bodied-820bhp-bmw-2-series-drift-car",
+      "title": "Look at this Kevlar-bodied, 820bhp BMW 2 Series drift car",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.jalopnik.com/watch-this-all-kevlar-and-carbon-bmw-m2-shred-tires-wit-1795024096/",
+      "title": "Watch This All-Kevlar-And-Carbon BMW M2 Shred Tires With An American V8",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

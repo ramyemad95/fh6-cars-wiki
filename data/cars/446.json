@@ -1,0 +1,252 @@
+{
+  "id": 446,
+  "name": "Mercedes-Benz C 63 AMG Coupé Black Series",
+  "year": 2012,
+  "make": "Mercedes-Benz",
+  "model": "C 63 AMG Coupé Black Series",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused W204 C 63 AMG Coupé Black Series, coupé only, sold out per Autoblog in June 2012; roughly 800 units produced per Wikipedia."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L (6,208 cc) naturally aspirated M156 V8, modified for the Black Series",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From V8."
+    },
+    "displacement_cc": {
+      "value": 6208,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Drive: 6.2-liter V8; no forced induction mentioned in any source. Single explicit source."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo: '6208cc V8, petrol'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid/electric system."
+    },
+    "power_hp": {
+      "value": 510,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 517 PS (380 kW; 510 bhp) @ 6800 rpm; evo and The Drive: 510 @ 6800."
+    },
+    "power_kw": {
+      "value": 380,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 620,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 620 N-m (457 lb-ft)."
+    },
+    "torque_lbft": {
+      "value": 457,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 5200 rpm (evo, The Drive); Wikipedia text says 5,000 rpm."
+    },
+    "transmission": {
+      "value": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1710,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo: kerbweight 1710 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 4.2 s 0-100; evo claims 4.2 s on standard tyres (3.8-3.9 s with optional Dunlop tyres)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.2,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Drive."
+    },
+    "top_speed_kmh": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Wikipedia 300 km/h; evo and Autoblog 186 mph (=300 km/h)."
+    },
+    "production_years": {
+      "value": "2011-2013",
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia section heading says 2011-2013, its tables say 2011-2015; evo review titled 2012-2013."
+    },
+    "units_built": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: initially planned 650, 800 produced; the sentence is in a Japan-market paragraph so may refer to the total or that market."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mercedes initially planned only 650 units but produced 800 after strong sales.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Autoblog reported in June 2012 that the entire C63 AMG Black Series coupe run had sold out in Europe; it quoted 4.0 s to 60 mph and 186 mph top speed.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Black Series features include adjustable KW coilover suspension, a rear differential lock and Dunlop track tyres.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "evo gave a claimed 0-62 mph of 3.8 s with the optional tyres, price from GBP100,000.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 510 hp / 457 lb-ft / RWD / front NA V8 match real values. In-game 3854 lb (~1748 kg) is ~38 kg above evo's 1710 kg kerb weight. In-game 0-60 4.26 s agrees with 4.2 s.",
+  "notes": "Press 0-60 numbers vary (Autoblog 'four seconds flat', The Drive 4.2).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)",
+      "title": "Mercedes-Benz C-Class (W204)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/coupes/205759/mercedes-c63-amg-black-series-review-w204-2012-2013",
+      "title": "Mercedes C63 AMG Black Series review (W204, 2012-2013)",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/car-reviews/2012-mercedes-benz-c63-amg-black-series-review-features-price",
+      "title": "2012 Mercedes-Benz C63 AMG Black Series review, features, price",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2013/http://www.autoblog.com/2012/06/18/mercedes-benz-sells-out-of-c63-amg-black-series-coupes/",
+      "title": "Mercedes-Benz sells out of C63 AMG Black Series coupes (archived copy)",
+      "publisher": "Autoblog",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

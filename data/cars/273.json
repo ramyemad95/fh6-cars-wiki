@@ -1,0 +1,230 @@
+{
+  "id": 273,
+  "name": "GMC HUMMER EV Pickup",
+  "year": 2022,
+  "make": "GMC",
+  "model": "HUMMER EV Pickup",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 2022 model year Hummer EV Pickup was sold only as the Edition 1 (three motors, Extreme Off-Road package), so the in-game 2022 truck is taken to be the Edition 1. The game does not name the trim; this is an inference from the model year (Wikipedia: Edition 1 was the sole model available in the first year)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3 permanent-magnet synchronous AC electric motors (1 front, 2 rear), liquid-cooled lithium-ion battery 205.0 kWh (C/D)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists the 24-module Ultium pack as 246.8 kWh total / 212.7 kWh usable; C/D lists 205.0 kWh for its test truck. Sources differ on capacity."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": "none (electric)",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Battery-electric: Car and Driver lists motors and a battery pack, no combustion engine."
+    },
+    "fuel_or_energy": {
+      "value": "electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM: Ultium Platform EV; C/D: lithium-ion battery pack."
+    },
+    "electric": {
+      "value": "Front motor + 2 rear motors (3 total), permanent-magnet synchronous AC; 205.0 kWh liquid-cooled Li-ion; 11.5 kW onboard charger (C/D)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 246.8/212.7 kWh total/usable for the 24-module pack."
+    },
+    "power_hp": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "GM-estimated 'up to 1,000 hp' (GM press release); C/D lists combined power 1000 hp. An estimate, not a measured figure. In-game 1026 hp is not a real figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 1627,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 1200 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 1200,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D lists combined torque 1200 lb-ft. GM instead quotes 'up to 11,500 lb-ft' (wheel torque, after gearing), a different measure."
+    },
+    "transmission": {
+      "value": "direct-drive (single-speed)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C/D: transmissions F/R direct-drive; Wikipedia: single-speed."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C/D: front- and rear-motors, all-wheel-drive."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; motors at both axles, no engine."
+    },
+    "weight_kg": {
+      "value": 4373,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "curb; 9,640 lb (C/D, test truck); kg converted from lb here (Wikipedia gives 4,373 kg). In-game 9,063 lb differs."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D test (1-ft rollout omitted). GM claims approximately 3 seconds in Watts to Freedom mode (claimed)."
+    },
+    "top_speed_kmh": {
+      "value": 171,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 106 mph, governor limited (C/D)."
+    },
+    "production_years": {
+      "value": "2022 model year (Edition 1); production began Nov 2021",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: production of the truck commenced Nov 17, 2021. GM release of Dec 17, 2021 says the first 2022 pickups had been produced."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Edition 1 production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door pickup truck",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "VIN 001 of the Edition 1 Pickup was auctioned at Barrett-Jackson on March 27, 2021 for a $2.5 million hammer price, with proceeds benefiting Tunnel to Towers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver's Edition 1 test truck weighed 9,640 lb and still ran 0-60 mph in 3.3 s and the quarter mile in 11.9 s at 106 mph.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Four-wheel steering with CrabWalk lets the rear wheels steer the same direction as the front for diagonal movement; Extract Mode raises the suspension about 6 in (149 mm).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Edition 1 sold out its reservations in the first 10 minutes of pre-orders opening.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Real power matches approximately: in-game 1026 hp vs GM-estimated 1,000 hp; in-game 932 lb-ft vs C/D 1200 lb-ft (GM quotes 11,500 lb-ft wheel torque), a mismatch; AWD with 3 motors matches. In-game weight 9,063 lb is lighter than the real curb weight of 9,640 lb (C/D).",
+  "notes": "Trim assumed Edition 1 (the only 2022 trim). Power figures are GM estimates; Edition 1 range 329 mi per Wikipedia. Pages opened with curl (WebFetch not used). Base price $110,295 (GM).",
+  "sources": [
+    {
+      "url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2021/dec/1217-hummer.html",
+      "title": "GMC HUMMER EV Edition 1 Pickup in Production, Ready for Customer Deliveries",
+      "publisher": "GMC / GM Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a40618071/2022-gmc-hummer-ev-pickup-edition-1-by-the-numbers/",
+      "title": "Tested: 2022 GMC Hummer EV Edition 1 Pickup Breaks Barriers",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/GMC_Hummer_EV",
+      "title": "GMC Hummer EV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

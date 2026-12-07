@@ -1,0 +1,233 @@
+{
+  "id": 306,
+  "name": "Honda Beat",
+  "year": 1991,
+  "make": "Honda",
+  "model": "Beat",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Honda Beat (PP1), two-seat mid-engine kei roadster, built May 1991 - February 1996, the last car approved by Soichiro Honda."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "656 cc E07A MTREC (multi-throttle) inline-3",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "E07A name from Wikipedia; CarBuzz confirms 656 cc three-cylinder with individual throttle bodies."
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 656,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: did not use a turbocharger or supercharger."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: MTREC multi-throttle engine control on a gasoline kei engine; no other fuel mentioned. (Weak; treated as inferred from 'throttle bodies' of a petrol engine.)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 63,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 64 PS (63 bhp) at 8,100 rpm; CarBuzz: 63 horsepower. 64 PS converted = 63.1 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "8100",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 60,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 44 lb-ft (CarBuzz)"
+    },
+    "torque_lbft": {
+      "value": 44,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CarBuzz"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 760,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox, citing the 1991 PP1 brochure; weight type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 13,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CarBuzz: 'takes around 13 seconds'; approximate."
+    },
+    "top_speed_kmh": {
+      "value": 135,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically limited; Wikipedia 135 km/h (84 mph), CarBuzz 84 mph."
+    },
+    "production_years": {
+      "value": "1991-1996",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 33600,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'around 33,600', about two-thirds in the first year."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Last car approved by Soichiro Honda before his death in 1991.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First kei car with disc brakes on all four wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Body designed by Pavel Husek at Pininfarina, who sold the design plan to Honda; Honda's 656 cc triple revs to a 9,000 rpm redline.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 63 hp / 44 lb-ft / RWD / mid engine equal the real figures; in-game 110 mph top speed exceeds the real 84 mph (135 km/h) limiter, which is a game-only difference.",
+  "notes": "CarBuzz page opened with curl. The Wikipedia-cited brochure (japanclassic.ru) is images only, so weight stays single_source.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Beat",
+      "title": "Honda Beat",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carbuzz.com/features/the-honda-beat-is-the-most-fun-you-can-have-in-a-slow-car/",
+      "title": "The Honda Beat Is The Most Fun You Can Have In A Slow Car",
+      "publisher": "CarBuzz",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

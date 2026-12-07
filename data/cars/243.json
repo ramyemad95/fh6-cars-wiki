@@ -1,0 +1,236 @@
+{
+  "id": 243,
+  "name": "Ford Escort RS Cosworth",
+  "year": 1992,
+  "make": "Ford",
+  "model": "Escort RS Cosworth",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Homologation special of the fifth-generation European Ford Escort, built so the car could compete in WRC Group A; the first 2,500 cars (big-turbo, 'Motorsport Base' spec) fulfilled the homologation requirement and 7,145 were built in total. Built by Karmann in Rheine, Germany."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Cosworth YBT 2.0 L (1,993 cc) turbocharged and intercooled DOHC 16-valve inline-four, Garrett T3/T04B hybrid turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives the YBT code, T3/T04B turbo on the 1992-94 big-turbo cars; C&D confirms 2.0 L turbo intercooled 16V and the T3/T04B combination."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1993,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 1,993 cc; C&D 1993 cm3."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: runs on 95 RON petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 224,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 227 PS (224 bhp; 167 kW) at 6,250 rpm; C&D: 224 hp at 6250 rpm. Here bhp is below the PS figure, i.e. a true hp conversion. Applies to big-turbo (1992-94) cars; the small-turbo T25 cars from June 1994 made 5 PS less (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 167,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 304 N·m at 3,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 224,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 224 lbf·ft at 3,500 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Permanent 4WD with 34/66 front/rear split, viscous-coupled with limited-slip diffs at centre and rear."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D: front-engine; Wikipedia: longitudinally mounted."
+    },
+    "weight_kg": {
+      "value": 1275,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 1,275 kg (2,811 lb), 1,310 kg for the Lux (basis not stated). C&D listed a curb weight of 3,026 lb (about 1,373 kg, converted) for its US-test car. Motorsport Base cars were about 40 kg lighter (Wikipedia)."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, attributed to Ford's figure."
+    },
+    "zero_60_mph_s": {
+      "value": 6.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test, 1993."
+    },
+    "top_speed_kmh": {
+      "value": 232,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 232 km/h (144 mph) GPS; 237 km/h without the big rear wing. C&D measured 141 mph (about 227 km/h, converted), drag limited."
+    },
+    "production_years": {
+      "value": "1992-1996",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 19 Feb 1992 to 12 Jan 1996."
+    },
+    "units_built": {
+      "value": 7145,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "body_style": {
+      "value": "2-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia describes it as the first mass-production car to generate downforce at both front and rear: 45 N at the front and 190 N at the rear (with the large wing) at 180 km/h.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built around the chassis and mechanicals of the Sierra Cosworth; only the front doors and roof are interchangeable with a standard Mk 5 Escort bodyshell.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Karmann was commissioned to assemble 2,500 homologation specials in 1993, the minimum for WRC Group A.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Won eight WRC events between 1993 and 1996 as a Group A car, and two more in World Rally Car form in 1997.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 224 hp, 224 lb-ft and AWD equal the Wikipedia/Ford figures for the big-turbo car; in-game 2,811 lb equals Wikipedia's 1,275 kg (2,811 lb). In-game weight is therefore the European kerb figure, not C&D's heavier US-test number.",
+  "notes": "In-game 1992 car modelled as the big-turbo (T3/T04B) YBT car. Special editions (Monte Carlo, Wolf Edition 300 PS, etc.) exist but are not the in-game car. Wikipedia is the only source for torque, 0-100 and units; Car and Driver was a 1993 test of a Germany-spec car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Escort_RS_Cosworth",
+      "title": "Ford Escort RS Cosworth",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a63094863/1993-ford-escort-rs-cosworth-archive-test/",
+      "title": "Archive Road Test: 1993 Ford Escort RS Cosworth",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

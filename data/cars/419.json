@@ -1,0 +1,234 @@
+{
+  "id": 419,
+  "name": "McLaren 765LT Coupé",
+  "year": 2021,
+  "make": "McLaren",
+  "model": "765LT Coupé",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: Longtail derivative of the 720S limited to 765 units, built 2020-2023 per Wikipedia. Game year 2021."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M840T 4.0 L twin-turbo V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto Express: tuned 4.0-litre twin-turbo V8 from the 720S"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3994,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "given in Wikipedia 720S section"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "twin-turbo V8 with no hybrid system mentioned"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 755,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 765 PS (Wikipedia: 765 PS / 563 kW / 755 hp); Auto Express says 755 bhp"
+    },
+    "power_kw": {
+      "value": 563,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "infobox"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 720S/765LT infobox: rear mid-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "same infobox layout"
+    },
+    "weight_kg": {
+      "value": 1339,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto Express: kerb; Wikipedia: lightest configuration (2,952 lb)"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "205 mph"
+    },
+    "production_years": {
+      "value": "2020-2023",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 765,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "worldwide limit; Spider is a separate run"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "80 kg lighter than the 720S.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Production limited to 765 units, with the name reflecting the 765 PS output.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Top speed is 330 km/h versus 341 km/h for the 720S.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 755 hp / 590 lb-ft / 2952 lb match the real figures. Drivetrain and engine position not stated in the pages opened (in-game RWD mid).",
+  "notes": "Auto Express quotes 0-124 mph in 7.0 s. Drivetrain not found on pages opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "title": "McLaren 720S (765LT section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/mclaren/107778/new-2020-mclaren-765lt-price-and-specs-confirmed",
+      "title": "New 2020 McLaren 765LT price and specs confirmed",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

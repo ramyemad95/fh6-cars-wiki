@@ -1,0 +1,223 @@
+{
+  "id": 454,
+  "name": "Meyers Manx 2.0",
+  "year": 2023,
+  "make": "Meyers Manx",
+  "model": "Manx 2.0",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Electric revival of the Manx dune buggy by Meyers Manx. Press (Motor1) reported it as offered in 50 units for the 2023 model year before wider availability from 2024. All performance figures in the 2022 reveal coverage are company claims/targets, not measured."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Two rear-mounted electric motors, 40 kWh battery (20 kWh option)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "company claims at reveal"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": "not applicable (electric)",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from 'a pair of electric motors' with a battery"
+    },
+    "fuel_or_energy": {
+      "value": "electric (battery)",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from 20/40 kWh battery packs and electric motors"
+    },
+    "electric": {
+      "value": "2 motors; 40 kWh battery (about 300 miles claimed range) or 20 kWh (150 miles)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed"
+    },
+    "power_hp": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed/target for the 40 kWh version; Wikipedia gives 202 hp (151 kW). 20 kWh output not published in sources opened"
+    },
+    "power_kw": {
+      "value": 151,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1 states 325 N-m alongside 240 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 240,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'dual-motor RWD'; Motor1: motors mounted at the rear"
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'a pair of electric motors mounted at the rear'"
+    },
+    "weight_kg": {
+      "value": 750,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed, 40 kWh version (1,650 lb); 20 kWh version about 680 kg / 1,500 lb; Electrek also gives 1,500/1,650 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.5,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed, 40 kWh pack"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2023 (first 50 units), wider availability expected from 2024",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "as reported in Aug 2022"
+    },
+    "units_built": {
+      "value": 50,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "planned 2023 beta/first-year run; final total not confirmed in sources opened"
+    },
+    "body_style": {
+      "value": "open dune buggy",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes the Manx as a roofless, windowless dune buggy; 2.0 is its electric revival"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Revives the Manx dune buggy as a dual-motor electric rear-drive car with 20 kWh or 40 kWh battery options.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Company planned to ship 50 examples as a 'beta program' in 2023, with deliveries in earnest in 2024.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 200 hp / 240 lb-ft / RWD / rear / electric matches the claimed 202 hp / 240 lb-ft closely; game weight 1,650 lb matches the 40 kWh claimed weight.",
+  "notes": "Transmission not stated in sources. All figures are pre-production claims from the 2022 reveal; no measured test data found.",
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/603222/2023-meyers-manx-electric/",
+      "title": "2023 Meyers Manx Electric Revealed",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://electrek.co/2022/08/09/meyers-manx-2024-electric-dune-buggy/",
+      "title": "Meyers Manx 2024 electric dune buggy",
+      "publisher": "Electrek",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Meyers_Manx",
+      "title": "Meyers Manx",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,247 @@
+{
+  "id": 349,
+  "name": "Lamborghini Huracán EVO Spyder",
+  "year": 2022,
+  "make": "Lamborghini",
+  "model": "Huracán EVO Spyder",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Open-top Huracan EVO (LP 640-4 EVO Spyder), unveiled at Geneva 2019. The game models the AWD Spyder, not the separate RWD Spyder (610 PS): the in-game description says all-wheel drive and its 630 hp / 442 lb-ft match the AWD car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated V10 (90 degrees, 40 valves)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a 5.2 L naturally aspirated V10 with no electric component listed on the Lamborghini page."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 631,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 640 CV (Lamborghini, 470 kW @ 8,000 rpm). Motor1 quotes 630 hp; Wikipedia 631 hp."
+    },
+    "power_kw": {
+      "value": 470,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 6,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 442,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1 tech data 442 lb-ft (its text says 443); converted from 600 Nm."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (LDF)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini page: all-wheel drive; Motor1: AWD with locking rear differential. A separate RWD Spyder (610 PS) exists (Wikipedia)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia calls the Huracan mid-engined."
+    },
+    "weight_kg": {
+      "value": 1542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DRY weight (3,400 lb per Motor1)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "production_years": {
+      "value": "2019-2024",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "body_style": {
+      "value": "2-door convertible (Spyder, soft top)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The electrohydraulic soft top opens or closes in 17 seconds and works up to 50 km/h.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "It is about 100 kg heavier than the EVO coupe (1,542 kg vs 1,422 kg dry).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A rear-wheel-drive EVO Spyder with 610 PS was built 2020-2024 as a separate model.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 630 hp and 442 lb-ft match the AWD Spyder (640 CV, 600 Nm), and AWD matches; the RWD Spyder would be 610 PS. In-game weight 3,943 lb (1,789 kg) is above the 1,542 kg dry weight. In-game top speed 209.6 mph is above the real 202 mph.",
+  "notes": "Weight is dry.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/huracan/huracan-evo-spyder",
+      "title": "Lamborghini.com model page (technical data)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/news/306976/lamborghinni-huracan-evo-spyder-debut/",
+      "title": "Lamborghini Huracan Evo Spyder Debuts Its Folding Roof In Geneva",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,256 @@
+{
+  "id": 205,
+  "name": "FIAT Panda",
+  "year": 1987,
+  "make": "FIAT",
+  "model": "Panda 4x4",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The game's FIAT Panda (1987) is the first-generation (Type 141) Panda 4x4 after the 1986 facelift,. A 4x4 with the 999 cc FIRE engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "999 cc FIRE (Fully Integrated Robotised Engine) SOHC 4-cylinder petrol, carburettor, transverse",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 1986 facelift replaced the 903/965 cc units with a 999 cc FIRE engine, 50 PS in the 4x4; Quotidiano Motori: FIRE 1000, 999 cc, Weber 32 carburettor (Sisley, 1987). Note: the in-game wiki lists the older 'Fiat 100' engine family; the 1986 facelift 4x4 used the FIRE unit."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 999,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electrification)"
+    },
+    "power_hp": {
+      "value": 49,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 50 PS (x0.9863). Wikipedia: 50 PS (37 kW) in the 4x4 with the 999 cc FIRE; Quotidiano Motori: 50 CV. Ultimatespecs lists 44 PS for the 1987-90 variant, an outlier (probably a different spec)."
+    },
+    "power_kw": {
+      "value": 37,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 50 PS [37 kW] in the 4x4"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "conflicting/unclear: Auto-Data gives 5500 rpm for the 1990-91 catalysed 50 hp car; Ultimatespecs gives 5000 rpm for a 44 PS rating. Not recorded for the 1987 car."
+    },
+    "torque_nm": {
+      "value": 76,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Ultimatespecs (1987-90 4x4): 76 Nm @ 2750 rpm; Auto-Data (1990-91 catalysed 4x4): 78 Nm @ 3000 rpm. No manufacturer figure found."
+    },
+    "torque_lbft": {
+      "value": 56,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "Ultimatespecs states 56 lb-ft; Auto-Data's 78 Nm would be about 58 lb-ft (converted)."
+    },
+    "transmission": {
+      "value": "5-speed manual with ultra-low first gear; manually selectable 4WD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: ultra-low first gear, fifth gear same ratio as fourth in the normal Panda; Auto-Data: 5-speed manual. Ultimatespecs lists 4-speed (likely the base-Panda box), disregarded. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Part-time, manually selectable four-wheel drive developed and supplied by Steyr-Puch."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: transverse-engined; front-engine layout. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "weight_kg": {
+      "value": 800,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "curb. Ultimatespecs (1987-90): 800 kg; Auto-Data (1990-91 cat): 791 kg; Quotidiano Motori (Sisley): 860 kg kerb weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 16.0,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Ultimatespecs: 16.0 s; Auto-Data (1990-91 cat): 17.5 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-60 mph figure for the 1987 car; Auto-Data's 16.6 s is a calculation for the 1990-91 variant."
+    },
+    "top_speed_kmh": {
+      "value": 125,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Ultimatespecs: 125 km/h (78 mph); Auto-Data (1990-91 cat): 130 km/h."
+    },
+    "production_years": {
+      "value": "4x4 launched June 1983; 1986 facelift 4x4 (FIRE 999 cc) produced through the early 1990s",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "First-generation Panda overall: 1980-2003. Auto-Data's catalysed 4x4 variant: May 1990 - July 1991; Ultimatespecs gives 1987-1990 for the non-cat 1986 facelift 4x4."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Total first-generation Panda: 4,491,000 (1980-2003, all variants, Wikipedia); no 4x4-only figure found. A Sisley special edition was initially limited to 500 (Wikipedia)."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: first generation was only a 3-door hatchback and 3-door van."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Designed by Giorgetto Giugiaro and Aldo Mantovani of Italdesign, who spent 15 days in summer 1976 in Porto Cervo, Sardinia, creating it under the working name 'Zero'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 4x4, launched in June 1983, used a drivetrain supplied entirely by Austrian firm Steyr-Puch (clutch, gearbox, power take-off, prop shaft, rear axle with differential and brakes), fitted at Termini Imerese in Sicily.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The 4x4 had a manually selectable 4WD system with an ultra-low first gear; on the road you started in second.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First-generation Panda production reached 4,491,000 units over 1980-2003.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Broadly matches. In-game 50 hp vs real 50 PS (about 49 hp) ok; 56 lb-ft matches Ultimatespecs' 56 lb-ft (sources range 76-78 Nm); AWD, I4, 1.0 L NA, 5-speed match. In-game 1,742 lb (about 790 kg) is within the sourced 791-860 kg range. In-game engine label 'Fiat 100' differs from the FIRE engine the 1986-facelift 4x4 used (999 cc, still about 1.0 L).",
+  "notes": "Specs for the 1986-facelift Panda 4x4 (FIRE 999 cc, 50 PS). No manufacturer document was reachable; Carfolio and Curbside Classic returned 403, so specs rest on Wikipedia, Quotidiano Motori and two spec databases, which disagree on torque, weight, 0-100 and top speed (and one lists 44 PS). Auto-Data's page is the 1990-91 catalysed version, so it is only a corroborating reference.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiat_Panda",
+      "title": "Fiat Panda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.quotidianomotori.com/automobili/fiat-panda-4x4-sisley-storia-valore-usato/",
+      "title": "Fiat Panda 4x4 Sisley: storia, scheda tecnica e quotazioni",
+      "publisher": "Quotidiano Motori",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/car-specs/Fiat/201694/Fiat-Panda-1986-Facelift-1000-4x4.html",
+      "title": "Fiat Panda 1986 Facelift 1000 4x4 (1987-1990) specs",
+      "publisher": "Ultimate Specs",
+      "type": "database"
+    },
+    {
+      "url": "https://www.auto-data.net/en/fiat-panda-zaf-141-facelift-1986-1000-ie-cat-4x4-50hp-6910",
+      "title": "Fiat Panda (ZAF 141, facelift 1986) 1000 ie CAT 4x4 (50 Hp), 1990-1991",
+      "publisher": "Auto-Data.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

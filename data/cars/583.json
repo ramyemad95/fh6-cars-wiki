@@ -1,0 +1,210 @@
+{
+  "id": 583,
+  "name": "Renault 8 Gordini",
+  "year": 1967,
+  "make": "Renault",
+  "model": "8 Gordini",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Gordini-tuned R8. The 1964 R1134 used a 1,108 cc engine (90 PS); the 1967 R1135 'Gordini 1300' used 1,255 cc and twin Weber carburettors. The in-game 1.3 L / 103 hp car matches the R1135 type; sourced figure below is for the R1135."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1,255 cc Cléon-Fonte inline-four, cross-flow head, twin dual-choke 40 mm Weber carburettors (R1135)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Osenat (auction) also states 1255 cc with a pair of Weber 40DCOE from 1966."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1255,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "R1135 Gordini; Osenat says 1255 cc from 1966, Wikipedia lists it at the 1967 facelift."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Fed by twin carburettors with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carburettor-fed engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 99,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 100 PS (74 kW; 99 hp) for the 1,255 cc R1135; rpm not stated. In-game says 103 hp. Osenat gives no figure for the 1255 (80 ch for the earlier 1100, vs Wikipedia 90 PS)."
+    },
+    "power_kw": {
+      "value": 74,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "transmission": {
+      "value": "4-speed close-ratio manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says the Gordini used a four-speed close-ratio box; its infobox lists 3/4/5-speed for the R8 range. In-game car has 5 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: R8 generally rear-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Gordini introduced 1964; R1135 1,255 cc dated 1967 (Wikipedia) vs 1966 (Osenat): not reconciled."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, for the R8 in general."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Gordini was introduced in 1964, originally only in blue with two white stripes.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Four-wheel disc brakes were a first for a saloon of the R8's size.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "R8 and Gordini models won the 1968 and 1970 South African Saloon Car Championship.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Bob Watson drove an R8 Gordini to the 1970 Australian Rally Championship.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1.3 L, 103 hp, 86 lb-ft, RWD, rear engine, 5 gears. Real R1135: 1,255 cc and 100 PS (99 hp) per Wikipedia, so game hp is about 4 higher; Wikipedia states a 4-speed Gordini box vs the game's 5. Drivetrain and layout match. Torque not found.",
+  "notes": "Match decision: game is the 1967 1.3 L car, so R1135 (1255 cc) used rather than the 1108 cc R1134 (90 PS / 89 hp). 'Renault 8 Gordini' en page and Renault 8 page returned the same article. Torque, weight, top speed, units not stated.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_8",
+      "title": "Renault 8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.osenat.com/en/lot/89552/8583674-1967-renault-r8-gordini-1300-t",
+      "title": "1967 Renault R8 Gordini 1300 Type 1135 (Lot 128)",
+      "publisher": "Osenat",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,217 @@
+{
+  "id": 139,
+  "name": "Datsun 510",
+  "year": 1970,
+  "make": "Datsun",
+  "model": "510",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 1970 Datsun 510 (Bluebird 510 in Japan), the 1.6 L L16 sedan/wagon that became a tuner and SCCA Trans-Am favourite."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "L16 1.6 L OHC inline-4, Hitachi carburettor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 1595,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "carburetted, no forced induction listed"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "carburettor engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 96,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US gross rating [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": 72,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 136,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 100 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 100,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at 3,600 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual (3-speed auto optional)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 965,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 2,127 lb (965 kg) coupe; conceptcarz 2,040 lb (925 kg). Value matches game."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 14.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "top_speed_kmh": {
+      "value": 161,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 100 mph; Wikipedia also says 100 mph claimed"
+    },
+    "production_years": {
+      "value": "1967-1973 (series)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "4-door sedan, 2-door sedan, 5-door wagon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "John Morton won the 1971 and 1972 SCCA Trans Am 2.5 titles in Pete Brock's BRE 510.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 96 hp / 100 lb-ft / 4-speed / RWD / 2127 lb match the real figures.",
+  "notes": "Torque 100 lb-ft and 0-60 14.6 s come from a single database page. Wikipedia lists 96 hp as advertised gross.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun_510",
+      "title": "Datsun 510",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/s11635/datsun-510.aspx",
+      "title": "1970 Datsun 510",
+      "publisher": "Conceptcarz",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

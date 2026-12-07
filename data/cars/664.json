@@ -1,0 +1,253 @@
+{
+  "id": 664,
+  "name": "Volkswagen Golf R",
+  "year": 2021,
+  "make": "Volkswagen",
+  "model": "Golf R (US-spec Mk7.5)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The game labels this car 2021, but its numbers (288 hp, 280 lb-ft, 3,300 lb, 6-speed manual) are the US-market 2019 model-year Golf R, the last Mk7/7.5 R sold in the US; no 2020 or 2021 US Mk7 R existed. A real 2021 European Golf R was the Mk8 (320 PS per Wikipedia), which the game models separately as the 2022 car (id 663)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged and intercooled DOHC 16-valve inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the pages opened for this model year (2.0 L only)"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in words in pages opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 288,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "US-market 2019 model year, SAE hp; the EU Mk7.5 was rated higher (Wikipedia lists 310 PS) - not what the game models"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "power_rpm": {
+      "value": "5400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RoadTestReviews spec box: 288 hp at 5,400 rpm"
+    },
+    "torque_nm": {
+      "value": 380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 280 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "at 1,800 rpm per RoadTestReviews"
+    },
+    "transmission": {
+      "value": "6-speed manual (7-speed dual-clutch automatic also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "4Motion"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RoadTestReviews: front-engine, 4-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 1497,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3,300 lb curb weight (manual) in the RoadTestReviews numbers box"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "zero_60_mph_s": {
+      "value": 5.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "reviewer's manual-gearbox figure, clutch dropped around 4,000 rpm; not a manufacturer or C/D test figure"
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 155 mph, governor-limited"
+    },
+    "production_years": {
+      "value": "US model years up to 2019 (discontinued for 2020)",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "MotorTrend: VW confirmed Golf R ended for 2020; Wikipedia: Mk7 R discontinued in US in August 2019. Start year not established from sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "4-door hatchback (5-passenger)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2019 model was the last Mk7 Golf R sold in the US: VW told MotorTrend in August 2019 that the all-wheel-drive Golf R had ended production for 2020, leaving the GTI as the hottest Golf until the Mk8.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "VW's 2019 Spektrum program offered 40 custom-order paint colours for the Golf R; Wikipedia says 473 Spektrum Golf Rs were built, 199 for the US.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The 2019 US Golf R was available with a six-speed manual as well as the seven-speed DSG; Car and Driver later cited its 288 hp / 280 lb-ft as the baseline the Mk8 R improved on.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 288 hp, 280 lb-ft, AWD and 6-speed manual match the US 2019 Golf R; 3300 lb matches the 3,300 lb curb weight of the manual. The year label 2021 does not match any real US Golf R (last US Mk7 was 2019).",
+  "notes": "Distinction from 663: 664 = US Mk7.5 (288 hp, 3300 lb); 663 = US Mk8 (315 hp, 280 lb-ft manual, 3417 lb). The Forza Wiki (game source, not used for facts) also notes the game files call it a 2019 car. media.vw.com press kit/PDFs for the 2019 Golf R returned only a JS shell, so a manufacturer source could not be read; verified values rest on Car and Driver plus RoadTestReviews.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/volkswagen/golf-r-2019",
+      "title": "2019 Volkswagen Golf R Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://roadtestreviews.com/2019-golf-r-manual-review/",
+      "title": "2019 Golf R Manual Review - We say farewell but not goodbye",
+      "publisher": "RoadTestReviews",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/volkswagen/golf-r-2022",
+      "title": "2022 Volkswagen Golf R Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/news/volkswagen-golf-r-discontinued-2020",
+      "title": "Hot Hatch Heartbreak: Volkswagen Golf R Discontinued for 2020",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "title": "Volkswagen Golf Mk7 - Golf R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Golf_R_(2021)",
+      "title": "Volkswagen Golf R (2021)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

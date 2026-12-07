@@ -1,0 +1,255 @@
+{
+  "id": 153,
+  "name": "Dodge Viper ACR",
+  "year": 2016,
+  "make": "Dodge",
+  "model": "Viper ACR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final-generation (VX I) track-focused American Club Racer Viper, offered for the 2016 model year, with an optional Extreme Aero Package. Street-legal."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "8.4 L (8382 cc) pushrod 20-valve V10, aluminum block and heads, port fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "FCA: handcrafted all-aluminum 8.4-liter V-10 overhead-valve; C/D spec table for the rest."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V-10"
+    },
+    "displacement_cc": {
+      "value": 8382,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "C/D: 8382 cm3 (512 cu in); Wikipedia 8,382 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "FCA: 'most torque of any naturally aspirated sports-car engine'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from C/D 'port fuel injection' V-10 with EPA mpg figures and MotorTrend's gas-guzzler tax mention; fuel type not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric motor: not applicable (petrol only)"
+    },
+    "power_hp": {
+      "value": 645,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "645 hp @ 6200 rpm (C/D); same output as every other 2016 Viper."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW figure in the sources opened."
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 814,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 600 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 5000 rpm (C/D)"
+    },
+    "transmission": {
+      "value": "Tremec TR6060 6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "C/D: 'front-engine, rear-wheel-drive'."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "C/D: 'front-engine, rear-wheel-drive'. (Wikipedia calls the Viper layout front mid-engine.)"
+    },
+    "weight_kg": {
+      "value": 1542,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "curb; converted from 3,400 lb (Car and Driver estimate). Wikipedia's infobox lists 3,431 lb for 'GTS and ACR'. In-game 3,368 lb is neither."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-60 and 0-100 mph given (C/D est 7.7 s 0-100 mph)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver estimate (not a test)."
+    },
+    "top_speed_kmh": {
+      "value": 285,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 177 mph (FCA/Dodge figure, with downforce package; C/D est 177 mph)."
+    },
+    "production_years": {
+      "value": "2016 model year (introduced 2015)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: introduced in 2015 for the 2016 model year; FCA release says 'introduced earlier this year' (2015)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in sources opened (MotorTrend only says Dodge would be happy to sell 75 a year)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "C/D: 2-passenger, 2-door coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "SCCA certified lap records at 13 road courses, more than any other production car; e.g. Laguna Seca 1:28.65 (Randy Pobst, 28 Oct 2015) with the Extreme Aero package.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First Viper with carbon-ceramic brakes: Brembo 390 mm front / 360 mm rear rotors with six- and four-piston calipers, and Kumho Ecsta V720 tires made for the car (295/25R19 front, 355/30R19 rear).",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Downforce is 1,101 lb at 150 mph and 1,533 lb at its 177 mph top speed; the Extreme Aero Package raises it to 1,700+ lb, and C/D quotes 2,000 lb.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Top speed is only 177 mph, versus 206 mph for the base Viper, because of the downforce (MotorTrend, citing Dodge).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power, torque and RWD match: in-game 645 hp / 600 lb-ft = FCA's figures. Layout V10 8.4 L, 6-speed manual match. In-game 3,368 lb vs C/D est 3,400 lb (Wikipedia 3,431 lb): small mismatch. In-game 0-60 3.5 s vs C/D est 3.2 s; in-game top speed 193.8 mph vs claimed 177 mph (game number is a Forza measurement, not real).",
+  "notes": "Wikipedia's VX I article is used only as corroboration. Nurburgring: Wikipedia mentions an unofficial 7:01.67 lap; not confirmed in an opened primary source, so not recorded. Pages opened with curl (WebFetch not used).",
+  "sources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/2016-dodge-viper-acr-is-undisputed-track-record-king-300171797.html",
+      "title": "2016 Dodge Viper ACR Is Undisputed Track Record King",
+      "publisher": "FCA US LLC (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a15105289/2016-dodge-viper-acr-first-drive-review",
+      "title": "2016 Dodge Viper ACR First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/reviews/2016-dodge-viper-acr-review/",
+      "title": "2016 Dodge Viper ACR Review",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper_(VX_I)",
+      "title": "Dodge Viper (VX I)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

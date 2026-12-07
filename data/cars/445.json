@@ -1,0 +1,233 @@
+{
+  "id": 445,
+  "name": "Mercedes-Benz G 65 AMG",
+  "year": 2013,
+  "make": "Mercedes-Benz",
+  "model": "G 65 AMG",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "W463-generation G-Class flagship with the twin-turbo V12; announced 2012, EU sales 2013, sold in the US from 2015; renamed Mercedes-AMG G 65 for 2016."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M279 6.0 L SOHC 36-valve twin-turbo V12, port injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: twin-turbocharged M279 V12; C&D: twin-turbocharged and intercooled SOHC 36-valve V-12, port fuel injection."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 5980,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D spec box: 365 cu in, 5980 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid/electric system."
+    },
+    "power_hp": {
+      "value": 603,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D (2016 US spec): 603 hp @ 5600 rpm. Wikipedia: originally 612 PS (604 hp); raised to 630 PS (621 hp) from 2015 (Wikipedia G-Class also cites 463 kW/621 hp for the later powertrain). In-game 603 matches the C&D/original figure."
+    },
+    "power_kw": {
+      "value": 450,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 612 PS (604 hp; 450 kW), original version."
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: 603 hp @ 5600 rpm."
+    },
+    "torque_nm": {
+      "value": 1001,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 738 lb-ft (1,001 N-m)."
+    },
+    "torque_lbft": {
+      "value": 738,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D: 738 lb-ft @ 2300 rpm."
+    },
+    "transmission": {
+      "value": "7-speed automatic with manual shifting mode",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: full-time four-wheel drive; C&D: 4-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D spec box: front-engine."
+    },
+    "weight_kg": {
+      "value": 2581,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: curb weight 2,581 kg (5,691 lb). C&D lists 6250 lb curb (C/D estimate, ~2835 kg). In-game 5688 lb is close to Wikipedia."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in sources; C&D estimates 0-100 mph 11.7 s."
+    },
+    "zero_60_mph_s": {
+      "value": 5.2,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: stated 5.2 s; C&D estimate 4.9 s."
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Converted from 143 mph, C&D estimate, electronically governed."
+    },
+    "production_years": {
+      "value": "2012-2018",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia G-Class heading 'G 65 AMG (2012-2018)'; Wikipedia G 65 article: EU sales 2013, US 2015, produced until the 2018 model year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in sources opened."
+    },
+    "body_style": {
+      "value": "SUV (4-door)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: sport utility vehicle; C&D: 4-door hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The G 65 AMG uses a twin-turbo M279 V12; the Maybach G 650 Landaulet later used its 463 kW (621 hp) powertrain.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver noted the G65 was sold in the US alongside the 536-hp G63 AMG at roughly $100,000 more, with an estimated base price of $250,000.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Despite ~6,250 lb curb weight (C/D est.), C&D estimated 0-60 mph in 4.9 s, with speed governed at 143 mph.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 603 hp / 737 lb-ft / AWD / front V12 twin-turbo match the C&D figures (603 hp, 738 lb-ft); in-game 5688 lb matches Wikipedia curb weight 5,691 lb, not C&D's 6250 lb estimate. In-game 0-60 5.1 s is between sources' 5.2 and 4.9.",
+  "notes": "Real-world figures follow the 2013-2015 original-output 603-604 hp version; later 2015+ cars are rated 621 hp (630 PS). Power conflicts are only PS vs hp rounding. Production count not found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class",
+      "title": "Mercedes-Benz G-Class",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_G_65",
+      "title": "Mercedes-AMG G 65",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2016/https://www.caranddriver.com/reviews/2016-mercedes-benz-g65-amg-first-drive-review",
+      "title": "2016 Mercedes-Benz G65 AMG First Drive Review (archived copy)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

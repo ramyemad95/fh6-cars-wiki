@@ -1,0 +1,223 @@
+{
+  "id": 344,
+  "name": "Koenigsegg CCGT",
+  "year": 2008,
+  "make": "Koenigsegg",
+  "model": "CCGT",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "A GT1 race car built to ACO/FIA GT1 rules, based on the CCR with CCX elements. It never raced: two months after its first shakedown runs the ACO/FIA banned carbon monocoques and raised minimum production from 20 cars to 350 per year. Only one car exists; it was sold at Bonhams in 2023."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Koenigsegg-developed 5.0 L naturally aspirated dry-sump 32-valve V8, roller throttles, individual intake trumpets, Nira engine control",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "32 valves, V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Maker says '5.0L'; no exact cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened (race car; fuel type not given)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no hybrid system."
+    },
+    "power_hp": {
+      "value": 640,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "approx., manufacturer claim ('aprox 640 hp', 2015 page; unit not specified). Koenigsegg's 2019 page says 'over 600 hp normally aspirated, racing restricted hp'. FIA GT1 output depends on restrictors / balance of performance; it never competed."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure on any page opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure on any page opened."
+    },
+    "transmission": {
+      "value": "6-speed sequential, paddle-operable, Koenigsegg/Cima magnesium transaxle, straight-cut gears, dog engagement",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "weight_kg": {
+      "value": 1100,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry, GT1 minimum weight: Koenigsegg 2019 page: 'dry weight 1100 kg (100 kg ballast in order to reach 1100 kg of minimum weight)' and 'under 1000 kg without ballast'; the 2015 page says 'under 1100 kg' without ballast. Minor conflict on the unballasted weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened gives a build year (Bonhams listing year not opened)."
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "One car built: Koenigsegg 'the one existing car'; Goodwood 'one-of-one'."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat racing coupe",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Never raced: about two months after the first shakedown, the GT1 rules banned carbon tubs and raised homologation production to 350 cars per year (Koenigsegg; Goodwood).",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Only one CCGT was built; it was sold at the Bonhams Goodwood Festival of Speed sale in July 2023 for GBP 3,319,000.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Koenigsegg claims Cd 0.297, over 600 kg downforce and a car that weighs under 1000 kg without ballast; it was designed to the GT1 limit of 2 m width.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was built as a side project, based on a CCR with some CCX elements such as the headlamps.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 610 hp / 442 lb-ft, NA 5.0 V8, 6 gears: engine type and 6-speed match; Koenigsegg's own claim is approx. 640 hp (unrestricted claim) / over 600 hp restricted, and no real torque figure was found. Weight: game 2,425 lb = 1,100 kg, matches the GT1 minimum (dry, with ballast). Game RWD/mid not confirmed by sources opened. The game car is an unrestricted 'pre-tuned' build, never a raced configuration.",
+  "notes": "The brief mentioned E85 vs petrol: not relevant for the CCGT; no fuel stated. Wikipedia URL served the CCX article, which has a CCGT section.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20190416162044/https://www.koenigsegg.com/car/ccgt/",
+      "title": "CCGT - Koenigsegg (archived 2019-04-16)",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/20150221152749/http://www.koenigsegg.com/models/ccgt/",
+      "title": "CCGT | Koenigsegg (archived 2015-02-21)",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/event-coverage/festival-of-speed/koenigsegg-ccgt-headlines-the-bonhams-festival-of-speed-sale/",
+      "title": "Koenigsegg CCGT headlines the Bonhams Festival of Speed sale",
+      "publisher": "Goodwood Road & Racing",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_CCGT",
+      "title": "Koenigsegg CCX / CCGT (article served for this URL)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

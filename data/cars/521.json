@@ -1,0 +1,230 @@
+{
+  "id": 521,
+  "name": "Pagani Huayra R",
+  "year": 2021,
+  "make": "Pagani",
+  "model": "Huayra R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only Huayra built around a naturally aspirated HWA-developed V12, limited to 30 cars. Not a series-racing homologation car; it is a track-day hypercar sold to customers."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Pagani V12-R 6.0 L naturally aspirated V12 (developed with HWA AG)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From '12-cylinder'."
+    },
+    "displacement_cc": {
+      "value": 5987,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; Pagani says 6-litre."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component mentioned."
+    },
+    "power_hp": {
+      "value": 838,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Pagani: 850 hp (625 kW) at 8,250 rpm, which is 850 PS; Wikipedia: 850 PS = 838 hp."
+    },
+    "power_kw": {
+      "value": 625,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 750,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "5,500-8,300 rpm."
+    },
+    "torque_lbft": {
+      "value": 553,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "transmission": {
+      "value": "6-speed sequential, non-synchronised dog-ring",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox for the Huayra: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1050,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dry weight (2,314-2,315 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Pagani or Wikipedia."
+    },
+    "production_years": {
+      "value": "2021-2026",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 30,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Limited to 30."
+    },
+    "body_style": {
+      "value": "track-only, butterfly doors",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Track-only successor to the Zonda R, priced at EUR 2.6 million plus taxes.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Redline of 9,000 rpm; the V12 needs servicing only every 10,000 km.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Chassis is 51% stiffer in flexure and 16% in torsion than the road Huayra.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 838 hp, 553 lb-ft, RWD, 6 gears and 2,447 lb (1,110 kg) vs real dry 1,050 kg (2,314 lb): game weight is ~60 kg higher than Pagani's dry figure.",
+  "notes": "Pagani's own press page opened. Game year 2021 is the reveal year; Wikipedia gives production 2021-2026.",
+  "sources": [
+    {
+      "url": "https://www.pagani.com/press/the-pagani-huayra-r/",
+      "title": "The Pagani Huayra R",
+      "publisher": "Pagani",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pagani_Huayra",
+      "title": "Pagani Huayra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

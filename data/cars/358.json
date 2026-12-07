@@ -1,0 +1,262 @@
+{
+  "id": 358,
+  "name": "Lamborghini Aventador SVJ",
+  "year": 2018,
+  "make": "Lamborghini",
+  "model": "Aventador SVJ",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused Aventador (Superveloce Jota, LP 770-4) unveiled at Pebble Beach 2018; limited to 900 coupes. It sits between the LP 700-4 and the final Ultimae."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L (6,498 cc) naturally aspirated V12 (L539), reworked for the SVJ",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        5
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the sourced fact that it is a naturally aspirated V12 combustion engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "None; combustion only."
+    },
+    "power_hp": {
+      "value": 759,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        5
+      ],
+      "note": "converted from 770 CV (PS) x 0.9863 = 759.5. Lamborghini: 566 kW (770 CV) at 8,500 rpm; Wikipedia and Motor1: 759 hp. The Drive quotes 770 hp."
+    },
+    "power_kw": {
+      "value": 566,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 720,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "at 6,750 rpm. Wikipedia and auto-data; Lamborghini's page opened lists no torque."
+    },
+    "torque_lbft": {
+      "value": 531,
+      "confidence": "verified",
+      "sources": [
+        1,
+        5
+      ],
+      "note": "Wikipedia and Motor1: 531 lb-ft. The Drive quotes 530 lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed ISR single-clutch automated manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3,
+        5
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists the Aventador as mid-engine."
+    },
+    "weight_kg": {
+      "value": 1525,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "Wikipedia: 1,525 kg (3,362 lb) from titanium exhaust and carbon fibre; auto-data labels it kerb. Lamborghini page lists no weight. Motor1's table shows 3,472 lb (dry) which is a different (likely roadster) figure and is not used."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "claimed; The Drive: 0-60 mph 2.8 s"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Drive lists 2.8 s and Motor1 2.9 s (estimated); no single agreed figure, so left null."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed '>350 km/h' by Lamborghini; Wikipedia 217 mph (350 km/h)."
+    },
+    "production_years": {
+      "value": "2018-2021",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: 2018-2021; auto-data: 2019-2022."
+    },
+    "units_built": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Coupe run of 900 per Wikipedia and Ultimatecarpage; the SVJ Roadster (800 units) is separate."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists coupe and roadster variants."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A camouflaged SVJ prototype driven by Marco Mapelli lapped the Nurburgring Nordschleife in 6:44.97 in July 2018, a production-car record at the time.",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "fact": "First production V12 Lamborghini with the ALA (Aerodinamica Lamborghini Attiva) active aerodynamics system.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Production was limited to 900 coupes; ultimatecarpage lists a launch price of 349,116 euros.",
+      "sources": [
+        1,
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 759 hp and 531 lb-ft match the real figures (770 CV converted; 720 Nm). 7 gears, mid, AWD match. Game weight 3,607 lb (about 1,636 kg) is about 110 kg above the 1,525 kg figure.",
+  "notes": "Lamborghini page quotes top speed as >350 km/h (not an exact figure) and no torque or weight.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/aventador-svj",
+      "title": "Aventador SVJ",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador",
+      "title": "Lamborghini Aventador",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/lamborghini-aventador-svj-6.5-v12-770hp-4wd-isr-34013",
+      "title": "Lamborghini Aventador SVJ 6.5 V12 (770 Hp) 4WD ISR",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.thedrive.com/new-cars/29949/2019-lamborghini-aventador-svj-review-an-aging-predator-still-has-fangs",
+      "title": "2019 Lamborghini Aventador SVJ Review",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/txt/7338/3/Lamborghini-Aventador-SVJ.html",
+      "title": "2018 Lamborghini Aventador SVJ",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/389127/2020-lamborghini-aventador-svj-first-drive-review/",
+      "title": "2020 Lamborghini Aventador SVJ First Drive",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

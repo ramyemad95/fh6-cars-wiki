@@ -1,0 +1,236 @@
+{
+  "id": 51,
+  "name": "Audi RS 5 Coupé",
+  "year": 2011,
+  "make": "Audi",
+  "model": "RS 5 Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (B8, 8T) RS 5 coupe, Audi's successor to the V8 RS 4 saloon; the 2011 model year is its first on the US market."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.2 L FSI naturally aspirated V8 (4,163 cc)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: eight-cylinder."
+    },
+    "displacement_cc": {
+      "value": 4163,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: 'high-revving, naturally aspirated 4.2-liter V-8'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 'Like nearly every Audi gasoline engine' it uses direct fuel injection (FSI)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional petrol engine; no electric drive mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from Audi's 450 PS (331 kW; Audi's English release labels it '450 hp', C&D '450 bhp' — both the PS figure); PS x 0.9863. Reviewer normalised to the RESEARCH.md conversion rule."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "4,000-6,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 317,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi 317.15 lb-ft; C&D 317 lb-ft at 4,000 rpm."
+    },
+    "transmission": {
+      "value": "7-speed S tronic dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro with crown-gear centre differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: front-engine."
+    },
+    "weight_kg": {
+      "value": 1725,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Audi release: 1,725 kg (3,803 lb), type unspecified. C&D estimated 3,900 lb curb; Wikipedia says 1,800 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi claim (C&D repeats about 4.6 s for 0-62 mph)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D estimate (not measured)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Governed; 280 km/h (174 mph) on request."
+    },
+    "production_years": {
+      "value": "2010-2017",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia engine table (coupe); sales began early 2010. Audi unveiled it at Geneva 2010."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": "2-door 4-seat coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Audi calls its 4.2 V8 a close relative of the R8's V10; Audi's own release states it is built by hand.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First Audi to use the self-locking crown-gear centre differential, plus software wheel-selective torque vectoring.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Presented at the 2010 Geneva show; German list price started at EUR 77,700.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 442 hp is slightly below the real 450 hp/PS (about 444 mechanical hp); 317 lb-ft, 7 gears and AWD match. In-game 3,830 lb (=1,737 kg) is close to Audi's 1,725 kg. Game 0-60 4.45 s and 185 mph are simulated (real 250 km/h governor).",
+  "notes": "US-spec RS5 is quoted by C&D at 450 bhp, the same as Audi's PS-based hp. Weight is a conflict between Audi, C&D estimate and Wikipedia.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20140201213544/https://www.audi-mediaservices.com/publish/ms/content/en/public/pressemitteilungen/2010/02/22/audi_to_present_the.html",
+      "title": "Audi to present the RS 5 in Geneva (Audi AG press release, 22 Feb 2010; archived copy)",
+      "publisher": "Audi AG (Audi MediaServices; archived copy via web.archive.org)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2017/http://www.caranddriver.com/reviews/2011-audi-rs5-first-drive-review",
+      "title": "2011 Audi RS5 First Drive Review (Apr 2010; archived copy)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS5",
+      "title": "Audi A5 / RS5 (wikitext via API, redirect from Audi RS5)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

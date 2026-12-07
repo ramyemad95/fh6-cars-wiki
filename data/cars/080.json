@@ -1,0 +1,231 @@
+{
+  "id": 80,
+  "name": "BMW M4 Coupé",
+  "year": 2014,
+  "make": "BMW",
+  "model": "M4 Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "F82 generation. First-generation (F82) M4 Coupé, successor to the E92 M3 coupe."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "S55 3.0 L twin-turbocharged inline-6 (M TwinPower Turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: six-cylinder in-line."
+    },
+    "displacement_cc": {
+      "value": 2979,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia states the standard M4 engine is 2,979 cc (in the M4 GTS section); BMW pages give none."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated on the opened pages."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric assistance."
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US figure, 425 hp at 5,500-7,300 rpm. BMW global (Dec 2013) quotes 431 hp (PS)."
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 317 kW."
+    },
+    "power_rpm": {
+      "value": "5500-7300",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW global: 550 Nm."
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: 406 lb-ft at 1,850-5,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual or 7-speed M Double Clutch Transmission",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "In-game 7 gears suggests the M DCT."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox layout: front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1497,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DIN kerb weight; BMW notes specifications are preliminary; transmission not specified."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW global (Dec 2013, preliminary) with the 7-speed M DCT."
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW preliminary claim with M-DCT (4.1 s with manual)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the opened BMW pages."
+    },
+    "production_years": {
+      "value": "2014-2020",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: F82/F83 generation production 2014 to June 2020."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a limited run; no count found."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The S55 engine replaced the V8 of the E92 M3; BMW says the new engine is lighter than its V8 predecessor with 425 hp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: the S55 has a maximum engine speed of 7,600 rpm and two mono-scroll turbochargers.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "BMW claimed 0-60 mph in 3.9 s with the M-DCT (preliminary).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 425 hp / 406 lb-ft, RWD and 7 gears (M DCT) match BMW's figures. In-game weight 3389 lb (1537 kg) vs BMW's preliminary DIN kerb weight 1,497 kg.",
+  "notes": "F82 generation only. Canada release states specs are preliminary; global release (Dec 2013) quotes 431 hp, which is the PS figure for the same output.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/the-all-new-2015-bmw-m3-sedan-and-m4-coupe",
+      "title": "The all-new 2015 BMW M3 Sedan and M4 Coupe",
+      "publisher": "BMW Group Newsroom (Canada)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m3-sedan-and-new-bmw-m4-coupe",
+      "title": "The new BMW M3 Sedan and new BMW M4 Coupe",
+      "publisher": "BMW Group Newsroom (global)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "title": "BMW M4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

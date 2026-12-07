@@ -1,0 +1,227 @@
+{
+  "id": 414,
+  "name": "Mazda RX-3",
+  "year": 1973,
+  "make": "Mazda",
+  "model": "RX-3 Forza Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "'Forza Edition' is a Forza Horizon 6 creation, not a Mazda model. The base car is the real 1973 Mazda RX-3 (Savanna in Japan). The Forza Wiki describes it as a carbon-widebody tuner variant with fender-mounted mirrors mimicking the Japan-only Grand Savanna, and says the widebody may be inspired by Liberty Walk's RX-3/Savanna kit; the seller page confirms a real Liberty Walk LB-WORKS widebody kit for the RX-3 Savanna exists. The specs below are for the stock base car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Mazda 12A two-rotor Wankel, 1,146 cc (US-market RX-3)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia, Silodrome and Barn Finds all give the 12A for US cars (Wikipedia: North American markets got the 12A; Japan, Australia and Europe got the 982 cc 10A). Not independent enough for verified (no manufacturer/press/auction source)."
+    },
+    "engine_layout": {
+      "value": "2-rotor Wankel (rotary)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine (2 rotors); no cylinder count applies."
+    },
+    "displacement_cc": {
+      "value": 1146,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "2 x 573 cc chambers (12A). The 10A used in Japan/Europe/Australia is 982 cc (2 x 491 cc)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives one clear 1973 12A figure. Barn Finds: 'around 110 hp' (12A); Silodrome: 12A 125 hp (10A 109 hp @ 7,000 rpm); Wikipedia: Savanna GT 12A 125 PS (Japan, Sept 1972), later single-distributor 12A 130 PS (Japan), 10A 105 PS, US federalised cars 90 hp @ 6,000 rpm (R&T 1975). Left null rather than choosing one to match the game."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources differ by engine/market: 10A 100 lb-ft (Wikipedia), 96 lb-ft (Silodrome); 12A 115 lb-ft / 156 Nm (Japan 1974 single-distributor, Wikipedia); US federalised 94 lb-ft @ 4,000 rpm (1975). No figure for a 1973 US 12A."
+    },
+    "transmission": {
+      "value": "4-speed manual (or automatic)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: North American markets got the 12A with a four-speed manual or automatic."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Grand Familia (which the RX-3/Savanna is largely identical to): front-engine, rear-wheel-drive; categorised rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox: front-engine."
+    },
+    "weight_kg": {
+      "value": 930,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Silodrome: curb weight 2,050 lb (930 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 10A figures found: 10.8 s (Wikipedia, 10A and also 12A Series II in Japan form), 'just over 10 s' (Motor Sport, 1973 UK 10A test). None for a 1973 US 12A."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only the 1973 Motor Sport 10A test: 'up to 109 mph' (about 175 km/h, converted). Not the in-game 12A car."
+    },
+    "production_years": {
+      "value": "1971-1978 (Savanna, Japan); 1972-1978 (US)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Savanna on sale Sept 1971; US sales 1972 through 1978."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia/Silodrome give about 930,000 for all pre-RX-7 rotary cars of which the RX-3 was the most popular; no RX-3-only figure found."
+    },
+    "body_style": {
+      "value": "2-door coupe (also sedan and wagon)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Savanna/RX-3 debuted with a win at the September 1971 Fuji 500 race.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "At the 1972 'Fuji Masters 250' Yoshimi Katayama drove an RX-3 to beat Nissan's 'Hakosuka' GT-R, ending Nissan's streak of 50 straight wins.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 1972 RX-3/Savanna Sports Wagon was the world's first rotary-powered station wagon.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A real Liberty Walk LB-WORKS widebody kit (front/rear wide fenders, front lip, ducktail spoiler) is sold for the RX-3 Savanna, which may have inspired the game car's look (inspiration is the Forza Wiki's speculation).",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "The game car is a pre-tuned build (Forza Wiki: B 600 PI preset) with 1.3 L, 236 hp, 155 lb-ft, 5 speeds, 1,786 lb and 54% front weight, different from the stock RX-3 base car (1,146 cc 12A, 4-speed, about 930 kg). No source describes a real 1.3 L RX-3 engine or a 236 hp factory/period variant; the stock Mazda 12A is 1.1 L (1,146 cc), so the 1.3 L is a game-side figure for a fictional performance build (the Forza Wiki lists engine swaps for this car). The game's 0-60/0-100 times are noted by the Forza Wiki itself as wrong. Front weight bias and RWD/front engine match the base layout.",
+  "notes": "Specs are of the stock base RX-3, not of any real tuned car; the Forza Edition is game-only. Power and torque nulls follow the RX-3 record (see id 415).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Grand_Familia",
+      "title": "Mazda Grand Familia (section: Rotary engine: Mazda Savanna/RX-3)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://silodrome.com/history-mazda-rx-3/",
+      "title": "The Mazda RX-3 - An Introduction",
+      "publisher": "Silodrome",
+      "type": "other"
+    },
+    {
+      "url": "https://barnfinds.com/nicest-one-left-1973-mazda-rx-3",
+      "title": "Nicest One Left? 1973 Mazda RX-3",
+      "publisher": "Barn Finds",
+      "type": "other"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/page/march-1973/36",
+      "title": "RX-3 - The wankel-engined Mazda (March 1973)",
+      "publisher": "Motor Sport Magazine archive",
+      "type": "archive"
+    },
+    {
+      "url": "https://hypernightracing.com/shop/p/liberty-walk-mazda-rx-3-savanna-widebody-kit",
+      "title": "Liberty Walk LB-WORKS Mazda RX-3 Savanna widebody kit",
+      "publisher": "HyperNight Racing (seller)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

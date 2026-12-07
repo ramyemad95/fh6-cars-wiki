@@ -1,0 +1,216 @@
+{
+  "id": 559,
+  "name": "Porsche 911 GT2",
+  "year": 1995,
+  "make": "Porsche",
+  "model": "911 GT2 (993)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The game models the road-going 993 GT2 (badged '911 GT' at the time), built to homologate the racing GT2; not the GT2 racer. 430 PS version (a 450 PS version followed in 1998)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L air-cooled SOHC twin-turbo flat-six",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "flat-six",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "From 'six-cylinder'."
+    },
+    "displacement_cc": {
+      "value": 3600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Nominal 3.6 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 424,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 430 PS (Wikipedia: 430 PS / 316 kW / 424 hp); RM Sotheby's writes '430 bhp'. 1998 cars: 450 PS."
+    },
+    "power_kw": {
+      "value": 316,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Rear-drive only, unlike the AWD Turbo."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1995-1998",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for 993 GT2 lists 1993-1998; road cars from 1995 per RM Sotheby's car."
+    },
+    "units_built": {
+      "value": 57,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Road-going cars (13 RHD). RM Sotheby's: 194 GT2s built over three years, about 57 road-going."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only about 57 road-going cars were built, badged '911 GT' on the deck lid.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Rear-wheel drive because most race series had banned all-wheel drive.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1995 car sold for 1,848,000 GBP at RM Sotheby's London in 2016.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches (424 hp = 430 PS) and 6-speed RWD match. Real torque and weight were not found in the sources opened, so the in-game 398 lb-ft and 2,855 lb cannot be compared.",
+  "notes": "Road-car model assumed since the game wiki describes the road GT2. Torque, weight and performance null: only RM Sotheby's text and Wikipedia were opened, neither states them.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/lf16/lots/r187-1995-porsche-911-gt2/",
+      "title": "1995 Porsche 911 GT2 | London 2016",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf12/lots/r178-1996-porsche-911-gt2/",
+      "title": "1996 Porsche 911 GT2",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "title": "Porsche 911 GT2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

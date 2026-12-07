@@ -1,0 +1,230 @@
+{
+  "id": 250,
+  "name": "Ford Capri RS3100",
+  "year": 1973,
+  "make": "Ford",
+  "model": "Capri RS3100",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Homologation special of the Mk I Capri for Group 2 racing: 250 cars built at Halewood in Nov-Dec 1973 (only 100 were required), all right-hand drive."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.1 L (3,098 cc) Essex V6, pushrod OHV, iron block, twin-choke Weber 38 DGAS carburettor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bored out from the 3.0 L Essex V6 (93.6 to 95.25 mm)."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3098,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from a carburettor-fed pushrod engine with no turbo or supercharger mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the carburettor fuel system."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 148,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "148 bhp (150 PS, 110 kW) at 5,000 rpm. A few press cars with high-lift cams and free-flow exhaust were said to make 165 bhp (Supercar Nostalgia)."
+    },
+    "power_kw": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 254,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 254 N·m at 3,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 187,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 3,000 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual (Ford Granada Type E Toploader)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: FR layout; Supercar Nostalgia describes a live rear axle on leaf springs."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "FR layout."
+    },
+    "weight_kg": {
+      "value": 1050,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Weight type unspecified; RS2600 was 1,080 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source gives 0-62 mph only."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-62 mph (7.3 s, Supercar Nostalgia) found in opened sources."
+    },
+    "top_speed_kmh": {
+      "value": 201,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 125 mph (Supercar Nostalgia; speedometer read to 130 mph)."
+    },
+    "production_years": {
+      "value": "1973 (Nov-Dec)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Only 100 needed for Group 2 homologation."
+    },
+    "body_style": {
+      "value": "2-door fastback coupe",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Capri Mk I body style fastback coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Replaced the RS2600 as Ford's homologation Capri; the Essex V6 was enlarged to 3,098 cc so the racing version could use a Cosworth-tuned 3.4 L engine, reported at 435 hp in race trim.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Features a black rubber ducktail spoiler, which cut top speed from 129 mph (RS2600) to 125 mph.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ford UK promoted the launch with Jackie Stewart, the recently retired three-time F1 champion.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ford Australia imported fifty RS3100 models in mid-1974.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 148 hp, 187 lb-ft and RWD equal the real figures. In-game 2,315 lb equals 1,050 kg.",
+  "notes": "Wikipedia and Supercar Nostalgia agree on all headline figures. A second spec database listing 3,091 cc appeared only in a search summary and was not opened, so it is not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Capri",
+      "title": "Ford Capri",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercarnostalgia.com/blog/ford-capri-rs3100",
+      "title": "Guide: Ford Capri RS3100 - a Historical & Technical Appraisal",
+      "publisher": "Supercar Nostalgia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

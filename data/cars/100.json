@@ -1,0 +1,248 @@
+{
+  "id": 100,
+  "name": "Cadillac CTS-V Sedan",
+  "year": 2016,
+  "make": "Cadillac",
+  "model": "CTS-V Sedan",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2016 model-year Cadillac CTS-V sedan, first year of the third-generation (Alpha platform) CTS-V; the earlier 2009-2014 CTS-V (556 hp) is a different car. Succeeded by the CT5-V Blackwing."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged V8 (LT4) with direct injection and Active Fuel Management",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM release: new 6.2L supercharged V-8 with 1.7L supercharger; the LT4 code is from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6162,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 6.2 L; 376.0 cu in (6,162 cc)."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the direct-injection supercharged 6.2L V-8 described by GM (no diesel/electric)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric/hybrid system."
+    },
+    "power_hp": {
+      "value": 640,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_kw": {
+      "value": 477,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 855,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GM: 855 Nm (Wikipedia 854)."
+    },
+    "torque_lbft": {
+      "value": 630,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: @ 3600 rpm."
+    },
+    "transmission": {
+      "value": "8-speed automatic (8L90, paddle-shift)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car and Driver 2019 CTS-V page (same generation) states rear-wheel drive; no page opened for the 2016 model year says it in words."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a front-engine rear-drive luxury sedan with the V8 under the hood (GM mentions the hood vent extracting engine-compartment heat)."
+    },
+    "weight_kg": {
+      "value": 1880,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb: 4,145 lb per Wikipedia. Car and Driver's later article says its 2018 car (4,168 lb) was 39 lb heavier than its 2016 test car, i.e. about 4,129 lb (derived)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.7,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed by GM: 3.7 s. Wikipedia: 3.5 s street tested. C&D (derived from 2018 article: 3.8 s was two tenths slower than the 2016 car): about 3.6 s."
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed 200 mph (GM headline; the body text says 201 mph), converted."
+    },
+    "production_years": {
+      "value": "2016-2019",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Third-generation CTS-V, 2016-2019 (Wikipedia)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GM: luxury performance sedan."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "GM called it the most powerful product in Cadillac's 112-year history at launch.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It shared the supercharged 6.2 L V-8 family with the Corvette Z06 (LT4), in a slightly different tune.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Introduced with Cadillac's paddle-shift 8-speed automatic, launch control and Magnetic Ride Control (third generation).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver's 2016 test car pulled 0.98 g on the skidpad and stopped from 70 mph in 149 ft.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 640 hp / 630 lb-ft, V8 supercharged 6.2 L, RWD, 8 gears match GM's figures; in-game 4,128 lb is within 20 lb of Wikipedia's 4,145 lb and close to C/D's derived 4,129 lb.",
+  "notes": "The 2016 CTS-V press release was opened through the Automotive World reprint of the GM release (dated 22 Dec 2014). C&D's CTS-V page opened was for the 2019 model, so the C&D 2016 numbers come from its 2018 CTS-V article (Yahoo syndication) and are derived. The Forza Wiki lists 'Sedan' only.",
+  "sources": [
+    {
+      "url": "https://www.automotiveworld.com/news-releases/2016-cadillac-cts-v-hits-200-mph-640-hp",
+      "title": "2016 Cadillac CTS-V Hits 200 mph with 640 hp (GM press release)",
+      "publisher": "Automotive World (reprint of Cadillac release)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_CTS",
+      "title": "Cadillac CTS (CTS-V 2016-2019 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autos.yahoo.com/2018-cadillac-cts-v-213000137.html",
+      "title": "2018 Cadillac CTS-V",
+      "publisher": "Car and Driver (via Yahoo Autos)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/cadillac/cts-v",
+      "title": "2019 Cadillac CTS-V Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

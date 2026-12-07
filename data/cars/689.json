@@ -1,0 +1,234 @@
+{
+  "id": 689,
+  "name": "Toyota Sprinter Trueno GT Apex 'Touge Edition'",
+  "year": 1985,
+  "make": "Toyota",
+  "model": "Sprinter Trueno GT Apex 'Touge Edition'",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the Toyota Sprinter Trueno GT APEX (AE86), is real. 'Touge Edition' is a Forza Horizon 6 creation: a pre-tuned, unobtainable variant seen parked near, and driven by an AI rival in, a Touge event. Specs are for the real stock car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4A-GEU 1.6 L DOHC 16-valve inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1587,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 128,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 130 PS / 96 kW (Japan gross rating at 6,600 rpm; Wikipedia gives 128 hp). Europe 124 PS DIN; North America 4A-GEC 112 hp SAE net"
+    },
+    "power_kw": {
+      "value": 96,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 149,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, Japan 4A-GEU"
+    },
+    "torque_lbft": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, Japan 4A-GEU"
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed ECT-S automatic optional from May 1985)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Toyota: front-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sources conflict: Toyota lineage lists curb mass 1,200 kg (2-door) and 1,215 kg (3-door) for the Sprinter Trueno GT APEX but 960 kg for the Levin 3-door GT APEX; Wikipedia gives 900-1,065 kg. No clear value, left null"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1983-1987 (May 1983 to July 1987, Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Trueno released May 12, 1983 (Toyota)"
+    },
+    "units_built": {
+      "value": "over 360,000 (estimated, all AE86 variants)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia estimate"
+    },
+    "body_style": {
+      "value": "2-door coupe or 3-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Sprinter Trueno has retractable headlamps, unlike its sister car the Corolla Levin, which has fixed ones.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "It was the last rear-wheel-drive Corolla/Sprinter before the line moved to front-wheel drive; the GT APEX uses the new 1.6 L DOHC 16-valve engine.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Takumi Fujiwara's AE86 Trueno GT APEX in Initial D is credited with raising the car's resale prices.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Toyota won the 1986 European Touring Car Championship manufacturers' title with it.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 128 hp / 110 lb-ft match the stock real car (130 PS / 149 N.m); the pre-tune itself is game-only. RWD, front engine, 5-speed match. Weight 2,094 lb (~950 kg) not verifiable (real sources conflict).",
+  "notes": "Based on the Japan-market 4A-GEU. Toyota's Trueno page lists 1,200-1,215 kg, odd vs its own Levin page (960 kg); left null. Wikipedia page only partly read (first 100k chars). 'Touge Edition' status is from the Forza Wiki page text in data/wiki_pages.json (game info only).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86",
+      "title": "Toyota AE86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60009032/",
+      "title": "Sprinter Trueno (5th generation) - Vehicle Lineage",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003763/",
+      "title": "Corolla Levin (5th generation) - Vehicle Lineage",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

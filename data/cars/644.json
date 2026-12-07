@@ -1,0 +1,206 @@
+{
+  "id": 644,
+  "name": "Toyota Supra 2.0 GT",
+  "year": 1992,
+  "make": "Toyota",
+  "model": "Supra 2.0 GT Twin Turbo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real JDM third-generation (A70, chassis GA70) Supra 2.0 GT Twin Turbo with the 1G-GTE. Not sold in the US."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1G-GTE 2.0 L twin-turbo DOHC inline-6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota 1986 release: '1,988cc, twin-cam, turbocharged 6-cylinder engine with twin turbochargers'"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1988,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: parallel twin-turbo"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 207,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 210 PS (Wikipedia GA70 1G-GTE row)"
+    },
+    "power_kw": {
+      "value": 154,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, converted from 210 PS"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": 180,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia table lists 180 lb-ft for the 1G-GTE; looks low vs in-game 203 and not corroborated"
+    },
+    "transmission": {
+      "value": "5-speed W58 manual or 4-speed A340E automatic",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: the Supra kept its rear-wheel-drive layout (generation-level statement)"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "GA70 Feb 1986 - 1992",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "liftback coupe",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia photo captions/section describe a liftback (MA70 caption 'liftback')"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Japanese-market 2.0 L Supras were slightly narrower than the 3.0 L cars so Japanese buyers avoided higher yearly dimension-based tax.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia estimates A70-series (GA70/MA70/JZA70) production at 241,471 units.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 206 hp is close to 210 PS = 207 hp (converted) and 5-speed/RWD match. In-game torque 203 lb-ft is higher than the 180 lb-ft Wikipedia lists (which may itself be unreliable). Weight 3,329 lb in-game; no real weight found.",
+  "notes": "Torque nm, weight, 0-60, top speed null: no source opened gives them. Toyota's 1986 release page (global.toyota/en/detail/7776580) gave only the 1,988 cc engine description in the text I could read. Search-snippet power numbers deliberately not used. The 1992 model year is the GA70's last year; I did not verify 1992-specific output.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/detail/7776580",
+      "title": "Toyota Supra launch release, Feb 1986",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "title": "Toyota Supra (Third generation A70 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

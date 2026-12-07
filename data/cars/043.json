@@ -1,0 +1,238 @@
+{
+  "id": 43,
+  "name": "Audi RS 3 Sedan",
+  "year": 2020,
+  "make": "Audi",
+  "model": "RS 3 Sedan",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "8V-facelift RS 3 Sedan (2.5 TFSI, 400 PS), sold 2017-2020; not the 8Y second-generation RS 3."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5 TFSI turbocharged five-cylinder, aluminum crankcase, dual injection (port + direct)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I5",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: straight-5; Audi sources say 'five-cylinder'"
+    },
+    "cylinders": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2480,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: 2,480 cm3 unchanged from the previous version"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: turbo engine, up to 1.35 bar"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Audi's 2010 release calls the 2.5 TFSI (same 2,480 cc unit, unchanged displacement per the 2017 text) a 'gasoline turbo'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric component"
+    },
+    "power_hp": {
+      "value": 394,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 400 PS (294 kW); Audi's English text writes '400 hp' for the PS figure. US-market 2020 cars are listed at ~394 hp (not verified from an opened source)."
+    },
+    "power_kw": {
+      "value": 294,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "rpm range not found on opened pages"
+    },
+    "torque_nm": {
+      "value": 480,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,700-5,850 rpm"
+    },
+    "torque_lbft": {
+      "value": 354,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 354.0 lb-ft"
+    },
+    "transmission": {
+      "value": "7-speed S tronic dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "quattro with electro-hydraulic multi-plate clutch"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia A3-family infobox: front-engine"
+    },
+    "weight_kg": {
+      "value": 1515,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: curb weight without driver, Sedan, 3/2017 (EU spec). In-game 3,593 lb (1,630 kg) is heavier, likely US spec with equipment/driver; no US figure from an opened source."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-60 figure from an opened source for this car"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "governed; 280 km/h optional (RS Dynamic package)"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says RS 3 sedan added in 2017 and the generation ran to 2020, but gives no explicit sedan production span"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: RS3 sedan/saloon added 2017"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Audi called the 2.5 TFSI in the RS 3 the most powerful series-production five-cylinder engine on the world market (294 kW, up 33 hp over the predecessor).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 2.5 TFSI had been voted International Engine of the Year in its class for seven consecutive years since 2010; the new version has an aluminum crankcase and is 26 kg lighter.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The RS 3 sedan body was added to the lineup in 2017, and the RS 3 was introduced to the North American market that year.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 394 hp matches 400 PS converted (and the US listing); 354 lb-ft matches Audi's 480 Nm; AWD and front I5 match. In-game weight 3,593 lb (1,630 kg) is above Audi's EU 1,515 kg curb (no driver).",
+  "notes": "Audi's own facts pages for 2017 were read from a web.archive.org copy; audi-mediacenter.com no longer serves them. No Audi page for the specific 2020 US model year was opened; spec assumed unchanged from the 2017 launch figures (not verified for 2020).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/compact-top-athletes-audi-rs-3-sedan-and-rs-3-sportback-7361/facts-and-figures-7366",
+      "title": "Facts and figures - Audi RS 3 Sedan and RS 3 Sportback (2017), archived copy",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-rs-3-sedan-en",
+      "title": "Audi RS 3 Sedan (status 3/2017)",
+      "publisher": "Audi Technology Portal",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A3",
+      "title": "Audi A3 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20120305230846/http://www.audi.com/com/brand/en/company/news/models_and_services.detail.2010~11~big_performance_in.html",
+      "title": "Big performance in a small package: the Audi RS 3 Sportback (22 Nov 2010), archived copy",
+      "publisher": "Audi AG",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,250 @@
+{
+  "id": 524,
+  "name": "Pagani Zonda R",
+  "year": 2009,
+  "make": "Pagani",
+  "model": "Zonda R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only Zonda variant, not road legal (evo; Wikipedia). Only 15 customer cars were built (Pagani; evo). In the game it is a pre-tuned car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Mercedes-Benz AMG M120 6.0 L V12, 48 valves, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Pagani: 'Mercedes-Benz AMG M120 12 cylinder V 60 degrees, 48 valves; displacement 5987 ccm, dry sump'. Wikipedia (not opened as a number source for this field) agrees on M120."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5987,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Pagani lists 'single throttle bodies, mechanically operated' and no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a Mercedes-AMG M120 V12 with throttle bodies and ceramic-coated exhaust; no fuel type stated explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 739,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo: 739 bhp @ 7500 rpm; Wikipedia: 750 PS (740 hp). Pagani's page says '750 HP' (= PS; 750 PS is about 740 hp). Pagani did not state the unit."
+    },
+    "power_kw": {
+      "value": 552,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 750 PS (552 kW)"
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo and Wikipedia both give 7,500 rpm. One search result mentioned 8,000 rpm but that page was not opened."
+    },
+    "torque_nm": {
+      "value": 710,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Pagani: 710 Nm @ 5,700 rpm"
+    },
+    "torque_lbft": {
+      "value": 524,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo and Wikipedia both: 524 lb-ft"
+    },
+    "transmission": {
+      "value": "6-speed XTRAC 672 sequential dog-gearbox, magnesium casing, Automac AMT",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Pagani: longitudinal mid engine"
+    },
+    "weight_kg": {
+      "value": 1070,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "dry weight (Pagani, Wikipedia); evo gives 1,070 kg 'kerb' and 1,104 kg all-up"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.7,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Pagani: 2.7 s; Wikipedia: 2.8 s (0-100 km/h) and 2.7 s (0-97 km/h/60 mph)"
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, 0-97 km/h (60 mph)"
+    },
+    "top_speed_kmh": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "claimed; converted-equivalent of evo's 233 mph (claimed), Wikipedia 375 km/h. Pagani's page says only 'over 350 km/h'."
+    },
+    "production_years": {
+      "value": "2009-2011",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; same article notes the car was shown earlier (2007 Geneva per Wikipedia), so the dates are unclear."
+    },
+    "units_built": {
+      "value": 15,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "customer cars; evo: 'no more than 15 customer Zonda Rs', plus one factory car. Wikipedia lists 5 Revolucion cars separately."
+    },
+    "body_style": {
+      "value": "track-only 2-door coupe, carbon-fibre bodywork",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Pagani: carbon fibre bodywork; evo: trackday-only. 'Coupe' follows the in-game/body shape and was not explicitly stated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia reports a 6:47 Nurburgring lap on 30 June 2010, claimed as a production-based car record.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "It was disqualified from Top Gear's Power Lap board for not being road legal, after a 1:08.5 lap (Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Pagani builds the engine around a stressed-member layout: the engine is a stressed member of the carbon-titanium chassis, and downforce is up to 1,500 kg (Pagani).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Basic price quoted by evo was about GBP 1,423,000 (EUR 1.365 million plus taxes).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 739 hp / 523 lb-ft, 6-speed, RWD, mid V12 NA match the real car (739 bhp / 524 lb-ft). In-game 2,536 lb (1,150 kg) is heavier than the dry 1,070 kg (evo's all-up figure is 1,104 kg). In-game 0-60 of 2.55 s and top speed of 221.8 mph are game results; the real claims are 2.7 s and 233 mph.",
+  "notes": "Zonda R is a track car, so no road figures. 'body_style' value 'coupe' is a loose descriptor. Wikipedia WebFetch summaries were used for Wikipedia numbers (the API rate-limited curl). Pagani 750 HP vs evo 739 bhp is a PS/bhp unit difference, not a conflict.",
+  "sources": [
+    {
+      "url": "https://www.pagani.com/zonda-r/",
+      "title": "Zonda R",
+      "publisher": "Pagani",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/features/9938/pagani-zonda-r",
+      "title": "Pagani Zonda R",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda_R",
+      "title": "Pagani Zonda R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,251 @@
+{
+  "id": 229,
+  "name": "Ford Ranger T6 Rally Raid",
+  "year": 2014,
+  "make": "Ford",
+  "model": "Ranger T6 Rally Raid",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Purpose-built T1 rally-raid truck on a Ranger T6 Double Cab theme, prepared in South Africa by Neil Woolridge Motorsport for Team Ford Racing's 2014 Dakar Rally debut. Two were built."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L Ford Mustang-derived V8, naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "TopSpeed: '5.0-liter V-8'; Autobytel: '5.0L V8 from the Mustang'; Diariomotor: '5.0 V8 atmosférico'."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Nominal, converted from '5.0 L'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Diariomotor: 'atmosférico'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Diariomotor: fuel tank of 500 litres of 'gasolina'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 349,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "TopSpeed: 349 hp @ 4,500 rpm; Autobytel: 'around 348 horsepower (260 kW)'; Diariomotor: 350 CV."
+    },
+    "power_kw": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Autobytel."
+    },
+    "power_rpm": {
+      "value": "4500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Autobytel 560 Nm; Diariomotor 560 Nm @ 4,100 rpm."
+    },
+    "torque_lbft": {
+      "value": 413,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "TopSpeed: 413 lb-ft @ 4,100 rpm."
+    },
+    "transmission": {
+      "value": "Sadev six-speed sequential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "4WD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Autobytel: 'all four wheels'; Diariomotor: 'tracción integral'."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight published in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "2013 build; 2014 Dakar Rally",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Announced July 2013, raced Jan 2014."
+    },
+    "units_built": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Two Rangers entered in the 2014 Dakar."
+    },
+    "body_style": {
+      "value": "Ranger T6 4x4 Double Cab-style rally-raid pickup",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Autobytel: 'Ford Ranger 4x4 Double Cab'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Team Ford Racing's Dakar debut: Lucio Alvarez and Ronnie Graue finished 22nd overall in the 2014 Dakar after fighting back from 129th, with more than half of the 147 starters failing to finish.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Built and prepared by Neil Woolridge Motorsport in Pietermaritzburg, South Africa, with a Mustang-derived 5.0 L V8.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Fuel consumption in sandy racing conditions ranged from 28 to 90 L/100 km (8.4 to 2.6 mpg).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Neil Woolridge Motorsport's later Ranger race truck swapped the Coyote V8 for the F-150 Raptor's 3.5 L twin-turbo V6 with more than 400 hp.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 349 hp / 413 lb-ft, 5.0 L naturally aspirated V8 and AWD all equal the real race truck's figures (349 hp, 413 lb-ft, 5.0 L V8, 4WD). In-game 6 gears matches the Sadev six-speed. Weight (4,354 lb) not sourced.",
+  "notes": "Source power figures vary slightly: 349 hp (TopSpeed), 'around 348 hp / 260 kW' (Autobytel), 350 CV (Diariomotor). A search snippet quoted other figures (530 CV, 354 hp) but I could not open any page stating them. The Forza fan wiki cites an Autoweek article that was not opened.",
+  "sources": [
+    {
+      "url": "https://www.topspeed.com//cars/ford/2014-ford-ranger-dakar-rally-ar159874.html",
+      "title": "2014 Ford Ranger Dakar Rally",
+      "publisher": "TopSpeed",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autobytel.com/ford-enters-two-ranger-pickups-in-2014-dakar-rally",
+      "title": "Ford Enters Two Ranger Pickups in 2014 Dakar Rally",
+      "publisher": "Autobytel",
+      "type": "press"
+    },
+    {
+      "url": "https://www.diariomotor.com/2013/07/31/ford-racing-participara-en-el-dakar-2014-con-dos-ranger-explosivas/",
+      "title": "Ford Racing participara en el Dakar 2014 con dos Ranger explosivas",
+      "publisher": "Diariomotor",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorsport.com/dakar/news/solid-finish-to-ford-s-2014-dakar-rally/445016/",
+      "title": "Solid finish to Ford's 2014 Dakar Rally",
+      "publisher": "Motorsport.com (Ford Racing release)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/33199/ford-ranger-rally-raid-truck-has-a-twin-turbo-raptor-engine-and-sequential-manual",
+      "title": "Ford Ranger Rally Raid truck has a twin-turbo Raptor engine and sequential manual",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

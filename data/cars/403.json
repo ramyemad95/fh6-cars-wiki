@@ -1,0 +1,227 @@
+{
+  "id": 403,
+  "name": "Mazda Furai",
+  "year": 2008,
+  "make": "Mazda",
+  "model": "Furai",
+  "classification": {
+    "kind": "concept",
+    "is_real": true,
+    "real_world_note": "A running design-study car revealed at the January 2008 Detroit show, built on a Courage C65 LMP2 carbon tub with a Racing Beat-built three-rotor engine. Mazda said it did not intend to race it or build it. It was destroyed by fire on 19 Aug 2008 during a Top Gear photo session; this was revealed in 2013 (Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "R20B (RENESIS-based) 3-rotor rotary, 450 hp",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "3-rotor rotary",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine; no cylinders."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Wikipedia gives '2.0 L'; no exact cc figure found."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "fuel_or_energy": {
+      "value": "100% ethanol (E100); also ethanol/gasoline blends",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Initially tuned for E100."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_hp": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Claimed. Wikipedia also gives 456 PS (450 bhp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Torque not stated in any opened source."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Torque not stated in any opened source."
+    },
+    "transmission": {
+      "value": "6-speed paddle-shift (Xtrac semi-automatic per Wikipedia)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: MR layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 675,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb, as listed by Wikipedia; converts to 1,488 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in opened sources."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in opened sources."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ultimatecarpage calls it a '180 mph rolling laboratory' (descriptive, not a measured or stated top speed)."
+    },
+    "production_years": {
+      "value": "2008 (concept shown January 2008)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Mazda: world premiere at the 2008 Detroit show, 13-27 Jan 2008. Destroyed 19 Aug 2008."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Described as one running car; no explicit count in sources."
+    },
+    "body_style": {
+      "value": "2-door coupe with butterfly doors",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built on a carbon-composite Courage C65 LMP2 tub from the American Le Mans Series, with the Mazda body fitted over it.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Its three-rotor was tuned to run on 100% ethanol (and ethanol/gasoline blends) rather than petrol.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Destroyed by fire during a Top Gear photo session on 19 August 2008; the fire stayed secret until 2013.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Mazda said it would neither race the Furai nor build it for sale.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 458 hp is above Mazda's claimed 450 hp (456 PS per Wikipedia); in-game 278 lb-ft has no real counterpart because no torque figure was found. In-game 1,488 lb = 675 kg matches Wikipedia's weight, and 2.0 L three-rotor, mid engine, RWD and 6 gears are consistent with the sources. In-game 0-60 and 190 mph are game values.",
+  "notes": "Press-release type source is a reprint of Mazda's January 2008 release on The Auto Channel (published as press). Mazda newsroom page used only for the premiere date. Top Gear and Autoblog pages were blocked (403) and not used.",
+  "sources": [
+    {
+      "url": "https://www.theautochannel.com/news/2008/01/13/074956.html",
+      "title": "Mazda Furai concept (Detroit 2008 release)",
+      "publisher": "The Auto Channel (Mazda release)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/3515/Mazda-Furai-Concept.html",
+      "title": "Mazda Furai Concept",
+      "publisher": "Ultimatecarpage",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Furai",
+      "title": "Mazda Furai",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.mazda.com/en/motorshow/1206/index.html",
+      "title": "Mazda at the 2008 North American International Auto Show",
+      "publisher": "Mazda Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,225 @@
+{
+  "id": 160,
+  "name": "Dodge Coronet Super Bee",
+  "year": 1970,
+  "make": "Dodge",
+  "model": "Coronet Super Bee",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Low-priced B-body muscle car of the Scat Pack range. In-game 425 hp / 490 lb-ft / 7.0 L corresponds to the optional 426 Hemi, which was a rare option."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in (7.0 L) Hemi V8 (optional; standard Super Bee engine was the 383)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Matches in-game 425 hp / 490 lb-ft. Other 1970 options: 383 (330-335 hp, 425 lb-ft), 440 Six Pack (390 hp, 490 lb-ft)"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": 6981,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 426 CID"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "426 Hemi, gross hp; 383: 335 hp (Wikipedia) / 330 and 335 (over-drive); Six Pack 390"
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 490,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4000 rpm per over-drive"
+    },
+    "transmission": {
+      "value": "3-speed manual standard; 4-speed manual (Hurst) or TorqueFlite automatic optional",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 4-speed manual or 3-speed TorqueFlite"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any opened source; in-game RWD unverified"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any opened source"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 1970 Super Bee weight in opened sources"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "production_years": {
+      "value": "1968-1970 (Super Bee model; 1970 model year here)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": 15506,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia: 15,506 for 1970 Super Bee; over-drive: 11,540 for the Coronet Super Bee 2-door hardtop. Wikipedia 1969: 166 Hemi, 1,907 Six Pack. No 1970 Hemi count in opened sources"
+    },
+    "body_style": {
+      "value": "2-door hardtop/coupe",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "over-drive: 2-door hardtop; Wikipedia: two-door coupe"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The name derives from the 'B' body designation of Chrysler's mid-size cars, which also included the Road Runner and Charger.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "In 1970 the 426 Hemi option cost $848 and the 440 Six Pack $375.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia gives 1969 Super Bee production of 166 Hemi cars and 1,907 Six Pack cars.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "An RM Sotheby's 1970 example records one of 599 1970 Super Bees with the four-speed manual (440 Six Pack car).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 425 hp / 490 lb-ft / 7.0 L matches the 426 Hemi option, not the standard 383 (335 hp / 425 lb-ft). Drivetrain, weight not verified.",
+  "notes": "Aspiration (carbureted Hemi) not recorded because no opened source states it. Hagerty and Mecum pages were not opened.",
+  "sources": [
+    {
+      "url": "https://over-drive-magazine.com/2024/02/28/1970-dodge-mid-size-cars-fact-sheet/",
+      "title": "1970 Dodge Facts, Figures, and Specifications",
+      "publisher": "Over Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Super_Bee",
+      "title": "Dodge Super Bee",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/bb13/lots/r266-1970-dodge-coronet",
+      "title": "1970 Dodge Coronet (Super Bee) lot",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

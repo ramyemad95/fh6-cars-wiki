@@ -1,0 +1,221 @@
+{
+  "id": 318,
+  "name": "Hyundai N Vision 74",
+  "year": 2022,
+  "make": "Hyundai",
+  "model": "N Vision 74",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "Real, driveable hydrogen-hybrid 'Rolling Lab' (Hyundai N's own term) rather than a static show car; Wikipedia calls it a driveable roadgoing prototype, and says it is built on a Kia Stinger-derived prototype platform and styled after the 1974 Pony Coupe concept. Wikipedia reports production plans of 200 units from 2026, earlier reports said 100 units, so the page conflicts. Figures below are Hyundai's claims. The game labels it a concept."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2 rear electric motors (235 kW each) + 62.4 kWh battery + hydrogen fuel cell (85 kW net)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric hybrid - no combustion engine."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "fuel_or_energy": {
+      "value": "hydrogen fuel-cell / battery-electric hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "4.2 kg hydrogen storage."
+    },
+    "electric": {
+      "value": "2 motors on rear axle; 62.4 kWh 800 V battery; fuel cell stack 85 kW net (95 kW max) mounted at the front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_hp": {
+      "value": 671,
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia: 500 kW (671 hp). Hyundai N: 'over 500 kW'. Claimed."
+    },
+    "power_kw": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'over 500 kW' per Hyundai; claimed."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'over 900 Nm' (Hyundai); claimed."
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Two rear motors with torque vectoring."
+    },
+    "engine_position": {
+      "value": "rear (motors); fuel cell front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motors on the rear axle, fuel cell at the front."
+    },
+    "weight_kg": {
+      "value": 2472,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia curb weight (5,450 lb); Hyundai N page gives none."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Hyundai gives only 0-60 mph in about four seconds (per Wikipedia)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Hyundai claim: 'four seconds' per Wikipedia."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'more than 250 km/h' - claimed minimum."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Prototype; no production run confirmed in a manufacturer source."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia mentions planned series of 200 (or 100) units but sources conflict."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in opened sources; dimensions only."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It is described by Hyundai N as the first hydrogen hybrid Rolling Lab; the fuel cell and hydrogen storage come from the Hyundai Nexo (Wikipedia).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Styling is inspired by the 1974 Hyundai Pony Coupe concept.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Claimed range is over 600 km (372 mi WLTP) with the fuel cell as range extender; refuelling about 5 minutes to 80%.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Drivetrain was co-developed with Rimac and first shown in the Vision FK concept.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 671 hp matches Hyundai's 500 kW claim; 663 lb-ft is within 1 lb-ft of the 664 lb-ft (900 Nm); 5,450 lb weight matches Wikipedia's figure. RWD matches. Game 0-60 4.08 s is consistent with the claimed 'four seconds'; game top speed 155.3 mph is below the claimed 'more than 250 km/h (160 mph)'. Game lists a front engine position; in reality the motors are rear, with the fuel cell in front. Game aspiration 'elech' (electric/hydrogen).",
+  "notes": "Classified as prototype (Rolling Lab, driveable) not static concept; the game calls it a concept. All performance numbers are manufacturer claims. Production plans not verified by a manufacturer source.",
+  "sources": [
+    {
+      "url": "https://www.hyundai-n.com/en/models/rolling-lab/n-vision-74.do",
+      "title": "N Vision 74",
+      "publisher": "Hyundai N",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_N_Vision_74",
+      "title": "Hyundai N Vision 74",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

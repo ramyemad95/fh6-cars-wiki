@@ -1,0 +1,228 @@
+{
+  "id": 594,
+  "name": "SIERRA Cars 700R",
+  "year": 2021,
+  "make": "SIERRA Cars",
+  "model": "700R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Entry-level SIERRA Cars model: a single-seat tube-chassis rallycross buggy powered by a Yamaha Raptor 700R ATV engine. Sierra describes it as launched under the LYFE Motorsports brand and as a lighter, cheaper package derived from the RX3. SIERRA Cars is a small Utah (USA) builder; no per-model production count is published."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Yamaha Raptor 700R single-cylinder engine (686 cc)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Sierra: 0.7 L naturally aspirated single-cylinder from the Raptor 700R; displacement 686 cc from CrossKart and Wikipedia."
+    },
+    "engine_layout": {
+      "value": "single-cylinder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 686,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Sierra states '0.7 L'; 686 cc from CrossKart (dealer) and Wikipedia's Raptor 700R article (engine donor)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_hp": {
+      "value": 50,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Manufacturer spec, listing for a used 2018 car; presumed same engine output as the donor engine, not independently measured."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_nm": {
+      "value": 58,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 43 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 43,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "5-speed sequential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "USMR: 'five-speed transmission'; CrossKart: 5-speed with reverse."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 544,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 'approximately 1200 lbs' (manufacturer listing; curb/dry not specified)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": 137,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 85 mph; manufacturer claim, repeated by CrossKart dealer."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated. A 2018 unit is listed as the used car; USMR (April 2020) lists the 700R as a current $32,000 model."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No per-model count published; USMR gives 17 cars of all models built in-house by April 2020."
+    },
+    "body_style": {
+      "value": "single-seat tube-chassis rallycross buggy",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "USMR: all SIERRA vehicles are single-seaters with a custom tube chassis."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 700R was Sierra's entry car: $32,000 in April 2020 with a Yamaha Raptor 700R engine and five-speed gearbox, 'the company's first tier of performance'.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Sierra says the 700R was 'originally launched under the LYFE Motorsports brand' and developed from learnings on the RX3.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Its engine is the 686 cc single-cylinder from Yamaha's Raptor 700R sport quad.",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 50 hp / 43 lb-ft / RWD / mid-engine / 5 gears / 0.7 L single-cylinder all match Sierra's own spec. Weight differs: the game has 805 lb, Sierra lists approximately 1,200 lb. Game's top speed claim of 85 mph (from Forza's text) matches Sierra's 85 mph.",
+  "notes": "The 'weight 1200 lb' comes from a used-car listing on Sierra's own site (archived); the page is for a 2018 car. The game says 2021. Kind chosen as limited_production (small hand-built maker).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2025/https://drivesierra.com/products/sierra-700r",
+      "title": "USED 2018 SIERRA 700R (archived 12 Sep 2025)",
+      "publisher": "SIERRA Cars (drivesierra.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars Profile (US Manufacturing Report, 23 Apr 2020)",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    },
+    {
+      "url": "https://crosskart.co.za/sierra-700r/",
+      "title": "SIERRA 700R",
+      "publisher": "CrossKart (South African dealer)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yamaha_Raptor_700R",
+      "title": "Yamaha Raptor 700R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

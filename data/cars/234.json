@@ -1,0 +1,253 @@
+{
+  "id": 234,
+  "name": "Ford Focus RS",
+  "year": 2009,
+  "make": "Ford",
+  "model": "Focus RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (Mk2) Focus RS, 2009-2011, with the 2.5 L five-cylinder turbo and front-wheel drive. Not the 2003 Mk1 (2.0 L four) or the 2017 Mk3 (AWD 2.3 L)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5 L turbocharged inline-5 (Duratec RS, Volvo-engineered) with BorgWarner K16 turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I5",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2522,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia calls the RS500's engine a 'turbocharged 2.5 L L5 petrol engine', an upgrade of the standard RS's 305 PS engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 301,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 305 PS (Wikipedia, citing Ford UK). evo quotes 300 bhp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 440,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "2,250-4,500 rpm (Wikipedia, citing Ford UK); evo 324 lb ft equals this"
+    },
+    "torque_lbft": {
+      "value": 324,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo; equals 440 Nm. evo: 2,300-4,500 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Quaife automatic torque-biasing limited-slip differential and RevoKnuckle front suspension"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: conventional front-wheel-drive layout with the Focus ST's engine; the car is a front-wheel-drive hatchback"
+    },
+    "weight_kg": {
+      "value": 1467,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "both pages are evo; kerb weight"
+    },
+    "zero_100_kmh_s": {
+      "value": 5.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed 0-62 mph figure (Ford UK brochure per Wikipedia; evo claimed)"
+    },
+    "zero_60_mph_s": {
+      "value": 5.9,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo says its own 0-60 mph test matched the 5.9 s claim"
+    },
+    "top_speed_kmh": {
+      "value": 263,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 263 km/h; evo 163 mph claimed"
+    },
+    "production_years": {
+      "value": "2009-2011",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "total not found; RS500 special edition: 500 built, 101 for the UK (Wikipedia)"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Used a patented RevoKnuckle front suspension to cut torque steer and a Quaife torque-biasing differential, while remaining front-wheel drive with 305 PS.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Its 'Ultimate Green' paint revived the Le Mans Green of the 1970s Escort RS1600.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The limited RS500 (April/May 2010) added 45 PS (350 PS) and was numbered 001-500 on a console plaque; 101 went to the UK and sold out within a week.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Ford offered the RS500's power upgrade for existing cars as the Mountune-developed MP350 for GBP 1,995 plus fitting.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match. In-game 300 hp vs real 301 hp (305 PS); in-game 319 lb-ft vs real 324 lb-ft (440 Nm), a 5 lb-ft shortfall; FWD, I5 2.5 L turbo and 6-speed all match. In-game 3,236 lb (1,468 kg) equals evo's 1,467 kg.",
+  "notes": "Standard RS (not the RS500). European market: no US sale. Ford UK source pages are only reachable through Wikipedia's citations (dead links), so no manufacturer source was opened; Car magazine was paywalled. Body style not stated in any opened page.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(second_generation,_Europe)",
+      "title": "Ford Focus (second generation, Europe) - Focus RS Mk 2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/focus-rs/20423/ford-focus-rs-mk2-2009-2011-review-specs-and-buying-guide",
+      "title": "Ford Focus RS Mk2 (2009-2011): review, specs and buying guide",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/news/evonews/233795/focus_rs_specs.html",
+      "title": "Ford Focus RS specs",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

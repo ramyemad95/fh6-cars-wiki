@@ -1,0 +1,217 @@
+{
+  "id": 264,
+  "name": "Formula Drift #777 Chevrolet Corvette",
+  "year": 2013,
+  "make": "Chevrolet",
+  "model": "Corvette (C6) Formula Drift car, #777",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Matt Field's (Drift Cave Motorsports) #777 Formula Drift Pro car, debuted for the 2018 season. It is built on a flood-damaged 2013 (C6) Corvette; the in-game year 2013 is the base-car year, not a race season."
+  },
+  "unique_facts": [
+    {
+      "fact": "The chassis is a flood-damaged 2013 Corvette from Atlanta, Georgia; the teardown found 'buckets of sand' and even a seashell, and all work was done at Drift Cave Motorsports in Morgan Hill, California.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Field replaced his 1,000-horsepower supercharged V8 Nissan 240SX S14 with the Corvette for 2018; Jalopnik headlined the new build the '1050-horsepower drift Corvette'.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "Vortech YSi-B supercharger running 18 psi plus a Nitrous Express system gives 1,050 hp at the rear wheels (PASMAG).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The sequential gearbox and quick-change rear end sit in the rear with the clutch at the front and a torque tube joining them, which made clutch servicing hard.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: in-game 1,050 hp equals the 1,050 hp quoted by PASMAG (at the wheels), Jalopnik and Formula DRIFT. In-game RWD and 6-speed match (6-speed sequential). In-game 7.0 L matches 'LS 427' only if that is cubic inches (the source gives no unit; 427 cu in = 7.0 L). In-game 850 lb-ft torque and 3,000 lb weight could not be checked: no real torque or weight was found. Reviewer: the 1,050 hp is a rear-wheel figure (PASMAG), so it is not comparable to the game's engine output; real crank power is unknown.",
+  "notes": "Speedhunters (the Forza wiki's source) and Holley/BMR/K&N pages could not be opened (site unreachable or bot-blocked), so figures come from PASMAG, Jalopnik, The Drive and Formula DRIFT. PASMAG's 1,050 hp is quoted at the wheels and includes nitrous; Jalopnik and Formula DRIFT give 1,050 without saying where. The wiki's 'carbon fibre body' appears in PASMAG as HGK carbon-Kevlar C6 Z06-style panels with Anderson carbon hood and trunk. Power (moved here from power_hp by reviewer, was 1050): Claimed. PASMAG: 1,050 hp at the rear wheels with the supercharger and nitrous system. Jalopnik and Formula DRIFT also quote 1,050 hp (basis not stated).",
+  "sources": [
+    {
+      "url": "https://pasmag.com/features/vehicle-features/field-goal-matt-field-2013-chevrolet-corvette",
+      "title": "Field Goal: Matt Field's 2013 Chevrolet Corvette",
+      "publisher": "PASMAG",
+      "type": "press"
+    },
+    {
+      "url": "https://jalopnik.com/this-is-the-car-of-great-power-1824292770",
+      "title": "This Is The Car Of Great Power",
+      "publisher": "Jalopnik (3 Apr 2018)",
+      "type": "press"
+    },
+    {
+      "url": "https://formulad.com/drivers/matt-field",
+      "title": "Matt Field - Formula DRIFT 2026 drivers",
+      "publisher": "Formula DRIFT",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.thedrive.com/watch-this/16830/watch-matt-field-build-his-radical-c6-corvette-for-the-2018-formula-drift-season",
+      "title": "Watch Matt Field Build His Radical C6 Corvette for the 2018 Formula Drift Season",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "Texas Speed-built LS 427 with Vortech YSi-B supercharger and Nitrous Express nitrous",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "PASMAG spec list 'Texas Speed built LS 427'. Formula DRIFT lists engine as Chevrolet."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "The Drive describes 'the LS-based V8 engine' for the car."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "from 'LS-based V8'"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "PASMAG says 'LS 427' without a unit; not recorded as cc."
+    },
+    "aspiration": {
+      "value": "supercharged (Vortech YSi-B, 18 psi) plus nitrous",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV; no electric component mentioned."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wheel-horsepower rule: the quoted figure is at the wheels (or of unstated basis alongside a wheel figure), not crank power, so power_hp is null. See notes."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found."
+    },
+    "transmission": {
+      "value": "6-speed sequential, ACT twin-disc race clutch, RTS Winters quick-change rear end",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from PASMAG: power goes via the torque tube to a rear-mounted sequential gearbox and RTS Winters quick-change rear end, with Drive Shaft Shop axles."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "PASMAG: clutch 'up at the front' joined to the rear gearbox by a torque tube, so the engine is at the front."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight found for this build."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2018 build (Formula Drift debut season)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "PASMAG: Field first got the car in 2018; Jalopnik 3 Apr 2018 introduces the new build before the Long Beach opener."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off competition car."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated (C6 Corvette with Z06-style carbon-Kevlar panels per PASMAG)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,219 @@
+{
+  "id": 463,
+  "name": "Mitsubishi Lancer Evolution IX MR",
+  "year": 2006,
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution IX MR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 2006 Evolution IX MR (286 hp, 6-speed manual). Distinct from the Evo VIII MR and the Evo X."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged and intercooled DOHC 16-valve inline-4, iron block, aluminium head",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1997,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbo (intercooled)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: UK Evo IX models designed to run on super unleaded petrol; US-market statement not found."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 286,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US market; Car and Driver 286 hp at 6500 rpm; Wikipedia: all four US models used the 286 bhp engine."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 392,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 289 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 289,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 3500 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver: front-engine, 4-wheel-drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1497,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, converted from 3300 lb (C/D spec box)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver test; 0-100 mph 11.9 s, quarter mile 13.4 s @ 104 mph"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2005-2007 (Evolution IX line)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: March 2005 - June 2007"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Car and Driver measured 0-60 mph in 4.6 s and 0-100 mph in 11.9 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver: for the US the Evo IX came as RS and base Evo with five-speed manuals plus the six-speed MR with Bilstein shocks and forged BBS wheels.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Mitsubishi tests the Evo at its Okazaki track near Nagoya, where Evo development has been based since the Evo II (1992).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 286 hp / 289 lb-ft / AWD / 6-speed matches the US-spec Evo IX MR. In-game weight 3285 lb differs slightly from Car and Driver's 3300 lb (Wikipedia's range top is 3,285 lb for the whole line, not model-specific).",
+  "notes": "US spec chosen because in-game hp equals 286. JDM/UK Evo IX figures (e.g. 291 PS global; FQ-series) differ.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/2006-mitsubishi-lancer-evolution-ix-first-drive-review",
+      "title": "2006 Mitsubishi Lancer Evolution IX First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "title": "Mitsubishi Lancer Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,209 @@
+{
+  "id": 410,
+  "name": "Mazda Savanna RX-7",
+  "year": 1990,
+  "make": "Mazda",
+  "model": "Savanna RX-7",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (FC3S) RX-7 as sold in Japan, where it is still called the Savanna RX-7 (Wikipedia). The 1990 Japanese turbo carries the Series 5 205 PS engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "13B 1.3 L (654 cc x 2) two-rotor, turbocharged with intercooler",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "J-Garage, 1990-1991 FC3S."
+    },
+    "engine_layout": {
+      "value": "2-rotor rotary",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "power_hp": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 205 PS (205 x 0.9863 = 202.2). Wikipedia: Japanese Turbo II upgraded from 185 PS to 205 PS with the Series 5 facelift; J-Garage: 205 PS @ 6500 rpm for 1990-1991 FC3S. Mazda UK press quotes 200 PS, a European-market figure."
+    },
+    "power_kw": {
+      "value": 151,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 205 PS (151 kW)."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 27.5 kgm @ 3500 rpm (J-Garage; 27.5 x 9.80665 = 269.7). Wikipedia's 195 lb-ft is the North American Turbo II."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear-wheel-drive layout for all RX-7 generations."
+    },
+    "engine_position": {
+      "value": "front mid-engine",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "J-Garage lists 1250-1320 kg depending on grade (GT-R, GT-X, GT-limited; mapping of weights to grades is unclear). No single figure for the in-game car. Wikipedia gives 1,223-1,293 kg for the whole generation."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mazda UK press cites 6 s 0-100 km/h for the higher-powered European FC, not this Japanese car."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in opened sources."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mazda UK press cites 240 km/h for the European FC; not the Japanese 205 PS car."
+    },
+    "production_years": {
+      "value": "FC generation 1985-1992; Series 5 from April 1989",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 272,027 for the whole FC generation only."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "A convertible was added from August 1987 (Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Japanese Turbo II power rose from 185 PS to 205 PS with the Series 5 facelift (April 1989).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A limited efini two-seater version made 215 PS from June 1990.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Mazda UK press describes the FC as a Porsche-inspired design with Dynamic Tracking Suspension System (DTSS) and turbocharging.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 200 hp / 196 lb-ft are close to the converted 202 hp (205 PS) and 270 N-m (about 199 lb-ft, converted) for the 1990 Japanese turbo; RWD, front engine, 5-speed and 13B turbo 2-rotor match. Game weight 2,981 lb (1,352 kg) is above J-Garage's 1,250-1,320 kg range.",
+  "notes": "Mazda UK press 'Porsche-inspired design' claim is the press release's wording.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "title": "Mazda RX-7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://j-garage.com/mazda/rx7fcspec4.html",
+      "title": "1990-1991 FC3S Mazda Savanna RX-7 specifications",
+      "publisher": "J-Garage",
+      "type": "database"
+    },
+    {
+      "url": "https://uk.mazda-press.com/news/2020/100-years-of-mazda---the-mazda-rx-7/",
+      "title": "100 years of Mazda: the Mazda RX-7",
+      "publisher": "Mazda UK Press",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

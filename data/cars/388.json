@@ -1,0 +1,211 @@
+{
+  "id": 388,
+  "name": "Lotus Exige Cup 430",
+  "year": 2018,
+  "make": "Lotus",
+  "model": "Exige Cup 430",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The most powerful Exige at launch, unveiled 9 November 2017, using the Evora GT430 powertrain in the smaller Exige. A track-focused road car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L Toyota DOHC V6 VVT-i, 24-valve, Edelbrock supercharger and charge cooler",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, \"according to Lotus\"."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_hp": {
+      "value": 430,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "R&T: 430 horsepower. Wikipedia lists \"430 hp (436 PS; 321 kW) at 7,000 rpm\" as Lotus specs, but also says \"430 PS (424 hp; 316 kW)\" in the prose, so hp vs PS unclear."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 440,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, at 4,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, \"440 N.m (325 lb.ft)\"; the game says 324."
+    },
+    "transmission": {
+      "value": "6-speed Toyota EA60 manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "mid-mounted transverse, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1056,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry, lowest possible (airbags removed): 1,056 kg / 2,328 lb per Wikipedia (Lotus); R&T \"2,328 pounds dry\"."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lotus claim; R&T and Wikipedia agree (3.2 s)."
+    },
+    "top_speed_kmh": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted/as listed: 180 mph (290 km/h) claimed; R&T also says 180 mph."
+    },
+    "production_years": {
+      "value": "2017-2021",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia section heading; unveiled 9 November 2017."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly in the opened sources."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the quickest road car ever around Lotus's Hethel test track, 1.2 seconds quicker than the 3-Eleven and one second quicker than the Evora GT430.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It generates 485 lb (220 kg) of downforce at top speed.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "It is 19 kg lighter than the Exige Sport 380 thanks to carbon-fibre panels and a titanium exhaust.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game V6, supercharged, 430 hp, 324 lb-ft, 6-speed, mid, RWD all match. Game weight 2,410 lb is heavier than the 2,328 lb dry figure (curb weight not found). Game top speed 188 mph is above the claimed 180 mph, and 0-60 3.15 s is close to the 3.2 s claim.",
+  "notes": "No manufacturer source could be opened. Wikipedia is internally inconsistent about 430 hp vs 430 PS; the 436 PS figure is the Lotus-spec line.",
+  "sources": [
+    {
+      "url": "https://www.roadandtrack.com/new-cars/first-drives/a14464834/lotus-exige-cup-430-review-first-drive/",
+      "title": "Lotus Exige Cup 430 review first drive",
+      "publisher": "Road & Track",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Exige",
+      "title": "Lotus Exige",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

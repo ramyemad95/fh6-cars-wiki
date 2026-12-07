@@ -1,0 +1,246 @@
+{
+  "id": 324,
+  "name": "Jaguar XJ220S TWR",
+  "year": 1993,
+  "make": "Jaguar",
+  "model": "XJ220S TWR",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The XJ220S is a separate car from the standard Jaguar XJ220 (id 325): TWR (Tom Walkinshaw Racing) converted a handful of road XJ220s with carbon-fibre bodywork and a tuned 3.5 L twin-turbo V6, built to homologate the XJ220C GT race car. Per RM Sotheby's, TWR modified nine aluminium-bodied XJ220s: three became XJ220Cs and six became XJ220Ss. The game and Forza Wiki call it a 'prototype race car'; the sources opened describe a road-going car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L twin-turbocharged V6, TWR-tuned",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V6"
+    },
+    "displacement_cc": {
+      "value": 3498,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's lf22: 3,498 cc"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not named in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric assistance; not applicable"
+    },
+    "power_hp": {
+      "value": 680,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "RM Sotheby's (both lots) and evo state 680 hp, evo noting an increase from 542 bhp; RM az12 also says the owner's recent work gives 'approximately 700 hp' (est. 700 bhp); Wikipedia says 700 PS (515 kW; 690 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no source gives kW for the 680 hp figure; Wikipedia's 515 kW belongs to its 700 PS claim"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "torque_nm": {
+      "value": 713,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 526 lb-ft; RM az12 says 'over 526 foot-pounds'"
+    },
+    "torque_lbft": {
+      "value": 526,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's az12: 'over 526 foot-pounds'"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no opened source states the driven wheels explicitly"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources for the S"
+    },
+    "weight_kg": {
+      "value": 1080,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM lf22: kerb weight just under 1,080 kg; evo: 'almost 400kg to 1080kg'. RM az12 gives 2,379 lb curb (about 1,079 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no source gives 0-100 km/h"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM lf22 only says 'under four seconds' (a catalogue claim, not a measured time)"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM lf22 claims 213 mph (about 343 km/h) but the lot text does not say it was measured on an S, and no other source gives an S top speed; not recorded"
+    },
+    "production_years": {
+      "value": "1993",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM lf22: chassis completed 21 April 1993; XJ220S cars unveiled at the 1993 Autosport Racing Car Show"
+    },
+    "units_built": {
+      "value": 6,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "note": "Six per RM az12, evo and Wikipedia; RM lf22 and supercars.net say five."
+    },
+    "body_style": {
+      "value": "2-door coupe with carbon-fibre body panels (aluminium door skins)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM lf22; RM az12 says alloy-body replaced by carbon fibre except doors"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "TWR replaced almost all the aluminium body panels of the donor XJ220 with carbon-fibre composite (keeping the door skins), adding wider sills, a front splitter and an adjustable rear spoiler.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Evo says power rose from the standard car's 542 bhp to 680 bhp and weight fell by almost 400 kg to about 1,080 kg.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "TWR modified nine aluminium-bodied XJ220s in total: three became XJ220C race cars and six became XJ220S road cars (RM Sotheby's az12; another RM lot says five).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The XJ220C relative took a Le Mans class win in 1993 that was later revoked after Jaguar's cars were disqualified for not running catalytic converters.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 680 hp, 526 lb-ft and 2,379 lb match RM Sotheby's az12 exactly; the 680 hp figure is the best-supported, though Wikipedia says 700 PS. 3.5 L twin-turbo V6, 5 gears and mid engine (in game) agree with the source where stated; RWD and mid-engine placement are not explicitly confirmed by the pages opened. In-game 0-60 of 2.97 s and 223.7 mph top speed have no source behind them.",
+  "notes": "Do not confuse with the standard XJ220 (id 325, 542 hp, ~1,470 kg) or the XJ220C race car. Group N is not mentioned in any opened source (Forza Wiki says the S homologated the C for Group N); evo says only 'built to homologate the XJ220C GT racecar'. RM lf22 quotes 'under four seconds' 0-60 and 213 mph without distinguishing S from standard car.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/az12/lots/r266-1993-jaguar-xj220-s/",
+      "title": "1993 Jaguar XJ220 S (RM Auctions Arizona 2012)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0031-1993-jaguar-xj220-s/",
+      "title": "1993 Jaguar XJ220 S (London 2022, Lot 121)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/news/12179/super-rare-jaguar-xj220s-up-for-auction",
+      "title": "Super rare Jaguar XJ220S up for auction",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJ220",
+      "title": "Jaguar XJ220",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/all-brands/jaguar/jaguar-xj220-guide",
+      "title": "Jaguar XJ220 guide",
+      "publisher": "Supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

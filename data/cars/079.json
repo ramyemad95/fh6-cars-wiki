@@ -1,0 +1,258 @@
+{
+  "id": 79,
+  "name": "BMW i8",
+  "year": 2015,
+  "make": "BMW",
+  "model": "i8",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation BMW i8 (I12) plug-in hybrid sports car from the BMW i sub-brand, built in Leipzig; the 2015 model is the early coupe, before the 2018 roadster and power increase to 369 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.5 L turbocharged 3-cylinder petrol (rear wheels) + front electric motor, plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ]
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: 1.5 L turbocharged I3 engine; other sources say three-cylinder."
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ]
+    },
+    "displacement_cc": {
+      "value": 1499,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Petrol engine plus plug-in battery (7.1 kWh early cars, evo)."
+    },
+    "electric": {
+      "value": "Front electric motor 129 bhp / 184 lb-ft; 7.1 kWh battery (early cars); about 22 miles electric range",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor power 131 hp in Wikipedia and 131 hp in Motor1 (metric hp); 129 bhp in evo and Digital Trends."
+    },
+    "power_hp": {
+      "value": 357,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined system output (engine 228 hp + motor 129 hp, which do not sum because peaks differ). Press quoting the metric figure (guideautoweb 2013, Motor1) gives '362 hp', i.e. PS; 362 x 0.9863 = 357."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "kW system figure not read on a page opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found on pages opened."
+    },
+    "torque_nm": {
+      "value": 570,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "combined, guideautoweb (2013 BMW prototype article); equals 420 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 420,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "combined system; Motor1 says 421."
+    },
+    "transmission": {
+      "value": "6-speed automatic (engine) + 2-speed automatic (front motor)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine drives rear wheels, electric motor the front wheels."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    "weight_kg": {
+      "value": 1535,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: 1,535 kg kerb (coupe). Digital Trends: 3,285 lb (about 1,490 kg), basis unclear. Game 3,380 lb is about 1,533 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "evo and Motor1 (0-62 mph 4.4 s), probably the manufacturer figure."
+    },
+    "zero_60_mph_s": {
+      "value": 4.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Digital Trends."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "evo: 155 mph; guideautoweb 2013: 250 km/h; electronically limited."
+    },
+    "production_years": {
+      "value": "2014-2020",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: April 2014-June 2020; roadster added in 2018."
+    },
+    "units_built": {
+      "value": 20465,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox, coupe and roadster 2014-2020 combined."
+    },
+    "body_style": {
+      "value": "2-door coupe (roadster added 2018)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production i8 was the first BMW road-going mid-engined car since the M1 (Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Its 1.5 L three-cylinder is described by evo as Mini-derived.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 20,000th i8 was built in December 2019 and the last on 11 June 2020; 20,465 were made in total.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "In 2018 the roadster arrived and the system output rose from 357 to 369 hp (evo).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 357 hp and 420 lb-ft match the real combined system figures; AWD, mid engine, I3 1.5 L turbo and 6 gears match. Game weight 3,380 lb (about 1,533 kg) matches evo's 1,535 kg kerb weight; Digital Trends gives 3,285 lb. Game 0-60 of 3.483 s is quicker than the 4.2 s quoted by Digital Trends; top speed 198.4 mph far exceeds the 155 mph limiter (game physics, unlimited).",
+  "notes": "BMW's own i8 pages were not reachable (old press URLs redirect to the newsroom home). Power and torque therefore rest on press sources (evo, Digital Trends, Motor1, guideautoweb) agreeing. Engine code B38 not confirmed by a page opened.",
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/bmw/i8/209084/bmw-i8-2014-2020-review-futuristic-hybrid-sports-car-now-looks-a-bargain",
+      "title": "BMW i8 (2014-2020) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.digitaltrends.com/car-reviews/2015-bmw-i8-review/",
+      "title": "2015 BMW i8 review",
+      "publisher": "Digital Trends",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_i8",
+      "title": "BMW i8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.guideautoweb.com/en/articles/21486/bmw-i8-specs-revealed",
+      "title": "BMW i8 Specs Revealed (7 Aug 2013)",
+      "publisher": "Guide Auto",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/139047/2017-bmw-i8-review/",
+      "title": "2017 BMW i8 Review",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

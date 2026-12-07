@@ -1,0 +1,237 @@
+{
+  "id": 662,
+  "name": "Volkswagen Electric Buzz",
+  "year": 2025,
+  "make": "Volkswagen",
+  "model": "Electric Buzz (ID. Buzz)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "'Electric Buzz' is Forza's name for the real Volkswagen ID. Buzz: per the Forza Wiki, all 'ID' badges were removed in the game and the car is the US-market 1st Edition (long wheelbase, rear-wheel drive, 91 kWh) launched as a 2025 model. The press sources below all call the real car 'ID. Buzz'. Specs below are for the US 2025 LWB RWD."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "APP550 permanent-magnet rear electric motor (single motor, RWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'APP 550' permanent-magnet brushless motor; Carscoops: rear-mounted motor"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric; no combustion engine"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "1 rear motor; 91 kWh battery (Wikipedia: 91 kWh gross / 85 kWh net on LWB); EPA range 234 mi (RWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Carscoops and Motor1 both say 91 kWh; range 234 mi from Motor1/InsideEVs"
+    },
+    "power_hp": {
+      "value": 282,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Carscoops: 282 hp (210 kW / 286 PS); Motor1 and InsideEVs also 282 hp. Wikipedia text says 286 hp (equals the PS figure) while its infobox says 282 hp."
+    },
+    "power_kw": {
+      "value": 210,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Carscoops: 210 kW; Wikipedia: 210 kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "406 lb-ft (550 N·m) per Carscoops, Motor1 and Wikipedia; InsideEVs lists 413 lb-ft for the same RWD car (the in-game figure is also 413)."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Motor1 spec table: Rear-Wheel Drive; AWD 4Motion is a separate 335 hp version"
+    },
+    "engine_position": {
+      "value": "rear (motor)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carscoops: rear-mounted motor; game lists 'Mid'"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no labelled curb weight for the US RWD car found: InsideEVs mentions 'available to move 5,968 pounds' (unlabelled); Motor1 gives 6,197 lb for AWD only; Wikipedia infobox 2,459 kg is not tied to a variant"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found; Motor1 lists an estimated 8.0 s for the RWD"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2022-present (Hanover, Germany); US-market LWB on sale June 2024 as 2025 model year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; US sales paused for 2026 per Wikipedia"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "7-seat, 3-row electric van (long wheelbase)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Carscoops: up to seven passengers; Motor1: 7 seats"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The US long-wheelbase ID. Buzz debuted on 2 June 2023 in Huntington Beach, California, and went on sale in June 2024 as a 2025 model.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1st Edition trim has two-tone paint, 20-inch wheels and an electrochromic glass roof.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Series production began in June 2022 at Volkswagen Commercial Vehicles in Hanover; Wikipedia says VW planned to withdraw it from the US for 2026 and return for 2027.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: 282 hp in-game = 282 hp (210 kW / 286 PS) real. Torque: in-game 413 lb-ft matches InsideEVs, but Carscoops, Motor1 and Wikipedia give 406 lb-ft (550 N·m). RWD matches. In-game weight 5,988 lb could not be checked against a labelled curb-weight source; 'Mid' engine position is the game's classification of a rear motor.",
+  "notes": "Official VW US media pages (media.vw.com) render empty to the fetcher, so the manufacturer figures could not be read directly; verification rests on agreeing press (Carscoops, Motor1, InsideEVs) plus Wikipedia. Forza Wiki is cited only for the in-game name and trim.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz",
+      "title": "Volkswagen ID. Buzz",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2024/05/2025-vw-id-buzz-ev-has-three-trims-and-up-to-335-hp/",
+      "title": "America's VW ID. Buzz EV Has Three Trims And Up To 335 HP",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/737973/2025-volkswagen-id-buzz-first-drive-review/",
+      "title": "2025 Volkswagen ID.Buzz First Drive Review",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://insideevs.com/reviews/737990/volkswagen-id-buzz-review/",
+      "title": "2025 Volkswagen ID. Buzz Review",
+      "publisher": "InsideEVs",
+      "type": "press"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Electric_Buzz",
+      "title": "Volkswagen Electric Buzz",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

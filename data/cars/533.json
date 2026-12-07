@@ -1,0 +1,245 @@
+{
+  "id": 533,
+  "name": "Plymouth Fury",
+  "year": 1958,
+  "make": "Plymouth",
+  "model": "Fury",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1958 Fury two-door hardtop, Plymouth's performance image car, with the optional 350 'Golden Commando' V8. The in-game car's 305 hp / 5.7 L figures are that option, not the standard 290 hp 318. The Fury is the car in Stephen King's novel Christine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "350 cu in (5.7 L) 'Golden Commando' V8, two Carter 4-barrel carburettors, 10.0:1 compression",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 350 cu in / 5.7 L only; exact cc not stated."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the dual Carter 4-barrel carburettors described by Over-Drive; no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the carburettor-fed V8 described by Over-Drive."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 305,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "brake hp at 5,000 rpm (Old Cars Weekly, Over-Drive). A 315 hp Bendix fuel-injected version was recalled and swapped to carburettors."
+    },
+    "power_kw": {
+      "value": 227,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 227 kW."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source gives a bare 370 figure; unit not stated, so no conversion stored."
+    },
+    "torque_lbft": {
+      "value": 370,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive: '370 @ 3600 RPM'; unit is not stated on the page, taken as lb-ft."
+    },
+    "transmission": {
+      "value": "3-speed manual standard; 3-speed TorqueFlite automatic optional (push-button)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive; RM Sotheby's car has push-button TorqueFlite."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1592,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 3,510 lb (Old Cars Weekly spec table); weight type not specified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 7.7,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor Trend test of an automatic Fury with the 305 hp engine, as reported by Old Cars Weekly."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1958 (model year)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "units_built": {
+      "value": 5303,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Over-Drive: 5,303 delivered; Old Cars Weekly and RM Sotheby's: 5,303 (Fury two-door hardtop; all engines)."
+    },
+    "body_style": {
+      "value": "2-door hardtop",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Over-Drive: sold as a two-door hardtop only; Wikipedia: in 1958 only in Buckskin Beige with gold anodized aluminum trim."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "In 1958 the Fury came only in Buckskin Beige with gold anodized aluminum trim.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 5,303 were built; at a $3,032 base price it was the most expensive Plymouth that year.",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Motor Trend recorded 0-60 mph in 7.7 seconds in an automatic 305 hp Fury.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "A 1958 Fury is the title car of Stephen King's novel Christine; the film used Belvederes because the Fury was not sold in red.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power: in-game 305 hp / 5.7 L V8 / 3-speed corresponds to the Golden Commando 350 (305 hp at 5,000 rpm). Torque 370 matches Over-Drive's figure (unit unstated). In-game weight 3,595 lb vs 3,510 lb (Old Cars Weekly), a gap of about 85 lb. RWD and front engine cannot be confirmed from the sources opened.",
+  "notes": "Over-Drive's photo caption mislabels engines (318/360), but its spec table is consistent with Old Cars Weekly on 290/305 hp. A search snippet suggested 3,600-3,717 lb for a 1958 Fury but that page was not opened. Christine novel year differs between sources (Wikipedia 1983, Old Cars Weekly 1982), so not stated.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Fury",
+      "title": "Plymouth Fury",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2026/02/04/1958-plymouth-fact-sheet/",
+      "title": "1958 Plymouth Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    },
+    {
+      "url": "https://www.oldcarsweekly.com/features/car-of-the-week-1958-plymouth-fury",
+      "title": "Car of the Week: 1958 Plymouth Fury",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl14/lots/r0101-1958-plymouth-fury",
+      "title": "1958 Plymouth Fury",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

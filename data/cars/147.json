@@ -1,0 +1,230 @@
+{
+  "id": 147,
+  "name": "DeLorean DMC-12",
+  "year": 1982,
+  "make": "DeLorean",
+  "model": "DMC-12",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The only car sold by DeLorean Motor Company, built in Dunmurry, Northern Ireland, 1981-1982 (some 1982-model cars were re-VINed as 1983 models). The in-game car models the US-market, 130 hp catalyst-equipped car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.85 L (2,849 cc) SOHC PRV V6, fuel-injected, derated to 130 hp for the US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: PRV ZMJ-159 2,849 cc. RM Sotheby's lot text says '2.8-liter V-6' rated 130 hp."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2849,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 2.85 L (2,849 cc). RM Sotheby's rounds to 2.8 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: Wikipedia describes a fuel-injected PRV V6 with no forced induction; a turbo conversion (Legend Industries) was a separate aftermarket program on four cars."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from a fuel-injected, catalyst-equipped V6 with a fuel filler (Wikipedia)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable - not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 130,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market catalyst-equipped car, 130 hp (132 PS / 97 kW) at 5,500 rpm per Wikipedia; RM Sotheby's also says 130 hp. A handful of cars that stayed in Europe kept a 154 hp (156 PS) rating (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 97,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; 130 hp at 5,500 rpm."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 207,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 153 lb-ft (207 N-m) at 2,750 rpm."
+    },
+    "torque_lbft": {
+      "value": 153,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; in-game value is 160."
+    },
+    "transmission": {
+      "value": "5-speed manual (3-speed automatic optional, $650)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's lot: five-speed manual; Wikipedia: 5-speed manual standard, 3-speed automatic the only extra-cost option."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear-engine; 35/65 front-rear weight distribution."
+    },
+    "weight_kg": {
+      "value": 1233,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox, weight type not specified (unspecified). In-game 2,844 lb = 1,290 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 10.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Road & Track measured 10.5 s (via Wikipedia); DMC literature claimed 8.8 s with the manual."
+    },
+    "top_speed_kmh": {
+      "value": 177,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Road & Track tested ~110 mph (Wikipedia gives 177 km/h); DMC claimed 130 mph (209 km/h)."
+    },
+    "production_years": {
+      "value": "1981-1982 (model years 1981-1983)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: first production car announced 21 Jan 1981; production ended 24 Dec 1982."
+    },
+    "units_built": {
+      "value": 8975,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: estimated total from VIN analysis (6,700 MY1981, ~1,999 MY1982, ~276 MY1983); factory records were lost. Wikipedia lead says 'an estimated 9,000'."
+    },
+    "body_style": {
+      "value": "2-door gull-wing coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production figures were never verified from factory records; owners reconstructed roughly 8,975 cars from VIN data.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Four DeLoreans were converted with twin or single turbochargers by Legend Industries; the twin-turbo car tested 0-60 mph in 5.8 s, and DMC planned a $7,500 turbo option for 1984 before bankruptcy.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The car was styled by Giorgetto Giugiaro with brushed stainless-steel outer panels and gull-wing doors; Road & Track measured 0-60 in 10.5 s against DMC's claimed 8.8 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1982 example (5-speed, ~13,800 miles) sold for $51,700 at RM Sotheby's Open Roads sale in February 2021.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 130 hp matches the US-market rating (EU cars: 154 hp); in-game 160 lb-ft vs 153 lb-ft in Wikipedia (minor mismatch); in-game 2,844 lb (1,290 kg) vs Wikipedia 1,233 kg (weight type unspecified); in-game RWD, rear engine, 5-speed match; in-game front weight 38% vs Wikipedia 35%.",
+  "notes": "US-market 130 hp spec chosen. Wikipedia was fetched through its API with curl; RM Sotheby's via WebFetch. Hagerty and Car and Driver pages were blocked and not used. Second independent source for torque, weight and layout not found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "title": "DMC DeLorean",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0221/lots/r0012-1982-delorean-dmc12",
+      "title": "1982 DeLorean DMC-12 (Open Roads, Feb 2021, Lot 244)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

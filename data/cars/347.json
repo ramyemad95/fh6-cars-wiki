@@ -1,0 +1,236 @@
+{
+  "id": 347,
+  "name": "Lamborghini Temerario",
+  "year": 2024,
+  "make": "Lamborghini",
+  "model": "Temerario",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Plug-in hybrid replacement for the Huracan; revealed 16 August 2024 (Wikipedia). It is Lamborghini's first V8 twin-turbo supercar paired with three electric motors (Lamborghini)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo flat-plane V8 + 3 electric motors (plug-in hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: 'V8 Bi-Turbo - Hot-V 4,0 l'; Wikipedia: L411, three axial-flux motors."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3995,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "3995.2 cm3 (Lamborghini)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini lists Petrol and Electric; Wikipedia: plug-in hybrid with a 3.8 kWh battery."
+    },
+    "electric": {
+      "value": "3 axial-flux motors (1 between engine and gearbox, 2 on the front axle); 3.8 kWh lithium-ion battery",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Lamborghini confirms three electric motors and a lithium-ion pouch-cell battery; details from Wikipedia."
+    },
+    "power_hp": {
+      "value": 907,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 920 CV / 677 kW combined (Lamborghini); Wikipedia also gives 907 hp. V8 alone 800 PS (Wikipedia, 789 hp)."
+    },
+    "power_kw": {
+      "value": 677,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined."
+    },
+    "power_rpm": {
+      "value": "9000-9750 (V8 only)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: V8 800 PS at 9,000-9,750 rpm; redline 10,250 rpm."
+    },
+    "torque_nm": {
+      "value": 730,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8 only: 730 Nm @ 4,000-7,000 rpm (Lamborghini). Combined torque not found."
+    },
+    "torque_lbft": {
+      "value": 538,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, V8 only."
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: adapted Revuelto-based 8-speed DCT."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: all-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1690,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DRY weight; no kerb weight found."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 343,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini."
+    },
+    "production_years": {
+      "value": "2024-present",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No cap stated; Wikipedia lists sales of 81 (2024) and 546 (2025) only."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "A convertible version was announced later (Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It is the first Lamborghini to safely rev past 10,000 rpm (redline 10,250 rpm).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "First mid-engine V8 Lamborghini since the 1981 Jalpa.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Braking 100-0 km/h in 32 m (Lamborghini).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 907 hp matches the combined 920 CV converted. In-game 590 lb-ft does not match the 730 Nm (538 lb-ft) quoted for the V8 alone; no combined torque was found. AWD, mid, V8 twin-turbo hybrid, 8 gears match. In-game 4,079 lb (1,850 kg) is above the 1,690 kg dry weight.",
+  "notes": "Weight is dry. Lamborghini page read from its embedded structured data.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/temerario",
+      "title": "Lamborghini.com model page (technical data)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Temerario",
+      "title": "Lamborghini Temerario",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

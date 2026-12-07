@@ -1,0 +1,222 @@
+{
+  "id": 119,
+  "name": "Chevrolet Monte Carlo Super Sport",
+  "year": 1988,
+  "make": "Chevrolet",
+  "model": "Monte Carlo SS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final model year of the fourth-generation (G-body) Monte Carlo, sold as a shortened, carryover 1988 model year."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L (305 cu in) H.O. V8, RPO L69",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Spec table covers 1985-88."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5000,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "nominal 5.0 L"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists plain 305 cu in V8 options; no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists the engines as gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 180,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "net, at 4800 rpm (montecarloss.com); Wikipedia says 180 hp for SS H.O. 305 (1984-85) [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "4800",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "225 at 3200 rpm; the page gives no unit (lb-ft assumed)"
+    },
+    "transmission": {
+      "value": "4-speed automatic (TH200-4R)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: four-speed automatic became standard on SS from 1985; 1988-specific statement not found."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FR layout, G-body"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FR layout"
+    },
+    "weight_kg": {
+      "value": 1469,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 3,239 lb; weight type unspecified"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1988 (shortened model year)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": 16204,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "montecarloss.com: 16,204 SS coupes; conceptcarz: 16,204 eight-cylinder Monte Carlos (LS and SS) out of 30,174. Unresolved."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "1988 was the final year of the rear-drive G-body Monte Carlo; the last fourth-generation car was built December 11, 1987 per montecarloss.com.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The SS was reintroduced in 1983 after twelve years and used a 175 hp 305 H.O. V8; it was rated 180 hp from 1984 on.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Chevrolet built just 200 Monte Carlo Aerocoupes in 1986, the number NASCAR required for road-car body features to be used in racing.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power: in-game 180 hp and 225 lb-ft (unit assumed) equal the figures; V8 RWD matches. In-game weight 3,522 lb is heavier than the 3,239 lb listed by montecarloss.com.",
+  "notes": "Torque unit not stated by source; transmission for 1988 not explicitly stated, so inferred-from-1985 note used. No manufacturer or press source opened (Hagerty blocked).",
+  "sources": [
+    {
+      "url": "https://montecarloss.com/SSThunder/stock.html",
+      "title": "Monte Carlo SS stock specifications",
+      "publisher": "montecarloss.com (enthusiast site)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo",
+      "title": "Chevrolet Monte Carlo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/vehicle/z12111/z33391/supercars.aspx",
+      "title": "1988 Chevrolet Monte Carlo SS",
+      "publisher": "Conceptcarz",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

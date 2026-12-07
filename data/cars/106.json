@@ -1,0 +1,221 @@
+{
+  "id": 106,
+  "name": "Chevrolet Camaro ZL1",
+  "year": 2024,
+  "make": "Chevrolet",
+  "model": "Camaro ZL1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final-model-year (2024) facelifted sixth-generation Camaro ZL1, last Camaro before the nameplate was discontinued. Same name as id 112 (2017 pre-facelift ZL1). The in-game car is not identified as the 350-unit Collector's Edition."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L LT4 supercharged V8 (VVT, direct injection)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '6.2 L' (LT4) is stated in the sources opened; no cc figure found."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor (conventional petrol powertrain)."
+    },
+    "power_hp": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "power_kw": {
+      "value": 485,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GM Authority spec table: 650 hp / 485 kW"
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 881,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 650 lb-ft; GM Authority's table lists 868 Nm (a stale conversion)"
+    },
+    "torque_lbft": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "@ 3600 rpm (GM Authority)"
+    },
+    "transmission": {
+      "value": "6-speed manual (MN6) or 10-speed automatic (10L90)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "GM Authority's transmission table lists the 6-speed manual for the ZL1; 10-speed automatic per Wikipedia"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox layout"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 1772,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, ZL1 coupe manual; converted from/listed as 3,907 lb / 1,772 kg (auto 3,938 lb; with 1LE manual 3,853 lb)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 2024 0-60 figure in the sources opened (2017 ZL1 was claimed at 3.5 s)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 2024-specific top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2017-2024 model years (ZL1); sixth-gen Camaro production ended 14 December 2023",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Total 2024 ZL1 count not found; the ZL1 Collector's Edition was limited to 350 units (GM)."
+    },
+    "body_style": {
+      "value": "2-door coupé (convertible also offered)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GM Authority lists ZL1 coupe and ZL1 convertible"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2024 model year was the final year of the sixth-generation Camaro; production ended on December 14, 2023.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The 2024 ZL1 Collector's Edition was limited to 350 units in Panther Black Matte, the first matte paint Chevrolet offered on a Camaro from the factory.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "ZL1 Collector's Edition owners also received a serial-numbered Shinola Canfield Sport 45mm watch matching their steering-wheel badge number.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 650 hp / 650 lb-ft, RWD, front engine, 6 gears and 3,907 lb equal GM Authority's 2024 ZL1 manual-coupe figures (650 hp @ 6,400, 650 lb-ft @ 3,600, 3,907 lb). In-game 54% front weight not checked.",
+  "notes": "GM Authority and GM newsroom pages read via web.archive.org copies. The facelift (2019) applies to the whole 2019-2024 run; the 2024 ZL1 powertrain is unchanged from 2017.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://gmauthority.com/blog/gm/chevrolet/camaro/2024-chevrolet-camaro/2024-chevrolet-camaro-specifications",
+      "title": "2024 Chevrolet Camaro Specifications (archived)",
+      "publisher": "GM Authority",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://news.gm.com/home.detail.html/Pages/news/us/en/2023/jun/0605-camaro.html",
+      "title": "Chevrolet unveils Camaro final Collector's Edition (archived)",
+      "publisher": "GM Corporate Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "title": "Chevrolet Camaro (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

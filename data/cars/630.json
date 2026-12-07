@@ -1,0 +1,234 @@
+{
+  "id": 630,
+  "name": "Toyota 86 'Stories'",
+  "year": 2013,
+  "make": "Toyota",
+  "model": "86 'Stories'",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the 2013 Toyota 86, is real. 'Stories' is a Forza Horizon 6 creation: per the Forza Wiki (game info only), a pre-tuned variant with a Rocket Bunny bodykit, white/black livery and a 685 PI preset. Specs below are for the stock 86."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "FA20 (Toyota 4U-GSE) 2.0 L naturally aspirated horizontally opposed 4-cylinder with D-4S direct injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "horizontally opposed 4-cylinder"
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; Toyota says 2.0 L"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol (98 RON premium unleaded)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 197,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 200 PS (Toyota Japan); Wikipedia: 200 PS (197 bhp; 147 kW) at 7,000 rpm"
+    },
+    "power_kw": {
+      "value": 147,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 205,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 205 N·m at 6,400 rpm (original launch spec; 2017MY manual raised to 212 N·m)"
+    },
+    "torque_lbft": {
+      "value": 151,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "transmission": {
+      "value": "6-speed manual (Toyota TL70) or 6-speed automatic (Aisin A960E)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-ship)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1190,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, Toyota Japan, RC grade (lightest); higher grades weigh more, not found"
+    },
+    "zero_100_kmh_s": {
+      "value": 7.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: manufacturer's claim, 0-62 mph"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 233,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 145 mph as tested, converted source value"
+    },
+    "production_years": {
+      "value": "first cars assembled 2 Feb 2012; sales from March/April 2012",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japan on sale 6 April 2012"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2+2 fastback coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Bore and stroke are both 86 mm and the exhaust tip is 86 mm across, a nod to the model name.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Toyota took 7,000 orders for the 86 in the first month, Subaru 3,500 for the BRZ.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Developed jointly with Subaru, built at Subaru's Gunma plant, with a 53/47 front/rear weight distribution.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game car is tuned: 404 hp turbo (stock 197 hp NA), 307 lb-ft, 2.0 L turbo F4, 6-speed RWD. Real stock 86 is naturally aspirated at 200 PS (197 hp) and 151 lb-ft; only RWD, front engine and 2.0 L flat-4 match. Weight 2734 lb matches the base 86 game car.",
+  "notes": "Real specs are the stock Toyota 86, JDM spec; the turbo/power numbers are game-only.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia (via API extract)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.toyota/en/detail/1930010",
+      "title": "TMC to Launch Compact Sports Car '86' in Japan in April (Feb. 02, 2012)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Toyota_86_'Stories'",
+      "title": "Toyota 86 'Stories' (page text saved in data/wiki_pages.json)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

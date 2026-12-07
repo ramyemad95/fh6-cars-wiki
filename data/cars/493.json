@@ -1,0 +1,255 @@
+{
+  "id": 493,
+  "name": "Nissan Stagea RS FOUR V",
+  "year": 1997,
+  "make": "Nissan",
+  "model": "Stagea RS FOUR V",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top grade of the first-generation (WC34) Nissan Stagea, a Japan-only station wagon sold through Nissan Prince Store dealers; RB25DET turbo straight-six with ATTESA E-TS all-wheel drive. Chassis code E-WGNC34."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "RB25DET 2.5 L DOHC 24-valve intercooled turbo inline-six",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Gulliver catalogue: RB25DET, water-cooled in-line 6, DOHC, intercooler turbo; tc-v.com agrees (RB25DET)."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2498,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "JPN listing for the later (Aug 1998-2001) 25T RS Four V gives 2498 cc for the same RB25DET; Gulliver gives 2500 cc (rounded)."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol (unleaded premium)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: unleaded premium gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 232,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 235 PS (x0.9863). 235 PS / 6400 rpm stated by the Gulliver catalogue and tc-v.com (both databases), Wikipedia (Stagea article) and JDM Buy Sell (citing Motor-Fan). No manufacturer or independent press page for this exact grade was opened (Nissan's 1996 release is image-only PDF), so not marked verified."
+    },
+    "power_kw": {
+      "value": 173,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: 235 ps (173 kW) / 6400 rpm."
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 274.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: 28 kg-m (274.6 N-m) / 4800 rpm."
+    },
+    "torque_lbft": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 274.6 N-m (28.0 kgf-m); the source gives no lb-ft."
+    },
+    "transmission": {
+      "value": "4-speed electronically controlled automatic",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Full-time 4WD; Wikipedia: ATTESA E-TS, same system as Skyline GTS-FOUR/GT-R."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from Wikipedia: WC34 Stagea shares floor-pan and mechanicals with the front-engined, rear/all-wheel-drive Laurel C34 and uses an inline-six with ATTESA E-TS AWD."
+    },
+    "weight_kg": {
+      "value": 1620,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (kerb), per Gulliver and tc-v.com; same figure for all RS FOUR V periods."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1996-1997 (Series 1 RS FOUR V: Sep 1996 - Aug 1997)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Gulliver lists the RS FOUR V in two periods (Sep 1996-Jan 1997 and Jan-Aug 1997); Wikipedia gives Series 1 as Oct 1996-Jul 1997 (Series 1.5 began Aug 1997)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door station wagon",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Gulliver: 5 doors, 5 seats; Wikipedia: station wagon."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Stagea's ATTESA E-TS all-wheel-drive system is, per Wikipedia, identical in operation to the system in the Skyline GTS-FOUR and GT-R.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Mechanically the WC34 Stagea is the Nissan Laurel (C34) with some Skyline R32/R33/R34 rear-suspension parts; AWD versions use the R34 Skyline multi-link front suspension.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The top RS FOUR V grade was equipped with forged 16-inch aluminium wheels (Wikipedia, citing Nissan's Sep 1996 launch release).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 232 hp equals the 235 PS (converted) quoted for the RB25DET; 202 lb-ft equals 28.0 kgf-m (274.6 N-m); AWD, 4-speed automatic, front engine and I6 turbo all match. In-game weight 3,571 lb = 1,620 kg, matching the catalogue kerb weight. The in-game wiki text says 2.6 L, but the RS FOUR V has the 2.5 L RB25DET (the 2.6 L RB26 was only in the Autech 260RS).",
+  "notes": "Nissan's own Sept 1996 launch release (global.nissannews.com/ja-JP/releases/19960924-j) is an image-only PDF, so no figure was read from it. Power is therefore single_source (databases + Wikipedia + a buyer's guide citing Motor-Fan). Torque in lb-ft and power in hp are conversions. Wikipedia's Series-1 paragraph lists a 190 PS and a '235 PS' 2.5 L turbo, which is garbled; not used for any value except corroboration of 235 PS.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/nissan/stagea/199609_200110/1506627/",
+      "title": "Nissan Stagea RS FOUR V WGNC34 (Jan-Aug 1997) price and spec information",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://www.tc-v.com/specifications/nissan/stagea/rs_four_4wd_at_2.5/17146/",
+      "title": "Nissan Stagea RS FOUR 4WD AT 2.5 (1996)",
+      "publisher": "tc-v.com",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Stagea",
+      "title": "Nissan Stagea",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.jdmbuysell.com/learn/nissan/stagea/wc34/",
+      "title": "Nissan Stagea WC34 buyer's guide",
+      "publisher": "JDM Buy Sell",
+      "type": "other"
+    },
+    {
+      "url": "https://www.j-pn.co.uk/jdm-auto-data-listing/Nissan-Stagea-25T-RS-Four-V-(GF-WGNC34)/3731/",
+      "title": "Nissan Stagea 25T RS Four V (GF-WGNC34) Aug 1998 - July 2001",
+      "publisher": "Japanese Performance and Nostalgia (JPN)",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_RB_engine",
+      "title": "Nissan RB engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

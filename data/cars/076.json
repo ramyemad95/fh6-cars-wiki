@@ -1,0 +1,244 @@
+{
+  "name": "BMW M2 Competition Coupé",
+  "year": 2020,
+  "make": "BMW",
+  "model": "M2 Competition Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation M2 (F87) in Competition form, which replaced the standard M2's N55 engine with an S55 twin-turbo six from the M3/M4. Introduced at the 2018 Beijing show; Competition production began July 2018. Not the second-generation G87 M2."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbo inline-6 (S55B30T0), M TwinPower Turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "BMW USA: M TwinPower Turbo inline 6; engine code S55B30T0 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2979,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA spec table: 2,979 cm3."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: S55 with 'twin turbos'. BMW words it 'M TwinPower Turbo'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia mentions a gasoline particulate filter on the S55 in EU markets."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened; no hybrid or electric assistance is mentioned in them."
+    },
+    "power_hp": {
+      "value": 405,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW USA: 405 hp between 5,230 and 7,000 rpm; MotorWeek also 405 hp. BMW global quotes 302 kW / 410 hp (metric hp = PS; 410 PS is about 404 hp)."
+    },
+    "power_kw": {
+      "value": 302,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "BMW global: 302 kW / 410 hp."
+    },
+    "power_rpm": {
+      "value": "5230-7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW USA: 406 lb-ft between 2,350 and 5,230 rpm."
+    },
+    "transmission": {
+      "value": "7-speed M DCT dual-clutch (6-speed manual standard)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "In-game car has 7 gears, matching the DCT."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: M2 was only available as a rear-wheel-drive coupe; MotorWeek notes a manual 'for rear-wheel drive'."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states engine position."
+    },
+    "weight_kg": {
+      "value": 1658,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Curb weight, 7-speed DCT: 3,655 lb per BMW USA spec table (converted); manual 3,600 lb. Wikipedia infobox gives 1,650 kg for the Competition DCT."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Manufacturer claim, DCT; 4.4 s with the 6-speed manual."
+    },
+    "zero_60_mph_s": {
+      "value": 4.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA claim 'as little as 4.0 s' with DCT (4.2 s manual). MotorWeek measured 4.3 s in a DCT car."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically limited, manufacturer claim (155 mph); 280 km/h per BMW global, 174 mph per BMW USA, with M Driver's Package."
+    },
+    "production_years": {
+      "value": "2018-2021",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: Competition production began July 2018; F87 production overall 2016-2021. Competition end date not separately stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Replaced the standard M2's N55 with the S55 engine from the M3/M4 (F80/F82), lightly detuned; this was influenced by new EU emissions testing that the N55 would no longer pass.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "Output rose 40 hp over the standard M2, to 405 hp and 406 lb-ft.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "MotorWeek measured a 12.6 s quarter mile at 115 mph in a DCT car.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Debuted at the 2018 Beijing Auto Show.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 405 hp, 405 lb-ft (real 406), RWD, front I6 3.0 L twin-turbo, 7 gears and 3,655 lb (DCT curb weight) all match BMW USA's figures. In-game 0-60 3.961 s is close to BMW's 4.0 s claim (MotorWeek measured 4.3 s); in-game top speed 186.6 mph is above the real 155 mph limiter (174 mph with M Driver's Package).",
+  "notes": "US-market figures (hp, lb-ft, curb weight, 0-60) match the in-game numbers. BMW's global release gives 410 hp (PS) and 550 Nm; that release also lists 4.2 s 0-100 km/h (DCT). Does not apply to the G87 M2 (ids 69/70).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-first-ever-2019-bmw-m2-competition",
+      "title": "The first-ever 2019 BMW M2 Competition (BMW USA, 17 Apr 2018)",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m2-competition",
+      "title": "The new BMW M2 Competition (global release)",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motorweek.org/reviews/road_tests/2019-bmw-m2-competition",
+      "title": "2019 BMW M2 Competition (road test)",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "title": "BMW M2 (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 76,
+  "researched_on": "2026-12-07"
+}

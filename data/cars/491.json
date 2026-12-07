@@ -1,0 +1,228 @@
+{
+  "id": 491,
+  "name": "Nissan Silvia K's Aero",
+  "year": 1998,
+  "make": "Nissan",
+  "model": "Silvia K's Aero",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "S14 'kouki' (late, post-June 1996 facelift) Silvia K's Aero, the top turbo grade with the aero body kit and rear wing."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "SR20DET 2.0 L intercooled turbocharged DOHC 16-valve inline-4",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Japanese catalog listing (water-cooled inline-4 DOHC 16V intercooled turbo)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2000,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Catalog lists 2000 cc (nominal 2.0 L)."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium unleaded)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol car, no electric component."
+    },
+    "power_hp": {
+      "value": 217,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 220 PS (162 kW) at 6,000 rpm; Wikipedia states 220 PS / 217 hp for the S14 K's SR20DET. Catalog (sources 1,2) also lists 220 PS. Wikipedia and a database are not independent, hence single_source. Nissan's own page covers the 1994 zenki K's Type S only."
+    },
+    "power_kw": {
+      "value": 162,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 274,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "274 N-m at 4,800 rpm (Wikipedia); catalog 28 kg-m = 274.6 N-m."
+    },
+    "torque_lbft": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Catalog lists 5MT for K's Aero SE and 4AT for K's Aero."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Silvia is front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 1270,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Catalog curb weight for K's Aero SE 5MT (May 1998 - Jan 1999). The 4AT K's Aero is listed at 1,280 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1996-1998 (kouki; K's Aero from June 1996)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Catalog: K's Aero listed from June 1996; Wikipedia: S14 built to November 1998 in Japan."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: only the coupé was kept for the S14."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The June 1996 facelift added projector headlamps, tinted tail lamps, and revised fascias; turbo now uses a ball-bearing center section (Wikipedia).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "S14 grew beyond 1,700 mm wide, moving it out of the compact-car tax bracket in Japan (Wikipedia).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan's 1994 S14 K's Type S had 162 kW (220 PS) and was sold overseas as the 240SX (Nissan Heritage).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Largely a match. In-game 217 hp equals the converted 220 PS; 202 lb-ft equals 274 N-m; 5 gears, RWD, I4 turbo 2.0 L match. In-game weight 2,789 lb (1,265 kg) is close to the catalog's 1,270 kg (5MT Aero SE) but 15 kg off the 1,280 kg AT figure.",
+  "notes": "No manufacturer source for the kouki was found (Nissan Heritage only covers the 1994 zenki). The catalog pages were read with curl; Wikipedia states the 220 PS for the S14 K's generally and notes the 1996 update only changed styling and the turbo bearing, not rated power in the text opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/silvia/199310_199901/1502001/",
+      "title": "K's Aero SE CS14 Silvia spec listing, May 1998 - Jan 1999 (5MT)",
+      "publisher": "Gulliver (221616.com) catalog",
+      "type": "database"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/silvia/199310_199901/1502021/",
+      "title": "K's Aero CS14 Silvia spec listing, June 1996 - May 1998 (4AT)",
+      "publisher": "Gulliver (221616.com) catalog",
+      "type": "database"
+    },
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/silvia_ks_s14.html",
+      "title": "Nissan Heritage Collection: Silvia K's Type S (1994: S14)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

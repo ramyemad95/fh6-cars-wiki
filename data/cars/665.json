@@ -1,0 +1,206 @@
+{
+  "id": 665,
+  "name": "Volkswagen #34 Volkswagen Andretti Rally Cross Beetle",
+  "year": 2017,
+  "make": "Volkswagen",
+  "model": "#34 Volkswagen Andretti Rallycross Beetle",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real Global Rallycross Supercar built for the Volkswagen Andretti Rallycross team (Andretti Autosport); Tanner Foust's car number is listed as 34. Its output is series-regulation- and Balance-of-Performance/restrictor-dependent and changed between seasons, so no single figure is stated for the 2017 car in the sources opened; the 2014 and 2015 cars' figures are in notes."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2017 engine not stated in sources opened; 2015 car: turbocharged 2.0 L four-cylinder TSI (evo)"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2017 figure not found; 2014 reveal: 'more than 560 hp (412 kW)' (VW); 2015 car: 553 bhp at 7,800 rpm (evo)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2017 figure not found; 2015 car: 465 lb ft at 5,000 rpm (evo)"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2017 not stated; 2015 car: six-speed sequential (evo)"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Stated for the 2014 reveal car and the 2015 car; assumed carried over, not stated for 2017"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2017 figure not found; 2015 car: 1,300 kg (evo)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "Volkswagen Beetle (A5) rallycross car",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's Foust results table lists 'Volkswagen Beetle (A5)' for Volkswagen Andretti Rallycross in 2017"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Tanner Foust drove for Volkswagen Andretti Rallycross in 2017 and won five Supercar rounds (THO1, OTT2, SEA1, SEA2, LA), finishing second with 807 points.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Teammate Scott Speed won the 2017 GRC Supercar championship in the Volkswagen Andretti Beetle; 2017 was the last season of the series (2011-2017).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Beetle GRC was unveiled at the Chicago Auto Show in February 2014 as a 560+ hp all-wheel-drive TSI rally car; the team started on modified Polo rally cars.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "evo describes the 2015 Andretti-spec Beetle GRC as a 553 bhp, 1,300 kg car with a six-speed sequential gearbox.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Not comparable for 2017: the game's 552 hp / 464 lb-ft / 2,668 lb / 2.0 L I4 / AWD / 6 gears closely resemble the 2015 evo figures (553 bhp, 465 lb ft, six-speed, AWD) but no 2017-specific figure was found, so none is asserted. In-game weight 2,668 lb (~1,210 kg) is lighter than evo's 1,300 kg for 2015.",
+  "notes": "BoP/restrictor-dependent race car. Forza Wiki's claim of a 'Rockstar Energy' livery and 2018 Americas Rallycross results was not used as a real-world source; Wikipedia's Foust page confirms the 2018 Americas Rallycross second place for the same team. The car-number 34 comes from Wikipedia's Foust infobox (current number). VW Motorsport and Autoblog pages were unreachable.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tanner_Foust",
+      "title": "Tanner Foust",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Global_Rallycross_Championship",
+      "title": "Global Rallycross Championship",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/world-premiere-of-rallycross-beetle-in-chicago-1467",
+      "title": "World premiere of Rallycross Beetle in Chicago",
+      "publisher": "Volkswagen Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/volkswagen/beetle/15895/volkswagen-beetle-grc-the-world-s-fastest-beetle",
+      "title": "Volkswagen Beetle GRC: the world's fastest Beetle",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

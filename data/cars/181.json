@@ -1,0 +1,277 @@
+{
+  "id": 181,
+  "name": "Ferrari F12tdf",
+  "year": 2015,
+  "make": "Ferrari",
+  "model": "F12tdf",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused limited series of the F12berlinetta, 799 units; 'tdf' honours the Tour de France Automobile."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.3 L (6,262 cc) 65-degree naturally aspirated V12, front-mid mounted, F12berlinetta unit retuned",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6262,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Naturally aspirated V12 with petrol-quoted consumption (L/100 km) in Openers; not stated as 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric/hybrid system mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 769,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 780 CV (780 x 0.9863). Wikipedia: 780 PS (574 kW; 769 hp); GTspirit also gives 770 hp in its intro."
+    },
+    "power_kw": {
+      "value": 574,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 705,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "at 6,750 rpm."
+    },
+    "torque_lbft": {
+      "value": 520,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 520 lb-ft; GTspirit intro 520 lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed F1 dual-clutch (DCT)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (rear-wheel steering is mentioned, not the driven axle)."
+    },
+    "engine_position": {
+      "value": "front (front-mid)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Openers: front-mid mounted."
+    },
+    "weight_kg": {
+      "value": 1415,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DRY, claimed, 'with optional lightweight features' (Openers). Wikipedia also gives 1,520 kg kerb (3,351 lb), 110 kg lighter than the F12berlinetta."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Ferrari claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; Ferrari quotes 0-100 km/h."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari: 'in excess of 340 km/h' (claimed); value is the stated threshold."
+    },
+    "production_years": {
+      "value": "2015-2017",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia (unveiled October 2015)."
+    },
+    "units_built": {
+      "value": 799,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Limited to 799 units; named after the Tour de France road race, which 250 GT Berlinettas won four consecutive times (Openers/ultimatecarpage).",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Cut 110 kg versus the F12berlinetta and raised power from 740 to 780 CV (Ultimatecarpage/GTspirit).",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "Ferrari claimed a 1'21\" lap of Fiorano, two seconds faster than the F12berlinetta.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Introduced 'Virtual Short Wheelbase' rear-wheel steering; downforce at 200 km/h up from 107 kg to 230 kg (Openers).",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. Game 769 hp and 519 lb-ft vs real 769 hp / 520 lb-ft. Game weight 3351 lb equals Wikipedia's 1,520 kg kerb weight, not the 1,415 kg dry weight. Front engine/RWD layout in game not contradicted; drivetrain unsourced here.",
+  "notes": "Ferrari release not opened directly; GTspirit reproduces the release's spec table per the page structure but is typed press. Ultimatecarpage typed 'database'. Autoblog 403'd.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F12berlinetta",
+      "title": "Ferrari F12berlinetta (F12tdf section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://gtspirit.com/2015/10/13/official-2016-ferrari-f12tdf/",
+      "title": "Official: 2016 Ferrari F12tdf",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://openers.jp/en/car/car_news/1406506",
+      "title": "The F12 Speciale: A Legendary Name Revived",
+      "publisher": "Openers (Japan)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/6362/Ferrari-F12tdf.html",
+      "title": "Ferrari F12tdf",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

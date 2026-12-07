@@ -1,0 +1,229 @@
+{
+  "id": 68,
+  "name": "BMW X6 M Competition",
+  "year": 2024,
+  "make": "BMW",
+  "model": "X6 M Competition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Facelifted (LCI) G06-generation X6 M Competition for the 2024 model year; the first M Competition SUV with a 48 V mild-hybrid V8. Built at BMW Plant Spartanburg, South Carolina."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4 L M TwinPower Turbo V8 with 48 V mild-hybrid system",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW US: V8, 8 cylinders, 32 valves."
+    },
+    "displacement_cc": {
+      "value": 4395,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW US: 4,395 cc (4.4 L); global release says 4.4-litre."
+    },
+    "aspiration": {
+      "value": "turbocharged (BMW M TwinPower Turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Pages say 'M TwinPower Turbo'; they do not spell out the number of turbochargers."
+    },
+    "fuel_or_energy": {
+      "value": "mild hybrid (48 V)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Fuel type not stated on the pages opened."
+    },
+    "electric": {
+      "value": "48 V motor in the 8-speed transmission housing: up to 9 kW / 12 hp and 200 Nm (147 lb-ft); 48 V battery in engine bay",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Also works as crankshaft starter-generator. Boost is not added to the headline rating (see power_hp)."
+    },
+    "power_hp": {
+      "value": 617,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA rating for the 2024 model, SAE-style hp at 6,000 rpm; engine plus mild hybrid, total system figure. The global release states 460 kW / 625 'hp' (a PS figure; 625 x 0.9863 = 616.4, i.e. the same output). Game market = US."
+    },
+    "power_kw": {
+      "value": 460,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW global release."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 750,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW global release: between 1,800 and 5,800 rpm."
+    },
+    "torque_lbft": {
+      "value": 553,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US page's spec table says 1,800-5,500 rpm, its text and the global release say 1,800-5,800 rpm."
+    },
+    "transmission": {
+      "value": "8-speed M Steptronic (Drivelogic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "M xDrive with Active M Differential at the rear axle."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the BMW pages opened (front-engined by design of the X6, but not stated there)."
+    },
+    "weight_kg": {
+      "value": 2474,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, BMW USA: 5,454 lb; converted to kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim (BMW global release)"
+    },
+    "zero_60_mph_s": {
+      "value": 3.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim (BMW USA); the Forza Wiki cites Motor Trend 3.5 s but that page was not opened here."
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 155 mph electronically limited; 177 mph (about 285 km/h) with the M Driver's Package."
+    },
+    "production_years": {
+      "value": "from April 2023 (2024 model year)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA: production begins April 2023 at Plant Spartanburg; end date not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body style wording not found on the pages opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2024 facelift added a 48 V mild-hybrid system: an electric motor integrated in the 8-speed transmission housing adds up to 12 hp and 147 lb-ft.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "BMW USA says production of the 2024 X5 M Competition and X6 M Competition begins in April 2023 at BMW Group Plant Spartanburg in South Carolina.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The US rating is 617 hp while the global release quotes 460 kW / 625 hp for the same engine, because the global figure is metric PS.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 617 hp and 553 lb-ft match BMW USA's rating (the global 625 hp is the PS version of the same output). In-game weight 5,454 lb equals BMW USA's curb weight, 8 gears and AWD match. Game 0-60 3.157 s and 197 mph top speed are faster than BMW's claim of 3.7 s and a 155 mph limit (177 mph with the Driver's Package); these are game physics.",
+  "notes": "Only BMW sources used (US and global newsroom). Game 'twin-turbo' not literally stated by BMW pages. No press test figures were opened (Car and Driver was blocked). Engine code S68 not confirmed by a page opened here.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-2024-bmw-x5-m-competition-and-x6-m-competition",
+      "title": "The 2024 BMW X5 M Competition and X6 M Competition",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-x5-m-competition-and-the-new-bmw-x6-m-competition",
+      "title": "The new BMW X5 M Competition and the new BMW X6 M Competition",
+      "publisher": "BMW Group Newsroom (Global)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,259 @@
+{
+  "id": 299,
+  "name": "Honda Civic Type R",
+  "year": 1997,
+  "make": "Honda",
+  "model": "Civic Type R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "EK9 first-generation Civic Type R (6th-gen Civic base), Japan-only. If this FH6 entry is the game-only 'Forza Edition' (widebody, tuned) it is a Forza creation on this real base car; the data cannot confirm which entry that is."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L B16B DOHC VTEC inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: B16B VTEC I4; civictyper: water-cooled IL4."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1595,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 1,595 cc; civictyper 1595 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'naturally aspirated engine' power-per-litre statement for the B16B."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "civictyper lists PGM-FI fuel injection; petrol is the engine's fuel (not stated in words) - treat as single-source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV; not applicable."
+    },
+    "power_hp": {
+      "value": 182,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 185 PS (civictyper spec sheet: 185 PS at 8200 rpm); Wikipedia: 185 PS (182 hp); PistonHeads says '185hp', i.e. the PS figure."
+    },
+    "power_kw": {
+      "value": 136,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 136 kW."
+    },
+    "power_rpm": {
+      "value": "8200",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 160 N-m at 7500 rpm; civictyper 16.3 kgm at 7500 (= 160 N-m, converted)."
+    },
+    "torque_lbft": {
+      "value": 118,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 118 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed manual (close-ratio) with helical limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: Type R is front-engine, front-wheel drive (FF); civictyper layout FF."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Same sources: FF layout."
+    },
+    "weight_kg": {
+      "value": 1070,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "curb. PistonHeads 1,070 kg kerb; Wikipedia 1,050-1,070 kg; civictyper (Honda spec sheet) 1,090 kg (= the in-game 2,403 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.7,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "PistonHeads says 5.7 s; Wikipedia (citing a different source) gives 0-97 km/h in 6.7 s."
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 225 km/h (140 mph)."
+    },
+    "production_years": {
+      "value": "1997-2000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Introduced August 1997 (Wikipedia 19 Aug, civictyper 22 Aug); PistonHeads: production ran until 2000."
+    },
+    "units_built": {
+      "value": 16000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "approx.; PistonHeads 'estimated 16,000', evo 'just shy of 16,000', Wikipedia 16,000. Japan only."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first Civic to wear the Type R badge, introduced in Japan in August 1997 and sold only there.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Its hand-ported 1.6 L B16B made 185 PS at 8,200 rpm - nearly 116 hp per litre without forced induction.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "About 16,000 were built; a 1998 Motor Sports edition dropped air conditioning and used steel wheels and manual windows.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 182 hp equals 185 PS converted; 118 lb-ft equals 160 N-m converted (Wikipedia); FWD matches. In-game 2,403 lb corresponds to civictyper's 1,090 kg spec-sheet weight (PistonHeads/Wikipedia say 1,050-1,070 kg).",
+  "notes": "This is the first of two identical 1997 Civic Type R entries in baseline.json (ids 299 and 300); baseline gives no differing stats, year or wiki page. The Forza Wiki page lists a Forza-only 'Forza Edition (1997)' widebody variant in FM7, but nothing in the data shows which FH6 entry (if either) is that variant, so both are recorded as the real EK9. Honda's own 1997 release could not be opened; power rests on PistonHeads (press) + Wikipedia + a spec-sheet reproduction.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/ph-japanesecars/honda-civic-type-r-ek9--market-watch/32265",
+      "title": "Honda Civic Type R (EK9): Market Watch",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://www.civictyper.org/ek9civic.html",
+      "title": "JDM EK9 Honda Civic Type R",
+      "publisher": "CivicTypeR.org (enthusiast site, reproduces Japanese spec sheet)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic-type-r/6254/honda-civic-type-r-ep3-review-history-and-specs",
+      "title": "Used Honda Civic Type R (EP3, 2001 - 2005) review, specs and buying guide",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

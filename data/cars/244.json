@@ -1,0 +1,237 @@
+{
+  "id": 244,
+  "name": "Ford Sierra Cosworth RS500",
+  "year": 1987,
+  "make": "Ford",
+  "model": "Sierra RS500 Cosworth",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Evolution homologation model of the Sierra RS Cosworth: 500 cars converted by Aston Martin Tickford in 1987 for Group A touring car racing. All were right-hand drive, UK only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Cosworth YBD 2.0 L (1,993 cc) turbocharged DOHC 16-valve inline-four with larger Garrett T04 turbo and larger intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "YBD per Supercar Nostalgia; Wikipedia lists the same uprated competition engine changes."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Water-cooled inline four."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1993,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bore x stroke 90.8 x 76.95 mm."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from port fuel-injection with Weber-Marelli engine management."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 224,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 227 PS (224 hp; 167 kW) at 6,000 rpm; Supercar Nostalgia: 224 bhp at 6,000 rpm (up from 201 bhp on the standard Sierra Cosworth)."
+    },
+    "power_kw": {
+      "value": 167,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 277,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 277 N·m at 4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 204,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 4,500 rpm; same as the standard Sierra Cosworth."
+    },
+    "transmission": {
+      "value": "5-speed manual (Borg-Warner T5)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: rear-wheel drive Sierra basis; Supercar Nostalgia: semi-trailing-arm rear suspension, viscous-coupling LSD, no mention of AWD."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Sierra is a front-engined, rear-drive saloon per Wikipedia (rear wheel drive basis)."
+    },
+    "weight_kg": {
+      "value": 1207,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Weight type unspecified; 13 kg lighter than the base Sierra Cosworth."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source gives 0-62 mph only."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 0-62 mph (6.0 s, Supercar Nostalgia) and 6.5 s 0-60 for the standard 1986 Sierra RS Cosworth (Wikipedia, Ford catalogue); no 0-60 for the RS500 specifically."
+    },
+    "top_speed_kmh": {
+      "value": 246,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 153 mph; standard Sierra Cosworth 149 mph (Wikipedia/Ford 1986 catalogue)."
+    },
+    "production_years": {
+      "value": "1987",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Built March-July 1987; announced July 1987, homologated August 1987."
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "body_style": {
+      "value": "3-door hatchback/saloon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Sierra three-door RS500 Cosworth."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Motor Sport magazine reported the RS500 won 84.6 per cent of the races it entered, and called it the most successful road-derived racing car of all time per Wikipedia's citation of that article.",
+      "sources": [
+        2,
+        0
+      ]
+    },
+    {
+      "fact": "Won the Bathurst 1000 on the road in three of four attempts and four of the six 1987 World Touring Car Championship races it entered.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Each road car carries a second set of four Weber injectors and a second fuel rail that were not connected on road cars; they were for the race version.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Robb Gravett won the 1990 British Touring Car Championship in an RS500.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Largely match. In-game 224 hp equals the real 224 hp; in-game 206 lb-ft vs real 204 lb-ft (about 2 lb-ft over); RWD matches. In-game 2,734 lb (about 1,240 kg) is heavier than the 1,207 kg quoted by Supercar Nostalgia.",
+  "notes": "Wikipedia's 'Max speed 149 mph / 0-60 6.5 s' are for the standard 1986 Sierra RS Cosworth, not the RS500. Motor Sport article opened was the May 2017 'greatest racing car of all time' piece (Sierra RS500).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Sierra_RS_Cosworth",
+      "title": "Ford Sierra RS Cosworth",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/ford-sierra-cosworth-rs500",
+      "title": "Guide: Ford Sierra Cosworth RS500 - a Historical & Technical Appraisal",
+      "publisher": "Supercar Nostalgia",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2017/80/greatest-racing-car-all-time/",
+      "title": "The greatest racing car of all time?",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

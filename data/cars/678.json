@@ -1,0 +1,226 @@
+{
+  "id": 678,
+  "name": "Wuling Hongguang Mini EV",
+  "year": 2022,
+  "make": "Wuling",
+  "model": "Hongguang Mini EV (Macaron)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real: SGMW Wuling Hongguang Mini EV. The Forza Wiki and FH5 description call the car the 2022 'Mini EV Macaron' trim, which exists (launched April 2021)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "single rear-mounted electric motor, 20 kW / 85 N·m",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Battery size varies by variant, so none picked: Wikipedia lists 9.2 kWh (120 km NEDC) or 13.8 kWh (170 km NEDC); Autohome confirms 120/170 km NEDC for 2022; xs4all lists 9.3/13.9 kWh for 2020-22 (and 17.3 kWh, 215 km from Nov 2023). Game does not state a battery."
+    },
+    "power_hp": {
+      "value": 27,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "20 kW; Wikipedia states 27 hp / 27 PS; Autohome states 20 kW (27 horsepower)"
+    },
+    "power_kw": {
+      "value": 20,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "hobbyist table of SGMW motors (peak-power speed)"
+    },
+    "torque_nm": {
+      "value": 85,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 63,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 63 lb-ft"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Autohome: rear single motor (后置单电机)"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no kerb weight found for the Macaron in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "top_speed_kmh": {
+      "value": 100,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "stated top speed of first-gen Mini EV, 100 km/h (62 mph); not specific to Macaron"
+    },
+    "production_years": {
+      "value": "2020-present (Mini EV line); Macaron since April 2021",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives line totals only (over 1.1 million by Feb 2023); no 2022 Macaron figure"
+    },
+    "body_style": {
+      "value": "battery electric city car (microcar)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Best-selling electric car in China; over 1.1 million sold globally by February 2023.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Macaron trim (April 2021) came in Pantone-collaboration colours Avocado Green, Lemon Yellow and White Peach Pink, and added a driver airbag and reversing camera.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Priced from US$4,162 in 2020, making it China's cheapest electric car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Autohome's 2022 model-year road test car, the Macaron Zhenxiang trim, cost 49,800 yuan.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 27 hp (20 kW) and 63 lb-ft (85 N·m), RWD, rear motor, single-speed all agree with Wikipedia/Autohome figures for the 2022 Macaron. Note the Macaron was also sold with a 30 kW / 92 N·m motor and 17.3 kWh pack from April 2022 per the hobbyist table, which the game does not model. In-game weight 1543 lb (~700 kg) unverifiable. Top speed in-game 63.4 mph vs stated 100 km/h (62 mph) is close.",
+  "notes": "Battery variant: the game gives no battery capacity, so the real battery is left null with the variants in the note. Autohome article was read in Chinese (translated). Wikipedia lists the later-generation 2023 Macaron with CLTC 215 km (not 2022). SGMW's own page and CarNewsChina database were not reached (rate limit).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Hongguang_Mini_EV",
+      "title": "Wuling Hongguang Mini EV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://chejiahao.m.autohome.com.cn/info/10844856?isfrom=pc",
+      "title": "2022款宏光MINIEV马卡龙版 (Autohome article)",
+      "publisher": "Autohome",
+      "type": "press"
+    },
+    {
+      "url": "https://mjs.home.xs4all.nl/SGMW%20electric%20motors.htm",
+      "title": "SGMW electric cars motor table",
+      "publisher": "mjs.home.xs4all.nl (hobbyist)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

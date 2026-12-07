@@ -1,0 +1,227 @@
+{
+  "id": 255,
+  "name": "Ford Mustang GT Coupe",
+  "year": 1965,
+  "make": "Ford",
+  "model": "Mustang GT Coupe",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1965 Mustang hardtop coupe with the 'GT Equipment Package'. The in-game 4.7 L / 271 hp / 312 lb-ft / 4-speed matches the optional K-code 'Hi-Po' 289 V8 (the GT package came more commonly with the 225 hp A-code 289)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "289 cu in (4.7 L) 'HiPo' K-code OHV V8 with a single 4-barrel Autolite 4100 carburetor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia first-gen Mustang and Windsor engine pages; MustangSpecs agrees on 271 hp / 312 lb-ft K-code."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 4736,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 289 cu in (Wikipedia gives 289 cu in / 4.7 L, not cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carburetted 4-barrel, no forced induction (Wikipedia)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the carburetor."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 271,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE GROSS: 271 hp @ 6,000 rpm for the K-code 289 (Wikipedia, Windsor page). MustangSpecs repeats 271 hp but may derive from the same lore. Net would be lower."
+    },
+    "power_kw": {
+      "value": 202,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia Windsor page: 202 kW."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 423,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "gross; Wikipedia gives 423 N·m."
+    },
+    "torque_lbft": {
+      "value": 312,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "gross, @ 3,400 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual (Toploader)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MustangSpecs: K-code came with a four-speed; Wikipedia notes a C4 automatic was offered only from 1966."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "MustangSpecs describes the K-code car with a Ford 9-inch rear axle and a four-speed, i.e. rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia describing front-mounted engine/rear-drive Mustang layout; no explicit statement."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "MustangSpecs says 'just under 2,800 pounds' for a K-code fastback, a different body; no verified coupe figure found."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia quotes 5.2 s for a 289 HiPo with 4.11 axle, but that is a test of a different car; not recorded for the GT coupe."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "production_years": {
+      "value": "1964.5-1965 model year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: introduced April 1964; 'late 65' changes from August 1964."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ford build records for 1965 K-codes do not survive; no figure found for GT coupes with the K-code."
+    },
+    "body_style": {
+      "value": "2-door hardtop coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: low-end hardtop was a body style; 'GT' package available on any body style."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Mustang GT started as a 'GT Equipment Package': V8, front disc brakes, fog lamps, rocker stripes and a five-dial gauge cluster.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 289 HiPo was introduced late in the 1963 model year as a special order for Ford Fairlanes, before reaching the Mustang.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The HiPo's long-duration solid-lifter camshaft, behind its 6,000 rpm rating, was a poor match for a low-stall automatic; the C4 automatic became available with it only for 1966.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match, with a gross-vs-net caveat. In-game 271 hp / 312 lb-ft equals the K-code 289 HiPo SAE gross rating; a net rating would be lower. 4-speed and RWD match. In-game weight 2,562 lb has no checked real counterpart. The game's 4.7 L is the 289.",
+  "notes": "Engine option: K-code HiPo 289 (not the more common 225 hp A-code GT). The 'GT' badge on a hardtop with K-code is plausible but I did not find a source on K-code GT coupes specifically. 1965 values are gross hp.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)",
+      "title": "Ford Mustang (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Windsor_engine",
+      "title": "Ford Windsor engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://www.mustangspecs.com/1965-ford-mustang-hi-po-v8-review-the-k-code-fastback-that-defined-american-performance/",
+      "title": "1965 Ford Mustang Hi-Po V8 Review: The K-Code Fastback That Defined American Performance",
+      "publisher": "MustangSpecs",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,236 @@
+{
+  "id": 161,
+  "name": "Dodge Challenger R/T",
+  "year": 1970,
+  "make": "Dodge",
+  "model": "Challenger R/T",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation E-body R/T, 1970. Game car is the 426 Hemi version (425 hp / 490 lb-ft in-game). Other R/T engines in 1970: 383 Magnum 335 hp, 440 Magnum 375 hp, 440 Six Pack 390 hp (Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in (7.0 L) Hemi V8, two 4-barrel carburetors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Wikipedia engine table: 2x4-barrel, dual exhaust, 10.25:1 compression (1970)"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'V8'"
+    },
+    "displacement_cc": {
+      "value": 6981,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 426 cu in (7.0 L)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from the Wikipedia engine table: carburettors only, no forced induction listed"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from carburetted V8"
+    },
+    "electric": {
+      "value": "none (not applicable)",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "carburetted V8, 1970"
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "SAE gross at 5,000 rpm; matches in-game 425 hp (the 426 Hemi, not the 383/440 options). Gross, not net; 1971 net rating was 350 hp."
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 425 hp (317 kW)"
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 664 N-m"
+    },
+    "torque_lbft": {
+      "value": 490,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,000 rpm; matches in-game; only Wikipedia states it"
+    },
+    "transmission": {
+      "value": "3-speed manual standard; 4-speed manual or TorqueFlite automatic optional",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "In-game is a 4-speed; RM Sotheby's lots show 4-speed manual Hemi R/Ts"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "rear-wheel drive not explicitly stated in the sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "curb weight not stated in the sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no period or modern test figure in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated (the R/T Rallye cluster had a 150 mph speedometer; that is not a measured top speed)"
+    },
+    "production_years": {
+      "value": "1970 model year (first generation built 1969-1974)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 18512,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "1970 R/T total derived: hardtop 13,796 + SE 3,753 + convertible 963 (Wikipedia production table). Hemi R/T: RM Sotheby's says 287 hardtops plus 9 convertibles"
+    },
+    "body_style": {
+      "value": "2-door hardtop or convertible",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Per RM Sotheby's, only 287 R/T Hemi Challenger two-door hardtops (plus nine convertibles) were built.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Hemi option added $799 to a base price of $3,266.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Chrysler's 1971 is the last year of the 426 Hemi; its rating dropped to 350 hp net.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Rallye instrument cluster with 150 mph speedometer and 8,000 rpm tachometer; the Shaker hood option was dropped after 1971.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 425 hp / 490 lb-ft match the 426 Hemi (SAE gross). In-game 3,800 lb, 4-speed, RWD not verified from an opened source. In-game 7.0 L matches 426 cu in.",
+  "notes": "Wikipedia plus RM Sotheby's agree on 425 hp / 426 Hemi; 490 lb-ft is Wikipedia only. The 'Dodge Challenger (first generation)' Wikipedia page is a stub, so the 1970 article was used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(1970)",
+      "title": "Dodge Challenger (1970)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af15/lots/r0356-1970-dodge-challenger-rt-hemi/",
+      "title": "1970 Dodge Challenger R/T Hemi (Auburn Fall 2015, Lot 4145)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/as15/lots/r0057-1970-dodge-challenger-rt-hemi/",
+      "title": "1970 Dodge Challenger R/T Hemi (lot r0057)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af17/lots/r0136-1970-dodge-challenger-rt/",
+      "title": "1970 Dodge Challenger R/T (Auburn Fall 2017, Lot 4099)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,260 @@
+{
+  "id": 208,
+  "name": "Ford Mustang GT",
+  "year": 2024,
+  "make": "Ford",
+  "model": "Mustang GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard V8 S650 Mustang GT, US market, model year 2024."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L 4th-gen Coyote naturally aspirated DOHC 32-valve V8",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 5038,
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Car and Driver: 5038 cm3 (2026 GT page); Wikipedia: 307.4 cu in."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from the port- and direct-injected naturally aspirated V8 with mpg ratings."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electrification)"
+    },
+    "power_hp": {
+      "value": 486,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "With the optional active-valve performance exhaust; 480 hp without it (MotorTrend, CarPro). Europe: 448 hp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 362,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 486 hp (x0.7457)"
+    },
+    "power_rpm": {
+      "value": "7250",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ]
+    },
+    "torque_nm": {
+      "value": 567,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 418 lb-ft (415 lb-ft without active exhaust)"
+    },
+    "torque_lbft": {
+      "value": 418,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "@ 4,900 rpm"
+    },
+    "transmission": {
+      "value": "6-speed Getrag manual (10-speed automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "The in-game car is the 6-speed manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car and Driver: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1736,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "curb; converted from 3,827 lb, the low end of Wikipedia's 3,827-4,012 lb GT range. Car and Driver measured/listed 3,984 lb for a 2026 GT Premium automatic."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MotorTrend: GT coupe, 6-speed manual, Performance package. Car and Driver (2026 GT): 3.7 s automatic, 4.2 s manual."
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 155 mph; Car and Driver lists 'mfr claim' (2026 GT page, claimed not measured)."
+    },
+    "production_years": {
+      "value": "2024-",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: production of the S650 began 1 May 2023; shown 14 September 2022."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production total found"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Also offered as a convertible."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Revealed on 14 September 2022 at the Detroit auto show as the seventh-generation (S650) Mustang; production began 1 May 2023 at Flat Rock, Michigan.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The 2024 GT's 5.0 L V8 makes 486 hp with the active exhaust, up from 450 hp in the 2022 model.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 2024 GT gets a redesigned dual air intake box and dual throttle bodies to help the Coyote V8 breathe.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ford also launched the track-focused Dark Horse above the GT in the same line-up (500 hp).",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 486 hp / 418 lb-ft equals the GT with the active exhaust (480 hp / 415 lb-ft without); RWD, V8 NA and 6-speed manual match; in-game 3,827 lb equals the low end of the sourced GT weight range.",
+  "notes": "US-market spec chosen (EU GT: 448 hp). Weight is single-sourced from Wikipedia (which cites Ford's spec PDF that could not be opened). Top speed and 0-60 come from a 2026 Car and Driver GT page / MotorTrend 2024 test and are secondary.",
+  "sources": [
+    {
+      "url": "https://www.jalopnik.com/2024-ford-mustang-gt-ecoboost-manual-specs-photos-info-1849534613/",
+      "title": "2024 Ford Mustang GT Makes 486 HP, EcoBoost Gets 315 HP",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/cars/ford/mustang/2024",
+      "title": "2024 Ford Mustang",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carpro.com/blog/official-heres-how-much-power-the-2024-ford-mustang-lineup-delivers",
+      "title": "Official: Here's How Much Power The 2024 Ford Mustang Lineup Delivers",
+      "publisher": "CarPro",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/ford/mustang",
+      "title": "Ford Mustang (review and tests)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
+      "title": "Ford Mustang (seventh generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,231 @@
+{
+  "id": 42,
+  "name": "Audi R8 V10 performance",
+  "year": 2020,
+  "make": "Audi",
+  "model": "R8 V10 performance quattro",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top version of the facelifted (Oct 2018) second-generation R8 (Type 4S); the pre-facelift 'V10 plus' was renamed 'V10 performance quattro'."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated FSI V10 (dual injection: port + direct)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 5,204 cc V10 gasoline engine, combined intake-manifold and direct injection."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: V10 cylinder gasoline engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: conventional petrol engine, no hybrid or electric component stated in the sources."
+    },
+    "power_hp": {
+      "value": 602,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US rating (Audi of America 2020 spec table). EU: 456 kW / 620 PS per Audi MediaCenter (= 611 hp converted); Wikipedia gives 612 hp."
+    },
+    "power_kw": {
+      "value": 456,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "EU rating, 620 metric hp."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Audi's text says 8,000 rpm for the performance quattro but its own spec table says 7,900; Wikipedia 8,000."
+    },
+    "torque_nm": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from the US figure of 413 lb-ft. EU rating is 580 Nm (427.8 lb-ft) at 6,500 rpm per Audi MediaCenter."
+    },
+    "torque_lbft": {
+      "value": 413,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US rating; EU 427.8 lb-ft (580 Nm)."
+    },
+    "transmission": {
+      "value": "7-speed S tronic dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro all-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: longitudinal mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 1650,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from US curb weight 3,638 lb. EU curb weight (coupé) is 1,595 kg (3,516 lb) per Audi MediaCenter."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.1,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: 0-200 km/h in 9.8 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi of America claim."
+    },
+    "top_speed_kmh": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "EU; Audi of America quotes 205 mph (electronically limited in the US)."
+    },
+    "production_years": {
+      "value": "2019-2024 (facelift model years)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: facelift MY2019-2024; the facelift was unveiled in 2018."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Audi describes the V10 performance quattro as the fastest volume-production Audi of all time (0-100 km/h in 3.1 s, 331 km/h).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "In this top engine the 40 valves, valve springs and roller rocker arms are made of titanium; compression ratio is 12.7:1.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Facelift raised output by 10 PS to 620 PS and torque to 580 Nm (EU) versus the pre-facelift V10 plus.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 602 hp / 413 lb-ft / AWD match Audi of America's 2020 US spec table exactly. EU output is higher (620 PS = 611 hp, 580 Nm = 428 lb-ft), the Forza Wiki notes 612 hp is not reflected in the game. In-game weight 3638 lb equals the US curb weight.",
+  "notes": "Variant matched: 2020 US-market R8 V10 performance Coupe quattro (hp, torque, weight from the Audi of America 2020 spec table via an archived page). EU figures from Audi MediaCenter given in notes.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20200810104841/https://media.audiusa.com/en-us/models/r8-coupe",
+      "title": "R8 Coupe - Audi Newsroom (2020 technical specifications)",
+      "publisher": "Audi of America (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.audi-mediacenter.com/en/the-new-audi-r8-updated-dynamics-for-the-high-performance-sports-car-11734/engine-11738",
+      "title": "Engine - the new Audi R8: updated dynamics for the high-performance sports car",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_4S)",
+      "title": "Audi R8 (Type 4S)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

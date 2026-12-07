@@ -1,0 +1,233 @@
+{
+  "id": 536,
+  "name": "Pontiac Firebird Trans Am GTA",
+  "year": 1987,
+  "make": "Pontiac",
+  "model": "Firebird Trans Am GTA",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The Trans Am GTA (Gran Turismo Americano) debuted for 1987 as the top Trans Am package of the third-generation Firebird, with the 5.7 L tuned-port-injection V8 and automatic transmission as standard."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.7 L (350 cu in) Tuned Port Injection V8 (RPO L98 / B2L)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": "Engine code is listed as 'L98/B2L' by MuscleCarClub; Wikipedia says L98 350 TPI. Wikipedia notes iron heads vs the Corvette's aluminium. [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    "displacement_cc": {
+      "value": 5735,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 350 cu in / 5.7 L."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 210,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "210 hp: Hagerty, MuscleCarClub, MuscleCarFacts. Wikipedia gives 215 hp for the 5.7 TPI; a BarnFinds listing says 225 hp (later 1988 rating). Best-supported: 210."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 315,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MuscleCarClub table: 5.7L TPI 210 hp / 315 lb-ft (the Forza Wiki cites the same figure at 3,200 rpm but is not used)."
+    },
+    "transmission": {
+      "value": "4-speed automatic (TH-700R4 / 4L60)",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1987-1992 (GTA introduced for 1987)",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "units_built": {
+      "value": 11102,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1987 model year Trans Am GTA production per MuscleCarFacts."
+    },
+    "body_style": {
+      "value": "2-door coupe (hatchback)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The GTA was introduced for 1987, built until the end of third-generation Firebird production in 1992, and came with WS6 handling package, air conditioning and gold 16-inch wheels as standard.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Its L98 350 TPI is related to the C4 Corvette's engine but uses cast-iron heads rather than aluminium.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "11,102 GTAs were built in the first (1987) model year, against 21,788 regular 1987 Trans Ams.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly matches: in-game 5.7 L V8, 4-speed automatic, front engine and RWD agree. In-game 210 hp / 315 lb-ft equals the best-supported figures (Wikipedia alone says 215 hp). In-game 3,483 lb could not be checked: no 1987 GTA curb weight found in an opened source.",
+  "notes": "Weight is null: Wikipedia's 3,600 lb is for a 1989 car and iSeeCars/other pages were ambiguous. Aspiration left null (not stated explicitly in the opened sources). Hagerty and Carsales opened via Wayback/direct; the Hot Rod and Car and Driver pages blocked scripted access.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://www.hagerty.com/apps/valuationtools/1987-Pontiac-Firebird-Trans_Am_GTA",
+      "title": "1987 Pontiac Firebird Trans Am GTA (value guide, Wayback copy)",
+      "publisher": "Hagerty",
+      "type": "press"
+    },
+    {
+      "url": "https://musclecarclub.com/pontiac-firebird-1982-2002/",
+      "title": "Pontiac Firebird, 1982-2002",
+      "publisher": "MuscleCarClub",
+      "type": "other"
+    },
+    {
+      "url": "https://www.musclecarfacts.com/?p=408",
+      "title": "1987 Firebird",
+      "publisher": "MuscleCarFacts",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(third_generation)",
+      "title": "Pontiac Firebird (third generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/pontiac/firebird/1987/trans-am-gta/",
+      "title": "Pontiac Firebird 1987 Trans Am GTA overview",
+      "publisher": "carsales.com.au",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,224 @@
+{
+  "id": 514,
+  "name": "Nissan Skyline 2000 Turbo RS",
+  "year": 1983,
+  "make": "Nissan",
+  "model": "Skyline 2000 Turbo RS (DR30)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Original (non-intercooled) 190 PS FJ20ET Turbo RS of the R30 Skyline, introduced February 1983. The in-game 188 hp matches this 190 PS / 188 hp (gross) version; the later intercooled RS-X Turbo C (205 PS) is a different car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "FJ20ET 2.0 L 4-cyl. in-line 4-valve DOHC turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1990,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 1,990cc"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists FJ20ET under Gasoline engines."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 188,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 140kW (190ps)/6,400rpm; 190 PS converted = 187.4, Wikipedia states 140 kW (190 PS; 188 hp) measured on a gross basis. Game and Wikipedia give 188."
+    },
+    "power_kw": {
+      "value": 140,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 225,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 225 Nm (23.0 kgm) @ 4,800 rpm"
+    },
+    "torque_lbft": {
+      "value": 166,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 166 lb-ft; equals 225 Nm converted"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia R30 infobox: front-engine, rear-wheel-drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia R30 infobox layout"
+    },
+    "weight_kg": {
+      "value": 1165,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb, Nissan No.379 early-spec car (a second Nissan page, No.430, lists 1,175 kg). Wikipedia: RS-X about 1,235 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1983 (introduced February 1983; early-grille 'iron mask' facelift August 1983)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan: Turbo RS added in 1983"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupe (hardtop)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia captions the RS as a coupé; Nissan page No.379 labels the car 'Sedan' and No.430 'Sport car' - conflicting labels."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nissan: 190 PS made it the highest-output Skyline of all generations up to then; sold as 'the most powerful Skyline in history' yet it was not badged GT-R.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan: the model was used in hugely popular 1980s Japanese police dramas on TV.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: in 1984 an air-to-air intercooler lifted output to 205 PS (the 'Turbo C').",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 188 hp / 166 lb-ft equal the 190 PS (188 hp gross) / 225 Nm figures of the non-intercooled Turbo RS; 2,568 lb = 1,165 kg (Nissan No.379). I4 turbo 2.0 L, front engine, RWD agree; the game's 5-speed was not stated by the sources opened.",
+  "notes": "The 188 hp figure points to the plain 190 PS Turbo RS, not the 205 PS intercooled RS-X Turbo C. Transmission null: no source opened states the gearbox for this variant.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/379_skyline_2000_turbo_rs.html",
+      "title": "Nissan Heritage Collection: No.379 Skyline 2000 Turbo RS (1983: DR30)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline",
+      "title": "Nissan Skyline (R30 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

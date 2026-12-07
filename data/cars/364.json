@@ -1,0 +1,239 @@
+{
+  "id": 364,
+  "name": "Lamborghini Sesto Elemento",
+  "year": 2011,
+  "make": "Lamborghini",
+  "model": "Sesto Elemento",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Shown as a concept at the 2010 Paris show, then put into production in a run of 20 for track use only (no road-legal equipment)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L V10 (Gallardo Superleggera-based)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 562,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 570 CV (570 x 0.9863); evo: 562 bhp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "transmission": {
+      "value": "6-speed e-gear automated manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "weight_kg": {
+      "value": 999,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb/kerb weight, includes V10 and AWD."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed"
+    },
+    "zero_60_mph_s": {
+      "value": 2.6,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "claimed by Lamborghini per CNN; Motor1 and evo give 2.5 s to 62 mph."
+    },
+    "top_speed_kmh": {
+      "value": 355,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed (Lamborghini JSON-LD). Wikipedia states 387 km/h with no citation."
+    },
+    "production_years": {
+      "value": "2010 (concept); production announced 2012",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 20,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia notes some believe only 10 were built."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The body, wheels and part of the suspension are carbon fibre; the car weighs about 2,200 lb, lighter than a Honda Fit (CNN).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Its 999 kg is about two thirds of the 1,410 kg Gallardo LP560-4's weight (evo).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Production was track-only: no airbags or road-legal safety equipment (CNN).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Priced around $2.2 million at the 2012 production announcement.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 562 hp (570 CV converted), 398 lb-ft (Wikipedia 540 Nm), 2,202 lb (999 kg), 6 gears, AWD, mid engine, V10. In-game top speed 217.2 mph is below the claimed 355 km/h (about 221 mph); in-game 0-60 of 2.442 s is a game measure.",
+  "notes": "Torque, mid-engine layout and the 'some believe 10 built' note come from Wikipedia only. Body style left null.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/few-off/sesto-elemento",
+      "title": "Sesto Elemento (model page, JSON-LD spec data)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/lamborghini/gallardo/11353/lamborghini-sesto-elemento-carbonfibre-supercar",
+      "title": "Lamborghini reveals stunning Sesto Elemento carbonfibre supercar at the 2010 Paris show",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/20120820005334/http://money.cnn.com/2012/08/17/autos/lamborghini-sesto-elemento",
+      "title": "Lamborghini's $2.2 million Sesto Elemento supercar",
+      "publisher": "CNNMoney (archived)",
+      "type": "archive"
+    },
+    {
+      "url": "https://www.motor1.com/features/369315/lamborghini-sesto-elemento-supercar-sunday/",
+      "title": "Lamborghini Sesto Elemento: Supercar Sunday",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
+      "title": "Lamborghini Sesto Elemento",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

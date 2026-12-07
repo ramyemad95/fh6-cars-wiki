@@ -1,0 +1,241 @@
+{
+  "id": 311,
+  "name": "Honda Civic RS",
+  "year": 1974,
+  "make": "Honda",
+  "model": "Civic RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Japan-only first-generation Civic 1200 RS (Road Sailing), twin-carburettor sports model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.2 L (1169 cc) SOHC inline-4, twin Keihin CV carburettors (EB)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Valve count conflicts: Wikipedia and Carfolio 8-valve, Top Gear Philippines says 12-valve; not stated in the value."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1169,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Carfolio rounds to 1170 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia: twin-carburettor SOHC engine with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia's 'dual Keihin CV carburettors'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 75,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 76 PS at 5,500 rpm (Wikipedia); Top Gear PH and Carfolio give 75 hp / 75 bhp."
+    },
+    "power_kw": {
+      "value": 56,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 56 kW."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 5,500 rpm; Carfolio 6,000 rpm."
+    },
+    "torque_nm": {
+      "value": 101,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 74,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 74 lb-ft; Carfolio 74 ft-lb; the game shows 75."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Carfolio: front wheel drive; Wikipedia: Civic front-wheel drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 705,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb; Carfolio's stated kerb weight (the game shows 735 kg). Database only."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "claimed, Carfolio."
+    },
+    "production_years": {
+      "value": "Oct 1974 - Oct 1975",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 20000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "approx.; Wikipedia: about 20,000 in a twelve-month production span."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Carfolio: 3-door hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Civic 1200 RS was the first sporty Civic and was sold only in Japan; RS stands for 'Road Sailing'.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "About 20,000 were built in twelve months before stricter emissions rules replaced it with the 1500 RSL/GTL in October 1975.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Top Gear Philippines notes a standard Civic made only 53 hp, against the RS's 75 hp.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match (in-game 76 hp is the 76 PS figure; 75 lb-ft vs 74 lb-ft sourced). FWD matches. In-game 1,620 lb (735 kg) is heavier than Carfolio's 705 kg (1,554 lb) kerb weight.",
+  "notes": "Carfolio's page header fields are partly garbled; only its stated engine, kerb weight and top-speed lines were used. No JIS/SAE basis for the 76 PS figure is given in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(first_generation)",
+      "title": "Honda Civic (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topgear.com.ph/features/feature-articles/honda-civic-rs-50th-a5100-20240208",
+      "title": "The first Honda Civic RS was launched 50 years ago",
+      "publisher": "Top Gear Philippines",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carfolio.com/honda-civic-1200-rs-263956",
+      "title": "1974 Honda Civic 1200 RS SB1 specifications",
+      "publisher": "Carfolio",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

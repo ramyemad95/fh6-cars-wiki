@@ -1,0 +1,251 @@
+{
+  "id": 247,
+  "name": "Ford RS200 Evolution",
+  "year": 1985,
+  "make": "Ford",
+  "model": "RS200 Evolution",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Evolution (E/E2) version of the Group B Ford RS200 with the 2.1 L BDT-E engine. Only 24 cars were converted/built to this spec, and the engine was unveiled in July 1986, so the real Evolution dates from 1986, not 1985 (the in-game year is the base car's launch year). Never raced in Group B because the class was abolished."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.1 L (2,137 cc) Cosworth/Hart BDT-E turbocharged inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "follows from inline-4 Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 2137,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "turbocharged (single)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: base BDT is single turbocharged; Evolution engine a development of it."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel type."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Boost-dependent; no source states the output of the specific car the game models, so left null (range rule). 506 bhp @ 7500 rpm at 1.5 bar (Supercar Nostalgia); same source gives 580 bhp @ 7700 rpm at 1.6 bar with hot cams. Wikipedia: 550-815 hp depending on setup, typically 580 hp @ 8,000 rpm. Bonhams/RM: 'in excess of'/'upwards of' 600 hp. Road-trim BDT base car: 250 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given in the sources for the 506 figure."
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "At 1.5 bar boost."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only lb-ft quoted in the sources; Wikipedia gives 542 N·m for a typical 400 lb-ft, not the 401 figure."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Boost-dependent; no source states the output of the specific car the game models, so left null (range rule). 401 lb-ft @ 5500 rpm at 1.5 bar; 460 lb-ft at 1.6 bar. Wikipedia: typical 400 lb-ft @ 5,500 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual (front-mounted Hewland transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "FF Developments system with three viscous-coupling differentials (Supercar Nostalgia)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: mid-engined four-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1190,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "approx., road trim (Supercar Nostalgia). Wikipedia gives the base RS200 as 1,050 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.07,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Guinness-recorded 0-60 mph of 3.07 s by Stig Blomqvist's Evolution in 1986, stood about 12 years (Bonhams and RM Sotheby's). Supercar Nostalgia: 0-62 mph 'as little as 3 seconds'."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Supercar Nostalgia: up to 170 mph depending on gearing (about 274 km/h, converted); not recorded as a fixed figure."
+    },
+    "production_years": {
+      "value": "1986-1987 (conversions)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BDT-E unveiled 8 July 1986; homologated for rallycross and Group C2 on 1 December 1986."
+    },
+    "units_built": {
+      "value": 24,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "24 of the existing RS200s converted to Evolution trim (Wikipedia, Supercar Nostalgia, Bonhams, RM Sotheby's)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 24 Evolution cars exist: 24 of the 200 original RS200s were converted (21 left-hand drive, 3 right-hand drive).",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "A 1986 Evolution set a Guinness World Record 0-60 mph time of 3.07 s, which stood for about 12 years.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Group B was abolished after 1986, so the Evolution never competed in the class; its engine was redirected to rallycross, where Martin Schanche won the 1991 European title in an RS200 E2 with over 650 bhp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Designed by Tony Southgate and styled by Ghia; Tickford built the composite bodyshells.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power class: in-game 506 hp / 401 lb-ft / AWD / mid engine / 5-speed equal the 1.5 bar figures from Supercar Nostalgia (506 bhp, 401 lb-ft). Real-world outputs ranged from about 500 to over 600 hp. In-game weight 2,464 lb (about 1,118 kg) is lower than the approx. 1,190 kg road-trim figure. Reviewer: the real Evolution output depends on boost/setup (about 506-815 hp across sources); the game's 506 hp equals the 1.5-bar figure, but no source ties that figure to this car, so real power/torque are null.",
+  "notes": "Single power number is conflicting by design: the game uses the 1.5 bar tune. Top speed not recorded as a fixed figure. Sources: Wikipedia read as HTML via curl; others via WebFetch. Indices: 0 Wikipedia, 1 Supercar Nostalgia, 2 RM Sotheby's, 3 Bonhams.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_RS200",
+      "title": "Ford RS200",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/ford-rs200-evolution",
+      "title": "Uncrowned King - a Historical & Technical Appraisal of the Ford RS200 Evolution",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo23/lots/r0141-1986-ford-rs200-evolution/",
+      "title": "1986 Ford RS200 Evolution",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/24124/lot/128/c1986-ford-rs200-evolution-group-b-rally-coupe",
+      "title": "c1986 Ford RS200 Evolution Group B Rally Coupe",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

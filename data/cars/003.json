@@ -1,0 +1,248 @@
+{
+  "id": 3,
+  "name": "Abarth Fiat 131",
+  "year": 1980,
+  "make": "Abarth",
+  "model": "Fiat 131 (Abarth Rally Stradale)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "In-game stats (2.0 L naturally aspirated, 140 hp, RWD) match the road-going Fiat 131 Abarth Rally 'Stradale' built to homologate the Group 4 rally car, not the 225-245 PS competition car. The 1980 date is the year of the last WRC title; the road car was built 1976-1978."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L DOHC 16-valve inline-four, alloy head, twin-barrel Weber carburettor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Four cylinders. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 1995,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from the Weber carburettor mixture preparation with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from the carburettor."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 138,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 140 PS (x0.9863); Wikipedia 140 PS (138 bhp) at 6,400 rpm; RM Sotheby's and Classic Trader say 140 hp (103 kW)."
+    },
+    "power_kw": {
+      "value": 103,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 172,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "At 3,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 127,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 172 N.m"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia only says 'standard gearbox'; no speed count in sources opened."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "FIA historic database lists RWD."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1020,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "approx., road-going Stradale (rally car 950 kg), per a dealer listing; basis unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1976-1978",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 400 built in 1976; Classic Trader: last examples built until 1978. FIA homologation date 2 April 1976."
+    },
+    "units_built": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "400 is the homologation minimum, described by Wikipedia as built and by RM Sotheby's as 'one of 400'."
+    },
+    "body_style": {
+      "value": "2-door coupe/saloon (Bertone-built shell)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 131 Abarth won the WRC manufacturers' title in 1977, 1978 and 1980; Walter Rohrl won the 1980 drivers' title.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Group 4 car was homologated by the FIA on 2 April 1976 (no. 647) and homologation ran to 1 January 1982.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Bertone built the road car's shells with fibreglass hood and aluminium doors, and Abarth replaced the rigid rear axle with independent struts.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Competition cars used dry-sump lubrication and later Kugelfischer injection, reaching up to 240 PS in 1980 (Wikipedia); Classic Trader says 225 hp rising to 245 hp.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 140 hp / 130 lb-ft / RWD / 2.0 L NA match the road Stradale (140 PS, 172 N.m = 127 lb-ft). In-game 2,161 lb (980 kg) is lighter than the ~1,020 kg dealer figure. In-game text calls it 'a homologation version', consistent with the road car.",
+  "notes": "Game models the road Stradale, not the rally car, based on the stats (rally car 225-245 PS). Only the Wikipedia article's first 100k characters were read; RM Sotheby's, FIA database, Classic Trader were also opened. Car and Classic, Classic Driver blocked. No 0-100 or top speed found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiat_131",
+      "title": "Fiat 131",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0621/lots/r0011-1976-fiat-131-abarth-rally-stradale",
+      "title": "1976 Fiat 131 Abarth Rally Stradale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.classic-trader.com/au/cars/listing/fiat/131/131-abarth-rally/1976/392615",
+      "title": "Fiat 131 Abarth Rally 1976",
+      "publisher": "Classic Trader (dealer listing)",
+      "type": "other"
+    },
+    {
+      "url": "https://historicdb.fia.com/car/fiat-abarth-131-rally",
+      "title": "Fiat Abarth 131 Rally",
+      "publisher": "FIA Historic Database",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

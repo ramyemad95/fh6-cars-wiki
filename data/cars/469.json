@@ -1,0 +1,248 @@
+{
+  "id": 469,
+  "name": "Mitsubishi Montero Evolution",
+  "year": 1997,
+  "make": "Mitsubishi",
+  "model": "Montero Evolution",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Sold in Japan as the Pajero Evolution (V55W), the roughly 2,500-2,700-unit road version built 1997-1999 to homologate the Dakar-winning rally-raid Pajero for the T2 class. 'Montero Evolution' is the name used in Forza."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L 24-valve DOHC V6 (6G74) with MIVEC variable valve timing",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3497,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia 6G7 engine article lists 3,497 cc for the 6G74; other sources say 3.5 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Sources describe only a 3.5 L V6 with variable valve timing and no turbo/supercharger; Car and Driver contrasts it with an 'overstressed turbocharged four-cylinder'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Jalopnik: '276 horsepower'; Car and Driver: 'made 276 horsepower when new'; dealer listing: factory-rated 276 hp. Wikipedia Evolution page: 'claimed 275 bhp @ 6500'. Wikipedia's 6G7 article gives 209 kW for the MIVEC engine, which would be about 280 hp (outlier)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: claimed 275 bhp at 6500 rpm."
+    },
+    "torque_nm": {
+      "value": 347,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 256 lb-ft. Wikipedia 6G7 article gives 324 Nm (239 lb-ft) for this engine."
+    },
+    "torque_lbft": {
+      "value": 256,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Jalopnik gives 256 lb-ft in one place and 257 lb-ft ('276 hp, 257 lb-ft') in another; dealer listing says 256 lb-ft; Wikipedia 6G7 article implies 239 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed automatic (INVECS-II) or 5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car and Driver's example has the 5-speed automatic; Jalopnik's owner says an automatic, noting manual versions existed."
+    },
+    "drivetrain": {
+      "value": "4WD (Super Select-style centre diff with lockable centre, Torsen front and rear)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Four-wheel drive standard (C/D, Wikipedia)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: front-engine, 4-wheel-drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kerb weight for the road car found: Jalopnik's owner quotes about 4,600 lb with two occupants and a full tank; Wikipedia's 1,970 kg infobox figure is not clearly the road car."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed figure in the sources opened."
+    },
+    "production_years": {
+      "value": "1997-1999",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: road-legal version produced 1997-1999."
+    },
+    "units_built": {
+      "value": 2693,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: approx. 2,693 (and 'approximately 2500' in the lead); Car and Driver: 'around 2700'; Jalopnik: 2,500."
+    },
+    "body_style": {
+      "value": "2-door SUV",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C/D: 'two-door SUV'; Wikipedia: two-door body."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mitsubishi won the Dakar Rally 12 times with the Pajero between 1985 and 2007, the most of any manufacturer; the road Evolution was the homologation special for the production-based T2 class.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The road car has a hood scoop, two fin-like rear spoilers, wide fender flares, front and rear Torsen differentials and a multi-link independent rear suspension unique to the Evolution.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The road Pajero Evolution reportedly sold about 2,500-2,700 units; Car and Driver says the roadgoing version first appeared in 1997 and the racing version won the 1998 Dakar.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 276 hp matches the press/auction figure; in-game 257 lb-ft matches Jalopnik's '257' (256 elsewhere). V6, NA, front engine, AWD, 5 gears all match. Weight (4,387 lb in game) could not be checked: no sourced kerb weight. Engine in game is 3.5 L V6, consistent.",
+  "notes": "Torque conflicts between 256 and 257 lb-ft and in Wikipedia's 6G7 article (324 Nm); recorded 256 as best supported. Hagerty's article was blocked (403) and not used. Pages opened with curl/WebFetch.",
+  "sources": [
+    {
+      "url": "https://jalopnik.com/meet-the-mitsubishi-pajero-evo-the-last-forgotten-homo-1704009601",
+      "title": "Meet the Mitsubishi Pajero Evo, the last forgotten homologation special",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.aol.com/articles/pajero-evo-suv-bring-trailer-160000653.html",
+      "title": "This Pajero Evo SUV on Bring a Trailer Is the Other Mitsubishi Evo (Car and Driver, syndicated by AOL, 23 Nov 2025)",
+      "publisher": "Car and Driver via AOL",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Evolution",
+      "title": "Mitsubishi Pajero Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://classiccars.com/listings/view/1998481/1997-mitsubishi-pajero-for-sale-in-scottsdale-arizona-85260",
+      "title": "1997 Mitsubishi Pajero Evolution for sale in Scottsdale, Arizona",
+      "publisher": "ClassicCars.com (dealer listing)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+      "title": "Mitsubishi 6G7 engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

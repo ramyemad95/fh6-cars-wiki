@@ -1,0 +1,220 @@
+{
+  "id": 257,
+  "name": "Ford De Luxe Five-Window Coupe",
+  "year": 1932,
+  "make": "Ford",
+  "model": "De Luxe Five-Window Coupe",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Stock 1932 Ford V8 (Model 18) five-window coupe, not a hot rod: the in-game 65 hp / 3.6 L flathead V8 figures are the factory specs. A separate Forza Edition (FH5) with off-road kit exists but is not this car. Whether the real De Luxe trim was offered for the five-window coupe is not addressed in the sources opened (Wikipedia says some bodies were Deluxe only, such as the three-window coupe)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "221 cu in (3.6 L) L-head (flathead) V8, 90-degree",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "3.6 L / 221 cu in as stated; rounded litre figure."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Single downdraft carburetor in the Ford V8 Instruction Book spec, no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Carburetor and fuel-tank spec."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 65,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "65 hp @ 3,400 rpm (Henry Ford, Victoria artifact); Wikipedia 65 hp. Output grew to 75 hp in 1933 and 85 hp in 1934. The Instruction Book's 'SAE rating 30' is the taxable-horsepower formula, not output."
+    },
+    "power_kw": {
+      "value": 48,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 48 kW / 66 PS"
+    },
+    "power_rpm": {
+      "value": "3400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia infobox not opened; only the lb-ft value appeared in a search snippet, which is not a source."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states the 1932 V8 torque."
+    },
+    "transmission": {
+      "value": "3-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Instruction Book: three speeds forward and reverse, helical constant-mesh second."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in pages opened (torque-tube rear axle listed: 'Rear Axle 3/4 floating with torque tube drive' implies rear drive)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight for the five-window coupe found. The Henry Ford lists the V-8 Victoria at 2,483 lb; the game's 2,398 lb matches a figure a search snippet attributed to the cabriolet, which was not opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "production_years": {
+      "value": "1932 (Model 18 V8; 1932 Fords built to 1934 across Models B/18/40)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 298,647 V8 Model 18s for 1932 across all body styles; no five-window coupe count found."
+    },
+    "body_style": {
+      "value": "2-door five-window coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists a five-window coupe among the 1932 body styles; coupes priced from US$490."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Model 18 was the first low-priced, mass-marketed car with a V8 engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ford sold 298,647 V8 cars in 1932, even though the V8 cost only about US$10 more than the four-cylinder Model B.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1932 five-window coupe became the classic 'deuce coupe' hot rod base, referenced in the Beach Boys' 'Little Deuce Coupe' and the film American Graffiti.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 65 hp, 3.6 L V8, 3 gears are the factory figures; 130 lb-ft torque and RWD are not confirmed by any opened page. In-game weight 2,398 lb could not be matched to a coupe weight in the sources opened.",
+  "notes": "Stock car, not a hot rod. Curbside Classic and classic car sites blocked; the Henry Ford collection page was read with WebFetch.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1932_Ford",
+      "title": "1932 Ford (Model B, Model 18, Model 40)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thehenryford.org/collections/explore/artifact/329161",
+      "title": "1932 Ford V-8 Victoria (collection artifact)",
+      "publisher": "The Henry Ford (museum)",
+      "type": "archive"
+    },
+    {
+      "url": "https://ophelia.sdsu.edu:8443/henryford_org/03-23-2014/exhibits/showroom/1932/specs.html",
+      "title": "1932 Cabriolet Specifications, from the Ford V8 Instruction Book (The Henry Ford exhibit mirror)",
+      "publisher": "The Henry Ford",
+      "type": "archive"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

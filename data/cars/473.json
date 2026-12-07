@@ -1,0 +1,227 @@
+{
+  "id": 473,
+  "name": "Mitsubishi Galant VR-4",
+  "year": 1992,
+  "make": "Mitsubishi",
+  "model": "Galant VR-4",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (E38A/E39A) Galant VR-4, the Group A homologation road car. The 1992 Galant VR-4 of the following generation (E74A) used a 2.0 L twin-turbo V6, which is not what the game's I4 car models."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L 4G63T turbocharged inline-four",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's: 'turbocharged 2-litre 4G63 engine'."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: 4G63T turbo I4."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '2.0 L' is stated in the sources opened."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive (conventional turbo petrol engine)."
+    },
+    "power_hp": {
+      "value": 237,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car Throttle: 'about 237 HP (or 195 HP on some markets)' for the first-generation E39A. JDMBuySell: Japan-market manual reached 240 PS by 1990 (240 PS = 237 hp, converted). Wikipedia gives a first-generation range of 202-237 hp and 195 hp for road trim depending on market; US-market is 195 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW figure stated for this variant."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "JDMBuySell gives torque only for the 205 PS launch car (30.0 kgf·m), not the 240 PS variant."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure for the 237 hp variant in the sources opened."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the first generation lists a 5-speed manual and a 4-speed automatic."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Full-time 4WD with viscous-coupling centre differential (Wikipedia); RM Sotheby's: four-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, all-wheel drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia infobox gives 1,483 kg (3,269 lb) for the first generation overall; no weight for the 237 hp car specifically (JDMBuySell and Car Throttle give none)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's 7.3 s 0-60 is for road trim 'up to 195 horsepower', not the 237 hp variant."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's 'over 130 mph' is for the up-to-195 hp road trim."
+    },
+    "production_years": {
+      "value": "1987-1992 (first-generation VR-4)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No factory total found (JDMBuySell: none found). Wikipedia: about 2,000 reached the US in 1991 and 1,000 in 1992; the homologation target was 5,000 units."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox; a liftback (Eterna ZR-4) was also sold."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Fitted with 'Dynamic Four' in 1987: full-time 4WD, four-wheel steering, four-wheel independent suspension and four-wheel ABS, described by Wikipedia as the first total integration of these systems in the world.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Power-assisted four-wheel steering turned the rear wheels in phase with the fronts above 30 mph, up to 1.5 degrees.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ralliart Europe ran the Galant in the WRC from 1988 to 1992, winning three rallies: Finland and Great Britain in 1989 and Sweden in 1991.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Mitsubishi had to build 5,000 road cars to homologate it for Group A; its drivetrain later underpinned the Lancer Evolution, which Wikipedia lists as its successor.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 237 hp equals the top of the first-generation range (237 hp, Japan-market 240 PS); I4 turbo, front engine, AWD and 5-speed match. In-game 2,976 lb (about 1,350 kg) is well below Wikipedia's 1,483 kg (3,269 lb) generation figure, a mismatch; in-game 224 lb-ft cannot be checked (no torque figure found).",
+  "notes": "Which variant: in-game I4 4G63T means the first-generation E39A; Wikipedia says the later (1992, E74A) car has a V6 that also made 237 hp. Power is market-dependent (237 hp / 240 PS Japan, 195 hp US-market). RM Sotheby's page concerns a 1990 Group A race car and was used only for engine, drivetrain and WRC history. galantvr4.org was blocked by Cloudflare and not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Galant_VR-4",
+      "title": "Mitsubishi Galant VR-4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/en/auctions/MC18/Monaco/lots/r0085-1990-mitsubishi-galant-vr-4-group-a/663735",
+      "title": "1990 Mitsubishi Galant VR-4 Group A",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.carthrottle.com/post/wo6q9eo?page=1",
+      "title": "A Gallant Stride: The Mitsubishi Galant VR-4 Story",
+      "publisher": "Car Throttle",
+      "type": "press"
+    },
+    {
+      "url": "https://www.jdmbuysell.com/learn/mitsubishi/galant/e10/",
+      "title": "Mitsubishi Galant buyer's guide (E10)",
+      "publisher": "JDMBuySell",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

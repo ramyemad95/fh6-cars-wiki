@@ -1,0 +1,233 @@
+{
+  "id": 418,
+  "name": "McLaren Artura",
+  "year": 2023,
+  "make": "McLaren",
+  "model": "Artura",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: McLaren's first series-production plug-in hybrid with a V6 (coupe). Game year 2023 model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M630 3.0 L twin-turbo 120-degree V6 + axial-flux electric motor",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1 also: 3.0 L twin-turbo V6 with electric motor"
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "7.4 kWh battery with pure-electric range"
+    },
+    "electric": {
+      "value": "70 kW (95 PS) axial-flux motor; 7.4 kWh Li-ion battery",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1: 94 hp, 19-mile EV range"
+    },
+    "power_hp": {
+      "value": 671,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "combined; Wikipedia: 500 kW / 680 PS / 671 hp"
+    },
+    "power_kw": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 720,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 720 N-m combined; Motor1: 804 Nm (593 lb-ft) combined. Engine alone 584 Nm in both. Motor1's 593 lb-ft/804 Nm is listed beside engine 431 lb-ft and motor 166 lb-ft; their sum would be 597, so Motor1's combined figure is not a simple sum (not explained on the page)."
+    },
+    "torque_lbft": {
+      "value": 531,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "converted from 720 N-m (Wikipedia); Motor1 states 593 lb-ft"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "rear mid-engine"
+    },
+    "weight_kg": {
+      "value": 1498,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "kerb, coupe; Motor1: 3,303 lb curb (3,075 lb dry)"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 2.9 s per McLaren; Motor1: 0-62 mph 3.0 s"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "limited; 205 mph"
+    },
+    "production_years": {
+      "value": "2022-present (model years from 2023)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives no unit count; continuing production"
+    },
+    "body_style": {
+      "value": "2-door coupe (Spider also exists)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First production McLaren V6; 120-degree bank angle is described by Wikipedia as a world first for a production V6.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "McLaren's third hybrid after the P1 and Speedtail, and its first with an electronic differential.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A GT4 race version debuted at the 2023 Michelin Pilot Challenge.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 670 hp matches real 671 hp (680 PS); 531 lb-ft matches the 720 N-m figure (Motor1 quotes 593). RWD, mid V6 and 8 gears match. In-game weight 3384 lb is between dry 3,075 and curb 3,303 lb (Motor1) so it is above both.",
+  "notes": "Later updated versions reportedly differ (not verified; ignore). Pure-electric range quoted by Motor1 as 19 miles.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Artura",
+      "title": "McLaren Artura",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/488518/2022-mclaren-artura-hybrid-supercar-specs/",
+      "title": "McLaren Artura Hybrid Supercar Revealed With 671-HP Electrified V6",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,250 @@
+{
+  "id": 688,
+  "name": "Subaru Impreza 22B-STi Version 'Touge Edition'",
+  "year": 1998,
+  "make": "Subaru",
+  "model": "Impreza 22B-STi Version 'Touge Edition'",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The base car, the 1998 Impreza 22B STI Version, is real (STI limited run of 400). 'Touge Edition' is a Forza Horizon 6 creation: a pre-tuned, unobtainable variant driven by an AI rival in a Touge event. Specs below are for the real 22B."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ22G 2.2 L turbocharged horizontally opposed 4-cylinder, 4-cam 16-valve",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "STI: horizontally opposed"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2212,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: IHI RHF5HB turbo"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not stated explicitly in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 280 PS / 206 kW (STI, net). Autotrader NZ says '280bhp', likely the PS figure."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 363,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "STI: 363 N·m (37.0 kgf·m) at 3,200 rpm"
+    },
+    "torque_lbft": {
+      "value": 268,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 363 N·m"
+    },
+    "transmission": {
+      "value": "5-speed manual (close-ratio, driver-controlled centre differential, twin-plate clutch)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: four-wheel drive; STI mentions a driver-controlled centre differential"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly in sources opened"
+    },
+    "weight_kg": {
+      "value": 1270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "kerb (reference value); STI gross vehicle weight 1,545 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "production_years": {
+      "value": "1998",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: March–August 1998"
+    },
+    "units_built": {
+      "value": 400,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "STI: 400 units. Wikipedia: 400 for Japan + 24 for export (16 UK, 5 Australia, 3 prototypes). Autotrader NZ: 399."
+    },
+    "body_style": {
+      "value": "2-door widebody coupé",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built to mark Subaru's 40th anniversary and its third straight WRC manufacturers' title, it recreated the look of the Impreza World Rally Car 97.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Displacement was raised from 1,994 cc to 2,212 cc, yet rated output stayed at 280 PS; STI says the gain was flat high torque from 2,800–5,200 rpm and revs up to 7,900 rpm.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "It used the same Bilstein dampers and Eibach springs as the WRC car and a 13:1 'Super Quick' steering rack.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 400 Japanese cars sold out within hours to two days (reports vary); one later sold at a US auction for US$312,555.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: 276 hp in-game = 280 PS (206 kW) converted. Torque 265 lb-ft is close to but slightly below 363 N·m (~268 lb-ft, converted). AWD and 5-speed match. Weight 2800 lb (~1270 kg) matches the 1,270 kg kerb weight. The 'Touge Edition' pre-tune itself is game-only.",
+  "notes": "STI's own page was down for maintenance; read via the web.archive.org snapshot of 19 June 2026. 'Touge Edition' status is from the Forza Wiki (source 3, game info only): in FH6 it is unobtainable and only driven by the AI rival in the Touge event 'Bandai Azuma'. A web search found no real-world use of the name. carfolio.com (Wikipedia's spec citation) returned 403.",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20260619101741/https://www.sti.jp/en/roadcars/1998/impreza-22b.html",
+      "title": "1998 – Impreza 22B STI version (Road Cars: STI Heritage)",
+      "publisher": "Subaru Tecnica International (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza",
+      "title": "Subaru Impreza – 22B STi",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autotrader.co.nz/showroom/subaru/1998-subaru-impreza-wrx-sti-22b",
+      "title": "1998 Subaru Impreza WRX STi 22B review",
+      "publisher": "AutoTrader NZ",
+      "type": "press"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Subaru_Impreza_22B-STi_Version_'Touge_Edition'",
+      "title": "Subaru Impreza 22B-STi Version 'Touge Edition'",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

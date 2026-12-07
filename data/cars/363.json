@@ -1,0 +1,260 @@
+{
+  "id": 363,
+  "name": "Lamborghini Gallardo LP570-4 Spyder Performante",
+  "year": 2012,
+  "make": "Lamborghini",
+  "model": "Gallardo LP 570-4 Spyder Performante",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Open-top, lightened Gallardo announced in November 2010; the in-game 2012 year is a model year within its run. The very last Gallardo built (25 November 2013) was a Spyder Performante (Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated V10, 90 degrees, 'Iniezione Diretta Stratificata' direct injection, dry sump",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Lamborghini: 5,204 cm3"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Not stated in the Gallardo press release; Wikipedia says the Huracán retained the 'naturally aspirated' 5.2 L V10 of the facelifted Gallardo (LP 560-4 engine family, which this car's LP 570-4 engine derives from)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Press text: 'gasoline direct injection'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric motor; the powertrain is a V10 petrol engine only (not a hybrid)."
+    },
+    "power_hp": {
+      "value": 562,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "converted from 570 PS (x 0.9863). Lamborghini's English release says '419 kW (570 hp)'; the Italian release says '570 CV (419 kW)'. Wikipedia: 570 PS (419 kW; 562 hp)."
+    },
+    "power_kw": {
+      "value": 419,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "at 6,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lamborghini quotes 398.3 ft lbs"
+    },
+    "transmission": {
+      "value": "6-speed e-gear automated manual (standard); a manual gearbox is available at no extra cost",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "The press release does not give the manual's gear count."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Permanent all-wheel drive with central viscous coupling; 30:70 front/rear in normal conditions"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Press text places the engine behind the seats/driver; weight distribution 43/57 front/rear."
+    },
+    "weight_kg": {
+      "value": 1485,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "dry weight (3,274 lb), manufacturer; 65 kg lighter than the LP 560-4 Spyder. Wikipedia calls the same 1,485 kg 'curb weight', which conflicts with Lamborghini's wording."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "manufacturer-claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lamborghini quotes 0-62 mph in 3.9 s (0-100 km/h); no separate 0-60 mph figure."
+    },
+    "top_speed_kmh": {
+      "value": 324,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lamborghini: 324 km/h (201 mph). Wikipedia says 325 km/h (202 mph)."
+    },
+    "production_years": {
+      "value": "announced November 2010; last unit built 25 November 2013",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: announced November 2010; last Gallardo built 25 Nov 2013 was a Spyder Performante."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Spyder Performante count found; Wikipedia gives 14,022 units for the whole Gallardo range."
+    },
+    "body_style": {
+      "value": "2-door convertible (Spyder, soft top)",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lamborghini: 'soft-top spanning the ten-cylinder power unit'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At 1,485 kg dry it was the lightest open-top Lamborghini, 65 kg lighter than the Gallardo LP 560-4 Spyder, according to Lamborghini.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The centre tunnel cover, door panels, e-gear surround and seat shells are made of carbon fibre to save weight.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The final Gallardo, built on 25 November 2013, was a Rosso Mars LP 570-4 Spyder Performante; 14,022 Gallardos were built over its 10-year run.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The engine gained 7 kW (10 hp) over the LP 560-4 through new engine-management strategy.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game values match the real car: 562 hp vs 562 hp (converted from 570 PS), 398 lb-ft vs 398 lb-ft, AWD, 6 gears and mid engine all agree. In-game weight 3,618 lb (about 1,641 kg) is well above Lamborghini's 1,485 kg (3,274 lb) dry figure, so the game uses a kerb-style weight. In-game top speed 196.0 mph is below Lamborghini's 324 km/h (201 mph).",
+  "notes": "Weight labels differ between sources: Lamborghini says 'dry', Wikipedia says 'curb'; the record follows Lamborghini. The Wikipedia Gallardo article lists 5.2 L LP 570-4 data from the Superleggera (1,340 kg) separately; that coupé is not this car.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://media.lamborghini.com/english/latest-news/lamborghini-gallardo-lp-570-4-spyder-performante-less-weight-more-fascination/s/d129afb0-a390-4142-b451-3619093ceafa",
+      "title": "Lamborghini Gallardo LP 570-4 Spyder Performante: Less Weight, More Fascination (archived copy)",
+      "publisher": "Automobili Lamborghini Media Center",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://preview.thenewsmarket.com/Previews/lamb/DocumentAssets/267060_v2.pdf",
+      "title": "Lamborghini Gallardo LP 570-4 Spyder Performante (English press release PDF, Nov 2010)",
+      "publisher": "Automobili Lamborghini (press kit)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://preview.thenewsmarket.com/Previews/lamb/DocumentAssets/267062.pdf",
+      "title": "Lamborghini Gallardo LP 570-4 Spyder Performante (Italian press release PDF, Comunicato Stampa)",
+      "publisher": "Automobili Lamborghini (press kit)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.lambocars.com/the-official-press-release-of-gallardo-lp570-4-spyder-performante/",
+      "title": "The Official Press Release Of Gallardo LP570-4 Spyder Performante (18 Nov 2010; reproduces Lamborghini's release)",
+      "publisher": "Lambo Cars",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Gallardo",
+      "title": "Lamborghini Gallardo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracán",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

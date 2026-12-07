@@ -1,0 +1,240 @@
+{
+  "id": 184,
+  "name": "Ferrari LaFerrari",
+  "year": 2013,
+  "make": "Ferrari",
+  "model": "LaFerrari",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Ferrari's first series hybrid hypercar, limited to 499 coupés sold to selected clients (the in-game description calls it an invitation-to-own list). Road-legal."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "F140 6.3 L (6,262 cc) 65 degree V12 + HY-KERS electric motor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6262,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "hybrid (V12 + electric)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "HY-KERS electric motor 163 PS / 120 kW / 161 hp",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM lf22: 120 kW; ad25: 161 hp"
+    },
+    "power_hp": {
+      "value": 950,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 963 CV (PS) combined (Wikipedia: 963 PS / 708 kW / 950 hp); RM lot states 950 hp (another RM lot: 949 hp). V12 alone 800 PS (789 hp) at 9,000 rpm."
+    },
+    "power_kw": {
+      "value": 708,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "combined"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only the V12's rpm is given (9,000 rpm, Wikipedia), not the combined output's"
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "combined, Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 663,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "RM ad25: 663 lb-ft combined; Wikipedia 664 lb-ft (converted from 900 N·m); RM lf22 states 715 lb ft"
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: Getrag"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM: mid-mounted V-12"
+    },
+    "weight_kg": {
+      "value": 1585,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "kerb per Wikipedia infobox; Wikipedia text also cites a claimed dry weight ~1,255 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.6,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari claim per Wikipedia 2.6 s; RM lf22 2.9 s; RM ad25 'as little as 2.4 s'"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed, 'in excess of 350 km/h' (220 mph); RM lf22 also 350 km/h"
+    },
+    "production_years": {
+      "value": "2013-2016 (coupé)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: coupé 2013-2016, Aperta 2016-2018; RM: production ended January 2016"
+    },
+    "units_built": {
+      "value": 499,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "coupé; Wikipedia also notes a 500th coupé and 210 Aperta"
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "499 coupés built, production ended January 2016.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Ferrari claimed a Fiorano lap of 1:19.70; Wikipedia notes the claimed 0-300 km/h of 15 s was debunked (measured 21.99 s).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its HY-KERS electric motor is derived from Formula 1 KERS.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 963 hp is Ferrari's CV figure (963 CV) unconverted; real mechanical hp is 950. Torque 663 lb-ft matches. In-game weight 3,263 lb (1,480 kg) vs real 1,585 kg kerb (1,255 kg claimed dry): mismatch. RWD mid-engine consistent with sources only for mid.",
+  "notes": "Drivetrain (RWD) not stated by sources opened, so null. Aspiration not stated.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/LaFerrari",
+      "title": "LaFerrari",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0036-2014-ferrari-laferrari/",
+      "title": "2014 Ferrari LaFerrari (London 2022)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0013-2014-ferrari-laferrari/",
+      "title": "2014 Ferrari LaFerrari (Abu Dhabi 2025)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

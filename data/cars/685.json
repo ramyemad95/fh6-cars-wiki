@@ -1,0 +1,234 @@
+{
+  "id": 685,
+  "name": "Nissan GT-R Black Edition (R35) 'Touge Edition'",
+  "year": 2012,
+  "make": "Nissan",
+  "model": "GT-R Black Edition (R35) 'Touge Edition'",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the 2012 Nissan GT-R Black Edition (R35), is real. 'Touge Edition' is a Forza creation: a pre-tuned, unobtainable variant seen only in an AI-driven Touge event in FH6. The in-game 542 hp / 466 lb-ft match Nissan Japan's 2012 model-year figures (550 PS / 632 N·m), not the 530 hp / 448 lb-ft US-market car, so the Japanese figures are recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VR38DETT 3.8 L twin-turbo V6 (twin IHI turbochargers)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3800,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "US press kit states 3.8 liters; cc is that figure"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "premium unleaded",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "US kit; Japanese release does not state fuel"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 550 PS (404 kW) at 6,400 rpm, Japan 2012 model year; US-market 2012 car was 530 hp (source 1)"
+    },
+    "power_kw": {
+      "value": 404,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Japan 2012 model year"
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese figure for the 550 PS engine; US 530 hp also at 6,400"
+    },
+    "torque_nm": {
+      "value": 632,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "632 N·m (64.5 kgf·m) at 3,200-5,800 rpm, Japan 2012 model year; Wikipedia says 628 N·m for the 2012 update"
+    },
+    "torque_lbft": {
+      "value": 466,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 632 N·m; US-market 2012 car: 448 lb-ft"
+    },
+    "transmission": {
+      "value": "6-speed dual-clutch (GR6) rear transaxle",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese release lists 4WD; US kit: ATTESA E-TS all-wheel drive"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in these terms (US kit calls it a 'Premium Midship' platform with rear transaxle)"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no Japanese Black edition weight in the release; US press kit lists 3,829 lb (53/47) for the 2012 US car; game uses 3,836 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer figure in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer figure in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer figure in sources opened"
+    },
+    "production_years": {
+      "value": "2012 model year (Japan: on sale 24 Nov 2011)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US 2012 model year went on sale from Feb 2011 with 530 hp; Wikipedia calls the 550 PS revision the 2013 model year"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count found"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "body style not stated; US kit describes four-passenger seating"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Black Edition was a new trim for the US 2012 model year: black six-spoke RAYS forged wheels and a red and black interior with Recaro leather seats.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "For 2012 the US-market VR38DETT rose from 485 to 530 hp, and the Japanese 2012 model-year update lifted it again to 550 PS (404 kW) with sodium-filled exhaust valves.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "GT-R engines are hand-assembled in a clean room at Nissan's Yokohama engine plant.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Nissan Japan's 2012 release also introduced a 'For Track Pack' option for the Pure edition, a two-seat setup with track-oriented suspension and Rays wheels.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 542 hp / 466 lb-ft match Nissan Japan's 550 PS (404 kW) / 632 N·m converted; they do not match the US 2012 car (530 hp / 448 lb-ft). AWD, 6-speed DCT, twin-turbo V6 3.8 L match. Game weight 3,836 lb is close to the US kit's 3,829 lb; no Japanese weight was sourced. 0-60 and top speed (209.5 mph) are game values.",
+  "notes": "Two market figures exist for the 2012 model year: US 530 hp/448 lb-ft (Nissan USA press kit, 2011) and Japan 550 PS/632 N·m (Nissan Global release 7 Nov 2011); not a source conflict, a market difference. The Japanese release lists a 'Black edition' grade but gives engine output for the whole model-year line. Forza Wiki (game info only): 'Touge Edition' is unobtainable, seen only in the Touge event 'Norikura Skyline'.",
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/111107-01-e",
+      "title": "Nissan Releases the 2012 Model Year Nissan GT-R",
+      "publisher": "Nissan Motor Co. (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/us-2012-nissan-gt-r-press-kit",
+      "title": "2012 Nissan GT-R Press Kit",
+      "publisher": "Nissan USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "title": "Nissan GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Nissan_GT-R_Black_Edition_(R35)_'Touge_Edition'",
+      "title": "Nissan GT-R Black Edition (R35) 'Touge Edition'",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

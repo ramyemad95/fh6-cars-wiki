@@ -1,0 +1,243 @@
+{
+  "id": 57,
+  "name": "Audi RS 6",
+  "year": 2003,
+  "make": "Audi",
+  "model": "RS 6 (C5)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (C5, Typ 4B) RS 6, built as Avant and saloon; the game car is the saloon/sedan."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.2 L twin-turbo V8 (developed with Cosworth)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4172,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia wikitext (4,172 cc); Audi/C&D say 4.2 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "electric": {
+      "value": "none (not a hybrid)",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Sources describe a conventional twin-turbo V8 only."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 450 PS (Audi); Wikipedia 331 kW. C&D's US-market test lists '450 horsepower', which matches the game's 450 hp and the PS number."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, 5,700-6,400 rpm."
+    },
+    "power_rpm": {
+      "value": "5700-6400",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_lbft": {
+      "value": 415,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D; 560 Nm converts to ~413 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed automatic (ZF tiptronic, torque converter)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "quattro with Torsen centre differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: engine mass hung out beyond the front axle; 59.6/40.4 front/rear weight."
+    },
+    "weight_kg": {
+      "value": 1918,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D listed 4,229 lb (converted; US test car, saloon); Wikipedia infobox saloon 1,840 kg (unsourced)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi claim; body style not specified in the quote."
+    },
+    "zero_60_mph_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D measured; also 0-100 mph 10.7 s, quarter mile 12.8 s at 108 mph."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Limited; 280 km/h for the later RS 6 plus."
+    },
+    "production_years": {
+      "value": "2002-2004",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: July 2002 - September 2004."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total found. Wikipedia: 999 RS 6 Plus (Avant only, Europe) built Apr-Sep 2004."
+    },
+    "body_style": {
+      "value": "4-door saloon (sedan)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D tested the saloon (called it a 'super sports sedan'); Forza text also describes a sedan. Avant also existed."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First RS 6 and Audi's first turbocharged eight-cylinder; engine tuned in England with Cosworth, 450 PS and 560 Nm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Debuted Audi's Dynamic Ride Control (DRC) suspension and was the first RS model with a torque-converter automatic.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Every C5 RS 6 was finished by hand in an adjacent hall, about 15 hours per car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The only RS 6 that was also a racing car from the start: the RS 6 Competition (475 PS) won on its first attempt in the 2003 SPEED GT World Challenge with Randy Pobst.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 450 hp / 415 lb-ft match C&D's US figures (450 hp, 415 lb-ft); Audi's own 450 PS is ~444 hp and 560 Nm ~413 lb-ft. AWD matches. In-game 4,024 lb is lower than C&D's 4,229 lb. Game transmission is listed as 6-speed; Audi/C&D say 5-speed automatic.",
+  "notes": "In-game gears (6) conflict with the real 5-speed automatic. No actual production total found.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/press-releases/20-years-four-generations-audi-rs-6-superior-performance-with-an-everyday-look-14768",
+      "title": "20 years, four generations – Audi RS 6: Superior performance with an everyday look (media release, 25 Jul 2022)",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://www.caranddriver.com/comparisons/2003-audi-rs-6-vs-bmw-m5-jaguar-s-type-r-m-b-e55-amg-comparison-tests",
+      "title": "2003 Audi RS 6 vs. BMW M5, Jaguar S-type R, M-B E55 AMG",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_6",
+      "title": "Audi RS 6 (English Wikipedia, read as raw wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

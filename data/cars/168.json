@@ -1,0 +1,273 @@
+{
+  "id": 168,
+  "name": "Ferrari Purosangue",
+  "year": 2024,
+  "make": "Ferrari",
+  "model": "Purosangue",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Ferrari's first four-door, four-seat production car, officially an 'FUV'; introduced 13 September 2022."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L F140 IA 65-degree naturally aspirated dry-sump V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6496,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "98 RON petrol per the press release"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 715,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 725 CV (Ferrari press release); Wikipedia and carfolio also give 715 hp. Includes 5 CV of dynamic ram."
+    },
+    "power_kw": {
+      "value": 533,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7750",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 716,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "at 6,250 rpm"
+    },
+    "torque_lbft": {
+      "value": 528,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia/carfolio; 716 Nm converted"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch (F1 DCT), rear transaxle",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (mid-front)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 2033,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "dry, with optional lightweight content (Ferrari); Wikipedia gives kerb 2,170 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": 3.3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Carfolio lists 3.3 s for 0-60 mph but Ferrari's figure is for 0-100 km/h."
+    },
+    "top_speed_kmh": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "claimed, 'over 310 km/h'"
+    },
+    "production_years": {
+      "value": "2023-present",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "body_style": {
+      "value": "5-door SUV, 4 seats (coach rear doors)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari's first production four-door and first SUV, officially called an FUV (Ferrari Utility Vehicle).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Won the Compasso d'Oro design award in 2024.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari's 2020 trademark attempt for the Purosangue name was blocked by a charity, the Purosangue Foundation, leading to a lawsuit.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Natural-aspirated V12 makes 80% of max torque at 2,100 rpm per the press release.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power (715 hp), torque (528 lb-ft), AWD, front engine. In-game weight 4,647 lb (2,108 kg) lies between Ferrari's dry 2,033 kg and Wikipedia's kerb 2,170 kg. In-game 0-60 2.75 s is faster than Ferrari's 3.3 s 0-100 km/h claim.",
+  "notes": "Ferrari's site returned 403; the press release was read through a forum repost (germancarforum) and Sports Car Digest, which agree with each other and with Wikipedia/carfolio. A later Handling Speciale version exists (not modelled).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Purosangue",
+      "title": "Ferrari Purosangue",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carfolio.com/ferrari-purosangue-772442",
+      "title": "2022 Ferrari Purosangue",
+      "publisher": "Carfolio",
+      "type": "database"
+    },
+    {
+      "url": "https://www.germancarforum.com/threads/ferrari-purosangue-unlike-any-other.135601/page-20",
+      "title": "Ferrari Purosangue: Unlike any other (press release repost)",
+      "publisher": "German Car Forum",
+      "type": "other"
+    },
+    {
+      "url": "https://sportscardigest.com/the-ferrari-purosangue/",
+      "title": "The Ferrari Purosangue",
+      "publisher": "Sports Car Digest",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,252 @@
+{
+  "id": 681,
+  "name": "Zenvo TSR-S",
+  "year": 2019,
+  "make": "Zenvo",
+  "model": "TSR-S",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real Danish hypercar: the road-legal version of the track-focused Zenvo TSR, unveiled at the 2018 Geneva Motor Show (manufacturer). Built in very small numbers; no production total was found in the sources opened."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Zenvo 5.8 L flat-plane V8 with twin centrifugal superchargers and sequential fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 5800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "sources state 5.8 L; cc value is that figure, not a measured bore/stroke volume"
+    },
+    "aspiration": {
+      "value": "twin-supercharged (centrifugal)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid system described)"
+    },
+    "power_hp": {
+      "value": 1177,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "stated as '1,177 bhp' by Zenvo and Top Gear; Wikipedia gives 878 kW (1,194 PS; 1,177 hp)"
+    },
+    "power_kw": {
+      "value": 878,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia only"
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia only; manufacturer page does not state the rpm"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no torque figure found in manufacturer/press sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no torque figure found in manufacturer/press sources opened"
+    },
+    "transmission": {
+      "value": "7-speed paddle-shift gearbox with helical-cut dog gears; selectable road or race shift mode",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1495,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "dry weight, 'in ultimate specification' (manufacturer); game lists a heavier 3,410 lb (~1,547 kg)"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim; Zenvo also claims 0-200 km/h (0-124 mph) in 6.8 s"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "manufacturer quotes 0-62 mph (0-100 km/h) = 2.8 s, not 0-60 mph"
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "manufacturer figure, electronically limited (202 mph)"
+    },
+    "production_years": {
+      "value": "2018-2025",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia model list; unveiled at Geneva 2018 per manufacturer"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door, 2-seat, all-carbon-fibre body",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its active 'Centripetal Wing' tilts left or right in corners (up to 15 degrees per Top Gear, 20 degrees per Zenvo), pushing downforce onto the unloaded inside wheel, and acts as an air brake under braking.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The twin-supercharged V8 makes 1,177 bhp; Zenvo claims 0-62 mph in 2.8 s and 0-124 mph in 6.8 s, with a 325 km/h (202 mph) electronic limit.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Its gearbox is a helical-cut dog-gear unit with a hydraulic shift system developed in-house over four years, built around a CIMA casing, and the car's carbon-fibre parts are made in-house.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The later TSR-GT version raised the same V8 to 1,360 bhp and the limited top speed to 424 km/h (263 mph).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 1,177 hp matches Zenvo's stated 1,177 bhp. Game 811 lb-ft cannot be checked: no real torque figure was found. Mid engine, RWD, 7 gears, 5.8 L twin-supercharged V8 and 44% front weight all match the manufacturer. Game weight 3,410 lb (~1,547 kg) is heavier than the 1,495 kg dry weight (3,296 lb), plausibly because the game uses a kerb-type figure.",
+  "notes": "Zenvo's TSR-S model page was read from the web.archive.org snapshot of 19 Jan 2022 (live site now only lists Aurora and heritage cars). Top Gear review dated 29 Jun 2018 (pre-production test car at Goodwood). Wikipedia covers the TSR-S inside its Zenvo TS1 GT article. In-game model year 2019; the car was unveiled in 2018.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20220119185437/https://zenvoautomotive.com/tsr-s/",
+      "title": "TSR-S (archived model page)",
+      "publisher": "Zenvo Automotive A/S (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://zenvoautomotive.com/heritage/",
+      "title": "Heritage cars",
+      "publisher": "Zenvo Automotive A/S",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topgear.com/car-reviews/tsr-s/first-drive",
+      "title": "Zenvo TSR-S review: the 1,177bhp car with the mad wing",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "title": "Zenvo TS1 GT (section: Zenvo TSR-S)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Zenvo_TSR-S",
+      "title": "Zenvo TSR-S",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

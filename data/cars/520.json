@@ -1,0 +1,235 @@
+{
+  "id": 520,
+  "name": "Opel Manta 400",
+  "year": 1984,
+  "make": "Opel",
+  "model": "Manta 400",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Group B homologation special of the second-generation Manta, 245 built (59 with the Irmscher body kit). The game car is the 275 hp rally version, not the 144 hp road car; the in-game 1984 year is the game's label."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.4 L 4-cylinder, Cosworth-designed 16-valve twin-cam head on the CIH block",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and Motoring Research describe the Cosworth 16-valve engine."
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "more-cars: 4 cylinders, inline. [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2410,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "FIA homologation database and RM Sotheby's: 2,410 cc (more-cars lists 2,420 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        4
+      ],
+      "note": "Follows from RM Sotheby's 'dual Weber carburettors' with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        4
+      ],
+      "note": "Follows from carburetted Cosworth engine (RM Sotheby's)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable (no electric component)."
+    },
+    "power_hp": {
+      "value": 275,
+      "confidence": "verified",
+      "sources": [
+        4,
+        3
+      ],
+      "note": "Group B rally car, phase 3, dual Weber carburettors: RM Sotheby's says 275 bhp; more-cars lists 275 PS (same number, stored as stated). The road car makes 144 bhp/PS. The game models the rally car (275 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given in sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a spec database (more-cars) gives it: 294 N-m for the rally car; not used as sole source. RM Sotheby's states no torque."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only the database figure exists (294 N-m = 217 lb-ft, more-cars); no non-database source states torque."
+    },
+    "transmission": {
+      "value": "5-speed manual (Getrag in the RM Sotheby's rally car; ZF gearboxes also available)",
+      "confidence": "single_source",
+      "sources": [
+        4,
+        0
+      ],
+      "note": "RM Sotheby's: Getrag five-speed; Wikipedia: ZF gearboxes available on Phase 2 cars; more-cars: 5 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Database (more-cars) gives 960 kg for the rally car; Motoring Research gives 1,128 kg dry for the road car; RM Sotheby's gives no total weight. Not recorded."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a database figure (more-cars: 5.5 s, rally car); not used as sole source."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a database figure (more-cars: 225 km/h, rally car); not used as sole source."
+    },
+    "production_years": {
+      "value": "1981-1984",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "more-cars; Wikipedia says the first 23 were delivered in 1981; FIA homologation dated 2 March 1983."
+    },
+    "units_built": {
+      "value": 245,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 245 specimens; Motoring Research: 245, 59 with Irmscher kit."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "245 were built to meet Group B homologation; 59 of them had the Irmscher wheelarch kit.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "FIA homologation form 237 (Group B) dated 2 March 1983, valid to 1 January 1990.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Engine uses a Cosworth-designed 16-valve twin-cam head fitted to the 4-cylinder CIH block.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: in-game 275 hp equals the Group B rally car's 275 bhp (RM Sotheby's); the 144 hp road car is not what the game models. RWD, 5 gears and front engine layout fit; torque and weight could not be verified from non-database sources, so no comparison is made (in-game 221 lb-ft, 2,183 lb). Game labels the car 1984; FISA approval came in 1983.",
+  "notes": "Power now backed by RM Sotheby's auction lot (rally car, phase 3) plus the more-cars database. Torque, weight, 0-100 and top speed rest only on a database, so left null with the database figures in notes. Zwischengas, bangshift, classicandsportscar gave no data or 403.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opel_Manta",
+      "title": "Opel Manta",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motoringresearch.com/features/opel-manta-400-group-b-rally/",
+      "title": "Opel Manta 400: the forgotten Group B road car",
+      "publisher": "Motoring Research",
+      "type": "press"
+    },
+    {
+      "url": "https://historicdb.fia.com/car/opel-manta-400",
+      "title": "manta 400 (Homologation form 237, Group B)",
+      "publisher": "FIA Historic Database",
+      "type": "racing"
+    },
+    {
+      "url": "https://more-cars.net/opel-manta-400-rally-10220041",
+      "title": "Opel Manta 400 Rally - Fact Sheet",
+      "publisher": "more-cars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc12/lots/r414-1984-opel-manta-400-group-b-rally-car",
+      "title": "1984 Opel Manta 400 Group B Rally Car",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

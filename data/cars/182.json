@@ -1,0 +1,261 @@
+{
+  "id": 182,
+  "name": "Ferrari 488 GTB",
+  "year": 2015,
+  "make": "Ferrari",
+  "model": "488 GTB",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard production berlinetta that replaced the 458 Italia and was itself replaced by the F8 Tributo. Not the more powerful 488 Pista (id 172)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.9 L (3,902 cc) 90-degree twin-turbo V8, dry sump, direct injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3902,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari notes: 'with 98 RON fuel'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: petrol engine, no electric drive"
+    },
+    "power_hp": {
+      "value": 661,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "converted from 670 CV (x0.9863 = 660.8) per Ferrari; Wikipedia and C/D give 661 hp directly. Ultimatecarpage lists 659 bhp (press-release derived)."
+    },
+    "power_kw": {
+      "value": 493,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari 493 kW (670 CV) at 8000 rpm."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 760,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "at 3000 rpm in 7th gear (Ferrari)."
+    },
+    "torque_lbft": {
+      "value": 561,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (F1)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage 'Rear wheel drive'; Wikipedia infobox: rear mid-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: mid-rear-engined V8 berlinetta; Ultimatecarpage: mid, longitudinally mounted."
+    },
+    "weight_kg": {
+      "value": 1475,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "kerb, 'with optional equipment' (Ferrari); dry 1,370 kg. Wikipedia: 1,470 kg EU-spec / 1,548 kg US-spec."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed; 0-200 km/h 8.3 s (Ferrari)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed, 205 mph."
+    },
+    "production_years": {
+      "value": "2015-2020",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the 488 range; introduced at the 2015 Geneva show (Ultimatecarpage)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "berlinetta (2-door)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari calls the 488 GTB a V8 berlinetta; Wikipedia infobox '2-door berlinetta'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced at the 2015 Geneva Motor Show; its predecessor was the 458 Italia and its successor the F8 Tributo (Ultimatecarpage).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ferrari ties it to the 308 GTB, 'forty years on' from the first mid-rear-engined V8 berlinetta; specific output 172 cv/litre.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Named Top Gear's Supercar of the Year 2015 and Motor Trend's 2017 Best Driver's Car (per Wikipedia).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 660 hp / 560 lb-ft vs real 661 hp / 561 lb-ft; in-game 3,252 lb = 1,475 kg, Ferrari's kerb weight with optional equipment; mid engine, RWD and 7-speed DCT match. In-game 223.3 mph exceeds Ferrari's 330 km/h (205 mph).",
+  "notes": "The Ferrari page was read from its web.archive.org copy; Ultimatecarpage via curl; Wikipedia via WebFetch; the C/D page (opened for the F8 write-up) only supplies the 661 hp / 561 lb-ft figures. Wheel hp not used.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2016/http://auto.ferrari.com/en_US/sports-cars-models/car-range/ferrari-488-gtb/",
+      "title": "Ferrari 488 GTB (archived auto.ferrari.com model page, specifications)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/6118/Ferrari-488-GTB.html",
+      "title": "2015 Ferrari 488 GTB Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "title": "Ferrari 488",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a26571313/ferrari-f8-tributo-photos-info/",
+      "title": "The 2020 Ferrari F8 Tributo Takes the Mid-Engined Sports Car Back to Its Roots (states 488 GTB output)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,238 @@
+{
+  "id": 315,
+  "name": "HSV Limited Edition Gen-F GTS Maloo",
+  "year": 2014,
+  "make": "HSV",
+  "model": "Limited Edition Gen-F GTS Maloo",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: the limited-run Gen-F GTS Maloo ute from Holden Special Vehicles (Australia). HSV's release limits it to 250 vehicles (240 Australia, 10 New Zealand). It uses the GTS sedan's supercharged powertrain in a ute body."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged LSA V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Sources say '6.2 litre'; 6,200 cc is the rounded equivalent, no exact cc found."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a supercharged LSA V8 engine; no source says 'petrol' explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable - no electric drive."
+    },
+    "power_hp": {
+      "value": 577,
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "converted from 430 kW (HSV, GoAuto); Wikipedia states '430 kW (577 hp)'."
+    },
+    "power_kw": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "HSV release and Wikipedia give no rpm; a search summary quoted 6150 rpm but I did not open that page."
+    },
+    "torque_nm": {
+      "value": 740,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened give 740 Nm only; not converting."
+    },
+    "transmission": {
+      "value": "6-speed manual (TR6060 MG9) or optional 6-speed automatic (6L90E)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "HSV: manual has oil cooler and twin-plate clutch."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia/HSV describe a ute with GTS sedan mechanicals; no opened source says 'rear-wheel drive' in words."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Supercharged V8 'under the bonnet' of a ute; not stated in sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states a kerb weight (HSV release and GoAuto omit it; carsales/whichcar pages blocked)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "HSV release and GoAuto give no 0-100 time; pages with test times were blocked."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "production_years": {
+      "value": "2014-2015",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: launched November 2014; end year not stated explicitly - treat as launch year only."
+    },
+    "units_built": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "HSV and GoAuto: 250 vehicles. HSV says 240 Australia + 10 New Zealand; Wikipedia says originally 165, later increased to 250 plus 10 for export to NZ (so 260 by that reading)."
+    },
+    "body_style": {
+      "value": "ute (pickup)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Limited to 250 vehicles, 240 for Australia and 10 for New Zealand.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its 430 kW / 740 Nm LSA V8 matches the GTS sedan; Wikipedia says the Maloo kept the sedan's mechanicals except the Magnetic Ride Control suspension.",
+      "sources": [
+        2,
+        0
+      ]
+    },
+    {
+      "fact": "Original local price listed by GoAuto: $87,990 plus on-road costs.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Brakes are lightweight 'AP radical' forged 6-piston calipers on 390 mm front and 372 mm rear two-piece rotors, with 20-inch 'Blade' forged wheels (HSV).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 577 hp equals the real 430 kW (577 hp); 546 lb-ft equals the real 740 Nm (545.8 lb-ft, converted); 6.2 L supercharged V8 and RWD agree. In-game weight 4,034 lb (about 1,830 kg) cannot be checked: no real kerb weight was sourced. In-game 0-60 4.05 s and 180 mph top speed are game figures; no real equivalents sourced.",
+  "notes": "Real weight, 0-100 and top speed left null because the sources that had them (carsales, WhichCar, Drive) returned 403. Wikipedia describes the Maloo as launched November 2014.",
+  "sources": [
+    {
+      "url": "https://www.hsv.com.au/live/story/hsv-introduces-limited-edition-gts-maloo/90f2dc6b-2edd-4f31-8a07-1e6ce6310628/",
+      "title": "HSV introduces Limited Edition GTS Maloo",
+      "publisher": "HSV",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HSV_Maloo",
+      "title": "HSV Maloo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Special_Vehicles",
+      "title": "Holden Special Vehicles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://goauto.com.au/car-reviews/hsv/gts/maloo/2014-11-13/28356.html",
+      "title": "HSV GTS Maloo review (Nov 2014)",
+      "publisher": "GoAuto",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

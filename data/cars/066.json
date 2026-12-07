@@ -1,0 +1,250 @@
+{
+  "id": 66,
+  "name": "Bentley Bentayga",
+  "year": 2016,
+  "make": "Bentley",
+  "model": "Bentayga",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Bentley's first SUV, in its original 2016 W12 form."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L twin-turbo W12 TSI",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "W12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Bentley: 12-cylinder engine. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 5950,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "auto-data and Wikipedia's Bentayga engine table both give 5950 cc (Bentley says 6.0-litre). Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data: fuel type petrol (gasoline); Bentley describes direct and indirect fuel injection."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional combustion engine; no hybrid system."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Bentley: 600 bhp (608 PS / 447 kW) at 6,000 rpm. Game shows 599."
+    },
+    "power_kw": {
+      "value": 447,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley quoted 447 kW."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley: 600 bhp at 6,000 rpm (auto-data gives 5000-6000)."
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "torque_lbft": {
+      "value": 663,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley: 663 lb ft from 1,250 to 4,500 rpm (auto-data converts to 664)."
+    },
+    "transmission": {
+      "value": "8-speed automatic (torque-converter)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley says eight-speed automatic gearbox; Wikipedia names a ZF 8HP90 (source 2, infobox covers all Bentaygas)."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bentley: four-wheel-drive system. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data: Front, Longitudinal."
+    },
+    "weight_kg": {
+      "value": 2440,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Kerb, auto-data (5379 lb). Wikipedia infobox also shows 2440 kg (all generations). Game uses 5340 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim."
+    },
+    "zero_60_mph_s": {
+      "value": 4.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim."
+    },
+    "top_speed_kmh": {
+      "value": 301,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim, 187 mph."
+    },
+    "production_years": {
+      "value": "2016-2020 (W12)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia Bentayga engine table: W12 2016-2020. Production began December 2015."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No reliable production count found; Wikipedia's 608 'First Edition' units claim is marked citation needed."
+    },
+    "body_style": {
+      "value": "5-door SUV",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Bentley launched it as the fastest and most powerful production SUV in the world at the 2015 Frankfurt Motor Show (Bentley's own claim; 301 km/h).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Bentley says advanced aluminium construction saved 236 kg compared with a traditional body construction.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its electrically activated 48V active anti-roll control was described by Bentley as a world first.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Bentley says the entire 2016 production volume sold out in advance.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game W12, 599 hp (real 600 bhp / 608 PS), 663 lb-ft, AWD, 8 gears, front engine match. Game weight 5340 lb vs database kerb 5379 lb (2440 kg), a small difference. Game 0-60 3.967 s vs Bentley claim 4.0 s; game top speed 190.8 mph vs claimed 187 mph.",
+  "notes": "Variant: original 2016 Bentayga W12 (608 PS). Source 0 is conceptcarz.com reproducing Bentley's launch press release text; the original bentleymedia.com release was not located. Weight is from a database (auto-data) and Wikipedia's infobox only.",
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/z26957/news.aspx",
+      "title": "Bentley Bentayga: the fastest, most powerful, most luxurious and most exclusive SUV in the world (reproduction of Bentley launch press release)",
+      "publisher": "conceptcarz.com (Bentley Motors release text)",
+      "type": "other"
+    },
+    {
+      "url": "https://auto-data.net/en/bentley-bentayga-6.0-tsi-w12-608hp-awd-automatic-cod-22837",
+      "title": "Bentley Bentayga 6.0 TSI W12 (608 Hp) AWD Automatic specs",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Bentayga",
+      "title": "Bentley Bentayga (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bentleymedia.com/en/heritage-collection/2016-bentayga-11wo",
+      "title": "2016 Bentayga 11WO (Heritage Collection)",
+      "publisher": "Bentley Motors newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,262 @@
+{
+  "id": 225,
+  "name": "Ford Focus RS",
+  "year": 2017,
+  "make": "Ford",
+  "model": "Focus RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation (Mk3, 2016-2018) Focus RS. Not the 2003 Mk1 or 2009 Mk2 Focus RS, which are separate cars with different engines and drivetrains."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L EcoBoost turbocharged inline-4 (Mustang-derived)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2261,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists the engine as a 2.3 L 'Turbocharged GDI' (gasoline direct injection) I4"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "North American spec. Europe: 350 PS (evo/Auto Express list 345 bhp)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 475,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 350 lb-ft (North American spec). European spec per Auto Express: 440 Nm, 470 Nm on overboost"
+    },
+    "torque_lbft": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 3,200 rpm (Wikipedia). evo gives 347 lb ft (European spec)"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Ford Performance AWD with dynamic torque vectoring; GKN rear drive unit sends up to 70% of torque to the rear and up to 100% of that to one rear wheel"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: front-engine, FWD or 4WD (RS)"
+    },
+    "weight_kg": {
+      "value": 1569,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "curb; converted from 3,459 lb (Wikipedia infobox and Traction Life). evo weighed a UK car at 1,567 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "manufacturer claim as quoted by Wikipedia and Auto Express (0-62 mph 4.7 s); evo recorded 4.7 s 0-62 as tested"
+    },
+    "zero_60_mph_s": {
+      "value": 4.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "from Wikipedia's North American spec table (cited Car and Driver comparison)"
+    },
+    "top_speed_kmh": {
+      "value": 266,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 165 mph (Wikipedia table and evo text; evo spec table says 166 mph claimed)"
+    },
+    "production_years": {
+      "value": "2016-2018 (model years)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "total not found; Wikipedia: 2018 Final Edition limited to 1,000 for the US and 500 for Canada; Auto Express: Red Edition 300, Heritage Edition 50"
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced the industry's first Drift Mode (one of four drive modes) in a production car, alongside Launch Control and torque-vectoring all-wheel drive.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Its 2.3 L EcoBoost is shared with the Mustang; in the RS it makes 350 hp.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Hoonigan Racing Division ran two Focus RS rallycross cars in the 2016 and 2017 FIA World Rallycross Championship with Ken Block and Andreas Bakkerud.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "evo lapped it at Bedford in 1:26.9, 0.7 s slower than an FK8 Civic Type R.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 350 hp / 350 lb-ft equals the North American spec; AWD, I4 2.3 L turbo and 6-speed all match. In-game 3,446 lb (1,563 kg) is within 6 kg of the 3,459 lb curb weight.",
+  "notes": "US-spec figures used (350 hp / 350 lb-ft) because the game's numbers equal them; European cars are quoted at 350 PS / 440 Nm. Ford's media pages (media.ford.com) redirect to a news homepage now, so no manufacturer source was opened. Car and Driver and cars.com/Edmunds were blocked. Wikipedia infobox weight is 3,459 lb.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(third_generation)",
+      "title": "Ford Focus (third generation) - Focus RS section",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://tractionlife.com/2017-ford-focus-rs-specs-and-pictures/",
+      "title": "2017 Ford Focus RS: Horsepower, Torque, and 0-60 Times",
+      "publisher": "Traction Life",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/focus-rs/20784/ford-focus-rs-mk3-2016-2018-review-the-last-proper-fast-ford",
+      "title": "Ford Focus RS (Mk3, 2016-2018) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ford/focus/94086/2016-2018-rs-hatchback",
+      "title": "Ford Focus RS (2016-2018)",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

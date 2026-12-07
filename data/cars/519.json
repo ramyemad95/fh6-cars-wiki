@@ -1,0 +1,233 @@
+{
+  "id": 519,
+  "name": "Noble M600",
+  "year": 2010,
+  "make": "Noble",
+  "model": "M600",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Hand-built British mid-engined supercar (Leicestershire), revealed at the Goodwood Revival in September 2009. The 650 hp figure is the top of three ECU power settings (450/550/650 hp)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4 L twin-turbo 60-degree V8 (Yamaha-built, from the Volvo B8444S design)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; evo says 4.4-litre twin-turbo V8 sourced from Volvo with Garrett turbochargers."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From 'V8'."
+    },
+    "displacement_cc": {
+      "value": 4414,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 4.4 L (4,414 cc)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component mentioned."
+    },
+    "power_hp": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Top (Race) ECU setting; 450 and 550 hp settings also exist. Wikipedia gives 650 hp / 485 kW / 659 PS."
+    },
+    "power_kw": {
+      "value": 485,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, for the 650 hp setting."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Peak-power rpm not stated (redline 7,000 rpm per Wikipedia)."
+    },
+    "torque_nm": {
+      "value": 819,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 604 lb-ft (819 N-m)."
+    },
+    "torque_lbft": {
+      "value": 604,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At the 650 hp setting."
+    },
+    "transmission": {
+      "value": "6-speed manual (Oerlikon Graziano transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: manual or semi-automatic; evo: six-speed manual only."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Mid-engine, longitudinal."
+    },
+    "weight_kg": {
+      "value": 1250,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed kerb weight 1,250 kg (Wikipedia, 2,760 lb). evo (2009): 1,275 kg kerb. Wikipedia: 1,305 kg in independent testing."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure; 0-60 mph is 3.0 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed. Wikipedia also lists 0-120 mph 8.9 s and 0-200 mph 29.8 s."
+    },
+    "top_speed_kmh": {
+      "value": 362,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 225 mph claimed/estimated (evo and Wikipedia); Wikipedia says 215 mph (346 km/h) was proven."
+    },
+    "production_years": {
+      "value": "2010-2018",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the Wikipedia page; no other source opened."
+    },
+    "body_style": {
+      "value": "2-door coupe (Carbon Sport); targa-top Speedster also built",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Has no ABS and no ESP/traction control, according to evo's 2009 report.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Stig set a 1:17.7 lap at Top Gear's test track, beating the Pagani Zonda F Roadster and Bugatti Veyron.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The driver can pick 450, 550 or 650 hp ECU settings from the same twin-turbo V8.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Hand-built in Leicestershire by a team of 20.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 650 hp, 605 lb-ft (real 604), mid engine, RWD, 6 gears and ~2,756 lb (real claimed 1,250 kg = 2,760 lb) all agree with the real car.",
+  "notes": "Wikipedia and evo opened with WebFetch. Top Gear and Autoblog returned 403. In-game car is the full 650 hp setting.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Noble_M600",
+      "title": "Noble M600",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/noble/10451/noble-m600-supercar",
+      "title": "Noble M600 supercar (2009)",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

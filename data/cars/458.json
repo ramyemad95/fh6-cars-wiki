@@ -1,0 +1,216 @@
+{
+  "id": 458,
+  "name": "MINI X-Raid John Cooper Works Buggy",
+  "year": 2018,
+  "make": "MINI",
+  "model": "X-raid John Cooper Works Buggy",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Rear-wheel-drive Dakar rally-raid buggy built by X-raid; Wikipedia lists years 2017-2022 and a 2018 Dakar entry for Mikko Hirvonen and Bryce Menzies. Output is as stated by X-raid and may depend on regulations/restrictors."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L (2,993 cc) turbo diesel based on a BMW production engine",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia B57 I6 turbo diesel"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "from I6"
+    },
+    "displacement_cc": {
+      "value": 2993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 362,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 270 kW (x1.341); X-raid lists 270 kW at 3,500 rpm"
+    },
+    "power_kw": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "3500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "approx., at 2,150 rpm"
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 800 Nm"
+    },
+    "transmission": {
+      "value": "Xtrac 6-speed sequential with integrated differential",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1585,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "X-raid: empty weight 1,585 kg; Wikipedia: curb 1,675 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 180,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "per X-raid"
+    },
+    "production_years": {
+      "value": "2017-2022",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "carbon-fibre/kevlar-bodied tube-frame off-road buggy",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Carbon-fibre-kevlar body; 430 mm wheel travel and a roughly 325 L fuel tank.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "X-raid entered the buggy at the 2018 Dakar for Mikko Hirvonen and Bryce Menzies.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 362 hp matches 270 kW; game 536 lb-ft is lower than the claimed ~590 lb-ft (800 Nm); game 4,328 lb (~1,963 kg) is far above the stated 1,585-1,675 kg; game RWD / 6-speed / I6 match.",
+  "notes": "Engine position not stated in opened sources, so null. Game wiki's 340 hp/590 Nm cited an X-raid page version; current X-raid page gives 270 kW / 800 Nm.",
+  "sources": [
+    {
+      "url": "https://www.x-raid.de/en/vehicles/mini-john-cooper-works-buggy/",
+      "title": "Mini John Cooper Works Buggy",
+      "publisher": "X-raid",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini_John_Cooper_Works_Buggy",
+      "title": "Mini John Cooper Works Buggy",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

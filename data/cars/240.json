@@ -1,0 +1,270 @@
+{
+  "id": 240,
+  "name": "Ford Racing Puma",
+  "year": 1999,
+  "make": "Ford",
+  "model": "Racing Puma",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Limited-run special of the Ford Puma coupe: 500 built for the UK only (1999-2001), converted by Tickford for Ford of Europe. Originally planned as 1,000 cars and as the 'Puma ST160'. It never raced; the game classes it as a production car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.7 L 16-valve Zetec-SE (Yamaha co-developed) with revised cams, inlet manifold and exhaust",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "CAR: four-cylinder."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1679,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "The planned turbo was dropped (CAR, Top Gear)."
+    },
+    "fuel_or_energy": {
+      "value": "unleaded petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 153,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Top Gear 153 bhp; Wikipedia 155 PS (114 kW; 153 hp) @ 7000 rpm; racing-puma.co.uk 153 bhp / 155 PS. CAR's spec line says 152 bhp and its text '150bhp'."
+    },
+    "power_kw": {
+      "value": 114,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, from 155 PS."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 162,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia and racing-puma.co.uk (162 Nm @ 4500 rpm)."
+    },
+    "torque_lbft": {
+      "value": 119,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "transmission": {
+      "value": "5-speed manual, with limited-slip differential (optional per racing-puma.co.uk)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engined."
+    },
+    "weight_kg": {
+      "value": 1039,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CAR spec line (unspecified type); the enthusiast site's quoted Ford text says 1040 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 7.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, 0-100 km/h (0-62 mph) for the 1.7 VCT 155 PS."
+    },
+    "zero_60_mph_s": {
+      "value": 7.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CAR spec line; its text says Ford claimed 7.8 s. racing-puma.co.uk also lists 7.9."
+    },
+    "top_speed_kmh": {
+      "value": 203,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "CAR: 126 mph; Wikipedia: 203 km/h (126 mph)."
+    },
+    "production_years": {
+      "value": "1999-2001",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "UK only; initially planned 1,000."
+    },
+    "body_style": {
+      "value": "2+2 coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: three-door coupe with four seats; CAR calls it a two-door."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 500 were built, all for the UK; Ford had planned 1,000 and then still sold some internally. The price of 23,000 pounds was blamed.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The planned turbocharged engine was dropped for cost; instead a revised cam, inlet and exhaust lifted the 1.7 from 123 to 153 bhp.",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Track widened by 35 mm front and 50 mm rear, with aluminium/steel wider wings, 17 in wheels, Alcon four-piston brakes and Sparco seats, all in Imperial Blue.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "It was built by Tickford, the same firm that built earlier go-faster Capris.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 153 hp / 119 lb-ft / FWD equal the figures quoted by Top Gear and Wikipedia (153 hp, 119 lb-ft); 5-speed matches; 1.7 L NA I4 matches. In-game weight 2,588 lb = 1,174 kg vs real about 1,039-1,040 kg (2,290 lb): the game car is about 130 kg heavier.",
+  "notes": "Power is marked 'conflicting' only because CAR gives 152 bhp (and 150 bhp in prose) versus 153 in the others; 153 (=155 PS) is best supported. 'Racing Puma' name was Ford's; Wikipedia says it was the name eventually given to the Puma ST160 concept.",
+  "sources": [
+    {
+      "url": "https://www.carmagazine.co.uk/car-reviews/ford/ford-racing-puma-1999-2001-review/",
+      "title": "Ford Racing Puma (1999-2001) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-reviews/ford/racing-puma",
+      "title": "Ford Racing Puma",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Puma_(1997)",
+      "title": "Ford Puma (coupé)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.racing-puma.co.uk/engine-specification",
+      "title": "Ford Racing Puma Engine Specification",
+      "publisher": "racing-puma.co.uk (enthusiast site)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.racing-puma.co.uk/exterior-specification",
+      "title": "Ford Racing Puma Exterior Specification",
+      "publisher": "racing-puma.co.uk (enthusiast site)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

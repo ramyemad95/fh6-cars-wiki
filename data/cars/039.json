@@ -1,0 +1,230 @@
+{
+  "id": 39,
+  "name": "Audi RS e-tron GT",
+  "year": 2021,
+  "make": "Audi",
+  "model": "RS e-tron GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Performance version of Audi's electric e-tron GT four-door coupe, launched in 2021. Real car; the game's 637 hp matches the boost output."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2 permanently excited synchronous electric motors (one each on front and rear axle), 2-speed transmission on the rear axle",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "Front + rear PSM motors; lithium-ion battery 84 kWh net / 93 kWh gross, 800 V",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Motor1 quotes 93.4 kWh gross."
+    },
+    "power_hp": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 598 PS (440 kW), the sustained RS output (598 x 0.9863). Launch-control boost 475 kW (646 PS) for max 2.5 s = ~637 hp converted; Motor1 quotes 637 hp for the US car. Audi also lists 390 kW (530 PS) as a boost figure for the non-RS."
+    },
+    "power_kw": {
+      "value": 440,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "boost 475 kW for up to 2.5 s with launch control"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_nm": {
+      "value": 830,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 612,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 612.2 lb-ft"
+    },
+    "transmission": {
+      "value": "2-speed (rear axle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: electric all-wheel drive"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "motors on front and rear axles; no single engine position"
+    },
+    "weight_kg": {
+      "value": 2331,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 5,139 lb; Motor1 spec table lists 'Weight 5,139 pounds' without saying curb vs dry (US car). Audi MediaCenter page gives no weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Audi page: '4.1 or 3.3 seconds (RS model...' - the RS figure follows the quattro figure; Wikipedia reads it as 3.3 s for the RS"
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 claim in text and spec table"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "155.3 mph per Audi; RS model"
+    },
+    "production_years": {
+      "value": "2021-present",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: production started December 2020, on sale March 2021; RS e-tron GT listed as 2021-"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production figure found in opened sources"
+    },
+    "body_style": {
+      "value": "4-door coupe / sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Audi: four-door coupé; Wikipedia: 4-door sedan"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Shares the J1 platform with the Porsche Taycan; Wikipedia states about 40 percent of parts are identical to the Taycan.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "A prototype of the e-tron GT (then still a concept) was built for Marvel and driven by Tony Stark in Avengers: Endgame; Audi developed a digital sound for it at the filmmakers' request.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia calls it the fastest Audi sedan to date by 0-100 km/h time (3.3 s per Audi).",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Built at Audi Boellinger Hoefe (Neckarsulm site) on a line shared with the R8; Wikipedia says it is the first Audi electric car produced in Germany.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 637 hp matches the launch-control boost output (475 kW / 646 PS = ~637 hp); the sustained rated output is 440 kW / 598 PS (~590 hp). In-game 612 lb-ft matches Audi's 612.2 lb-ft (830 Nm). AWD matches. Weight 5,174 lb in game vs 5,139 lb (Motor1) is close. In-game 'Mid' engine position and 2 gears: real car has motors on both axles and a 2-speed on the rear.",
+  "notes": "Audi MediaCenter page was read via a web.archive.org copy (2021-08-24); the live audi-mediacenter.com URL now redirects. In-game 0-60 2.68 s vs 3.1 s claimed by Motor1.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20210824080816/https://www.audi-mediacenter.com/en/emotive-design-and-revolutionary-technologythe-audi-e-tron-gt-quattro-and-the-audi-rs-e-tron-gt-13655/facts-and-figures-13657",
+      "title": "Facts and figures (Audi e-tron GT quattro and RS e-tron GT), archived copy",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/523802/2022-audi-rs-etron-gt-first-drive/",
+      "title": "2022 Audi RS e-tron GT First Drive",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_e-tron_GT",
+      "title": "Audi e-tron GT (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,241 @@
+{
+  "id": 64,
+  "name": "Bentley Continental GT Speed",
+  "year": 2025,
+  "make": "Bentley",
+  "model": "Continental GT Speed",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 4th-generation Continental GT Speed (2024 reveal, 2025 model year), the first plug-in hybrid Continental GT with a 4.0 L twin-turbo V8 replacing the W12. The game's 771 hp / 737 lb-ft, 49% front weight and ~5421 lb match this car, so it models the 4th-gen PHEV."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (600 PS / 800 Nm) + 190 PS / 450 Nm electric motor in the transmission housing ('Ultra Performance Hybrid' plug-in hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stated as a V8."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources state 4.0 L only; no exact cc figure found in opened sources."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Twin single-scroll turbochargers."
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "C/D lists the fuel economy as gasoline and a plug-in battery pack; Bentley describes a V8 plus electric motor with a 25.9 kWh battery."
+    },
+    "electric": {
+      "value": "1 electric motor, 190 PS (187 bhp) / 450 Nm (332 lb-ft); 25.9 kWh battery behind the rear axle (up to 85% usable); 81 km (50 mi) electric range (Bentley, WLTP/EU cycle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "C/D's spec table instead lists a 21.8-kWh pack and 188 hp motor (source 1); the 25.9 kWh figure is Bentley's gross capacity with 85% usable."
+    },
+    "power_hp": {
+      "value": 771,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined system output; Bentley: 782 PS (771 bhp). V8 alone 600 PS (584 bhp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "torque_nm": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 738,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined system torque; V8 alone 800 Nm (590 lb-ft)."
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Centre differential with active front-to-rear torque vectoring, eLSD."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D: front-engine, front-motor, all-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 2456,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Curb, converted from C/D 5415 lb. Wikipedia lists 2459 kg (source 2)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim."
+    },
+    "zero_60_mph_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test (Bentley claims 3.1 s)."
+    },
+    "top_speed_kmh": {
+      "value": 335,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim, 208 mph; C/D table also lists 208 mph as 'mfr's claim'."
+    },
+    "production_years": {
+      "value": "2024-present",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Revealed June 2024; Bentley said production and deliveries due to start in Q3 (2024)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in opened sources."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "A GTC Speed convertible launched simultaneously."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Bentley called it the most powerful road-going Bentley ever created, with 782 PS (771 bhp) and 1,000 Nm from the V8 plus electric motor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It has a 49:51 front-to-rear weight distribution, the first rear-biased split in the Continental GT's history, helped by the battery placed behind the rear axle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Bentley set an unofficial 'underwater speed record' of 208 mph (335 km/h) in the car through the world's deepest tunnel.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The W12 that powered earlier Continental GTs ceased production in mid-2024, replaced by this hybrid V8.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 771 hp / 737 lb-ft, AWD, 8-speed, V8 front engine and 49% front weight match the real figures (real torque 738 lb-ft / 1,000 Nm). Game weight 5421 lb vs C/D curb 5415 lb. Game 0-60 3.117 s vs Bentley claim 3.1 s and C/D test 2.8 s; game top speed 218.9 mph vs claimed 208 mph.",
+  "notes": "Variant: 2025 model year Continental GT Speed coupe, the 4.0 L V8 PHEV (Ultra Performance Hybrid). The Wikipedia page (source 2) gives 2459 kg weight citing Top Gear, not opened. Bentley electric-range quote: 50 mi / 81 km. Car and Driver test: quarter mile 10.8 s at 130 mph, 0-100 mph 6.6 s, 70-0 mph 167 ft (US-spec First Edition, $305,250 base). Bentley's release also gives a 29 g/km CO2 figure, pending EU type approval.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/press-releases/the-new-continental-gt-speed-redefining-the-definitive-grand-tourer-16067",
+      "title": "The new Continental GT Speed: Redefining the definitive grand tourer (Bentley media release, 25 June 2024)",
+      "publisher": "Bentley Motors via Audi Media Center",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a63363832/2025-bentley-continental-gt-speed-first-edition-test/",
+      "title": "2025 Bentley Continental GT Speed First Edition test",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Continental_GT",
+      "title": "Bentley Continental GT (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

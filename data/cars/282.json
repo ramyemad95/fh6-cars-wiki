@@ -1,0 +1,247 @@
+{
+  "id": 282,
+  "name": "Hillman Imp",
+  "year": 1966,
+  "make": "Hillman",
+  "model": "Imp",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1966 falls in the Mk II Imp period (1965-1968). Hillman Imp is a small rear-engined economy car from the Rootes Group, built at Linwood, Scotland."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "875 cc all-aluminium SOHC water-cooled inline-four (canted 45 degrees), single Solex carburettor",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Mk II data from motor-car.net (Solex B 30 PlH-5); the launch car in Motor Sport used a Solex 30 PHIT."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 875,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from a single carburettor, no forced induction described."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from a carburettor and 95-100 octane fuel spec."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 42,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Gross/SAE hp at 5,000 rpm; Motor Sport (1963 launch) gives 42 gross bhp = 39 net bhp. Auto Express quotes 37 bhp for a (later) car and the National Motor Museum 39 hp for its 1963 car; the 1967 Sport/Californian made 51-52 bhp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not quoted in the opened sources."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 71,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 52 lb-ft at 2,800 rpm. Auto Express gives 66 Nm for the car it describes."
+    },
+    "torque_lbft": {
+      "value": 52,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "At 2,800 rpm."
+    },
+    "transmission": {
+      "value": "4-speed manual, all-synchromesh",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Driving wheels: rear (motor-car.net)."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 681,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "dry; converted from 1,501 lb. Wikipedia infobox kerb weight 725 kg (1,598 lb) is for the Husky/range."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in sources."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Rootes' 1963 claim of 23-24.5 s (Motor Sport) and NMM's 24 s for a 1963 car; Auto Express quotes 21 s. Not specific to a 1966 Mk II, so left null."
+    },
+    "top_speed_kmh": {
+      "value": 134,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "motor-car.net gives 83 mph / 133.6 km/h for the Mk II."
+    },
+    "production_years": {
+      "value": "1965-1968 (Mk II); Imp range 1963-1976",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": 440032,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "All Imps 1963-1976 (all marks and variants); no Mk II-only count found."
+    },
+    "body_style": {
+      "value": "2-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Also coupe, estate (Husky) and van variants."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first British mass-produced car with its engine block and cylinder head cast in aluminium.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Works Imps of Rosemary Smith and 'Tiny' Lewis finished first and second overall in the 1965 Tulip Rally.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Motor Sport noted at launch that the light-alloy power unit accounted for about GBP 230 of the car's GBP 420 basic price.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The engine was canted at 45 degrees to keep the centre of gravity low.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch on power. In-game 55 hp / 56 lb-ft vs real 42 hp gross (39 net) / 52 lb-ft for the standard 875 cc car; the in-game figure is closer to the later 51-52 bhp Sport/Californian tune. Drivetrain RWD matches (rear engine); in-game 1,647 lb (about 747 kg) vs 681 kg dry (725 kg kerb listed by Wikipedia).",
+  "notes": "Sources that give power are for the standard 875 cc Imp; the Mk I launch car (Motor Sport 1963) and Mk II database (motor-car.net) agree on 42 gross hp / 52 lb-ft. Auto Express's 37 bhp (66 Nm) conflicts slightly. 1966 car treated as Mk II. A search summary mentioned Hagerty/Classic and Sports Car pages that blocked curl and were not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hillman_Imp",
+      "title": "Hillman Imp",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1963/32/small-car-topics",
+      "title": "Small-Car Topics (new Hillman Imp)",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor-car.net/hillman/item/27251-hillman-imp-mk2",
+      "title": "Hillman Imp MK II (1965-1968)",
+      "publisher": "Motor Car History",
+      "type": "database"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/road-tests/362869/hillman-imp-1963-1976-icon-review-small-slow-seriously-good-fun",
+      "title": "Hillman Imp (1963-1976) icon review",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

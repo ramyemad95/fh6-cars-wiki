@@ -1,0 +1,223 @@
+{
+  "id": 427,
+  "name": "McLaren 12C Coupé",
+  "year": 2011,
+  "make": "McLaren",
+  "model": "12C Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production car: the McLaren MP4-12C (renamed 12C), built Feb 2011 to Apr 2014. This is the coupé, not the Spider."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L M838T twin-turbocharged V8 (3,799 cc per Motor Sport)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "stated as V8/V12/V6 layout"
+    },
+    "displacement_cc": {
+      "value": 3799,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor Sport: 3,799cc; Wikipedia says 3.8 L"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 592,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Motor Sport: 592bhp at 7,000rpm. Wikipedia lead: 453 kW (607 bhp); Design section: 453 kW (616 PS) at 7,500 rpm. 592 chosen as it is the road-test/original figure and matches the game; 616 PS = ~607 hp."
+    },
+    "power_kw": {
+      "value": 453,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "7000 (Motor Sport) / 7500 (Wikipedia)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 601,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia Design section: 601 N·m (443 lb·ft) at 3,000 rpm; lead says 600 N·m (440 lbf·ft)"
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 443 lb·ft (lead 440); Motor Sport prints '4421b ft' (probably 442)"
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (Graziano SSG)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "longitudinal rear mid-engine"
+    },
+    "weight_kg": {
+      "value": 1434,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "kerb weight, 3,161 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 0-97 km/h (0-60 mph) 2.9 s; Motor Sport quotes McLaren claim 0-62 mph 3 s"
+    },
+    "top_speed_kmh": {
+      "value": 333,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, coupé, 207 mph; Motor Sport says 205 mph"
+    },
+    "production_years": {
+      "value": "2011-2014",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Feb 2011 to Apr 2014"
+    },
+    "units_built": {
+      "value": "more than 3,400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "all body styles"
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built around a carbon-fibre MonoCell chassis structure weighing 80 kg.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its M838T twin-turbo V8 was developed by Ricardo Engineering.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 592 hp / 442 lb-ft / 3,161 lb / RWD / mid V8 / 7-speed match the real car (592 bhp per Motor Sport; 3,161 lb kerb per Wikipedia). Wikipedia's alternative 616 PS is higher.",
+  "notes": "Zero_100 not given by sources opened; Motor Sport quotes McLaren claim 0-124 mph in 8.9 s.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "title": "McLaren 12C",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2011/40/road-test-2/",
+      "title": "2011 McLaren MP4-12C Road Test",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

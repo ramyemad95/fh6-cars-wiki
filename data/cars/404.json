@@ -1,0 +1,268 @@
+{
+  "id": 404,
+  "name": "Mazda Mazdaspeed MX-5",
+  "year": 2005,
+  "make": "Mazda",
+  "model": "Mazdaspeed MX-5 Miata",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Factory-turbocharged NB-generation Mazda MX-5 Miata sold in the US for 2004-2005 (Roadster Turbo in Japan, MX-5 SE in Australia); the US 2005 spec sheet is used because the game car is 2005."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L DOHC 16-valve turbocharged inline-4, single-scroll turbo (8.5 psi max) with air-to-air intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1839,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mazda: 112.2 cu in / 1839 cc; C&D: 1840 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Carfolio: turbocharged petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric motor)"
+    },
+    "power_hp": {
+      "value": 178,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE net, at 6,000 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mazda gives hp only. Carfolio lists 180 PS / 133 kW (JIS) but that is a different rating basis."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 225,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 166 lb-ft (Carfolio also lists 225 Nm)."
+    },
+    "torque_lbft": {
+      "value": 166,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "At 4,500 rpm (SAE net); 33% more than the naturally aspirated 2005 Miata per Mazda."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mazda spec sheet: rear-wheel drive; Bosch torque-sensing limited-slip differential (release)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1147,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "curb; converted from 2,529 lb (Mazda). Carfolio kerb weight 1,147 kg. C&D measured 2,540 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in opened sources (C&D 0-100 mph 18.3 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 6.7,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver 6.7 s (prototype car; expected slightly faster for production cars); MotorWeek 7.1 s."
+    },
+    "top_speed_kmh": {
+      "value": 204,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 127 mph, redline (rev limiter) limited, Car and Driver."
+    },
+    "production_years": {
+      "value": "2004-2005 model years (US)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mazda: 'Launched in 2004'; 2005 model year spec sheet."
+    },
+    "units_built": {
+      "value": 5428,
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "US market only, model years 2004-2005 (4,000 in 2004; 1,428 in 2005 after a plant fire per Wikipedia). Canada: 295 + 78. C&D says production was limited to 4,000 a year."
+    },
+    "body_style": {
+      "value": "2-door roadster (convertible)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mazda's engineers modified more than 1,000 separate parts to create it; it was the first factory-turbocharged Miata and was launched for the 2004 model year.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "The 8.5 psi turbo raised output to 178 hp and 166 lb-ft, 25 and 33 percent more than the naturally aspirated Miata, and the car had a factory-fitted heavier-duty clutch, shot-peened six-speed, Bilstein shocks and 17-inch Racing Hart wheels.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Car and Driver called it a bargain: $26,020 was only $827 more than a Miata LS, and any aftermarket turbo kit would cost 'at least three grand'.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "US production was only 5,428 cars over two model years; the 2005 run was cut to 1,428 by a fire at the production facility.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 178 hp, 166 lb-ft, RWD, 6 gears, 1.8 L turbo I4 all match Mazda's figures. In-game weight 2,529 lb equals Mazda's curb weight exactly and 52% front weight equals Mazda's 52:48 distribution. Game 0-60 6.718 s matches Car and Driver's 6.7 s and 0-100 mph 18.300 s matches C&D's 18.3 s. Game top speed 140.1 mph is well above C&D's 127 mph redline-limited real figure (no mismatch in power or weight).",
+  "notes": "US-market 2005 specs from Mazda's own spec sheet. Japan's Roadster Turbo and Australia's MX-5 SE (121 kW, lower boost) differ per Wikipedia and are not used.",
+  "sources": [
+    {
+      "url": "https://news.mazdausa.com/download/05-MS-MX-5-Miata-Spec-Sheet-FINAL.pdf",
+      "title": "2005 MAZDASPEED MX-5 Miata Technical Specifications",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.mazdausa.com/download/05-MS-MX-5-Miata-release-FINAL.pdf",
+      "title": "2005 MAZDASPEED MX-5 Miata: In Your Rearview Mirror...Closing Fast (press release, 15 Sept 2004)",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/mazdaspeed-mx-5-miata-road-test",
+      "title": "Tested: 2005 Mazdaspeed MX-5 Miata (April 2004 issue)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorweek.org/reviews/road_tests/2004_mazdaspeed_mx5_miata",
+      "title": "2004 MazdaSpeed MX-5 Miata",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carfolio.com/specifications/models/car/?car=186934",
+      "title": "2004 Mazda Mazdaspeed MX-5 Miata Turbo",
+      "publisher": "Carfolio",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)",
+      "title": "Mazda MX-5 (NB)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

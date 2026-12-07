@@ -1,0 +1,236 @@
+{
+  "id": 539,
+  "name": "Porsche 911 Turbo S",
+  "year": 2023,
+  "make": "Porsche",
+  "model": "911 Turbo S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production 992-generation (992.1) 911 Turbo S, the generation introduced in March 2020. The game car (2023, 641 hp / 590 lb-ft, 3.7 L twin-turbo flat-six) matches the 992.1, not the later hybrid 992.2 Turbo S (711 PS) shown for 2026."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.7 L (3,745 cc) twin-turbocharged flat-six, two VTG turbochargers",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Porsche newsroom: 3,745 cm3. Wikipedia: 3.7 L. The US press kit and Car and Driver round it to \"3.8 liter\"."
+    },
+    "engine_layout": {
+      "value": "F6 (flat-six / boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 3745,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche newsroom states 3,745 cm3; Wikipedia says 3.7 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened for this record."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not electrified."
+    },
+    "power_hp": {
+      "value": 640,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US-market figure (Porsche USA and Car and Driver). The EU figure is 650 PS / 478 kW (source 0) = 641 hp (Wikipedia); 650 PS x 0.9863 also gives 641."
+    },
+    "power_kw": {
+      "value": 478,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "EU figure, equals 650 PS."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No power rpm stated in the pages opened."
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "transmission": {
+      "value": "8-speed Porsche Doppelkupplung (PDK) dual-clutch, Turbo-specific",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Porsche Traction Management all-wheel drive; the transfer case can send up to 368 lb-ft to the front wheels (source 1)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly on the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither Porsche page nor Car and Driver news piece states a kerb weight for the 992.1 Turbo S."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Coupe, manufacturer claim (Sport Chrono). Cabriolet 2.8 s (Wikipedia)."
+    },
+    "zero_60_mph_s": {
+      "value": 2.6,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Porsche claim for the coupe (cabriolet 2.7 s)."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Equals 205 mph (sources 1, 2)."
+    },
+    "production_years": {
+      "value": "992.1 Turbo S revealed March 2020; US coupe launched as 2021 model year",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "End of 992.1 production not stated on pages opened; Wikipedia lists a refreshed 992.2 Turbo S (hybrid) for the 2026 model year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Series production; no unit count found."
+    },
+    "body_style": {
+      "value": "coupe (a cabriolet was launched alongside)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 992 Turbo S lapped the Nurburgring Nordschleife in 7:17.3 (Sport Auto test, 30 January 2021), the fastest road-legal production car to lap it without semi-slick tyres at the time.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Porsche Traction Management can send up to 368 lb-ft of torque to the front wheels, and the engine delivers its peak torque consistently rather than only on overboost as the predecessor did.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Porsche claims 0 to 124 mph (200 km/h) in 8.9 seconds and a quarter mile in 10.5 s, a full second quicker to 200 km/h than its predecessor.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 641 hp / 590 lb-ft / AWD / rear-engine flat-six twin-turbo match the real 992.1 (640 hp US or 650 PS = 641 hp; 590 lb-ft; AWD). In-game weight 3,450 lb (about 1,565 kg) cannot be checked: no kerb weight was found. The Forza Wiki lists 8 gears, matching the 8-speed PDK.",
+  "notes": "Variant: 992.1 (2020-2025) Turbo S coupe, not the 992.2 hybrid. EU figures 650 PS / 478 kW / 800 Nm; US figures 640 hp / 590 lb-ft. Press 0-60 2.6 s is the Porsche claim.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2020/products/porsche-new-911-turbo-s-coupe-cabriolet-top-of-the-range-premiere-20110.html",
+      "title": "Top-of-the-range 911 with enhanced dynamics: the Porsche 911 Turbo S",
+      "publisher": "Porsche Newsroom (Porsche AG)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:c009aaf4-be47-434f-99f6-cbe0ee488950/PCNA%20Press%20Kit_%20Type%20992%20911%20Turbo%20S%20Coupe%20and%20Cabriolet.pdf",
+      "title": "Press Kit: Type 992 911 Turbo S Coupe and Cabriolet",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a31186757/2021-porsche-911-turbo-s-photos-info/",
+      "title": "2021 Porsche 911 Turbo S Has a Lot to Love, Including 640 HP",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

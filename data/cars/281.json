@@ -1,0 +1,268 @@
+{
+  "id": 281,
+  "name": "Hennessey Venom GT",
+  "year": 2012,
+  "make": "Hennessey",
+  "model": "Venom GT",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Hennessey Performance hypercar built on a modified Lotus Elise/Exige chassis; fewer than 13 built, specification evolved between cars. In-game car is the 2012 twin-turbo coupe."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "GM LS9-based 6.2 L (376 cu in) twin-turbo V8 (Wikipedia: LS9 or 427 cu in LSX, supercharged or twin-turbo depending on car)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Specification varied between cars; chassis 03 is a 725 hp supercharged 6.2 L (Motorious). The 2016 Spyder used a 7.0 L (Wikipedia)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stated as V8."
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Nominal; Wikipedia gives 376 cu in (about 6.16 L), Motorious says 6.2 L for chassis 03. Other versions: 427 cu in / 7.0 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Twin-turbo is the spec behind the quoted 1,200+ hp; chassis 03 is supercharged instead (Motorious)."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 1244,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        5
+      ],
+      "note": "Wikipedia and Top Gear: 1,244 hp (Wikipedia: 6,600 rpm) for the twin-turbo car; Wikipedia says output was adjustable between 800/1,000/1,200 hp settings; New Atlas 2011 headline says 1,200 bhp. Manufacturer claim, not independently measured in the sources opened."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "6600",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 1566,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 1,155 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 1155,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "At 4,400 rpm (Wikipedia)."
+    },
+    "transmission": {
+      "value": "6-speed Ricardo manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1244,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 2,743 lb curb (Coupe, Wikipedia infobox); Spyder 2,773 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Claim: Top Gear (2015) says the Venom 'will do' 0-60 mph in 2.7 s."
+    },
+    "top_speed_kmh": {
+      "value": 435,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "270.49 mph = 435.31 km/h (manufacturer). One-direction run on 14 Feb 2014 at Kennedy Space Center, data-logged by a VBox USA representative per Hennessey; not a Guinness production-car record (too few cars, single direction). Earlier VBOX-certified run: 265.7 mph, April 2013 (Wikipedia). Car was the 1,244 hp twin-turbo spec."
+    },
+    "production_years": {
+      "value": "2010-2014",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox (Spyder to 2016, Final Edition announced 2017)."
+    },
+    "units_built": {
+      "value": 13,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Top Gear: 12 built; Motorious: 13 including prototype; Hennessey 2014 release: 11 delivered, limit 29; Wikipedia: chassis research identifies only 8 (7 production + 1 prototype)."
+    },
+    "body_style": {
+      "value": "2-door coupe (Spyder roadster also built)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Reached 270.49 mph (435.31 km/h) one-way at Kennedy Space Center's shuttle runway on 14 Feb 2014, per Hennessey, but is not recognised as a production-car record.",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Set a Guinness World Record for 0-300 km/h in 13.63 s on 10 Jan 2013 (Hennessey page; Wikipedia gives 21 Jan 2013).",
+      "sources": [
+        3,
+        0
+      ]
+    },
+    {
+      "fact": "Built on a heavily modified Lotus Elise/Exige chassis and registered for road use as a modified Lotus Exige.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Production counts conflict between sources: 8, 11, 12 or 13 cars versus a 29-car plan.",
+      "sources": [
+        0,
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close. In-game 1,200 hp matches the 1,200 hp tune setting/2011 headline figure, while Top Gear and Wikipedia quote 1,244 hp for the twin-turbo car; 1,155 lb-ft matches Wikipedia. Mid engine, RWD, 6-speed manual and twin-turbo V8 match. In-game 6.2 L matches nominal 376 cu in. In-game weight 2,685 lb differs from the 2,743 lb curb weight in Wikipedia (about 58 lb).",
+  "notes": "No manufacturer spec sheet could be opened for 2012 (hennesseyperformance.com 403; brochure PDF unreadable); power and weight rest on Wikipedia/Top Gear. Treat all Hennessey power and speed numbers as claims.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hennessey_Venom_GT",
+      "title": "Hennessey Venom GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercar/buy-record-setting-270mph-venom-gt",
+      "title": "Buy the record-setting 270mph Venom GT",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2013/http://www.hennesseyperformance.com/vehicles/hennessey/venom-gt/",
+      "title": "Hennessey Venom GT World's Fastest (press release 24 Feb 2014, archived)",
+      "publisher": "Hennessey Performance",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.hennesseyspecialvehicles.com/venom-gt/",
+      "title": "Venom GT",
+      "publisher": "Hennessey Special Vehicles",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motorious.com/articles/handpicked/2011-hennessey-venom-gt-heads-to-monterey",
+      "title": "2011 Hennessey Venom GT Heads to Monterey with Fewer Than 2,300 Kilometers",
+      "publisher": "Motorious (Hagerty)",
+      "type": "press"
+    },
+    {
+      "url": "https://newatlas.com/hennessy-venom-gt/19542/",
+      "title": "1200 bhp 1200 kg Hennessy Venom GT makes a 267 mph 1888 kg Bugatti Veyron GT look obese",
+      "publisher": "New Atlas",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

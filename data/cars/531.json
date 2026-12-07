@@ -1,0 +1,256 @@
+{
+  "id": 531,
+  "name": "Plymouth Cuda 426 HEMI",
+  "year": 1971,
+  "make": "Plymouth",
+  "model": "Cuda 426 HEMI",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "1971 'Cuda with the optional 426 cu in Hemi, the last year of the Hemi. Only a very small number were built (sources disagree: about 100-108 hardtops plus a handful of convertibles)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in (6,981 cc) Hemi V8, two 4-barrel Carter AFB carburettors",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "displacement_cc": {
+      "value": 6981,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Supercars.net: 6981 cc / 426 cu in. Wikipedia: 426 cu in (7.0 L)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Supercars.net spec table: naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the Hemi's twin Carter AFB carburettors described by Wikipedia and its note on 'regular gasoline' compression ratios."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE gross at 5,000 rpm (Wikipedia). Net rating not given in the sources opened."
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 317 kW (gross)."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "torque_nm": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4,000 rpm [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "torque_lbft": {
+      "value": 490,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "transmission": {
+      "value": "4-speed manual (Hurst); Dana 60 rear axle",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Audrain lists a 4-speed manual; Wikipedia says the Dana 60 was standard with manuals and Hemi engines. Automatic availability not confirmed on pages opened."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Audrain: front engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Audrain: longitudinal front engine."
+    },
+    "weight_kg": {
+      "value": 1688,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 3,721 lb (Audrain Auto Museum); weight type not specified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.2,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Audrain Auto Museum listing; not a cited period test."
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 140 mph (Audrain Auto Museum)."
+    },
+    "production_years": {
+      "value": "1970-1971 (Hemi option)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 1970-71 Hemi, 1971 the last year for the Hemi; Supercars.net: 1971 was the second and last year. [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflicting. Hardtops: Supercars.net 107 (one listing) vs 108 (text); RM Sotheby's 'approximately 100', records of 108 ordered (owner claims 144). Convertibles: Supercars.net says seven; Wikipedia says thirteen built, seven sold domestically. No value recorded."
+    },
+    "body_style": {
+      "value": "2-door hardtop (E-body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: E-body Barracuda offered as hardtop and convertible; the in-game car is the hardtop 'Cuda."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "1971 was the last year of the 426 Hemi, and the only year for the 'Cuda's four headlights and fender gills.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Hemi option cost $883.90 in 1971, about 70 percent more than the 440 Six Barrel.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "RM Sotheby's reports about 100 Hemi 'Cudas built in 1971, with only 16 getting the four-speed (Supercars.net and Audrain say 59).",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Wikipedia reports that a 1971 Hemi 'Cuda convertible, one of just thirteen built, sold for US$3.5 million at Mecum Seattle in June 2014.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 425 hp / 490 lb-ft / 7.0 L V8 / RWD / front engine agree with the factory gross ratings. In-game 3,880 lb vs 3,721 lb (Audrain) differs by about 160 lb. In-game 4 gears matches the 4-speed manual. In-game 0-60 5.8 s vs 5.2 s claimed by a museum.",
+  "notes": "Production counts disagree across sources, so units_built is null. Hagerty and Barrett-Jackson pages were blocked and not used. The 425 hp is an SAE gross figure (Wikipedia), not comparable with modern net hp.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Barracuda",
+      "title": "Plymouth Barracuda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1971-plymouth-hemi-cuda/",
+      "title": "1971 Plymouth HEMI 'Cuda",
+      "publisher": "Supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.audrainautomuseum.org/past-to-present-exhibit/1971-plymouth-hemi-cuda",
+      "title": "1971 Plymouth Hemi 'Cuda",
+      "publisher": "Audrain Auto Museum",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl16/lots/r0400-1971-plymouth-hemi-cuda/",
+      "title": "1971 Plymouth Hemi 'Cuda",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

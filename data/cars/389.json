@@ -1,0 +1,248 @@
+{
+  "id": 389,
+  "name": "Lotus Esprit V8",
+  "year": 2002,
+  "make": "Lotus",
+  "model": "Esprit V8",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production Lotus Esprit with Lotus's own Type 918 twin-turbo V8 (introduced 1996). The 2002 model year is the post-facelift car (restyled by Russell Carr, 2002-2004); Lotus built a 25th Anniversary Edition of it for 2002. Specs below are the 350 hp V8 road car; the 1998 Car and Driver test is of the earlier pre-facelift V8 with the same engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L (3,504 cc) twin-turbocharged DOHC 32-valve V8 (Lotus Type 918), aluminium block and heads",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Type 918 name from RM Sotheby's and Wikipedia; 32 valves, aluminium and Garrett T25 turbos from C&D / Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3504,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D: 3504 cm3 (214 in3); RM Sotheby's: 3.5-liter."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from C&D's 'port fuel injection' spark-ignition V-8 with EPA mpg/gas-guzzler tax; no source says 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "350 hp @ 6,500 rpm (C&D, 1998 car; RM Sotheby's for the 2002 car). Wikipedia: 355 PS (350 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C&D 1998 test car; conceptcarz also lists 6,500 rpm for the 2002 car."
+    },
+    "torque_nm": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 295 lb-ft (conceptcarz also lists 400 Nm for the 2002 car)."
+    },
+    "torque_lbft": {
+      "value": 295,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "@ 4,250 rpm (C&D 1998 car; conceptcarz 2002 car)."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C&D: mid-engine, rear-wheel-drive (1998 car)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1380,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "converted from 3,043 lb (conceptcarz, 2002 car, weight type not stated). C&D measured 3,067 lb curb (about 1,391 kg) for the 1998 V8."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source states 0-100 km/h for the 2002 car (C&D gives 0-100 mph 10.2 s for the 1998 car)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.4,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0,
+        2
+      ],
+      "note": "RM Sotheby's: 4.4 s for the 2002 25th Anniversary car. C&D measured 4.1 s (1998 V8); conceptcarz lists 4.8 s; RM Sotheby's 2003 car 'around 4.0 s'."
+    },
+    "top_speed_kmh": {
+      "value": 282,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "converted from 175 mph (RM Sotheby's 2002 car; conceptcarz 282 km/h). C&D measured 173 mph (drag-limited) on the 1998 car."
+    },
+    "production_years": {
+      "value": "V8 introduced 1996; facelifted 'Esprit V8' 2002-2004 (production ended 20 Feb 2004)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source gives total 2002 Esprit V8 production. RM Sotheby's: 25th Anniversary Edition = 100 for the US plus 58 elsewhere. Wikipedia: 10,675 Esprits of all types 1976-2004."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Type 918 was an in-house Lotus all-aluminium 90-degree V8 with a flat-plane crankshaft, replacing the Esprit's four-cylinder; Wikipedia says it was detuned from a potential 500 hp to 350 hp to protect the gearbox.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Lotus offered a 25th Anniversary Edition for 2002: 100 cars for the US and 58 for the rest of the world.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Car and Driver (1997 first test) measured 0-60 mph in 4.1 s and a 12.7 s quarter mile at 112 mph, and noted the V8 added only 98 lb over the old four-cylinder car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The last Esprit left the Hethel line on 20 February 2004 after a 28-year run of 10,675 cars.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 350 hp and 295 lb-ft, V8 twin-turbo, mid engine, RWD and 5 gears all match the real car. In-game weight 2,851 lb (about 1,293 kg) is lighter than the real 3,043-3,067 lb. In-game 0-60 3.93 s and 185 mph top speed are faster than the real 4.1-4.8 s and 173-175 mph.",
+  "notes": "Source 0 is a 1998-model test (pre-facelift, same engine); 2002-specific values come from RM Sotheby's (auction text for a 25th Anniversary car) and conceptcarz (database).",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a44702420/1998-lotus-esprit-v-8-by-the-numbers/",
+      "title": "1998 Lotus Esprit V-8: About Darn Time",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/en/auctions/mi22/miami/lots/r0034-2002-lotus-esprit-v8-25th-anniversary-edition/1303235",
+      "title": "2002 Lotus Esprit V8 25th Anniversary Edition",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.conceptcarz.com/s6609/lotus-esprit-v8.aspx",
+      "title": "2002 Lotus Esprit V8 Specifications",
+      "publisher": "conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Esprit",
+      "title": "Lotus Esprit",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

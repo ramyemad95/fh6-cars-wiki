@@ -1,0 +1,258 @@
+{
+  "id": 353,
+  "name": "Lamborghini Essenza SCV12",
+  "year": 2020,
+  "make": "Lamborghini",
+  "model": "Essenza SCV12",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only hypercar built by Squadra Corse, limited to 40 units; not road legal. Not a race car homologated for a series (a one-make series was planned), so recorded as limited_production."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L naturally aspirated V12 (same as Aventador SVJ), turned 180 degrees, ram-air induction",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        5
+      ],
+      "note": "Wikipedia: same 6.5-litre V12 as the SVJ, rotated so the gearbox sits at the rear. Lamborghini's page says only 'longitudinal V12'."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "auto-data. Wikipedia says 6.5-litre; Lamborghini's page opened prints the figure ambiguously."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Motor1: most powerful naturally aspirated V12 Lamborghini has developed."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the sourced fact that it is a naturally aspirated V12 combustion racing engine; no fuel named."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "None; purely combustion (Wikipedia: last purely naturally-aspirated Lamborghini at the time)."
+    },
+    "power_hp": {
+      "value": 819,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 830 CV (PS) x 0.9863 = 818.6. Wikipedia: 819 hp; Motor1: over 830 hp (619 kW)."
+    },
+    "power_kw": {
+      "value": 610,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 610 kW; Motor1 quotes 619 kW for 'over 830 horsepower'."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No rpm figure found in sources opened."
+    },
+    "torque_nm": {
+      "value": 832,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "auto-data only. Lamborghini and Wikipedia do not state torque."
+    },
+    "torque_lbft": {
+      "value": 614,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "auto-data lists 832 Nm / 614 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed X-trac sequential, non-synchromesh, mounted transversely at the rear",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: engine turned 180 degrees so the gearbox sits at the rear (mid-mounted V12, rear gearbox)."
+    },
+    "weight_kg": {
+      "value": 1378,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "kerb (auto-data). Lamborghini publishes only a power-to-weight ratio (1.66 kg/hp per Wikipedia and ultimatecarpage) and Wikipedia says it is 136 kg lighter than the SVJ; no dry/kerb weight in the manufacturer pages opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Track-only car; no official acceleration figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Track-only car; no official acceleration figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed found in sources opened."
+    },
+    "production_years": {
+      "value": "2020-",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Unveiled 29 July 2020; deliveries from December 2020 (Wikipedia). No end date found."
+    },
+    "units_built": {
+      "value": 40,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: track-only hypercar in a limited edition of 40 units."
+    },
+    "body_style": {
+      "value": "track-only hypercar / prototype-style racing coupe",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: 'track-only hypercar'; Wikipedia: first car developed to FIA prototype safety rules."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Track-only and limited to 40 units; it is not legal for road use and a one-make racing series was planned.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Its carbon-fibre monocoque was the first to be homologated without metal, and it was the first car developed to the FIA prototype safety rules.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Downforce of 1,200 kg at 250 km/h, which Lamborghini says exceeds a GT3 car's.",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Ram-air induction through a roof snorkel raises output as speed increases, which Lamborghini calls 'aerodynamic supercharging'.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 818 hp matches the real 819 hp (830 CV converted). RWD, 6 gears and mid V12 match. Game 590 lb-ft (about 800 Nm) is below auto-data's 832 Nm (614 lb-ft), the only real torque figure found. Game weight 3,190 lb (about 1,447 kg) is about 70 kg above auto-data's 1,378 kg kerb.",
+  "notes": "Output of the real car is not BoP dependent (customer track car). Weight is a single database figure; manufacturer gives only 1.66 kg/hp.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/essenza-scv12",
+      "title": "Essenza SCV12",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Essenza_SCV12",
+      "title": "Lamborghini Essenza SCV12",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/436358/lamborghini-essenza-scv12-racecar/",
+      "title": "Lamborghini Essenza SCV12 racecar",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/7984/Lamborghini-Essenza-SCV12.html",
+      "title": "2020 Lamborghini Essenza SCV12",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://www.auto-data.net/en/lamborghini-essenza-scv12-6.5-v12-830hp-x-trac-43242",
+      "title": "Lamborghini Essenza SCV12 6.5 V12 (830 Hp) X-Trac",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador",
+      "title": "Lamborghini Aventador",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

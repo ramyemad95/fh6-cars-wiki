@@ -1,0 +1,240 @@
+{
+  "id": 500,
+  "name": "Nissan 240SX",
+  "year": 1993,
+  "make": "Nissan",
+  "model": "240SX (S13)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market S13 Nissan 240SX (sold 1989-1994 as the US/Canada variant of the Silvia/180SX), with the DOHC KA24DE 2.4 L engine from 1991 on. Body style of the in-game car (coupe, hatchback or convertible) is not determinable from sources."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "KA24DE 2.4 L DOHC 16-valve inline-four",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "C/D: DOHC, four valves per cylinder from 1991; Wikipedia: KA24DE 1990-98."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2389,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia (Nissan 240SX and Nissan KA engine articles) - same underlying source, not independent."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'naturally aspirated' (KA24E sentence) and C/D describe no turbo; the KA24DE is the DOHC successor."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from the Wikipedia/C-D description of a KA24DE gasoline engine; C/D quotes fuel economy in mpg."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 155,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "155 hp (bhp) at 5,600 rpm for the 1991-on KA24DE: Car and Driver (two articles) and Wikipedia. US-market, SAE net."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give lb-ft only; not converted."
+    },
+    "torque_lbft": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 160 lb-ft at 4,400 rpm; the C/D pages opened give hp only."
+    },
+    "transmission": {
+      "value": "5-speed manual or 4-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; the C/D 1992 test car was a 5-speed manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "C/D: power funnelled to the rear wheels."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: engine in the front (front-engine, rear-drive); C/D quotes 53.0/47.0 front/rear weight distribution."
+    },
+    "weight_kg": {
+      "value": 1334,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 2,940 lb: C/D's 1992 240SX SE test car (curb, 5-speed). Wikipedia infobox gives 1,224 kg for the S13 generally (not trim-specific). Game: 2,915 lb (1,322 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 7.9,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D 1992 test, SE with 5-speed; the 1993 car's own test was not opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1989-1994 (S13); 1991-on engine DOHC KA24DE",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "1993 S13 240SX came as 2-door coupe, 3-door hatchback and 2-door convertible (Wikipedia); the sources opened do not say which body the in-game car uses."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 240SX received a 15 hp bump in 1991 (to 155 hp at 5,600 rpm) when the SOHC KA24E gave way to the DOHC 4-valve KA24DE.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 0.85 g on the skidpad and a 70-0 mph stop in 164 ft in 1992; the front/rear weight split is 53.0/47.0.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Its balance and cheap rear-drive chassis made it a staple of drifting, to the point of a 'drift tax' on prices (Wikipedia, citing Hagerty).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 155 hp / 160 lb-ft, I4 NA, RWD, 5-speed and 53% front weight (C/D: 53.0/47.0) all agree with the US-market KA24DE car. In-game 2,915 lb vs C/D's 2,940 lb (1992 SE test car) is a small difference.",
+  "notes": "US-market spec (KA24DE, 155 hp SAE). The Japanese Silvia/180SX used the turbo SR20DET/CA18DET, not this car. Torque in N-m left null because sources give lb-ft only. Wikipedia raw text read via curl; C/D pages via curl.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/features/a71421928/the-best-odds-199194-nissan-240sx/",
+      "title": "The Best Odds: 1991-94 Nissan 240SX",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/comparison-test/a35884953/1992-fun-four-cylinder-two-door-showdown/",
+      "title": "Tested: 1992 Fun Four-Cylinder Two-Door Showdown",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_240SX",
+      "title": "Nissan 240SX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_KA_engine",
+      "title": "Nissan KA engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

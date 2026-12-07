@@ -1,0 +1,243 @@
+{
+  "id": 93,
+  "name": "BMW M5",
+  "year": 1988,
+  "make": "BMW",
+  "model": "M5 (E28)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation M5 (E28, 1984-1988) with the 286 PS M88/3 engine; hand-built. The in-game 282 hp matches the European/ROW 286 PS car, not the 256 hp US S38B35 car. Not the E34 M5 (id 90)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M88/3 3.5 L DOHC 4-valve straight-six (EU/South Africa)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "BMW Classic: 3.5 L inline-six, four valves per cylinder; Motor1: M1-derived M88/3; Wikipedia: M88/3 in European cars"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3453,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated in an opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "power_hp": {
+      "value": 282,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 286 PS (BMW Classic '286 hp (210 kW)' = 286 PS; Motor1 286 PS). US-spec S38B35 cars made 256 hp (Wikipedia) - in-game car is the EU/ROW spec"
+    },
+    "power_kw": {
+      "value": 210,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 340,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: 340 Nm at 4,500 rpm; Wikipedia S38 lists 330 Nm for the US S38B35"
+    },
+    "torque_lbft": {
+      "value": 251,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 340 Nm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Motor1: five-speed gearbox; Wikipedia infobox agrees"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'Front-engine, rear-wheel-drive' layout"
+    },
+    "weight_kg": {
+      "value": 1430,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "kerb per Motor1; Wikipedia infobox 1,410 kg from a 1987 brochure"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "manufacturer promised 6.5 s to 62 mph (Motor1) - not 60 mph"
+    },
+    "top_speed_kmh": {
+      "value": 245,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed; BMW Classic 245 km/h (152 mph), Motor1 also 152 mph"
+    },
+    "production_years": {
+      "value": "10/1984-06/1988",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "BMW Classic; Wikipedia: 'October 1984 to June 1988'"
+    },
+    "units_built": {
+      "value": 2241,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia citing BMW Group Archive; Motor1 'a good 2,200' by end of 1987"
+    },
+    "body_style": {
+      "value": "4-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "BMW Classic E28 saloon page: 'only supplied as a four-door sedan'"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At launch the E28 M5 was the fastest production saloon in the world, using the M88/3 engine derived from the M1 supercar.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "US and Canadian cars used the catalysed S38B35 detuned to 256 hp; European and South African cars got 286 PS.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "About 2,241 were built, 96 of them kits assembled in Rosslyn, South Africa; the rest hand-built in Germany.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Launched at 86,000 marks, shown at the Amsterdam Motor Show in February 1985.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 282 hp equals 286 PS converted (EU spec), not the US 256 hp. In-game 3.5 L I6, RWD, 5 gears match. In-game 251 lb-ft matches Motor1's 340 Nm converted. In-game weight 3,230 lb (~1,465 kg) vs Motor1 1,430 kg and Wikipedia 1,410 kg.",
+  "notes": "Aspiration (naturally aspirated) not stated in any opened source, left null. Motor1 promised 0-62 mph in 6.5 s (not a 0-60 figure). Wikipedia: North American-spec production ran Nov 1986-Nov 1987.",
+  "sources": [
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-241-1.bmw-m5-e28.html",
+      "title": "BMW M5 (E28)",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/news/714430/bmw-m5-e28-1984-story/",
+      "title": "BMW M5 (E28, 1984-1987): The first super five",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5 (E28 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_S38",
+      "title": "BMW S38",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

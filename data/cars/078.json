@@ -1,0 +1,262 @@
+{
+  "id": 78,
+  "name": "BMW M4 GTS",
+  "year": 2016,
+  "make": "BMW",
+  "model": "M4 GTS",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "F82 generation. Track-focused F82 M4 special edition limited to 700 units; shown as a concept at Pebble Beach 2015 before the production car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbocharged inline-6 with water injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW: six-cylinder in-line."
+    },
+    "displacement_cc": {
+      "value": 2979,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia says same 2,979 cc engine as the standard M4 (cites automobile-catalog); BMW pages say only 3.0-litre."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW: 'six-cylinder in-line turbo engine'; Wikipedia/evo: twin-turbo."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated on the opened pages."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric assistance."
+    },
+    "power_hp": {
+      "value": 493,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US figure (BMW US 493 hp; evo 493 bhp). BMW global: 368 kW/500 hp (metric hp, PS)."
+    },
+    "power_kw": {
+      "value": 368,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 368 kW at 6,250 rpm."
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "BMW global: 600 Nm."
+    },
+    "torque_lbft": {
+      "value": 442,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW global: 600 Nm (442 lb-ft); evo 442 lb ft."
+    },
+    "transmission": {
+      "value": "7-speed M Double Clutch Transmission (M DCT)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: M DCT delivers power 'to the rear wheels'."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia M4 infobox layout; no GTS-specific statement."
+    },
+    "weight_kg": {
+      "value": 1510,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DIN kerb weight per BMW; BMW also gives ECE kerb weight 1,585 kg. Wikipedia quotes 1585 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW and evo: 3.8 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.71,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "BMWblog reports evo magazine measured 3.71 s (BMW claimed 3.7)."
+    },
+    "top_speed_kmh": {
+      "value": 305,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW: limited to 305 km/h (189.5 mph); evo: 190 mph."
+    },
+    "production_years": {
+      "value": "2016",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "BMW US: US deliveries from Q2 2016; Wikipedia: production version introduced 2016."
+    },
+    "units_built": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Worldwide; about 300 for the US (BMW US), 30 for the UK (evo)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "BMW says the GTS adds water injection to give the 3.0-litre engine a substantial power boost; evo explains a fine mist is sprayed into the air chamber to cut intake temperatures so boost can rise.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "BMW claims a Nürburgring-Nordschleife lap of 7:28 and limits the run to 700 units (about 300 for the US).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "A glass-fibre-reinforced plastic shelf replaces the rear seat bench; the optional Clubsport package includes a roll bar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Roof, bonnet, front splitter and rear wing are carbon fibre (CFRP).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 493 hp / 442 lb-ft, RWD and 3329 lb (1510 kg DIN kerb) match the real car. In-game lists 6 gears but BMW states a 7-speed M DCT.",
+  "notes": "F82 generation only. Metric figure is 500 PS (368 kW). evo and BMW agree on 0-100 km/h 3.8 s.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m4-gts",
+      "title": "The new BMW M4 GTS",
+      "publisher": "BMW Group Newsroom (global)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2016-bmw-m4-gts-international-press-launch-barcelona-spain",
+      "title": "The new 2016 BMW M4 GTS international press launch, Barcelona, Spain",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/bmw/m4-gts/17620/bmw-m4-gts-review-more-than-twice-the-price-of-a-regular-m4-but-is-it-worth-it",
+      "title": "BMW M4 GTS review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "title": "BMW M4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwblog.com/2016/05/25/official-bmw-m4-gts-acceleration-numbers",
+      "title": "Official BMW M4 GTS acceleration numbers",
+      "publisher": "BMWBlog",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

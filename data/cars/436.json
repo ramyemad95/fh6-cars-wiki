@@ -1,0 +1,220 @@
+{
+  "id": 436,
+  "name": "Mercedes-AMG E 63 S",
+  "year": 2018,
+  "make": "Mercedes-AMG",
+  "model": "E 63 S 4MATIC+",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "W213-generation Mercedes-AMG E 63 S sedan, US-market 2018 model year; the top E 63 variant."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L V8 biturbo (M177)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine code M177 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mercedes-Benz USA press information table."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not spelled out in the opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 603,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mercedes press: 603 hp at 5,750-6,500 rpm. Wikipedia: 612 PS (604 hp). E 63 non-S: 563 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5750-6500",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 627,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "at 2,500-4,500 rpm; Wikipedia gives 850 Nm."
+    },
+    "transmission": {
+      "value": "AMG SPEEDSHIFT MCT 9-speed",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "AMG Performance 4MATIC+ with drift mode (S only)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 0-100 km/h 3.4 s (manufacturer)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim"
+    },
+    "top_speed_kmh": {
+      "value": 299,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 186 mph, electronically limited (manufacturer)"
+    },
+    "production_years": {
+      "value": "2016-2023 (E 63 generation)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: AMG E 63 / E 63 S 4MATIC+ (2016-2023); presented November 2016."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press information is titled 'E63 and E63 S Sedan'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mercedes billed its 4.0 L V8 biturbo as the most powerful engine ever installed in an E-Class.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First AMG E 63 with fully variable AMG Performance 4MATIC+ all-wheel drive; torque split front/rear was previously strongly rear-biased.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The nine-speed AMG SPEEDSHIFT MCT combined with a wet start-off clutch for the first time, replacing a torque converter.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Cylinder deactivation (cylinders two, three, five and eight) is standard.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power (603 hp), torque (626 vs 627 lb-ft, rounding), 4.0 V8 twin-turbo, AWD, 9-speed. Weight (4,515 lb) not verified: no curb weight in sources.",
+  "notes": "Weight and engine position not stated in the opened sources (null). US press-release figures used; European figure is 612 PS / 850 Nm (Wikipedia gives 604 hp / 612 PS).",
+  "sources": [
+    {
+      "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/about_us/Mercedes-AMG-E63.pdf",
+      "title": "The new 2018 Mercedes-AMG E63 and E63 S Sedan - Press Information",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_(W213)",
+      "title": "Mercedes-Benz E-Class (W213)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

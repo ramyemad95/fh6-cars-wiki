@@ -1,0 +1,217 @@
+{
+  "id": 307,
+  "name": "Honda #19 101 Motorsport CRX WTAC",
+  "year": 1990,
+  "make": "Honda",
+  "model": "#19 101 Motorsport CRX WTAC",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real car: 'Mighty Mouse', Rob Nguyen's second-generation (1990) Honda CR-X, built with Brisbane's 101 Motorsport into a World Time Attack Challenge car. It is a documented one-car build of a road car, not a factory race car; the game's name and its listed 493 hp are Forza's. (Reviewer: classified as race — a car built for time-attack competition; was modified_build.)"
+  },
+  "real_specs": {
+    "engine": {
+      "value": "K20A/K24 hybrid, bored/stroked to about 2.6 L by JHH Racing, Rotrex C38-91 supercharger, dry sump, Haltech engine management",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "MotorTrend lists the build (2015 spec); WTAC 2024 post confirms a supercharged K24 and a refreshed JHH Racing engine for 2024."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "displacement_cc": {
+      "value": 2600,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MotorTrend: 'around 2,600 cc' / 2.6 L (89 mm bore)."
+    },
+    "aspiration": {
+      "value": "supercharged (Rotrex C38-91, 18 psi on the dyno)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "MotorTrend: 480 bhp AT THE WHEELS (dyno, 18 psi, 7,500 rpm) for the 2015 supercharged spec - wheel power, not stored. WTAC 2024 post says 'over 600 horsepower' for an earlier-guide spec without year or basis. No crank figure for a specific year."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "7,500 rpm only quoted with the wheel figure."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "transmission": {
+      "value": "Quaife sequential with Momentum Motorsport E8J gear set, twin-plate clutch",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Number of speeds not stated."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Engine moved 90 mm rearward within the front end; left-hand-drive conversion."
+    },
+    "weight_kg": {
+      "value": 794,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from MotorTrend's 'around 1,750 pounds' (2015, race weight, unspecified)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "top_speed_kmh": {
+      "value": 274,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 170 mph after gearing/rev-limit change (2015 spec)"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Base car is a 1990 second-generation CR-X; build dates: Time Attack since 2008, WTAC since 2011, supercharger added 2015, retired after 2017, returned 2024."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One car by description (Rob Nguyen's own car, MotorTrend), but no source states a unit count."
+    },
+    "body_style": {
+      "value": "hatchback (stripped, caged CR-X)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Fastest WTAC lap: 1:26.2760 in 2017, winning the Pro Am class (Robert Nguyen, 101 Motorsport).",
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "fact": "Engine moved 90 mm rearward and converted to left-hand drive; ex-McLaren F1 engineer Barry Lock built a custom double-wishbone front suspension in 2012.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "MotorTrend: the car held WTAC's naturally aspirated and front-wheel-drive records before the supercharger arrived in 2015.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Rob owned the CR-X for almost 20 years as his first car; 101 Motorsport has run it since the 2008 Superlap Australia.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch/unverifiable. Game: 493 hp, 332 lb-ft, FWD, 2.6 L supercharged. Real: drivetrain FWD and 2.6 L supercharged K-series match; the only measured power is 480 bhp at the wheels (2015) and 'over 600 hp' is claimed later, so the game's 493 hp cannot be confirmed as engine power. Game weight 1,800 lb vs MotorTrend ~1,750 lb.",
+  "notes": "Classified modified_build per RESEARCH.md (documented aftermarket build of a real car). Specs are the 2015-2017 supercharged configuration (MotorTrend, May 2016); the 2024 return has a refreshed engine. Honda-tech.com and newcartestdrive could not be opened (Cloudflare), so the Forza wiki's honda-tech claim about beating GT3 cars is not used.",
+  "sources": [
+    {
+      "url": "https://www.motortrend.com/reviews/1605-1990-honda-crx-mighty-mouse",
+      "title": "1990 Honda CRX - Mighty Mouse",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://www.worldtimeattack.com/post/the-mighty-mouse-returns-2024",
+      "title": "The Mighty Mouse Returns 2024",
+      "publisher": "World Time Attack Challenge",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.worldtimeattack.com/wtac-years/wtac-2017-results",
+      "title": "WTAC 2017 Results",
+      "publisher": "World Time Attack Challenge",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

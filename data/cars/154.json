@@ -1,0 +1,218 @@
+{
+  "id": 154,
+  "name": "Dodge Charger SRT Hellcat",
+  "year": 2015,
+  "make": "Dodge",
+  "model": "Charger SRT Hellcat",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2015 model-year Charger (LD) with the supercharged Hellcat V8; introduced 13 August 2014, built at Brampton, Ontario."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Supercharged 6.2 L HEMI Hellcat V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 6.2 L"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no opened source states fuel type in words"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; no electric component in sources"
+    },
+    "power_hp": {
+      "value": 707,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dodge release 13 Aug 2014"
+    },
+    "power_kw": {
+      "value": 527,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 527 kW; 717 PS"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 881,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "transmission": {
+      "value": "TorqueFlite 8HP90 8-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "opened sources state layout only for the Charger range (Wikipedia: front engine, rear-wheel drive / four-wheel drive), not for the Hellcat"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox for the Charger range: 'Front engine'"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only 1,824-2,055 kg for the whole generation; no Hellcat weight in opened sources"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test as quoted by Wikipedia; Autocar 3.78 s, Road & Track 4.9 s (2016)"
+    },
+    "top_speed_kmh": {
+      "value": 329,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "204 mph Dodge claim (converted); Wikipedia: two-way average 204.55 mph (329 km/h)"
+    },
+    "production_years": {
+      "value": "2015-2023",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 2015-2023 for the Hellcat entry"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Dodge: 'sedan', 'four-door muscle car'"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Dodge claimed it was the quickest, fastest and most powerful production sedan in the world at launch: 707 hp, an NHRA-certified 11.0 s quarter mile on street tires and 204 mph.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its 707 hp matched the highest rating of any V8 in Chrysler Group history, that of the Challenger SRT Hellcat.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ships with two key fobs; the black one limits engine output.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 707 hp / 650 lb-ft / 8-speed match Dodge. In-game RWD not confirmed by an opened Hellcat-specific source. In-game weight 4,575 lb cannot be checked: no opened source gives Hellcat curb weight.",
+  "notes": "Edmunds, Cars.com, Autoblog spec pages returned 403, so the weight was not verified.",
+  "sources": [
+    {
+      "url": "https://blog.consumerguide.com/dodge-claims-new-charger-srt-hellcat-good-204-mph-11-second-quarter-mile/",
+      "title": "Dodge Claims New Charger SRT Hellcat Good For 204 MPH, 11-Second Quarter Mile (unedited Dodge press release)",
+      "publisher": "Consumer Guide (reprint of Dodge release)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(LD)",
+      "title": "Dodge Charger (LD)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

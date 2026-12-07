@@ -1,0 +1,230 @@
+{
+  "id": 551,
+  "name": "Porsche Cayenne Turbo",
+  "year": 2018,
+  "make": "Porsche",
+  "model": "Cayenne Turbo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation (E3) Cayenne Turbo with the 4.0 L twin-turbo V8, unveiled at the 2017 Frankfurt show; UK-spec 2018 figures from PistonHeads, EU figures from Porsche's press release."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (turbochargers in the V, 'central turbo layout')",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3996,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "PistonHeads: 3,996cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; not a hybrid."
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 550 PS (Porsche quotes 404 kW / '550 hp', which is metric PS; 550 x 0.9863 = 542). Wikipedia: 549 PS / 541 hp. 404 kW = 542 hp."
+    },
+    "power_kw": {
+      "value": 404,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5750-6000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 770,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 568,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "PistonHeads 568 lb-ft @ 1,960-4,500 rpm; Wikipedia 568 lb-ft."
+    },
+    "transmission": {
+      "value": "8-speed Tiptronic S automatic",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche Traction Management active all-wheel drive."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "weight_kg": {
+      "value": 2175,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "PistonHeads: 2,175 kg (DIN, without driver)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "3.9 s with Sport Chrono (Porsche)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 286,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche 286 km/h; PistonHeads 178 mph; Wikipedia says 285 km/h."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Market launch in Europe was announced for end of 2017; production years not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "SUV",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche says the 550 hp V8 beats its predecessor's engine by 30 hp, with maximum torque up 20 Nm to 770 Nm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was the new top model of the third-generation Cayenne line at launch, priced at EUR 138,850 in Germany.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its turbochargers sit inside the cylinder V ('central turbo layout') for faster response and a lower centre of gravity.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close match. In-game 550 hp equals Porsche's metric 550 PS; real mechanical output is 542 hp (converted), so the game is 8 hp high. 568 lb-ft, 4.0 L twin-turbo V8, 8-speed and AWD match; 4,796 lb equals PistonHeads' 2,175 kg (DIN, without driver) converted.",
+  "notes": "Reservation: the model-year label differs by market (Wikipedia/PistonHeads: 2018 in Europe). The Cayenne Wikipedia article was opened via its API; the dedicated E3 article was not available.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:bc412dcf-2708-44fc-a694-a437b1f1135f/S17_0540_en.pdf",
+      "title": "Even more 911 in an SUV: the new Porsche Cayenne Turbo (press release 12 Sep 2017)",
+      "publisher": "Porsche AG",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.pistonheads.com/road-tests/porsche/porsche-cayenne-turbo-driven/36995",
+      "title": "2018 Porsche Cayenne Turbo review and specification",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+      "title": "Porsche Cayenne",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

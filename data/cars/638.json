@@ -1,0 +1,251 @@
+{
+  "id": 638,
+  "name": "Toyota Soarer 2.5 GT-T",
+  "year": 1997,
+  "make": "Toyota",
+  "model": "Soarer 2.5 GT-T",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real JDM car: the 2.5 GT-T (JZZ30) of the third-generation Z30 Soarer, sold in Japan (the same body was the Lexus SC elsewhere). The 1997 model year is the single-turbo VVT-i 1JZ-GTE."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1JZ-GTE 2.5 L turbocharged inline-6 (single turbo, VVT-i)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Toyota: 1JZ-GTE, 2491 cc. Single turbo + VVT-i from Aug 1996 per Wikipedia (Soarer, JZ engine)"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2491,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged (single turbo from Aug 1996)",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "earlier JZZ30 (1991-96) used two small parallel turbos"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated explicitly in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid/electric system)"
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 280 PS (206 kW) at 6200 rpm"
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 377.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "38.5 kgf·m at 2400 rpm; Wikipedia gives 378 N·m. Pre-Aug-1996 twin-turbo cars: 362.8 N·m at 4800 rpm"
+    },
+    "torque_lbft": {
+      "value": 278.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 377.6 N·m"
+    },
+    "transmission": {
+      "value": "4-speed ECT-iE automatic (5-speed manual also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "in-game car has 4 gears"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota lists FR"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from Toyota's 'FR' drivetrain code"
+    },
+    "weight_kg": {
+      "value": 1570,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb mass, 4-speed automatic, Aug 1996 and Aug 1997 entries; 5-speed manual 1999 entry is 1560 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found (Japanese 180 km/h limiter not checked in any opened source)"
+    },
+    "production_years": {
+      "value": "1991-2001",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: Z30 generation May 1991 - March 2001; JZZ30 sold continuously until production ceased. VVT-i single-turbo version from Aug 1996"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production figure for this trim in sources opened"
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The JZZ30 was the only Z30 Soarer offered with a manual gearbox (R154) and was sold continuously from 1991 until production ended.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The Z30 Soarer shared its body and key components with the Lexus SC 300/400.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "From August 1996 the 1JZ-GTE gained VVT-i and a single turbo; official output stayed at 280 PS but torque rose to 378 N·m at 2,400 rpm. Wikipedia notes real power was higher than the rated figure.",
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 276 hp / 279 lb-ft / RWD / 4-speed / I6 turbo match the 1996-99 single-turbo car: 280 PS (276 hp converted) and 377.6 N·m (278.5 lb-ft converted). In-game weight 3461 lb = 1570 kg matches Toyota's automatic curb mass. Forza's official blurb says power goes 'to all four wheels' and '278 bhp'; the real car (and the in-game car) is rear-wheel drive.",
+  "notes": "Toyota catalogue entries for Aug 1996 (E-JZZ30, 4AT) and Aug 1997 (4AT) agree. Earlier twin-turbo 5MT (May 1995) was 362.8 N·m at 4800 rpm / 1560 kg, and a Aug 1999 5MT (GF-JZZ30) was 377.6 N·m / 1560 kg. Wikipedia's Z30 table shows 1997-2000 for the VVT-i engine row while the Toyota catalogue shows the single-turbo power from Aug 1996. Source 2 and 5 are older/later model entries for comparison.",
+  "sources": [
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SOARER/199608/1000884/",
+      "title": "Soarer 2.5GT-T (Aug 1996, 4AT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SOARER/199708/1000855/",
+      "title": "Soarer 2.5GT-T (Aug 1997, 4AT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SOARER/199505/1000883/",
+      "title": "Soarer 2.5GT-T (May 1995, 5MT, twin-turbo) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Soarer",
+      "title": "Toyota Soarer - Third generation (Z30), JZZ30",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_JZ_engine",
+      "title": "Toyota JZ engine - 1JZ-GTE",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,236 @@
+{
+  "id": 18,
+  "name": "Alfa Romeo Giulia TZ2",
+  "year": 1965,
+  "make": "Alfa Romeo",
+  "model": "Giulia TZ2",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Race-only evolution of the Giulia TZ (Tubolare Zagato) with a fibreglass Zagato body, built by Autodelta for factory racing in 1964-1965."
+  },
+  "unique_facts": [
+    {
+      "fact": "Glass-reinforced plastic body in place of the TZ1's aluminium, said to save nearly 100 kg; idea followed Porsche's 904 Carrera GTS.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Only 12 TZ2s were built (supercars.net: 12 to 14).",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Won the Gran Turismo Trophy at the 2009 Pebble Beach Concours d'Elegance.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Class wins in 1965 at the Monza 1000 km, Sebring 12 Hours, Targa Florio and Nurburgring 1000 km.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 168 hp is close to the real 170 bhp; game 162 lb-ft could not be checked (no torque figure found). Front engine, RWD, I4, 5-speed match. Game 1,367 lb equals 620 kg (matches Wikipedia).",
+  "notes": "Torque and acceleration times: no source found. Sources conflict on displacement, rpm, weight, top speed and units built (see fields); no auction-house catalogue for a genuine TZ2 was opened, so only press and Wikipedia back these values. Two supercars.net pages used (index 1 and 2).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_TZ",
+      "title": "Alfa Romeo Giulia TZ",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1965-alfa-romeo-giulia-tz2",
+      "title": "1965 Alfa Romeo Giulia TZ2",
+      "publisher": "Supercars.net",
+      "type": "press"
+    },
+    {
+      "url": "https://www.supercars.net/blog/?p=370443",
+      "title": "Alfa TZ 2-Much - A Summer Friday Drive on the Monterey Peninsula",
+      "publisher": "Supercars.net",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "1,570 cc DOHC inline-4, twin-plug ignition, dry sump, two Weber 45 DCOE carburettors (Autodelta/Conrero prepared)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: twin plug, dry sump 1,570 cc DOHC; supercars.net: Weber 45 DCOE."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1570,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and supercars.net profile: 1,570 cc; another supercars.net article says 1,582 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "supercars.net: aspiration natural."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Carburettor-fed (Weber 45 DCOE)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor."
+    },
+    "power_hp": {
+      "value": 170,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "170 bhp quoted by all three sources."
+    },
+    "power_kw": {
+      "value": 127,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "supercars.net: 126.8 kW; Wikipedia: 127 kW."
+    },
+    "power_rpm": {
+      "value": "7000-7500",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 7,000 rpm; supercars.net: 7,500 rpm."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "supercars.net: front, longitudinal."
+    },
+    "weight_kg": {
+      "value": 620,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 620 kg (1,370 lb); supercars.net: 630 kg curb; another supercars.net article: just under 1,700 lb ready to race."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": 245,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 245 km/h (152 mph); supercars.net about 257.5 km/h (160 mph)."
+    },
+    "production_years": {
+      "value": "1964-1965",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Introduced at the 1964 Turin show; development of TZ cars stopped at the end of 1965."
+    },
+    "units_built": {
+      "value": 12,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: only 12 built; supercars.net: 12 to 14."
+    },
+    "body_style": {
+      "value": "coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes the TZ family as coupés; TZ2 has a fibreglass body by Zagato."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

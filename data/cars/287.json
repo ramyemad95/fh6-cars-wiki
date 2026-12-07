@@ -1,0 +1,238 @@
+{
+  "id": 287,
+  "name": "Honda Civic Type R",
+  "year": 2018,
+  "make": "Honda",
+  "model": "Civic Type R (FK8)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fifth-generation Civic Type R (FK8), based on the tenth-generation Civic; built in Swindon, UK. The in-game figures match the US/Canada-market 306 hp version, the first Type R officially sold in North America."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L direct-injected turbocharged DOHC inline-four, VTEC TURBO (K20C1)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "K20C1 code from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 1996,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox: 1996 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver lists 'Powertrain: Gas'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not an electrified car; no electric component stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 306,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "US/Canada-market figure (Car and Driver; Wikipedia: 306 hp in the US and Canada). Honda Europe's 320 PS (= 316 hp converted) applies to Europe/Japan and is not used."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US-spec kW not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US-spec rpm not stated in the sources opened; Honda Europe gives 6,500 rpm for the 320 PS EU/Japan version."
+    },
+    "torque_nm": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda Europe: 400 N-m (2,500-4,500 rpm) for the EU/Japan 320 PS car; Wikipedia says torque is the same in all markets, and it equals 295 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 295,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Car and Driver (US spec)."
+    },
+    "transmission": {
+      "value": "6-speed manual, helical limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: Type R series is front-engine, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight for the US-spec car in the sources opened; Wikipedia's infobox range of 1,380-1,390 kg spans variants."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda Europe claims 5.7 s for the 320 PS EU/Japan version only, which is a different variant from the in-game US 306 hp car."
+    },
+    "zero_60_mph_s": {
+      "value": 4.9,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver (2018, US spec): 'rockets to 60 mph in 4.9 seconds'."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda Europe's claimed 272 km/h (169 mph) is for the 320 PS EU/Japan version; no US-spec figure opened."
+    },
+    "production_years": {
+      "value": "2017-2021",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia; US/Canada sales began 14 June 2017."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda Europe said it was the fastest front-wheel-drive car ever around the Nurburgring Nordschleife, with a lap time of 7:43.8.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Honda said its arrival in North America would be the first time any Honda-badged Type R was officially sold there.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In the US and Canada it is sold only with 306 hp, while Europe and Japan get 320 PS (Wikipedia and Honda Europe).",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "The body frame is 16 kg lighter than the previous Civic Type R's and torsional stiffness is up 37%, per Honda Europe.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 306 hp / 295 lb-ft equal the US-market figures (Car and Driver); FWD matches. Europe/Japan versions make 320 PS (about 316 hp) at the same torque. In-game weight (3,117 lb) cannot be compared: no US-spec weight was found.",
+  "notes": "Market chosen: US/Canada (306 hp), matching the in-game figures. Honda Europe's press kit describes the 320 PS version, so its 0-100 and top speed are left null. Honda's US press page returned 403.",
+  "sources": [
+    {
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/108909/2017-honda-civic-type-r1",
+      "title": "2017 Honda Civic Type R (press kit, 7 June 2017)",
+      "publisher": "Honda Motor Europe",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/honda/civic-type-r-2018",
+      "title": "2018 Honda Civic Type R Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/honda/civic-type-r-2017",
+      "title": "2017 Honda Civic Type R Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R (FK8 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

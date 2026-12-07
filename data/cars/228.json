@@ -1,0 +1,232 @@
+{
+  "id": 228,
+  "name": "Ford FPV Limited Edition Pursuit Ute",
+  "year": 2014,
+  "make": "Ford (FPV)",
+  "model": "FPV Limited Edition Pursuit Ute",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The final FPV (Ford Performance Vehicles) ute: a limited run of 120, launched in June 2014 alongside the GT F 351 sedan."
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 120 were built; Ford announced it at launch as 'just 120 Pursuit Utes', alongside 500 GT F sedans for Australia.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "It was the last FPV ute: Wikipedia calls the GT-F 351 the last Falcon-based GT and last FPV model 'along with the Pursuit Utility'.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Its styling borrows from the GT F: the 'stealth' stripe package, GT front bar, 19-inch GT wheels and F6 side skirts, plus a build-number badge and an alloy sports bar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Pursuit nameplate was dropped in 2010 and revived in 2012 as a limited edition before this 2014 final run.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque. In-game 422 hp / 402 lb-ft equals the brochure's 315 kW / 545 Nm (315 kW = 422 hp, 545 Nm = 402 lb-ft, both converted). In-game 6 gears matches the 6-speed manual and 6-speed auto offered. In-game RWD could not be confirmed from the sources opened (no page stated the drive layout), and no real kerb weight was found to compare with the in-game 3,946 lb.",
+  "notes": "Output is the brochure's DIN figure, derived on 98 RON fuel. The official brochure was opened through a copy hosted on xr793.com (a fan site); the content is Ford/FPV's own brochure (printed June 2014). Drive.com.au's launch article could not be opened (Cloudflare block), so price and other claims from it are not used. Wikipedia's other FG-series FPV figures (Boss 315, 315 kW at 6500 rpm, 551 Nm at 4750 rpm) are for the 2008 FG Pursuit and differ from this 2014 car's brochure figures (315 kW at 5750 rpm, 545 Nm). Weight, performance times and top speed were not found in any source opened.",
+  "sources": [
+    {
+      "url": "https://xr793.com/wp-content/uploads/2023/04/2014-Ford-FPV-Pursuit-AUS.pdf",
+      "title": "FPV Pursuit Ute Highlights (official FPV brochure, printed June 2014; copy hosted on xr793.com)",
+      "publisher": "Ford Performance Vehicles / Ford Motor Company of Australia",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://gaycarboys.com/ford-reveals-celebration-fpv-gt-f-and-pursuit/",
+      "title": "Ford Reveals Celebration FPV GT F And Pursuit (reproduces Ford Australia's 10 June 2014 launch release)",
+      "publisher": "Gay Car Boys",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/FPV_Pursuit",
+      "title": "FPV Pursuit",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Performance_Vehicles",
+      "title": "Ford Performance Vehicles",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "Boss 315 5.0 L supercharged DOHC 32-valve all-aluminium V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford release: a 315 kW version of the same supercharged 5.0 L V8 as the GT F."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '5.0 litre'; no exact cc figure found."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (98 RON)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Brochure states output derived using 98 RON."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 422,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 315 kW (x1.341); brochure gives kW only. DIN, on 98 RON."
+    },
+    "power_kw": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DIN; brochure: 315 kW @ 5750 rpm"
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 545,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DIN; 545 Nm @ 2,000-5,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 402,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 545 Nm"
+    },
+    "transmission": {
+      "value": "TR6060 6-speed manual or ZF 6-speed automatic (no-cost options)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the brochure's 'under the bonnet lurks a 5.0 litre, supercharged V8' on a ute."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kerb weight in the sources opened (brochure gives payload 540 kg only)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2014",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Launched 10 June 2014 (Ford release); brochure printed June 2014."
+    },
+    "units_built": {
+      "value": 120,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Brochure: 'only 120 made'; Ford release: 'just 120 Pursuit Utes'."
+    },
+    "body_style": {
+      "value": "2-door coupé utility (ute)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "researched_on": "2026-12-07"
+}

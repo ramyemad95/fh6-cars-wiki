@@ -1,0 +1,200 @@
+{
+  "id": 271,
+  "name": "Funco Motorsports F9",
+  "year": 2018,
+  "make": "Funco Motorsports",
+  "model": "F9",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Funco's flagship sand car (a purpose-built dune buggy / sand rail from Rialto, California), sold as a turnkey vehicle. The game's 7.4 L twin-turbo, 1,750 hp figures are the Forza description's claim; no manufacturer or press page opened states them."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "V8 (sand car; Funco's page does not name the engine)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'powered by a V8 engine'. Funco's archived page lists power and transmission only."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Funco's archived product page says '1000+ Horsepower'; Wikipedia says 'over 1,200 horsepower' (its Red Bull citation, opened, does not state it). Only lower bounds, so no single figure recorded."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "Albins transmission (gear count not stated)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Funco archived F9 page lists 'Albins Transmission'."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'rear-wheel drive F9 sand car'."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "sand car (open-wheel off-road buggy)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Funco Motorsports was founded in 1968 by Gilmon 'Gil' George; he was inducted into the Off-Road Motorsports Hall of Fame in 2007.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The F9 is Funco's flagship; its archived page advertises full Motec electronics, 3.5-inch front and rear shocks and a full custom interior.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia reports Red Bull Torque 2017 in the UAE used F9 sand cars as the series vehicles (the Red Bull results page opened does not mention Funco, so this rests on Wikipedia alone).",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch / unverifiable. In-game 1,750 hp, 1,475 lb-ft, 7.4 L twin-turbo, rear-engine RWD: only RWD and V8 agree with sources. Real sources give only '1000+ hp' (Funco) / 'over 1,200 hp' (Wikipedia), far below 1,750; torque, displacement and aspiration are not stated anywhere opened.",
+  "notes": "Funco's own site returned HTTP 429 live, so its F9 page was read from a web.archive.org copy (2022). Forza's official Fortune Island page could not be opened. Several fields (displacement, aspiration, torque, weight, engine position) left null: no opened source states them, and the Forza description's LS twin-turbo claim was not independently found. Do not mix with Funco GTQ/GTU figures or Sand Cars Unlimited builds seen in search results (not opened).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2022/https://funcomotorsports.com/products/f9",
+      "title": "Funco F9",
+      "publisher": "Funco Motorsports (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Funco_Motorsports",
+      "title": "Funco Motorsports",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.redbull.com/mea-en/rashed-mohammad-al-dhaheri-winner-of-red-bull-torque-2017",
+      "title": "Rashed Mohammad Al Dhaheri Crowned Winner of Red Bull Torque 2017",
+      "publisher": "Red Bull",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

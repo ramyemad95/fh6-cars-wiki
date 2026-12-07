@@ -1,0 +1,230 @@
+{
+  "id": 84,
+  "name": "BMW M5",
+  "year": 2009,
+  "make": "BMW",
+  "model": "M5 (E60)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation M5, chassis code E60 sedan (E61 Touring exists; production 2004-2010), with the 5.0 L S85 V10. Not the F10, F90 or E39."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0-litre naturally aspirated V10 (S85)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "BMW: five litres, ten cylinders; code S85 per Wikipedia"
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened say 5.0 litres only; no cc figure stated."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: S85 5.0 L V10, no forced induction mentioned"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel not stated in sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid system mentioned in sources."
+    },
+    "power_hp": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 507 PS (BMW press: 507 bhp = 373 kW, so bhp here equals PS; x0.9863 = 500). RM Sotheby's independently gives 500 hp for the North American car."
+    },
+    "power_kw": {
+      "value": 373,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "7750",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 373 kW at 7,750 rpm; redline 8,250 rpm (BMW text; BMW summary says 8,000)"
+    },
+    "torque_nm": {
+      "value": 520,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW 2004 release gives 520 Nm only; no opened source states lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed SMG III automated manual (6-speed manual in North America)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: seven-speed SMG; RM Sotheby's: US buyers could choose a six-speed manual or SMG"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 1855,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "unspecified (Wikipedia cites BMW brochure: M5 Limousine 1855 kg)"
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer claim (0-100 km/h / 0-62 mph)"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW gives 0-62 mph/0-100 km/h only; no 0-60 mph figure opened."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "electronically limited; BMW says 330 km/h without limiter (claim); RM Sotheby's: limited to 155 mph"
+    },
+    "production_years": {
+      "value": "2004-2010",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "model years 2005-2010"
+    },
+    "units_built": {
+      "value": 20589,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "19,564 saloons + 1,025 Touring; about 8,800 saloons for the US"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "RM Sotheby's calls it the first production sedan to use a V-10 engine, rated 500 hp.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Three driver-selectable power modes: P400 (default, 294 kW) and P500/P500 S (full 373 kW).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "20,589 built over its run, about 8,800 saloons of them for the US, its biggest market.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 500 hp matches 507 PS converted (500) and RM Sotheby's 500 hp. In-game 383 lb-ft equals 520 Nm converted (383.5), but no opened source states lb-ft. RWD, 7 gears (SMG), V10 and front engine match. In-game 4,012 lb vs Wikipedia/BMW brochure 1,855 kg (4,090 lb) cannot be confirmed (US curb weight not in an opened source).",
+  "notes": "The game's 7-gear SMG car is modelled, not the US 6-speed manual. BMW US press kit page for 2009 (dated 20 Nov 2008) exists but its spec PDF was not readable. Wikipedia 0-100 4.7 s; magazine tests as low as 4.1 s (Wikipedia). RM Sotheby's says reported tests were quicker than claim.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/apac/the-new-bmw-m5-en",
+      "title": "The new BMW M5 (press release 15 Sept 2004)",
+      "publisher": "BMW Group PressClub Asia-Pacific",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0165-2008-bmw-m5",
+      "title": "2008 BMW M5 (Monterey 2026 lot)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5 (Wikipedia, wikitext via API, sections E39/E60/F10/F90)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/press-kit--2009-bmw-m5",
+      "title": "Press kit: 2009 BMW M5",
+      "publisher": "BMW Group Newsroom Americas",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

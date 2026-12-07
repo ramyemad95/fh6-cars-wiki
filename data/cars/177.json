@@ -1,0 +1,232 @@
+{
+  "id": 177,
+  "name": "Ferrari Portofino",
+  "year": 2018,
+  "make": "Ferrari",
+  "model": "Portofino",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Retractable-hardtop 2+2 grand tourer replacing the California T; unveiled September 2017. Succeeded by the Portofino M and later the Roma Spider."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,855 cc twin-turbo 90-degree V8 (F154 BE)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: V8 90 degrees, 3855 cc. Code F154BE from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3855,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: twin-turbocharged; Ferrari says 'V8 turbo'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the Ferrari page's V8 turbo engine with fuel consumption quoted in l/100 km."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not hybrid."
+    },
+    "power_hp": {
+      "value": 592,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 600 CV (x0.9863 = 591.8); Wikipedia also gives 592 hp. 441 kW at 7,500 rpm."
+    },
+    "power_kw": {
+      "value": 441,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 760,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "3,000-5,250 rpm."
+    },
+    "torque_lbft": {
+      "value": 561,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 561 lb-ft; 760 Nm converts to 560.5."
+    },
+    "transmission": {
+      "value": "7-speed F1 dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (Ferrari page mentions a rear E-Diff3 only)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1664,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "kerb (Ferrari 'kerb weight'); dry weight 1,545 kg. Weight distribution 46/54 front/rear."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia quotes 3.5 s for 0-60 mph in its lead, not matched by Ferrari (which gives 0-100 km/h); not used."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: >320 km/h."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened (unveiled September 2017)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "body_style": {
+      "value": "2+2 retractable hardtop convertible",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari says it was the first GT in its range with electric power steering and a third-generation E-Diff.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Described by Ferrari as the most powerful convertible combining a retractable hard top, roomy boot and rear seats; 0-200 km/h in 10.8 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unveiled at the village of Portofino on 7-8 September 2017 and shown at Frankfurt; replaced the California T.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Chassis built from 12 aluminium alloys; torsional rigidity up 35% over the California T.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 591 hp equals 600 CV converted (591.8); 560 lb-ft matches 760 Nm; weight 3,669 lb (1,664 kg) equals Ferrari's kerb weight; 46% front and 7 gears match. In-game RWD/front engine is not confirmed by the sources opened.",
+  "notes": "Ferrari quotes CV, converted. Page read is the Ferrari Portofino page on web.archive.org (Nov 2025 snapshot), which lists the original 600 cv car (not the Portofino M, a separate page). Drivetrain and engine position left null because no opened source states them for this car. The year 2018 is the game's model year.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20251115114814/https://www.ferrari.com/en-EN/auto/ferrari-portofino",
+      "title": "Ferrari Portofino (archived)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Portofino",
+      "title": "Ferrari Portofino",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

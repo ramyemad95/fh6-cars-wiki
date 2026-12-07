@@ -1,0 +1,219 @@
+{
+  "id": 503,
+  "name": "Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC",
+  "year": 1990,
+  "make": "Nissan",
+  "model": "#12 Skyline GT-R (BNR32 Gr.A) JTC",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Calsonic Group A R32 GT-R run by Impul in the Japan Touring Car Championship (the #12 Calsonic car, Kazuyoshi Hoshino/Toshio Suzuki in 1990). Group A power varied by year and circuit."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "RB26DETT 2.6 L twin-turbo in-line 6 (Group A tune)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2568,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "road-car displacement per Wikipedia; Group A engine size not separately stated"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1990 figure found. Wikipedia: Group A engines 373-485 kW (507-659 PS; 500-650 hp) by track; evo: 'between 550 and 650 bhp depending on the year and the race'; Wikipedia also cites 600 PS (592 hp). Game 641 hp falls inside the range but is not a stated figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "5-speed dog-type manual",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo: 'five-speed dog box' on the Nismo-held Calsonic car"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "ATTESA E-TS"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "road-car layout"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "evo quotes 1,260 kg for the Nismo-held Calsonic car, year not stated; Nissan's 1993 Taisan Group A car is 1,260 kg. Not clearly the 1990 spec, so null."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1990 JTC season",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "In 1990 Hoshino/Suzuki won five of the six rounds in the Calsonic R32; Hoshino was crowned sole champion.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Calsonic's R32 GT-R accounted for over half of the 29 consecutive R32 GT-R wins from 1990 to 1993.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The R32 GT-R won all 29 JTC races it entered, titles 1990-1993.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power not comparable: in-game 641 hp is inside the 500-650 hp range quoted but no source states the 1990 figure. AWD and 5-speed match; torque 492 lb-ft and weight 2,780 lb (~1,261 kg, matching evo's 1,260 kg) have no sourced 1990 equivalent.",
+  "notes": "Season matched to the in-game year (1990); Group A output varied between rounds and years, so other-season figures: Taisan 1993 car 'over 550 PS at 7,600 rpm', 1,260 kg, 490 Nm (Nissan Heritage No.389).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/389_skyline_gt-r_gr_a.html",
+      "title": "Skyline GT-R Gr. A: STP TAISAN No. 2 (1993), No.389",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/nissan/gtr/13142/nissan-skyline-gt-r-r32-calsonic-race-car",
+      "title": "Nissan Skyline GT-R R32 Calsonic race car",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.dailysportscar.com/2020/03/18/rhapsody-in-blue-the-history-of-calsonic-and-nissan-racing.html",
+      "title": "Rhapsody in Blue: the history of Calsonic and Nissan Racing",
+      "publisher": "DailySportsCar",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

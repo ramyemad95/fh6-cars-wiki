@@ -1,0 +1,265 @@
+{
+  "id": 1,
+  "name": "Abarth 124 Spider",
+  "year": 2017,
+  "make": "Abarth",
+  "model": "124 Spider",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Series-production Abarth version of the Fiat 124 Spider roadster (2016-2019), assembled by Mazda in Hiroshima on the MX-5 platform with the Fiat 1.4 L MultiAir turbo engine. The in-game stats (165 hp, 184 lb-ft, 2,477 lb) match the US-market car, not the 170 PS European one."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.4 L MultiAir turbocharged inline-four (FIRE family)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia names the FIRE MultiAir family; Stellantis and the US spec page give 1.4 L four-cylinder turbo MultiAir."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "'1.4 litre four-cylinder turbocharged engine'."
+    },
+    "displacement_cc": {
+      "value": 1368,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Up to 22 psi boost per the Fiat500USA spec page."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric assistance mentioned in any source opened; not stated either way."
+    },
+    "power_hp": {
+      "value": 164,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "US-market Abarth: 164 hp (Fiat500USA spec list; Jalopnik). European Abarth: 170 PS (Stellantis EMEA, Wikipedia gives 168 bhp). Digital Trends' first report said 160 hp, which is the standard (non-Abarth) Spider's figure per Jalopnik."
+    },
+    "power_kw": {
+      "value": 123,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "US figure, 164 hp (123 kW). EMEA car: 125 kW (Wikipedia)."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Both US and EU figures at 5,500 rpm. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "torque_nm": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "US page: 184 lb-ft (250 N.m); same figure for EMEA car."
+    },
+    "torque_lbft": {
+      "value": 184,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "Peak at 3,200 rpm normal / 2,500 rpm Sport mode per Fiat500USA; Wikipedia and Digital Trends: 2,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (mechanical limited-slip differential standard); 6-speed automatic with paddles optional",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front-mid, behind the front axle)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stellantis: engine installed behind the front axle; Wikipedia: front-mid-engine, RWD."
+    },
+    "weight_kg": {
+      "value": 1124,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb, US-market manual (2,477 lb; automatic 2,516 lb). Stellantis EMEA claims 1,060 kg for the European car (unspecified basis)."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Manufacturer claim for the EMEA car (manual); Wikipedia 6.8 s MT, 6.9 s AT."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 232,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed, manual EMEA car; 229 km/h automatic (Wikipedia)."
+    },
+    "production_years": {
+      "value": "2016-2019",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives these years for the 124 Spider line (41,321 total, all variants)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only the total for the whole 124 Spider line (41,321), not the Abarth alone."
+    },
+    "body_style": {
+      "value": "2-door convertible roadster",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by Mazda at its Hiroshima plant alongside the MX-5 it shares its platform with; the engine is built in Termoli, Italy.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Mechanical self-locking differential is standard, and Abarth says it was developed with the Abarth Racing team.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Abarth's Record Monza dual-mode exhaust adds 4 hp over the standard 124 Spider in the US (164 vs 160).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "A rally version, the 124 Abarth Rally, uses a 1.8 L turbo making 300 PS and was homologated in the FIA R-GT class (Wikipedia notes this figure lacks a citation).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 165 hp vs real US 164 hp (1 hp apart); 184 lb-ft, RWD, 6 gears, front engine and 2,477 lb (1,124 kg) all match the US spec. The European car is stronger on paper (170 PS / 250 Nm) and lighter (1,060 kg claimed).",
+  "notes": "US-market spec chosen because in-game hp/lb-ft/weight (165/184/2,477 lb) match it. The in-game 0-60 of 6.7 s has no independent real-world figure here; only the EMEA 0-100 km/h claim (6.8 s) was found. Car and Driver, Autocar, Top Gear, Autoblog, cars.com and Stellantis NA were not openable (403/402/captcha), so power/weight for the US car rest on Jalopnik and the Fiat500USA fan blog (which reproduces the launch spec sheet). Wikipedia was read via WebFetch.",
+  "sources": [
+    {
+      "url": "https://www.media.stellantis.com/em-en/abarth/press/the-new-abarth-124-spider",
+      "title": "The New Abarth 124 spider (7 Jun 2016)",
+      "publisher": "Stellantis Media (Abarth EMEA)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Abarth_124_Spider",
+      "title": "Abarth 124 Spider",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.fiat500usa.com/2016/06/2017-fiat-124-spider-and-abarth-specs.html",
+      "title": "2017 Fiat 124 Spider and Abarth Specs",
+      "publisher": "Fiat500USA (unofficial fan blog)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.jalopnik.com/the-2017-fiat-124-spider-really-is-better-than-the-miat-1781392740",
+      "title": "The 2017 Fiat 124 Spider Really Is Better Than The Miata",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cars/2017-fiat-124-spider-abarth-news-specs-performance-pics",
+      "title": "2017 Fiat 124 Spider Elaborazione Abarth (23 Mar 2016)",
+      "publisher": "Digital Trends",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,246 @@
+{
+  "id": 407,
+  "name": "Mazda MX-5 Miata",
+  "year": 1994,
+  "make": "Mazda",
+  "model": "MX-5 Miata",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (NA) Mazda MX-5 Miata, 1994 model year, the first year of the 1.8 L engine; US-market (Miata) specs."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L (BP-ZE) DOHC 16-valve inline-4, multi-port fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "Engine code BP-ZE from Wikipedia; Moss lists DOHC multi-port EFI. Consumer Guide and Petrolicious confirm 1.8 L (1994 replaced the 1.6 L)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1839,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 1,839 cc. Moss and Consumer Guide: 1.8 L (110 / 112 cu in)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Moss lists the 1994 engine as 1.8 L DOHC with multi-port electronic fuel injection and no forced induction; the Mazdaspeed turbo is a separate later model."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Spark-ignition engine with spark plugs and fuel injection per Moss (NGK spark plugs, multi-port electronic fuel injection)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric motor)"
+    },
+    "power_hp": {
+      "value": 128,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE net, at 6,500 rpm (Consumer Guide: 128 at 6500 rpm). Wikipedia: 96 kW at 6,500 rpm (about 128 hp)."
+    },
+    "power_kw": {
+      "value": 96,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia, at 6,500 rpm."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 149,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 149 Nm at 5,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Moss: 110 lb-ft SAE net. Consumer Guide gives only a range, 110-114 lb-ft for 1994-1996, so its figure is not used for 1994 alone."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Consumer Guide: 5-speed manual or 4-speed automatic, both rated 128 hp at 6,500 rpm."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Consumer Guide: longitudinal front-engine/rear-wheel drive."
+    },
+    "weight_kg": {
+      "value": 990,
+      "confidence": "conflicting",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "Wikipedia: base weight rose to 990 kg for the 1994 1.8 L model. Moss lists 2,100 lb (940 kg); Petrolicious and Consumer Guide say 'just above/over 2,100 lb' for the Miata in general. Weight type unspecified (base car, no options)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found for the 1994 car."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Consumer Guide gives 'about 8.3 seconds' for the 1990-98 Miata in general, not 1994 specifically."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed figure found for the 1994 car."
+    },
+    "production_years": {
+      "value": "1989-1997 (first generation NA; 1.8 L engine from the 1994 model year)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Consumer Guide: 1.8 L replaced the 1.6 L in 1994."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 431,506 for the whole NA run 1989-1997 (all engines, markets); no 1994-only figure found."
+    },
+    "body_style": {
+      "value": "2-door convertible (roadster)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 1994 the Miata got a 1.8 L engine in place of the 1.6 L, a passenger-side airbag and extra structural stiffening.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The original MX-5 debuted at the Chicago Auto Show in February 1989; Mazda later reached one million MX-5s built in April 2016.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The MX-5 has held the Guinness World Record for best-selling open-top two-seater sports car for many years, according to Mazda.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The Miata's design recipe was about balance and simplicity rather than power, and was inspired by European roadsters such as the Lotus Elan.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 128 hp, 110 lb-ft, RWD, 5 gears and 1.8 L I4 match the real US 1994 car. In-game weight 2,330 lb (about 1,057 kg) is heavier than any real figure found (Moss 2,100 lb; Wikipedia 990 kg is about 2,183 lb). Front weight 51% and the 0-60 (8.819 s), top speed 125.6 mph have no sourced real values for the 1994 car (Consumer Guide: about 8.3 s 0-60 for the generation).",
+  "notes": "US-market 1994 NA. Several sources I could not open (Edmunds, KBB, Cars.com, Automobile-catalog, Hagerty) blocked access, so torque, displacement and weight rest on Moss, Wikipedia and Consumer Guide only. Search snippets suggested 2,293 lb curb weight, but I did not open a page stating it, so it is not used.",
+  "sources": [
+    {
+      "url": "https://consumerguide.com/used/1990-98-mazda-miata",
+      "title": "1990-98 Mazda Miata",
+      "publisher": "Consumer Guide Automotive",
+      "type": "press"
+    },
+    {
+      "url": "https://petrolicious.com/blogs/articles/mazda-mx-5-miata-na-buyers-guide",
+      "title": "Mazda MX-5 Miata (NA) Buyer's Guide: History, Trims, Specs, and Market Values",
+      "publisher": "Petrolicious",
+      "type": "press"
+    },
+    {
+      "url": "https://mossmiata.com/miata-1994",
+      "title": "Car Specifications - Mazda Miata 1994",
+      "publisher": "Moss Motors (Moss Miata, parts retailer)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
+      "title": "Mazda MX-5 (NA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.mazda.com/en/publicity/release/2016/201604/160425a.html",
+      "title": "Mazda Produces One-Millionth Mazda MX-5 (25 April 2016)",
+      "publisher": "Mazda Motor Corporation newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

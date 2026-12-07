@@ -1,0 +1,254 @@
+{
+  "id": 409,
+  "name": "Mazda #55 Mazda 787B",
+  "year": 1991,
+  "make": "Mazda",
+  "model": "#55 Mazda 787B",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Group C sports prototype; the in-game car is the #55 Mazdaspeed entry, chassis 787B-002, which won the 1991 24 Hours of Le Mans (Herbert / Weidler / Gachot). Output depends on the rev limit and fuel rules of the race."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "R26B 4-rotor rotary, 654 cc per rotor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "4-rotor rotary",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine; no cylinders."
+    },
+    "displacement_cc": {
+      "value": 2616,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "4 x 654 cc (Mazda); FISA piston-equivalent was 4,708.8 cc. Wikipedia's spec list also shows 5240 cm3, which conflicts with its infobox."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated (Wikipedia lists Idemitsu as fuel supplier only)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_hp": {
+      "value": 700,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": "Ultimatecarpage: 700 bhp @ 9,000 rpm. Wikipedia: 700 PS (691 hp, 515 kW) @ 9,000 rpm, and 650 hp with the 8,500 rpm race redline. evo: about 680 bhp at Le Mans (to save fuel), 703 bhp for the 1990 787. Race output is not a single number."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 608,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "@ 6,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 448,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": "@ 6,500 rpm"
+    },
+    "transmission": {
+      "value": "Mazda-Porsche 5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid, longitudinal",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 839,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "note": "Mazda: 'over 839 kg'. Ultimatecarpage and Wikipedia infobox: 830 kg; Wikipedia spec list: c. 850 kg; evo: 845 kg class limit. Value is Mazda's stated minimum."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "converted from 'circa 211 mph' (evo)."
+    },
+    "production_years": {
+      "value": "1991",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "units_built": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Three 787Bs built in 1991 (chassis 001, 002, 003)."
+    },
+    "body_style": {
+      "value": "Group C prototype, carbon composite monocoque",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won the 59th 24 Hours of Le Mans in 1991 with 362 laps (about 4,923 km), the first Japanese car to win overall.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Only rotary-engined winner of Le Mans, and the first winner with carbon brakes (evo).",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Chassis 787B-002 was retired after the win and kept in the Mazda museum; Mazdaspeed restored it to running order before the 20th anniversary.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wankel engines were banned when Group C gave way to the 3.5 L World Sports Championship.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 690 hp sits between the 691 hp (700 PS) Wikipedia peak, evo's ~680 bhp race figure and 700 bhp from Ultimatecarpage; in-game 448 lb-ft, 5 gears, RWD and mid engine match. In-game 1,830 lb equals the 830 kg listed by Ultimatecarpage/Wikipedia, while Mazda says over 839 kg.",
+  "notes": "Racingsportscars.com page for the type listed chassis 787B-002 but no specs or Le Mans result detail; used only to confirm the three chassis numbers. The Mazda page gives circuit length as both 13.6 and 13.9 km; Wikipedia gives 4,932.2 km for the race distance versus Mazda's about 4,923 km.",
+  "sources": [
+    {
+      "url": "https://www.mazda.com/en/experience/mspr/motorsports/lemans/mazda787b/",
+      "title": "MAZDA 787B",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/304/Mazda-787B.html",
+      "title": "Mazda 787B specifications",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/chassis/816/Mazda-787B-787B---002.html",
+      "title": "Mazda 787B chassis 002",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_787B",
+      "title": "Mazda 787B",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/mazda/206847/mazda-787b-the-anatomy-of-a-rotary-le-mans-icon",
+      "title": "Mazda 787B: the anatomy of a rotary Le Mans icon",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.racingsportscars.com/type/Mazda/787B.html",
+      "title": "Mazda 787B",
+      "publisher": "Racing Sports Cars",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

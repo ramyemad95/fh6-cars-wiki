@@ -1,0 +1,231 @@
+{
+  "id": 171,
+  "name": "Ferrari Roma",
+  "year": 2020,
+  "make": "Ferrari",
+  "model": "Roma",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Front mid-engined 2+ grand touring coupe introduced November 2019, built on the Portofino platform with 70% new parts; a soft-top Roma Spider followed in 2023."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,855 cc twin-turbo 90-degree V8 (F154)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: V8 90 degrees, 3855 cc."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3855,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: twin parallel turbochargers; Ferrari says 'V8 turbo'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Ferrari's description of a V8 turbo engine with gasoline particulate filter."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not hybrid."
+    },
+    "power_hp": {
+      "value": 612,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 620 CV (x0.9863 = 611.5); Wikipedia also gives 612 hp. 5,750-7,500 rpm."
+    },
+    "power_kw": {
+      "value": 456,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 456 kW (620 PS); Ferrari quotes CV."
+    },
+    "power_rpm": {
+      "value": "5750-7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 620 CV at 5,750-7,500 rpm."
+    },
+    "torque_nm": {
+      "value": 760,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: 760 Nm at 3,000-5,750 rpm (Wikipedia gives 761)."
+    },
+    "torque_lbft": {
+      "value": 561,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 561 lb-ft (from 761 Nm); 760 Nm converts to 560.5."
+    },
+    "transmission": {
+      "value": "8-speed F1 dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: mid-front-engined (engine behind the front axle)."
+    },
+    "weight_kg": {
+      "value": 1570,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "kerb (Ferrari; Wikipedia says without driver). Dry weight 1,472 kg. Weight distribution 50/50."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure from a source opened."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: >320 km/h."
+    },
+    "production_years": {
+      "value": "2019 (introduced) - present",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: introduced 13 November 2019; model-year range not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "body_style": {
+      "value": "2-door 2+2 fastback coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari says 70% of the Roma's parts are new compared with the Portofino it is based on, and that it weighs about 200 kg less on paper.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its design drew on 1960s front-engined GTs such as the 250 GT Lusso and 250 GT 2+2, and won a Red Dot design award.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Introduced online on 13 November 2019 and unveiled in Rome the next day; the Roma Spider soft top (2023) marked the first soft top on a front-engined Ferrari in 54 years.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Roughly match. In-game 611 hp equals the converted 620 CV (611.5) within 1 hp; 560 lb-ft matches 760 Nm. Weight 3,627 lb (about 1,645 kg) is above Ferrari's kerb 1,570 kg. Front engine, 50% front and 8 gears match. RWD matches Wikipedia.",
+  "notes": "Ferrari quotes CV, converted. Ferrari page read via web.archive.org (2023 snapshot); it shows both dry (1,472 kg) and kerb (1,570 kg) weight. Wikipedia names the model's torque 761 Nm vs Ferrari 760 Nm.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.ferrari.com/en-EN/auto/ferrari-roma",
+      "title": "Ferrari Roma (archived)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Roma",
+      "title": "Ferrari Roma",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

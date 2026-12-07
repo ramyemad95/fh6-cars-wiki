@@ -1,0 +1,226 @@
+{
+  "id": 502,
+  "name": "Nissan Figaro",
+  "year": 1991,
+  "make": "Nissan",
+  "model": "Figaro",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Japan-only retro convertible from Nissan's Pike Factory, built on the March (Micra) platform; 20,073 produced in 1991-92."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "MA10ET 987 cc 4-cylinder in-line OHC with turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 987,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the Nissan MA10ET gasoline engine; not stated in words on the Nissan page. Wikipedia article calls it a 'petrol' turbo engine in an image caption ('1.0 (77PS) Petrol')."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 75,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 76 PS (Nissan: 55.9 kW (76 ps) @ 6,000 rpm)."
+    },
+    "power_kw": {
+      "value": 55.9,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 105.9,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 105.9 Nm (10.8 kgfm) @ 4,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 78,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives 78 lb-ft; equals Nissan's 105.9 Nm converted."
+    },
+    "transmission": {
+      "value": "3-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FF layout, based on the Nissan March."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 810,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (Nissan)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1991 (Feb 1991 - Feb 1992)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan: 'rolled out in 1991 with the limited volume of 20,000 units'."
+    },
+    "units_built": {
+      "value": 20000,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: limited volume of 20,000; Wikipedia gives 20,073 produced."
+    },
+    "body_style": {
+      "value": "2-door fixed-profile convertible (open-top coupe)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Exhibited at the 1989 Tokyo Motor Show and rolled out in 1991 in a limited run of 20,000 units; Nissan calls it the fourth 'Pike car' after the Be-1, PAO and S-Cargo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Offered in four colours - Emerald, Pale Aqua, Lapis Gray and Topaz Mist - with white leather interior and a short film trilogy 'FIGARO STORY' as marketing.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sales were by lottery: 8,000 built first, then 12,000 more; all were right-hand drive and sold only through Nissan Cherry Stores.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. Game 75 hp (76 PS) / 78 lb-ft / 1.0 L turbo I4 / FWD / 3-speed matches. Game 1,786 lb = 810 kg, matching Nissan's curb weight.",
+  "notes": "Nissan Heritage page opened with curl. Wikipedia opened via the raw index.php API. 0-60/top speed not stated in sources opened.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/397_figaro.html",
+      "title": "Nissan Heritage Collection: No.397 Figaro (1991: FK10)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Figaro",
+      "title": "Nissan Figaro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,251 @@
+{
+  "id": 54,
+  "name": "Audi R8 LMS",
+  "year": 2009,
+  "make": "Audi",
+  "model": "R8 LMS",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "GT3-class customer racing car based on the first-generation (Type 42) R8; shown at the 2008 Essen Motor Show, first raced in 2009 by Audi customer teams. Audi described it as a racing sports car developed specifically for customer sport, with no pure factory entries planned."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L V10 FSI (direct injection), dry-sump lubrication, longitudinal",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Audi 2011 tech data: V10 FSI, Trockensumpfschmierung; supercars.net: 90-degree V10 w/ dry sump"
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5205,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi states 5,205 ccm (bore 84.61 x stroke 92.8 mm); supercars.net and Wikipedia round to 5200 cc"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net: 'Natural'"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: Benzin-Direkteinspritzung (petrol direct injection)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: combustion-only race car"
+    },
+    "power_hp": {
+      "value": 500,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3,
+        1
+      ],
+      "note": "2009 launch spec: supercars.net 500 bhp, Wikipedia 500 PS, Audi 2009 release 'over 500 hp'. Audi's 2011 technical data page gives 386 kW / 525 PS at 8,000 rpm (later/Evolution-era spec). GT3 output also depends on series restrictors (Balance of Performance)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2009 kW figure not stated by Audi; supercars.net's 372.9 kW is just a conversion of 500 bhp. Audi 2011 page states 386 kW (for the 525 PS later spec)."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "from Audi's 2011 technical data (525 PS spec); no rpm found for the 2009 500 hp spec"
+    },
+    "torque_nm": {
+      "value": 500,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net (2009 spec): 500 Nm. Audi 2011 technical data: 530 Nm at 6,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 369,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net states 368.8 ft lbs (rounded here); Audi 2011 spec 530 Nm = ~391 lb-ft (converted)"
+    },
+    "transmission": {
+      "value": "6-speed sequential (pneumatically actuated, paddle shift; Holinger gear set)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Audi: Heckantrieb mit Sperrdifferenzial; GT3 rules ruled out quattro AWD (Wikipedia)"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: engine longitudinal ahead of the rear axle (längs vor der Hinterachse)"
+    },
+    "weight_kg": {
+      "value": 1250,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net lists 1250 kg 'curb' for the 2008/09 car; Audi 2011 technical data gives 1,340 kg empty weight per FIA homologation. Type: unspecified/race minimum."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no published figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no published figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no published figure found (supercars.net lists none)"
+    },
+    "production_years": {
+      "value": "2009-2012",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia section 'R8 LMS (2009–2012)'; Audi delivered the first customer car in March 2009 [1]; succeeded by R8 LMS ultra"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "total not found; Audi said 12 cars would go to 6 customer teams for 2009 [1]"
+    },
+    "body_style": {
+      "value": "2-door coupé (GT3 race version of the R8 coupé)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first customer car, chassis number 101, was handed to Audi Sport Italia at Neckarsulm in March 2009; twelve cars went to six customer teams for the 2009 'test and development' season, with no pure factory entries planned.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Race cars including body shells were assembled by quattro GmbH, while the V10 engines came from Audi's factory in Győr, Hungary.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Because GT3 rules banned four-wheel drive, Audi dropped its quattro system and made the R8 LMS rear-wheel drive only.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "In its first 24 Hours Nürburgring (May 2009), Abt Sportsline's R8 LMS #97 finished 2nd; the car's target price was €262,000 plus VAT.",
+      "sources": [
+        4,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch on power: in-game 643 hp vs ~500 hp (2009 spec) or 525 PS (Audi 2011 spec). Torque 375 lb-ft is close to the 2009 figure (500 Nm / 368.8 lb-ft) but below Audi's later 530 Nm. RWD and 6-speed match. In-game weight 3064 lb (~1390 kg, converted) is heavier than the 1250-1340 kg real figures.",
+  "notes": "Two Audi spec sets exist: launch (2008/09) ~500 hp / 500 Nm / 1250 kg, and Audi.de's 2011 technical data 525 PS / 530 Nm / 1340 kg (FIA homologation). Real race output varies with series restrictors. Wikipedia's spec table wrongly labels the 2011 GT3 car's engine as a V8 in one cell; not used. Original Audi 2009 'surpasses expectations' release and Autoblog/carscoops launch articles could not be opened (404/403).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20110303063536/http://www.audi.de/de/brand/de/erlebniswelt/motorsport/kundensport_r8_lms/package.html",
+      "title": "Audi R8 LMS – Das Package (technical data)",
+      "publisher": "Audi Deutschland (archived 2011)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://web.archive.org/web/20251206075656/https://www.audi-mediacenter.com/en/press-releases/delivery-of-the-audi-r8-lms-has-started-7788",
+      "title": "Delivery of the Audi R8 LMS has started (12 March 2009)",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2009-audi-r8-lms/",
+      "title": "2009 Audi R8 LMS",
+      "publisher": "supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_42)",
+      "title": "Audi R8 (Type 42) – Race models",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.racingsportscars.com/type/results/Audi/R8%20LMS.html",
+      "title": "Audi R8 LMS results",
+      "publisher": "Racing Sports Cars",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

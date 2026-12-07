@@ -1,0 +1,235 @@
+{
+  "id": 194,
+  "name": "Ferrari F355 Berlinetta",
+  "year": 1994,
+  "make": "Ferrari",
+  "model": "F355 Berlinetta",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Series-production mid-engined V8 berlinetta that replaced the 348, launched May 1994 (RM Sotheby's). Wikipedia lists model years 1995-1999 and 4,871 Berlinettas built; the in-game 1994 year follows the launch date."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5-litre 5-valve-per-cylinder V8, Tipo F129 B/C, longitudinal, rear mid-mounted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: F129 B/C; RM Sotheby's: 'Tipo F129B', stroked from 3,405 cc to 3,495 cc."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from V8 in both sources."
+    },
+    "displacement_cc": {
+      "value": 3495,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 3,495 cc; RM Sotheby's 'from 3,405 cc to 3,495 cc'."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable (no electrification)."
+    },
+    "power_hp": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed. Wikipedia: 380 PS (375 hp; 279 kW) at 8,250 rpm; RM Sotheby's lot text: 375 horsepower. 380 PS x 0.9863 = 375 hp, so figures are consistent."
+    },
+    "power_kw": {
+      "value": 279,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; for 380 PS."
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 363,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, claimed, at 6,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 268,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 268 lb-ft (6,000 rpm); RM Sotheby's 268 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed manual; 6-speed F1 automated manual from 1997",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's lot: six-speed manual. F1 gearbox 1997: Wikipedia only."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a kerb-weight range, 1,483-1,497 kg (3,270-3,300 lb), no single figure. In-game 3,196 lb is lighter than this range."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed (Wikipedia). 0-60 mph independent test: 4.5 s."
+    },
+    "zero_60_mph_s": {
+      "value": 4.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Independent test cited by Wikipedia."
+    },
+    "top_speed_kmh": {
+      "value": 295,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed (183 mph). Independent test 288 km/h (179 mph), redline limited."
+    },
+    "production_years": {
+      "value": "1994-1999 (production from May 1994; model years 1995-1999)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's confirms May 1994 launch only."
+    },
+    "units_built": {
+      "value": 4871,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Berlinetta only (3,829 manual, 1,042 F1); all F355 variants 11,273 per Wikipedia. RM Sotheby's: 'more than 11,000' across the range."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced the first F1-style paddle-shift gearbox in a Ferrari road car (1997 model year); 1,042 Berlinettas got it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "RM Sotheby's describes the 3.5-litre 5-valve V8 as having the highest specific output of any production car at its launch and calls it the last Ferrari hand-built at Maranello.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A 1995 Berlinetta was delivered new to former Ferrari F1 driver Michele Alboreto (2nd in the 1985 championship); it sold for EUR 166,750.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "A factory-kit race version, the F355 Challenge, was built from the Berlinetta: 108 cars, all 6-speed manual.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 375 hp and 268 lb-ft match the claimed figures; RWD and mid engine match. In-game weight 3,196 lb is below Wikipedia's kerb range of 3,270-3,300 lb (weight field left null). In-game 0-60 4.75 s is slower than the 4.5 s independent test cited by Wikipedia.",
+  "notes": "Wikipedia gives no US/EU split for the Berlinetta. Opened RM Sotheby's St. Moritz and Milan lot pages with WebFetch; no manufacturer source could be opened (ferrari.com returned empty). Aspiration and fuel left null because no opened page states them.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "title": "Ferrari F355",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/sm23/lots/r0016-1995-ferrari-f355-berlinetta/",
+      "title": "1995 Ferrari F355 Berlinetta (St. Moritz 2023, chassis 101231)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ml25/lots/r0011-1995-ferrari-f355-berlinetta/",
+      "title": "1995 Ferrari F355 Berlinetta (Milan, ex-Michele Alboreto)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

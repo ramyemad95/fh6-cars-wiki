@@ -1,0 +1,217 @@
+{
+  "id": 478,
+  "name": "Nissan GT-R NISMO (R35)",
+  "year": 2020,
+  "make": "Nissan",
+  "model": "GT-R NISMO",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "NISMO trim of the R35 GT-R, model year 2020."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VR38DETT 3.8 L twin-turbo DOHC V6, hand-assembled",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 'twin-turbo VR38DETT 3.8-liter V6', hand-assembled in Yokohama."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan spec table: 'Cylinders / configuration V6'."
+    },
+    "displacement_cc": {
+      "value": 3799,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 3,799 cc. Nissan states only '3.8 liters'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 'Recommended fuel Premium unleaded' / 93 octane gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "SAE hp, US spec: 600 HP @ 6,800 rpm (Nissan press kit and NISMO release)."
+    },
+    "power_kw": {
+      "value": 447,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 600 hp (x0.7457)"
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan US spec table."
+    },
+    "torque_nm": {
+      "value": 652,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 481 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 481,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "481 lb-ft @ 3,600-5,600 rpm."
+    },
+    "transmission": {
+      "value": "6-speed dual-clutch sequential, rear-mounted transaxle (paddle shifters)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: ATTESA E-TS all-wheel drive."
+    },
+    "engine_position": {
+      "value": "front-mid (mid-mounted front engine, rear transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan spec table: 'Mid-mounted front engine / rear transaxle'."
+    },
+    "weight_kg": {
+      "value": 1753,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from 3,865 lb (front 2,123 / rear 1,753), Nissan US spec table."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan's press kit gives no 0-60 time; no independent test opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2020 model year (US)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan US 2020 press kit."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened (Wikipedia gives only ~48,000 total for the whole R35 run)."
+    },
+    "body_style": {
+      "value": "2-door 2+2 coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: '2-door 2+2 seater coupé'. Nissan press kits say only 'four-passenger cabin'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Revised for 2020 with an exclusive turbocharger design taken directly from the GT-R GT3 race car; Nissan says it improves acceleration response by 20%.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 2020 NISMO made its world debut at the New York International Auto Show on April 16, 2019.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match. In-game 600 hp, 481 lb-ft, 6-speed, AWD, front V6 twin-turbo match Nissan's US 2020 figures. In-game 3,867 lb vs Nissan's 3,865 lb (2020); 3,867 is the 2024 figure. Game 0-60 2.8 s and 209.7 mph are game values (Nissan gave none).",
+  "notes": "US-market spec. Car and torque rpm from Nissan US press kit (curl/WebFetch).",
+  "sources": [
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-gt-r-press-kit",
+      "title": "2020 Nissan GT-R press kit",
+      "publisher": "Nissan North America (usa.nissannews.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-gt-r-nismo-strengthens-grip-on-speed",
+      "title": "2020 Nissan GT-R NISMO strengthens grip on speed",
+      "publisher": "Nissan North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "title": "Nissan GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

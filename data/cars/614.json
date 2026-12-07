@@ -1,0 +1,223 @@
+{
+  "id": 614,
+  "name": "Subaru Vivio RX-R",
+  "year": 1994,
+  "make": "Subaru",
+  "model": "Vivio RX-R (KK4)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "JDM kei-class Vivio RX-R, top performance trim, supercharged 658 cc 4-cylinder with an advertised 64 PS cap. Spec is the 4WD KK4 version (May 1994-Oct 1995 grade page)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EN07 (EN07X per Wikipedia rally reference) 658 cc DOHC 16-valve intercooled supercharged in-line 4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "221616: water-cooled in-line 4-cyl DOHC 16V, intercooled supercharger. Wikipedia: Vivio engines are 658 cc four-cylinder; the RX-R is the DOHC 16-valve version."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "The in-game car shows an I3; both pages describe four cylinders."
+    },
+    "displacement_cc": {
+      "value": 658,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia 658 cc; 221616 lists 660 cc (kei class rounding)"
+    },
+    "aspiration": {
+      "value": "supercharged, intercooled",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not stated on pages opened for this grade (221616 leaves it blank)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, no electrification"
+    },
+    "power_hp": {
+      "value": 63.1,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 64 PS x 0.9863; 64 PS at 7200 rpm; Wikipedia says the figure was held to the kei-class limit"
+    },
+    "power_kw": {
+      "value": 47,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "as listed"
+    },
+    "power_rpm": {
+      "value": "7200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 88.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as listed (9.0 kgf-m at 4000 rpm); Wikipedia gives 88 N-m"
+    },
+    "torque_lbft": {
+      "value": 65,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 88 N-m (65 lb-ft)"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (KK4 grade, 'FULL 4WD'); FF KK3 grade also existed",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "KK4 listed FULL4WD, 760 kg; KK3 listed FF, 710 kg. The game's AWD matches KK4."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — no opened page states the engine position (the earlier 'inferred' rested on general knowledge, not a sourced fact)."
+    },
+    "weight_kg": {
+      "value": 760,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb weight of the KK4 4WD RX-R; KK3 FF is 710 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found; kei cars had a speed limiter in Japan but no page opened states it for this car"
+    },
+    "production_years": {
+      "value": "1992-1998",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Vivio overall: March 1992-October 1998; the RX-R grade page for this period spans May 1994-Oct 1995"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "body_style": {
+      "value": "kei hatchback",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes the Vivio as a kei car in 3- and 5-door versions; door count for the RX-R not stated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "RX-R was the FIA homologation grade 'Super KK'; in rally trim the 658 cc engine made 85 PS at 6000 rpm, and Colin McRae drove one on his 1993 Safari Rally debut.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Vivio name refers to the 660 cc engine displacement, 'VI VI O' written in Roman numerals.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "A private entrant ran a Vivio RX-R with the EN07X engine in the 1992 Paris-Beijing marathon raid and it reached the finish unofficially after repairs.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 63 hp and 65 lb-ft match 64 PS / 88 N-m, and AWD and 1676 lb (760 kg) match the KK4 4WD. The in-game engine layout I3 does not match; the sources describe four cylinders (in-line 4).",
+  "notes": "KK3 (FF, 710 kg) also existed; game is AWD so KK4 was used. No manufacturer or press source reached; single_source throughout. Door count not verified.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/vivio/199203_199811/4501367/",
+      "title": "Vivio KK4 RX-R (May 1994 - Oct 1995) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://221616.com/catalog/subaru/vivio/199203_199811/4501396/",
+      "title": "Vivio KK3 RX-R (May 1994 - Oct 1995) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Vivio",
+      "title": "Subaru Vivio",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

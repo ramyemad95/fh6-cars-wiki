@@ -1,0 +1,225 @@
+{
+  "id": 543,
+  "name": "Porsche 718 Cayman GT4 RS",
+  "year": 2022,
+  "make": "Porsche",
+  "model": "718 Cayman GT4 RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Type 982 718 Cayman GT4 RS, flagship of the 718 family; world premiere at the Los Angeles Auto Show in November 2021, deliveries in 2022. Specs are Porsche's (EU figures in metric, US figures in imperial)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "naturally aspirated flat-six shared with the 911 GT3, revs to 9,000 rpm",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Displacement not stated in the pages opened."
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'flat-six'"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 493,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US: 493 hp. EU: 500 PS (368 kW); 500 PS x0.9863 = 493 hp."
+    },
+    "power_kw": {
+      "value": 368,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche EU."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche EU (up from 430)."
+    },
+    "torque_lbft": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Porsche US (up from 317)."
+    },
+    "transmission": {
+      "value": "7-speed PDK dual-clutch (Sport-PDK), only transmission offered",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened (mid-engine, rear-driven per game; not sourced)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "'high-revving mid-mounted engine'."
+    },
+    "weight_kg": {
+      "value": 1415,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Kerb, DIN: full tank, no driver. US curb weight is 3,227 lb (Porsche US)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche claim."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Porsche claim."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche claim; US release: 196 mph 'top track speed'."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Premiere Nov 2021, deliveries from 2022; end of production not in sources."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "body_style": {
+      "value": "2-seat coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche EU: 'two-seater'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lapped the Nordschleife (20.832 km) in 7:09.300 with Jörg Bergmeister; 7:04.511 on the shorter 20.6 km benchmark layout, 23.6 s quicker than the GT4.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Uses the same naturally aspirated flat-six as the 911 GT3 and GT3 Cup, which revs to 9,000 rpm.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Fixed swan-neck rear wing derived from the 911 RSR, first used on a Porsche road car on the 2022 911 GT3; up to ~25% more downforce than the GT4 in Performance mode.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Optional Weissach package adds carbon parts and titanium tailpipes inspired by the 935/19 exhaust.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match: 493 hp and 331-332 lb-ft vs Porsche 493 hp / 331 lb-ft; mid engine and 7-speed PDK match. Weight mismatch: in-game 3,120 lb vs Porsche US curb 3,227 lb (1,415 kg DIN is about 3,120 lb, so the game uses the DIN figure). In-game 0-60 of 3.17 s is close to the claimed 3.2 s.",
+  "notes": "Variant: standard 718 Cayman GT4 RS (not Clubsport). Displacement and drivetrain left null because the opened pages do not state them (4.0 L is on Porsche regional pages seen only as search snippets, not opened). Pages fetched with curl.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2021/products/porsche-718-cayman-gt4-rs-la-auto-show-26459.html",
+      "title": "The new Porsche 718 Cayman GT4 RS",
+      "publisher": "Porsche Newsroom (international)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en_US/2021/products/porsche-718-cayman-gt4-rs-la-auto-show-26468.html",
+      "title": "Racing fun: The Porsche 718 Cayman GT4 RS",
+      "publisher": "Porsche Newsroom USA",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

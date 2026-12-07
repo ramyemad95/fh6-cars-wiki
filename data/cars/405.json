@@ -1,0 +1,247 @@
+{
+  "id": 405,
+  "name": "Mazda MX-5 Miata",
+  "year": 1994,
+  "make": "Mazda",
+  "model": "MX-5 Miata (Forza Edition)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 'Forza Edition' name and car are a Forza creation: a pre-tuned drag-car variant of the 1994 Mazda MX-5 Miata with a V10 engine swap, twin turbos, widebody kit and livery that is not a Mazda production model. The specs below are for the real stock base car, the 1994 NA MX-5 Miata (1.8 L, US market). A real SEMA 2024 Miata build with turbos in the headlight housings was reported by Road & Track (a Forza Wiki citation); I found no source that says the Forza Edition copies it."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L (BP-ZE) DOHC 16-valve inline-4, multi-port fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "Engine code BP-ZE from Wikipedia; Moss lists DOHC multi-port EFI. Consumer Guide and Petrolicious confirm 1.8 L (1994 replaced the 1.6 L)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1839,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 1,839 cc. Moss and Consumer Guide: 1.8 L (110 / 112 cu in)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Moss lists the 1994 engine as 1.8 L DOHC with multi-port electronic fuel injection and no forced induction; the Mazdaspeed turbo is a separate later model."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Spark-ignition engine with spark plugs and fuel injection per Moss (NGK spark plugs, multi-port electronic fuel injection)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric motor)"
+    },
+    "power_hp": {
+      "value": 128,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE net, at 6,500 rpm (Consumer Guide: 128 at 6500 rpm). Wikipedia: 96 kW at 6,500 rpm (about 128 hp)."
+    },
+    "power_kw": {
+      "value": 96,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia, at 6,500 rpm."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 149,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 149 Nm at 5,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Moss: 110 lb-ft SAE net. Consumer Guide gives only a range, 110-114 lb-ft for 1994-1996, so its figure is not used for 1994 alone."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Consumer Guide: 5-speed manual or 4-speed automatic, both rated 128 hp at 6,500 rpm."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Consumer Guide: longitudinal front-engine/rear-wheel drive."
+    },
+    "weight_kg": {
+      "value": 990,
+      "confidence": "conflicting",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "Wikipedia: base weight rose to 990 kg for the 1994 1.8 L model. Moss lists 2,100 lb (940 kg); Petrolicious and Consumer Guide say 'just above/over 2,100 lb' for the Miata in general. Weight type unspecified (base car, no options)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found for the 1994 car."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Consumer Guide gives 'about 8.3 seconds' for the 1990-98 Miata in general, not 1994 specifically."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed figure found for the 1994 car."
+    },
+    "production_years": {
+      "value": "1989-1997 (first generation NA; 1.8 L engine from the 1994 model year)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Consumer Guide: 1.8 L replaced the 1.6 L in 1994."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 431,506 for the whole NA run 1989-1997 (all engines, markets); no 1994-only figure found."
+    },
+    "body_style": {
+      "value": "2-door convertible (roadster)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Forza Edition is a Forza creation: the real base car is the 1994 Mazda MX-5 Miata (NA) with its 1.8 L four, which in the real world has no V10 option in any source I read.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "For 1994 the real Miata got a 1.8 L engine in place of the 1.6 L, a passenger-side airbag and extra structural stiffening.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A real viral NA-Miata SEMA 2024 build by Hot Parts USA had twin turbos in the pop-up headlight housings and a Lamborghini V10 intake manifold on a GM V8; its builder said it was never meant to imply a V10 swap.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "Large mismatch: the game car (V10, 8.3 L twin-turbo, 1,000 hp, 884 lb-ft, 2,094 lb, 5-speed, 257.6 mph top speed) is a Forza invention, not the real car. The real base car has a 1.8 L naturally aspirated I4 with 128 hp / 110 lb-ft, 5-speed manual and RWD. Only RWD, front engine and the 5 gears match the real car.",
+  "notes": "Real specs are those of the stock 1994 MX-5 Miata (same research as id 407). Wiki says the in-game V10 is derived from the Dodge Viper; that is a game claim and was not verified against a real build. Sources not opened (Edmunds, KBB, Hagerty, Automobile-catalog) were blocked.",
+  "sources": [
+    {
+      "url": "https://consumerguide.com/used/1990-98-mazda-miata",
+      "title": "1990-98 Mazda Miata",
+      "publisher": "Consumer Guide Automotive",
+      "type": "press"
+    },
+    {
+      "url": "https://petrolicious.com/blogs/articles/mazda-mx-5-miata-na-buyers-guide",
+      "title": "Mazda MX-5 Miata (NA) Buyer's Guide: History, Trims, Specs, and Market Values",
+      "publisher": "Petrolicious",
+      "type": "press"
+    },
+    {
+      "url": "https://mossmiata.com/miata-1994",
+      "title": "Car Specifications - Mazda Miata 1994",
+      "publisher": "Moss Motors (Moss Miata, parts retailer)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
+      "title": "Mazda MX-5 (NA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.mazda.com/en/publicity/release/2016/201604/160425a.html",
+      "title": "Mazda Produces One-Millionth Mazda MX-5 (25 April 2016)",
+      "publisher": "Mazda Motor Corporation newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.roadandtrack.com/news/a63009618/lamborghini-v10-mazda-miata-viral-sema-show-build-interview/",
+      "title": "'Lamborghini' Mazda Miata's Builder Opens Up About the Viral SEMA Car",
+      "publisher": "Road & Track",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,224 @@
+{
+  "id": 301,
+  "name": "Honda Prelude Si",
+  "year": 1994,
+  "make": "Honda",
+  "model": "Prelude Si",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (BB2) Prelude Si, the 2.3 L non-VTEC trim sold in the US, Canada and Australia; NOT the fifth-generation Type SH (id 298) and not the VTEC (190 hp) model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L DOHC non-VTEC 4-cylinder (H23A1)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia lists the H23A1 in the American fourth-generation Prelude Si."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Inline layout not stated in the pages opened."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2259,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia H engine: H23 2.3 L (2,259 cc)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US-market Si. H engine article and carspecs.us: 160 hp @ 5,800 rpm. (The Prelude article lists it as 160 PS (158 hp).)"
+    },
+    "power_kw": {
+      "value": 118,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia Prelude article: 118 kW (160 PS)."
+    },
+    "power_rpm": {
+      "value": "5800",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 212,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 212 N-m"
+    },
+    "torque_lbft": {
+      "value": 156,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "156 lb-ft; Wikipedia Prelude says @ 5,300 rpm, carspecs.us says @ 4,500 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered in the generation)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "carspecs.us listing is the 5-speed manual coupe."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "weight_kg": {
+      "value": 1288,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia fourth-generation infobox curb weight 1,288 kg (2,840 lb) - generation-wide, not Si-specific. carspecs.us lists 2,765 lb (1,254 kg) for this Si. Game: 2,870 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "production_years": {
+      "value": "Fourth generation: 1991-1995 (1992-1996 for the US market)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Japan introduced it 19 September 1991, Europe early 1992."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The fourth generation ended the pop-up headlights and, at 4,440 x 1,765 mm, exceeded Japanese 'compact' size and engine-displacement limits, so Japanese owners paid higher yearly tax.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1991 the engine grew from 2.1 to 2.2 L for the S and VTEC and a 2.3 L H23A1 was added for the Si.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia notes the fourth generation had a 58/42 front/rear weight distribution.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power/torque/drivetrain: in-game 160 hp / 156 lb-ft / FWD equal the US-market Si figures. In-game weight 2,870 lb is higher than carspecs.us (2,765 lb) and higher than Wikipedia's generation-wide 2,840 lb. The in-game 2.3 L engine matches.",
+  "notes": "US-market Si chosen (H23A1, 160 hp). No magazine road test or manufacturer page for the 1994 Si could be opened (KBB, honda-tech blocked), so all values are single_source (two Wikipedia pages and one spec database). 0-60 left null: the only figure found (7.67 s) was in a search snippet of a database, not read on an opened page.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Prelude",
+      "title": "Honda Prelude",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_H_engine",
+      "title": "Honda H engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carspecs.us/cars/1994/honda/prelude/2512",
+      "title": "1994 Honda Prelude Si (2.3L Manual Coupe)",
+      "publisher": "carspecs.us",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

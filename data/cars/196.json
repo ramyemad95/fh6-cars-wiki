@@ -1,0 +1,206 @@
+{
+  "id": 196,
+  "name": "Ferrari F40 Competizione",
+  "year": 1989,
+  "make": "Ferrari",
+  "model": "F40 Competizione",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Michelotto-built customer competition evolution of the F40 LM: a non-sponsored, more powerful version built to customer request, many of which never raced (Wikipedia, Supercars.net). Ferrari renamed the LM to Competizione after two were built (Supercars.net). Classified limited_production: customer cars in a numbered small run rather than a works race programme. Not the F40 road car (separate record) and not the F40 LM or GTE."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Modified version of the F40's twin-turbocharged V8",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Supercars.net: 'a modified version of the F40's twin-turbocharged V8'."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Supercars.net: a modified version of the F40's V8."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated as such for the Competizione; not derived."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the Competizione in the sources opened (Wikipedia mentions 3.0 L only for the GTE's earlier engine); the in-game 2.9 L is not confirmed."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Supercars.net: modified version of the twin-turbocharged F40 engine, with larger turbos."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 691,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 700 PS (Wikipedia: 700 PS, 691 hp, 515 kW at 8,100 rpm). Supercars.net says 700 hp. Sotheby's listing for a converted car says 700 to nearly 1,000 bhp depending on setup; one privately modified example over 710 PS."
+    },
+    "power_kw": {
+      "value": 515,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8100",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 367,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: about 367 km/h (228 mph) as reported; Supercars.net says over 229 mph. Claimed."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production span given; Wikipedia notes one example imported to the Netherlands in 1989."
+    },
+    "units_built": {
+      "value": 10,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and Supercars.net: 10 including the first two (LM) cars, i.e. 8 Competizione. Sotheby's lists 19 F40 LMs, 7 GTs and 7 GTEs built by Michelotto in total; Wikipedia and Supercars.net also mention 19 race cars across LM/Competizione."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (race-prepared)",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Supercars.net describes a stripped, caged F40 body with larger wing and diffuser."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari received ten more client requests for an F40 LM but renamed it after two cars were built because the LM tag was too restrictive.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia says it arose when a French importer wanted to enter a car at Le Mans; it was a non-sponsored, more powerful LM.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Larger turbos, higher boost and revised engine management; roll cage, stripped interior and fire suppression; most ended in private collections.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 691 hp equals 700 PS converted (Wikipedia); the in-game 526 lb-ft, 2,315 lb, 2.9 L and 5-speed cannot be confirmed from sources opened. In-game top speed 231.5 mph is near the claimed 228-229 mph. Layout and RWD not verified. Note the game's own text (not used as source) mentions 780 hp, which no source opened supports.",
+  "notes": "Only Wikipedia, Supercars.net and a Sotheby's listing for a converted road car (not factory Competizione) were opened; no ultimatecarpage or manufacturer page was reachable. Drivetrain and engine position left null as not stated for this variant.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "title": "Ferrari F40 (F40 LM / Competizione sections)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercars.net/blog/1989-ferrari-f40-competizione",
+      "title": "1989 Ferrari F40 Competizione",
+      "publisher": "Supercars.net",
+      "type": "other"
+    },
+    {
+      "url": "https://www.sothebys.com/en/buy/_1989-ferrari-f40-competizione-683e",
+      "title": "1989 Ferrari F40 Competizione (chassis 80782, conversion)",
+      "publisher": "Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

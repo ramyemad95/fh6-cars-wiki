@@ -1,0 +1,262 @@
+{
+  "id": 368,
+  "name": "Lamborghini Countach LP5000 QV",
+  "year": 1988,
+  "make": "Lamborghini",
+  "model": "Countach LP5000 Quattrovalvole",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth Countach evolution (1985-1988) with a 5.2 L four-valve V12. The in-game figures (455 / 369 lb-ft) are the European carburettor 'Downdraft' version; the US-market car had Bosch K-Jetronic injection and 420 hp (Wikipedia, RM Sotheby's)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L (5,167 cc) DOHC 4-valve V12, six Weber carburettors (Euro spec)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 5167,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "note": "RM Sotheby's Monterey 2018 page prints 5,157 cc, apparently a typo."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "supercars.net."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from RM's 'revised downdraft carburettor configuration'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid."
+    },
+    "power_hp": {
+      "value": 449,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 455 PS: Lamborghini gives 455 CV; Wikipedia 455 PS / 449 hp @ 7,000 rpm (Euro carburettor). RM London says approx. 456 bhp; US injected cars 420 hp (RM, Wikipedia)."
+    },
+    "power_kw": {
+      "value": 335,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, Euro carburettor version."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        5
+      ]
+    },
+    "torque_nm": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 500 N·m @ 5,200 rpm (Euro carburettor). US injected: 461 N·m."
+    },
+    "torque_lbft": {
+      "value": 369,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia. US injected: 340 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        4,
+        5
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1490,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        5
+      ],
+      "note": "Wikipedia: 1,490 kg (3,285 lb) dry, also lists 1,488 kg kerb; supercars.net 'curb' 1,490 kg; label unclear."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia (0-100 km/h / 0-62 mph)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflict: RM London claims 4.1 s; supercars.net ~5.2 s; Wikipedia gives 4.8 s for 0-100 km/h."
+    },
+    "top_speed_kmh": {
+      "value": 298,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        5
+      ],
+      "note": "Wikipedia 298 km/h (185 mph); RM London 'a top speed of 195 mph was claimed' without rear wing; supercars.net ~293 km/h."
+    },
+    "production_years": {
+      "value": "1985-1988",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 610,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia and RM Monterey: 610 (Wikipedia: 66 of them fuel-injected). RM London says 631."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states body style explicitly."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "'Quattrovalvole' refers to the new four-valve cylinder heads on the 5,167 cc V12; the carburettors were moved to the top of the engine, creating a hump that nearly eliminated rear visibility.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "European cars kept six Weber carburettors (455 PS) while US cars used Bosch K-Jetronic injection and made 420 hp.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "The 1988 half-year '88½' RM London car was one of only 17 right-hand-drive 88½ examples, supplied new via Portman Lamborghini London for the Brunei Royal Family's agent.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Lamborghini says the Countach was in production for 16 years from 1974.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "The game matches the European carburettor car: 455 hp (really 455 PS / 449 hp) and 369 lb-ft agree with Wikipedia and Lamborghini's 455 CV; 5.2 L V12, mid engine, RWD and 5 gears also match. Weight 3,284 lb matches Wikipedia's 3,285 lb. In-game top speed 186.3 mph is close to Wikipedia's 185 mph but below the 195 mph claimed in RM's catalogue. US-spec cars made 420 hp, so the game is not US-spec.",
+  "notes": "Lamborghini's history page gives 5.2 L and 455 CV for the Quattrovalvole but not torque, weight, years or units for it. The 631 vs 610 production count could not be resolved; Lamborghini's own page cited 1999 Countachs overall, not the QV count.",
+  "sources": [
+    {
+      "url": "https://lamborghini.com/en-en/history/countach",
+      "title": "Countach",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "title": "Lamborghini Countach",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf25/lots/r0024-1988-lamborghini-countach-5000-quattrovalvole-by-bertone/",
+      "title": "1988 Lamborghini Countach 5000 Quattrovalvole by Bertone (London 2025, Lot 138)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo18/lots/r0138-1988-lamborghini-countach-5000-quattrovalvole-by-bertone/",
+      "title": "1988 Lamborghini Countach 5000 Quattrovalvole by Bertone (Monterey 2018, Lot 252)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az16/lots/r166-1988-lamborghini-countach-5000-qv/",
+      "title": "1988½ Lamborghini Countach 5000 Quattrovalvole by Bertone (Arizona 2016)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "http://www.supercars.net/blog/1985%e2%86%921988-lamborghini-countach-lp5000-qv/",
+      "title": "1985-1988 Lamborghini Countach LP5000 QV",
+      "publisher": "supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

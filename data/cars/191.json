@@ -1,0 +1,250 @@
+{
+  "id": 191,
+  "name": "Ferrari Enzo Ferrari",
+  "year": 2002,
+  "make": "Ferrari",
+  "model": "Enzo Ferrari",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Flagship V12 hypercar built from 2002, limited run announced at 399 units (+ one for the Pope per RM); Wikipedia states 498 in total."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,998 cc) naturally aspirated F140 65-degree V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 5998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia 5,998.80 cc; UCP 5,998 cc; RM 6.0 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from a naturally aspirated 6.0 L V12 road car; fuel not named."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol only)."
+    },
+    "power_hp": {
+      "value": 651,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 660 PS (485 kW; 651 hp) @ 7,800 rpm; RM: 651 hp. Ferrari quotes 660 CV (x 0.9863 = 651). UCP prints '660 bhp', the PS figure."
+    },
+    "power_kw": {
+      "value": 485,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 485 kW. UCP gives 492 kW."
+    },
+    "power_rpm": {
+      "value": "7800",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 657,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and UCP @ 5,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 485,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "6-speed F1 automated manual (paddle shift)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "RM: mid-mounted engine."
+    },
+    "weight_kg": {
+      "value": 1480,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1,480 kg curb (3,263 lb) and 1,255 kg dry; UCP lists 1,365 kg (basis unstated). Curb value chosen as it matches the game's 3,263 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated (Wikipedia gives 0-97 km/h 3.14 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.14,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 3.14 s; UCP 3.3 s."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "UCP 350 km/h (217 mph); Wikipedia says recorded as high as 355 km/h (221 mph)."
+    },
+    "production_years": {
+      "value": "2002-2004",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; UCP lists 2002-2003."
+    },
+    "units_built": {
+      "value": 400,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "RM: 399 plus one extra for Pope John Paul II (400 total); UCP: 399 + 1. Wikipedia text says 498 units were ultimately built."
+    },
+    "body_style": {
+      "value": "2-door berlinetta with butterfly doors",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 400th car was built for charity, donated to the Vatican (Pope John Paul II) and sold at Sotheby's for US$1.1 million.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "First Ferrari road car with carbon-fibre-reinforced silicon carbide ceramic disc brakes; features Formula One-style 150 ms automated gearbox and active aerodynamics.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A Monterey 2021 car with fewer than 17,540 miles sold for $3,360,000.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 650 hp / 484 lb-ft vs real 651 hp (660 PS) / 485 lb-ft: match within rounding. Game weight 3,263 lb equals Wikipedia curb weight. Mid V12 RWD matches.",
+  "notes": "Unit count disagreement: RM and UCP 400; Wikipedia 498. Enzo's price not stated in sources opened. Ferrari's own page and a press review not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Enzo_Ferrari_(automobile)",
+      "title": "Enzo Ferrari (automobile)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/1321/Ferrari-Enzo.html",
+      "title": "2002-2003 Ferrari Enzo Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo21/lots/r0026-2003-ferrari-enzo/",
+      "title": "2003 Ferrari Enzo (Monterey 2021)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

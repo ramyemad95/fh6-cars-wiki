@@ -1,0 +1,235 @@
+{
+  "id": 496,
+  "name": "Nissan Gloria Gran Turismo",
+  "year": 1995,
+  "make": "Nissan",
+  "model": "Gloria Gran Turismo (Y33, Gran Turismo Ultima)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Tenth-generation (Y33) Nissan Gloria four-door hardtop, Japan-market only. The in-game 3.0 L turbo V6 corresponds to the Gran Turismo Ultima (E-HY33, VQ30DET), chosen from the in-game engine; the 'Gran Turismo' name is a trim name that also covered N/A VQ30DE and RB25DET cars."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VQ30DET 3.0 L DOHC 24-valve turbo V6",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Gulliver: VQ30DET, V6 DOHC 24-valve turbo, 3.0 L."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2988,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia VQ engine article: 2,988 cc VQ30DET."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver lists a spark-ignition V6 turbo (VQ30DET) with premium-unleaded fuel category."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 266,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 270 PS (x0.9863 = 266.3). 270 PS / 6000 rpm: Gulliver (all HY33 Ultima pages) and Wikipedia's VQ30DET entry. Both are non-independent secondary/database sources, so not verified. Game shows 267."
+    },
+    "power_kw": {
+      "value": 199,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: 270 ps (199 kW) / 6000 rpm."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 367.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: 37.5 kg-m (367.7 N-m) / 3600 rpm."
+    },
+    "torque_lbft": {
+      "value": 271,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia VQ engine article: 271 lb-ft for the VQ30DET (pre-1998)."
+    },
+    "transmission": {
+      "value": "4-speed electronically controlled automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: drive type FR. (Wikipedia: Y33 4WD was offered only with RB25DET.)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gulliver: FR layout."
+    },
+    "weight_kg": {
+      "value": 1580,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; Gulliver for the Jun 1995-Aug 1996 Gran Turismo Ultima. Other Ultima variants list 1,590 kg (Multi-AV, Aug 1996-Jun 1997) up to 1,610-1,620 kg; the game's 3,505 lb = 1,590 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1995-1999 (Y33 generation); introduced June 1995",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door hardtop sedan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: four-door hardtop was the only body style on the Y33."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Y33 Gloria (June 1995) introduced the VQ engine family, replacing the VG series; the top VQ30DET was an intercooled DOHC turbo.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "It was the first Gloria with optional four-wheel drive, available only with the RB25DET engine and Nissan's ATTESA E-TS system.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "From 1998 the VQ30DET was uprated from 270 PS / 271 lb-ft to 280 PS / 285 lb-ft.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 267 hp equals 270 PS (converted 266 hp, game rounds up); 271 lb-ft matches Wikipedia's VQ30DET figure and 367.7 N-m; RWD, 4-speed automatic, front V6 turbo match. In-game 3,505 lb = 1,590 kg matches the Multi-AV (Aug 1996) variant's weight, while the base Ultima of Jun 1995 is 1,580 kg.",
+  "notes": "Trim chosen from the in-game engine (3.0 L turbo V6 = VQ30DET = Gran Turismo Ultima). Power/torque come from a Japanese used-car catalogue and Wikipedia only; automobile-catalog.com (the wiki's cited source) blocked access so was not used. Not verified for lack of a manufacturer or press page.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/nissan/gloria/199506_199908/1500919/",
+      "title": "Gran Turismo Ultima HY33 Gloria (Jun 1995 - Aug 1996) price and spec information",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Gloria",
+      "title": "Nissan Gloria",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_VQ_engine",
+      "title": "Nissan VQ engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/gloria/199506_199908/1500880/",
+      "title": "Gran Turismo Ultima Multi-AV HY33 Gloria (Aug 1996 - Jun 1997) price and spec information",
+      "publisher": "Gulliver used-car catalogue (221616.com)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,227 @@
+{
+  "id": 561,
+  "name": "Porsche 968 Turbo S",
+  "year": 1993,
+  "make": "Porsche",
+  "model": "968 Turbo S",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Road-legal turbocharged 968 built by Porsche Motorsport at Weissach in 1993; 14 built (including a prototype and the Turbo RS race version, per auto motor und sport), mainland Europe only per Wikipedia."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L turbocharged inline-4, 8-valve SOHC (2-valve head, 7.5:1 compression), water-cooled KKK turbo with intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources say 3.0 L only."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol/turbo car, no electric drive in the sources."
+    },
+    "power_hp": {
+      "value": 301,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 305 PS (Wikipedia lists 305 PS / 224 kW / 301 hp; AMS 305 PS) at 5,600 rpm."
+    },
+    "power_kw": {
+      "value": 224,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": 5600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 3,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 369,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; equals 500 Nm"
+    },
+    "transmission": {
+      "value": "6-speed manual (5th and 6th gears longer)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 968 is the end of a line of front-engine rear-wheel-drive models."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine"
+    },
+    "weight_kg": {
+      "value": 1300,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "AMS: Leergewicht (kerb, full tank) 1,300 kg, about 70 kg lighter than the base model (Wikipedia also: 70 kg lighter than standard 968)."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.0,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Factory figure as reported ('about five seconds' in AMS)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Factory figure as reported ('about 280 km/h' in AMS); 174 mph per Wikipedia."
+    },
+    "production_years": {
+      "value": "1993",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 14,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "AMS counts the prototype and Turbo RS race version within the 14; Wikipedia says 14 Turbo S, Europe only."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Shares Club Sport body per Wikipedia; coupé not stated explicitly."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche reserved 'S' for tuned versions of lesser models; the 968 Turbo S was built by Porsche Motorsport at Weissach on the Club Sport body.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 14 were built despite a planned run of 100; price was DM 175,000 incl. 15% VAT (Turbo RS DM 225,000).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Brakes came from the 911 Turbo S; the nominal 968 Turbo RS race version made 337 PS (342 PS per Wikipedia).",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "It was the last Porsche with a four-cylinder engine to be built before the 2014 Macan, per Wikipedia noting this for the 968 range.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 305 hp equals the 305 PS figure (real mechanical hp = 301), a small label mismatch. 369 lb-ft = 500 Nm matches; 3.0 L I4 turbo, front engine, RWD match; 2,866 lb = 1,300 kg matches AMS. In-game 5 gears vs real 6-speed: mismatch.",
+  "notes": "Generation: 968 (1993), the factory Turbo S, not the Turbo RS race car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_968",
+      "title": "Porsche 968",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-968-turbo-s-305-ps-280-km-h-promi-vorbesitz/",
+      "title": "Porsche 968 Turbo S: 305 PS, 280 km/h, Promi-Vorbesitz (12 Feb 2026)",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

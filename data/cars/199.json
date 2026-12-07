@@ -1,0 +1,224 @@
+{
+  "id": 199,
+  "name": "Ferrari 512 S",
+  "year": 1970,
+  "make": "Ferrari",
+  "model": "512 S",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Group 5 sports prototype built in 1969-70 to compete with the Porsche 917. About 25 were presented for homologation (17 complete cars and 8 assembly kits, per Wikipedia). The game's car is the 1970 512 S, not the later 512 M."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "60-degree V12, 4,993.53 cc, twin overhead camshafts per bank, four valves per cylinder, Lucas indirect fuel injection, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari spec table; Wikipedia agrees on 60-degree V12, DOHC, 48 valves, 4,993.53 cc."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4994,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 4,993.53 cc (bore/stroke 87 x 70 mm); rounded."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: naturally-aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Ferrari's spec table: electronic ignition with a single spark plug per cylinder (spark ignition)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 550 CV (x0.9863). Ferrari prints \"550 hp\" next to 404 kW, which is the metric (CV) figure; 404 kW = 542 SAE hp. Previous note: Ferrari states 404 kW (550 hp) at 8,500 rpm. Wikipedia's infobox repeats it (citing Ferrari), but its body text says 560 PS (412 kW) - not used."
+    },
+    "power_kw": {
+      "value": 404,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari figure."
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari's spec table gives no torque figure ('-'); Wikipedia gives none either."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "5-speed manual (+ reverse); Borg & Beck dry twin-plate clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 5-speed + reverse, multi-plate clutch; Wikipedia: 5-speed manual, Borg & Beck dry twin-plate clutch."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither source opened states the driven wheels (Ferrari lists 'rear, longitudinal' for the engine only)."
+    },
+    "engine_position": {
+      "value": "mid (Ferrari: 'rear, longitudinal')",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: engine 'rear, longitudinal'; Wikipedia: mid-mounted."
+    },
+    "weight_kg": {
+      "value": 840,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry, per Ferrari. Wikipedia's infobox gives a 815-840 kg range."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari's performance table leaves 0-100 km/h blank."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari spec table (converted ~211 mph)."
+    },
+    "production_years": {
+      "value": "1969-1970",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: produced from late 1969 to 1970; raced in the 1970 and 1971 World Championship seasons (Ferrari)."
+    },
+    "units_built": {
+      "value": 25,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 25 required for Group 5 homologation; 17 complete cars and 8 kits accepted; chassis numbers 1002-1050 (even only)."
+    },
+    "body_style": {
+      "value": "two-seater berlinetta and spider",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: two-seater spider, berlinetta; Wikipedia says 19 were raced in 1970, five of them spyders."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari put it together in just three months under Mauro Forghieri; the tubular spaceframe derived from the P4 and bodywork by Giacomo Caliri was made of polycarbonate to save weight.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It took the first win of the 1970 season at Sebring; Porsche 917s won most of the rest. Ferrari credits it with wins at Sebring and Kyalami.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "At the 1970 24 Hours of Le Mans, nine long-tail 512 S were entered (four by the factory), but only two customer cars finished, 4th and 5th.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 542 hp is close to but not equal to Ferrari's 550 hp (Wikipedia's text also gives 560 PS). In-game 371 lb-ft cannot be checked: no source states torque. In-game weight 2,090 lb (948 kg) is heavier than Ferrari's 840 kg dry (the game presumably uses a ready-to-race weight). In-game top speed 217.6 mph (350 km/h) is above Ferrari's 340 km/h. Mid engine, 5-speed and 5.0 L V12 match; RWD is not confirmed by the sources opened. [Reviewer: real power is 542 hp mechanical, converted from 550 CV; compare in-game hp against that.]",
+  "notes": "Race car: output depends on state of tune and the long-tail/short-tail body. Ferrari page read via its web.archive.org copy (plain curl); the live ferrari.com page returned nothing to WebFetch.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://auto.ferrari.com/en_EN/sports-cars-models/past-models/512-s/",
+      "title": "Ferrari 512 S (1970) - Ferrari.com (archived 2020)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_512",
+      "title": "Ferrari 512",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

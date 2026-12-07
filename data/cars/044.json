@@ -1,0 +1,229 @@
+{
+  "id": 44,
+  "name": "Audi RS 4 Avant",
+  "year": 2018,
+  "make": "Audi",
+  "model": "RS 4 Avant",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (B9, Typ 8W) RS 4 Avant, replacing the V8 B8 with a 2.9 L twin-turbo V6. In-game year 2018 = launch model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9 L twin-turbo V6 (2.9 TFSI)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: '2.9 TFSI twin-turbo V6'."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: V6."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Audi pages only give the 2.9 TFSI designation (2.9 L), not an exact cc figure; none opened states it."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Opened sources only say 'TFSI'; fuel type not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional petrol engine; no electric drive mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from Audi's 450 PS (331 kW); PS x 0.9863."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "5700-6700",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,900-5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 600 Nm."
+    },
+    "transmission": {
+      "value": "8-speed tiptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro permanent all-wheel drive."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1790,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Unspecified type; quoted by Motor1 from Audi's English press release; Wikipedia infobox also lists 1,790 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Launch (2018) figure per Motor1 quoting Audi; current Audi pages give 3.9-4.1 s depending on equipment."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph time found on a page opened."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Electronically limited; 280 km/h with RS dynamic package (Motor1); Audi's current page says 280, or 290 km/h with competition packages."
+    },
+    "production_years": {
+      "value": "2018-2025",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox; Audi's page labels the model 'Audi RS 4 Avant (until 2024)'. Unveiled at 2017 Frankfurt show."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": "5-door estate (Avant)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled at the 2017 Frankfurt Motor Show.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Same 450 PS as the V8-powered B8 predecessor but 170 Nm more torque from a smaller-displacement engine.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Its EA839 2.9 TT V6 is shared with the Porsche Panamera range.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 444 hp matches the 450 PS (331 kW) conversion; 442 lb-ft vs 443 (600 Nm) is a rounding difference; 8 gears, AWD and 3,946 lb (=1,790 kg) match. Game's 0-60 3.78 s and 197 mph top speed are game-simulated (real: 4.1 s 0-100 km/h, 250 km/h limited).",
+  "notes": "Not sold as a US-market car in these sources; hp is EU PS-based. Audi 0-100 figure of 4.1 s is the launch claim.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/on-a-different-level-the-audi-rs-4-avant-14951/emphatic-power-the-drivetrain-14954",
+      "title": "Emphatic power: the drivetrain (Audi RS 4 Avant)",
+      "publisher": "Audi AG (audi.com / MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.audi.com/en/on-a-different-level-the-audi-rs-4-avant-14951/the-facts-14952",
+      "title": "Exterior Design and Body / the facts (Audi RS 4 Avant)",
+      "publisher": "Audi AG (audi.com / MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://es.motor1.com/news/179968/audi-rs4-avant-2018-presentacion/",
+      "title": "Audi RS 4 Avant 2018: con motor V6 biturbo y 450 CV de potencia",
+      "publisher": "Motor1 Spain",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4",
+      "title": "Audi RS 4 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

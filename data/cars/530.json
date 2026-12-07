@@ -1,0 +1,256 @@
+{
+  "id": 530,
+  "name": "Peugeot 205 Turbo 16",
+  "year": 1984,
+  "make": "Peugeot",
+  "model": "205 Turbo 16",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The game models the road-going homologation car (200 hp, 188 lb-ft, 1.8 L, 2,524 lb: the figures match the road car, not the 500+ hp Group B rally car). Peugeot built about 200 road cars to homologate the 205 T16 for Group B; the rally version won the 1985 and 1986 WRC titles."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1,775 cc DOHC 16-valve turbocharged inline-4 (XU8T), transverse mid-mounted, KKK/Garrett turbo, Bosch K-Jetronic injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Wikipedia: KKK turbo, K-Jetronic, 6.5:1 compression, 83 x 82 mm; Ultimatecarpage: XU8T, Garrett turbo."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1775,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Bosch K-Jetronic petrol fuel injection described by Wikipedia."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 197,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "bhp, road car. Wikipedia: around 200 PS (197 bhp; 147 kW) at 6,750 rpm; RM Sotheby's: 197 bhp. Ultimatecarpage and Autozine quote '200 bhp/hp', which is the PS figure. The rally car made 500+ hp (RM Sotheby's)."
+    },
+    "power_kw": {
+      "value": 147,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6750",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 255,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 4,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 188,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "at 4,000 rpm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Ultimatecarpage. Wikipedia: gearbox from the Citroen SM, mounted transversely."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: transversely mounted, mid-engine (rear-mid) layout."
+    },
+    "weight_kg": {
+      "value": 1145,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Ultimatecarpage: 1,145 kg / 2,524 lb; Autozine: 1145 kg. Weight type not specified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Autozine quotes a claimed 6 s but says the car felt about a second slower; not recorded as a measured value."
+    },
+    "zero_60_mph_s": {
+      "value": 6.0,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Ultimatecarpage figure; treat as claimed (Autozine says the claimed 6 s felt about a second optimistic)."
+    },
+    "top_speed_kmh": {
+      "value": 209,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Ultimatecarpage: 209 km/h (130 mph); Autozine text: 130 mph (its table says 132 mph, Sport Auto)."
+    },
+    "production_years": {
+      "value": "1984-1985",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Autozine. Ultimatecarpage lists only 1984."
+    },
+    "units_built": {
+      "value": 200,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia, RM Sotheby's and Ultimatecarpage say 200 (Group B minimum); Autozine's spec table says 219 units while its text says 200."
+    },
+    "body_style": {
+      "value": "2-door, mid-engined, built on modified three-door 205 shells by Heuliez",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Heuliez modified standard three-door shells; the rear section lifts as one piece."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "To homologate the car for Group B, Peugeot built about 200 road cars; all road cars (VIN P1-P200) were left-hand drive and dark grey.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Factory cars under Jean Todt won the 1985 and 1986 WRC Constructors' and Drivers' titles, with Timo Salonen and Juha Kankkunen.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Although it looks like a 205, the road car shares practically nothing with the regular 205; its engine, based on a diesel XU block with a 16-valve head, sits behind the seats.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "In WRC tune the engine made over 500 hp versus 197 bhp in the road car.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 200 hp / 188 lb-ft / 1.8 L turbo / mid-engine / AWD / 5 gears correspond to the road car (200 PS = 197 bhp; 255 Nm = 188 lb-ft). In-game 2,524 lb equals Ultimatecarpage's 1,145 kg / 2,524 lb. Front weight 45% matches Autozine's 45:55 split. The game does not use the rally car's output.",
+  "notes": "Road car chosen because the in-game figures match it. Wikipedia and RM Sotheby's agree on power; hp figure stored as bhp (197), with 200 PS as the metric figure. The Auto Express page cited by the Forza wiki no longer carries the article. Two RM Sotheby's lots (fl15 r128, am18 r0101) were opened; both give 197 hp and cars numbered 152 and 189 of 200.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205",
+      "title": "Peugeot 205",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf15/lots/r128-1984-peugeot-205-turbo-16/",
+      "title": "1984 Peugeot 205 Turbo 16",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/1953/Peugeot-205-T16.html",
+      "title": "Peugeot 205 T16 specifications",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://autozine.org/Archive/Peugeot/classic/205T16.html",
+      "title": "Peugeot 205 T16",
+      "publisher": "Autozine",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

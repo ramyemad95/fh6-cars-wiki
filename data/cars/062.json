@@ -1,0 +1,234 @@
+{
+  "id": 62,
+  "name": "Autozam AZ-1",
+  "year": 1993,
+  "make": "Autozam",
+  "model": "AZ-1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Mazda-sold (Autozam brand) kei sports car with a Suzuki F6A turbo engine, 1992-1994; Suzuki sold a badge-engineered twin, the Cara."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Suzuki F6A 657 cc DOHC 12-valve intercooled turbo inline-three",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 657,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 63,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 64 PS (x0.9863) Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "power_kw": {
+      "value": 47,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "torque_nm": {
+      "value": 85,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "8.7 kgf.m at 4,000 rpm Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "torque_lbft": {
+      "value": 63,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 63 lb-ft"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "engine_position": {
+      "value": "mid (rear mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "weight_kg": {
+      "value": 720,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: kerb 720 kg (1,587 lb); JDMBUYSELL 'vehicle mass'. 44:56 front/rear with two occupants. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 140,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Electronically governed."
+    },
+    "production_years": {
+      "value": "1992-1994",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "October 1992 - October 1994 per Wikipedia; JDMBUYSELL says the end date is disputed."
+    },
+    "units_built": {
+      "value": 4392,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "JDMBUYSELL cites Octane for 4,392; no factory figure found. Suzuki Cara: 531 more. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "body_style": {
+      "value": "2-door gullwing coupe, fibreglass body on steel chassis",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Gullwing doors and mid-engine layout on a 660 cc kei car; fibreglass body on a steel chassis.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Built Oct 1992 - Oct 1994: 4,392 AZ-1s plus 531 Suzuki Caras; it missed its sales target of 800 per month.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Tuning-house M2 built the M2 1015 version in 1994; about half of the planned 50 sold.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. Game 63 hp / 63 lb-ft / 1,587 lb (720 kg) / mid engine / RWD / 5 gears equals the real figures; 44% front weight matches JDMBUYSELL (44:56).",
+  "notes": "Wikipedia read via WebFetch; JDMBUYSELL is an import buyers' guide, so power/torque rest on two sources of varied independence. 0-100 km/h and manufacturer sheet not found. Game year 1993 falls within the production run.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_AZ-1",
+      "title": "Autozam AZ-1 (Mazda AZ-1)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.jdmbuysell.com/learn/mazda/autozam-az-1/pg6sa/",
+      "title": "Autozam AZ-1 PG6SA buyer's guide",
+      "publisher": "JDMBUYSELL",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

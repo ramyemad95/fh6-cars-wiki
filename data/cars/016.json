@@ -1,0 +1,256 @@
+{
+  "id": 16,
+  "name": "Alfa Romeo Autodelta Tipo 33/2 Daytona",
+  "year": 1968,
+  "make": "Alfa Romeo",
+  "model": "Autodelta Tipo 33/2 Daytona",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Factory sports-prototype racer built by Autodelta, Alfa Romeo's racing arm, as the 1968 evolution of the Tipo 33. This is the race car, not the road-going 33 Stradale derived from it."
+  },
+  "unique_facts": [
+    {
+      "fact": "The 'Daytona' name commemorates the 1968 24 Hours of Daytona, where three 33/2s finished 5th, 6th and 7th overall and took the 2-litre class (per Stellantis a 1-2-3 in class).",
+      "sources": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "fact": "Wikipedia gives 28 cars built during 1968, enough to homologate the 33/2 as a Group 4 sports car for 1969; RM Sotheby's says only about 10 of roughly 23 allocated chassis are known to survive.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "Chassis 015 was shipped to Angola in the early 1970s and left to languish through the independence war; it was airlifted out on a Hercules transport in the 1980s and sold at RM Sotheby's Monterey 2025 for US$1,160,000.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 270 hp matches the real 270 hp / 270 bhp (2.0 L); V8, mid engine, RWD and 6-speed all match. Game 160 lb-ft torque could not be checked: no source found. Game weight 1,529 lb (about 694 kg) is above the 580 kg Stellantis figure and below Ultimatecarpage's 780 kg (conflicting sources). Game top speed 183 mph is close to the 298 km/h (about 185 mph) long-tail figure.",
+  "notes": "Race car with BoP-free 1968 season spec; the in-game 2.0 L car matches the original 1968 spec. A 2.5 L version (2,462 cc, 315 bhp @ 8,800 rpm per Ultimatecarpage and Stellantis) was used in isolated races in 1968. Torque: no source found. Weight and units conflict (see fields). Wikipedia infobox for the 1966-67 Tipo 33 also lists 580 kg. RM Sotheby's pages were opened with curl.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tipo_33",
+      "title": "Alfa Romeo Tipo 33",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc14/lots/r102-1968-alfa-romeo-tipo-332-daytona/",
+      "title": "1968 Alfa Romeo Tipo 33/2 Daytona (chassis AR 75033 026, Monaco 2014)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-33-daytona",
+      "title": "Alfa Romeo Tipo 33/2 Daytona",
+      "publisher": "Stellantis Heritage",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/5162/Alfa-Romeo-33-2-Daytona-2.5-Litre.html",
+      "title": "1968 Alfa Romeo 33/2 Daytona 2.5 Litre Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0012-1968-alfa-romeo-t332-daytona/",
+      "title": "1968 Alfa Romeo T33/2 'Daytona' (chassis AR 75033 015, Monterey 2025)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://girardo.com/car/1968-alfa-romeo-tipo-33-2-daytona-0/",
+      "title": "1968 Alfa Romeo Tipo 33/2 Daytona",
+      "publisher": "Girardo & Co.",
+      "type": "other"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "1,995 cc 90-degree DOHC V8, 2 valves per cylinder, twin-spark, indirect fuel injection, dry sump (Tipo 33/2 2.0 L)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Race car, 2.0 L version (the 2.5 L, 315 bhp version is covered in notes)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1995,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "UCP states 'Naturally Aspirated' for the 2.5 L version of the same V8 family; the 2.0 L sources describe no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Stellantis Heritage: 'Otto cycle, twin spark' engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor."
+    },
+    "power_hp": {
+      "value": 270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Quoted as 270 bhp / 270 hp (Stellantis Heritage, RM Sotheby's, Wikipedia). Wikipedia also gives 274 PS. Output is for the 2.0 L car."
+    },
+    "power_kw": {
+      "value": 201,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 270 hp (274 PS; 201 kW)."
+    },
+    "power_rpm": {
+      "value": "9600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 6-speed manual (Tipo 33 article); RM: six-speed gearbox."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Stellantis: central/posterior longitudinal; UCP: mid, longitudinally mounted."
+    },
+    "weight_kg": {
+      "value": 580,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        5,
+        3
+      ],
+      "note": "Stellantis Heritage (manufacturer) gives 580 kg for the 33/2 Daytona (dry/unspecified); Girardo also says 580 kg for a 2.5 L car; Ultimatecarpage lists 780 kg (1,720 lb) for the 2.5 L car."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure found."
+    },
+    "top_speed_kmh": {
+      "value": 298,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Stellantis Heritage, long-tail version (about 185 mph, converted). UCP gives 300 km/h for the 2.5 L car."
+    },
+    "production_years": {
+      "value": "1968",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 28 cars built during 1968; homologated as Group 4 for 1969."
+    },
+    "units_built": {
+      "value": 28,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Wikipedia: 28 built in 1968. RM Sotheby's 2025: about 23 T33/2 chassis numbers allocated, about 10 known survivors."
+    },
+    "body_style": {
+      "value": "coupé (sports prototype)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Stellantis Heritage: 'Coupé (Sport car for the World Sportscar Championship)'."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

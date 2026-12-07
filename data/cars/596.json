@@ -1,0 +1,228 @@
+{
+  "id": 596,
+  "name": "SRT Viper GTS",
+  "year": 2013,
+  "make": "SRT",
+  "model": "Viper GTS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2013 fifth-generation SRT Viper in GTS trim (the upper trim over the base Viper)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "8.4 L all-aluminium V10, overhead-valve (pushrod), naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3,
+        2
+      ],
+      "note": "Press release: 'all-aluminum 8.4-liter, mid-front V-10 overhead-valve engine'."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 8382,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia 8,382 cc; supercars.net 8400 cc (rounded)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Press release refers to the most torque of any naturally aspirated sports-car engine."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "power_hp": {
+      "value": 640,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3,
+        2
+      ],
+      "note": "SRT press release text; Jalopnik calls it a preliminary rating; Wikipedia 640 hp (649 PS)."
+    },
+    "power_kw": {
+      "value": 477,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "6150",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 813,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 813 N-m; 4950 rpm"
+    },
+    "torque_lbft": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "Tremec TR6060 6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "engine_position": {
+      "value": "front (mid-front)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press release: 'mid-front V-10'"
+    },
+    "weight_kg": {
+      "value": 1558,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, 3431 lb per supercars.net; SRT press release gives no total weight (about 100 lb saved over previous generation)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "production_years": {
+      "value": "2013-2017 (fifth generation)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "SRT claimed 600 lb-ft as the most torque of any naturally aspirated sports-car engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built by hand at the Conner Avenue Assembly Plant in Detroit, which closed on 31 August 2017.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The 2013 GTS added two-mode Bilstein DampTronic Select suspension, leather interior and an 18-speaker Harman Kardon system; the GTS MSRP was $120,395 excluding destination.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 640 hp / 600 lb-ft / 8.4 V10 / front engine / 6-speed match the press release. In-game 3296 lb is below supercars.net's 3431 lb curb. RWD not stated on opened pages.",
+  "notes": "Wikipedia gives 0-62 mph 3.50 s and top speed 206 mph for the generation (not GTS-specific; not stored). Search snippets (not opened) gave other weights, ignore. Drivetrain, body style, units not stated on opened pages.",
+  "sources": [
+    {
+      "url": "https://www.automotiveworld.com/news-releases/2013-srt-viper-the-return-of-the-snake",
+      "title": "2013 SRT Viper - The Return of the Snake (SRT press release)",
+      "publisher": "Automotive World (reprint of SRT release)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2013-dodge-srt-viper-gts/",
+      "title": "2013 Dodge SRT Viper GTS",
+      "publisher": "supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper",
+      "title": "Dodge Viper",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.jalopnik.com/2013-srt-viper-the-snake-is-back-5899094",
+      "title": "2013 SRT Viper: The Snake Is Back",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

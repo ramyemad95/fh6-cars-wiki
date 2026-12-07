@@ -1,0 +1,254 @@
+{
+  "id": 210,
+  "name": "Ford F-150 Raptor R",
+  "year": 2023,
+  "make": "Ford",
+  "model": "F-150 Raptor R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The standard production 2023 F-150 Raptor R, 700 hp supercharged V8 off-road pickup built by Ford Performance. Id 209 is the same truck as a pre-tuned Forza 'Welcome Pack' variant."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L supercharged DOHC 32-valve 90-degree V8 (Ford Performance; based on the Shelby GT500's 5.2 L 'Predator', recalibrated with a new supercharger pulley)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Ford: new 5.2-liter supercharged V8 from the Mustang Shelby GT500; MotorTrend: 'DOHC 32-valve 90-degree V-8'."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 5163,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia gives 5,163 cc for the 'Predator' 5.2 L engine that this V8 is based on; Ford and MotorTrend state only '5.2-liter'."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia calls it the most powerful gas-powered production pickup in its class; Ford and MotorTrend give EPA mpg figures for a V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "SAE net, 700 hp @ 6,650 rpm (MotorTrend). 2023 model year; the 2024 refresh raised output to 720 hp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 522,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 700 hp (x0.7457); Ford quotes hp only"
+    },
+    "power_rpm": {
+      "value": "6650",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MotorTrend spec table"
+    },
+    "torque_nm": {
+      "value": 868,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 640 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 640,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "SAE net, 640 lb-ft @ 4,250 rpm (MotorTrend)."
+    },
+    "transmission": {
+      "value": "10-speed SelectShift automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "4WD (selectable; MotorTrend notes a two-wheel-drive mode)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "MotorTrend lists 'Front-engine, 4WD'."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MotorTrend: front-engine layout."
+    },
+    "weight_kg": {
+      "value": 2704,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb, measured by MotorTrend: 5,960 lb (58/42 F/R); converted. Ford does not state a curb weight in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.7,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MotorTrend test. Quarter mile 12.1 s @ 111.8 mph; 60-0 mph 137 ft."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2023 model year onward (production started late 2022, Dearborn Truck Plant)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Ford press release: ordering opened 18 July 2022, production late 2022."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door crew-cab pickup truck",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ford called its supercharged 5.2 L V8 the most torque-dense supercharged V8 yet in a production pickup; Ford Performance fitted a new supercharger pulley for more low and mid-range torque and increased air intake volume by 66%.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "MotorTrend recorded 0-60 mph in 3.7 s and a 12.1 s quarter mile, beating its best Ram 1500 TRX time by 0.4 s; the Ford weighed 740 to 800 lb less than the TRX examples MotorTrend had tested.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Rear suspension is a five-link setup with a Panhard rod and 24-inch coil springs; Ford quotes 13 in of front and 14.1 in of rear wheel travel and 13.1 in of ground clearance on standard 37-inch tires.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Positioned against the Ram 1500 TRX; Wikipedia notes the 2024 refresh lifted output to 720 hp.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 700 hp / 640 lb-ft match Ford's rating exactly; drivetrain matches (4WD/AWD), 10-speed automatic and front engine match, 58% front weight matches MotorTrend (58/42). In-game 6,077 lb is about 117 lb above MotorTrend's measured 5,960 lb curb weight (source for the game figure unknown). Displacement 5.2 L matches.",
+  "notes": "Specs are for the 2023 US-market F-150 Raptor R (third-generation Raptor, P702). Output is the original 700 hp rating, not the 720 hp 2024 update. Ford's own press release gives no curb weight, so the weight is MotorTrend's measured figure. Pages opened with curl/WebFetch; carscoops, which the Forza Wiki cites, was opened but not used for any value.",
+  "sources": [
+    {
+      "url": "https://s205.q4cdn.com/882619693/files/doc_news/2022/07/Press-Release_2023-Ford-F-150-Raptor-R_7.18.pdf",
+      "title": "700 Horsepower! New Ford F-150 Raptor R Is Most Powerful Raptor Ever for High-Performance Off-Roading",
+      "publisher": "Ford Motor Company (press release, 18 July 2022)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2022/new-ford-f-150-raptor-r-is-most-powerful-raptor-ever-for-high-pe",
+      "title": "New Ford F-150 Raptor R Is Most Powerful Raptor Ever",
+      "publisher": "Ford (From the Road)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motortrend.com/features/2023-ford-raptor-r-first-test-review",
+      "title": "2023 Ford F-150 Raptor R First Test: Absolutely Bonkerballs",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Raptor",
+      "title": "Ford Raptor",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Modular_engine",
+      "title": "Ford Modular engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

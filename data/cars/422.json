@@ -1,0 +1,254 @@
+{
+  "name": "McLaren Speedtail",
+  "year": 2019,
+  "make": "McLaren",
+  "model": "Speedtail",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "McLaren's 'Hyper-GT' and fourth Ultimate Series car (after F1, P1 and Senna per Wikipedia), limited to 106 units. Revealed October 2018; deliveries began in early 2020 (Top Gear), while the game lists 2019."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbocharged V8 (M840T) with parallel petrol-electric hybrid system",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "McLaren: petrol-electric hybrid; 4.0 L V8 and M840T code from CNET / Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 4000,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Converted from the stated 4.0 L; exact cc not given."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "McLaren: 'petrol-electric hybrid'. No plug; battery recharged on the move or by inductive charging pad (Top Gear, Wikipedia)."
+    },
+    "electric": {
+      "value": "Single e-axle motor (310 PS per Wikipedia infobox); 1.647 kWh lithium-ion battery; inductive charging, no plug-in socket",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia gives the motor and battery figures; Top Gear confirms inductive charging and no plug."
+    },
+    "power_hp": {
+      "value": 1035,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Combined system output; McLaren: 1,035 bhp (1,050 PS). Top Gear and Wikipedia say 1,036 bhp/hp; CNET says 1,055 bhp (appears to be the PS figure labelled as bhp). Engine alone about 756 PS per Wikipedia."
+    },
+    "power_kw": {
+      "value": 772,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 1,035 bhp (x0.7457); McLaren does not quote kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No rpm for the combined output in the sources opened."
+    },
+    "torque_nm": {
+      "value": 1150,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "converted from 848 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 848,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Combined system torque (engine alone 590 lb-ft per Wikipedia)."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (Graziano)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Rear mid-engine; driver sits in a central seat (McLaren)."
+    },
+    "weight_kg": {
+      "value": 1430,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DRY weight (McLaren: 3,153 lb / 1,430 kg). Wikipedia gives 1,597 kg (unspecified, likely kerb): not verified by a second source."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "McLaren quotes 0-186 mph in 12.8 s; no 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "McLaren claim as stated in Wikipedia (0-100 mph 5.1 s, 0-186 mph 12.8 s); the McLaren release opened only gives 0-186 mph in 12.8 s."
+    },
+    "top_speed_kmh": {
+      "value": 403,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "McLaren: 250 mph (403 km/h), reached in Velocity mode."
+    },
+    "production_years": {
+      "value": "2020 (deliveries from early 2020)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 106,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "body_style": {
+      "value": "2-door coupé, 3-seat with central driving position",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 106 were built, deliberately matching the 106 McLaren F1 road cars; the driver sits in a central seat with a passenger either side, as in the F1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Fastest McLaren road car at launch: 250 mph (403 km/h) and 0-186 mph in 12.8 seconds.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "No door mirrors: retractable digital cameras replace them, and flexible carbon-fibre rear ailerons bend as part of the body.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The prototype reached its top speed more than 30 times during testing at the Kennedy Space Center shuttle runway in Florida.",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly matches. In-game 1,055 hp equals CNET's 1,055 bhp but is 20 hp above McLaren's 1,035 bhp (1,050 PS); 847 lb-ft vs real 848 lb-ft; 3,521 lb equals Wikipedia's 1,597 kg figure (McLaren's own is 1,430 kg dry); V8, RWD, mid engine, 7-speed match. In-game 0-60 / top speed (263 mph) are game results; McLaren claims 250 mph.",
+  "notes": "Wikipedia is used for the engine code, motor/battery, transmission and 0-60 claim; it is the only source for those, hence single_source. Top Gear's page was opened with curl. McLaren's own Speedtail page content is behind JavaScript; the archived 2018 press release was used instead. Original price quoted by McLaren: from GBP 1.75 million plus taxes (Top Gear: over GBP 2.1 million with taxes).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20190412200111/http://media.mclarenautomotive.com/releases/625",
+      "title": "The McLaren Speedtail: a momentous unity of art, technology and velocity (archived)",
+      "publisher": "McLaren Automotive newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercars/250mph-mclaren-speedtail",
+      "title": "This is the 250mph McLaren Speedtail",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.cnet.com/roadshow/news/mclaren-speedtail-acceleration-performance/",
+      "title": "McLaren Speedtail prototype hits 250-mph top speed more than 30 times",
+      "publisher": "CNET Roadshow",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+      "title": "McLaren Speedtail",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 422,
+  "researched_on": "2026-12-07"
+}

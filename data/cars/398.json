@@ -1,0 +1,245 @@
+{
+  "id": 398,
+  "name": "Mazda MX-5 Cup",
+  "year": 2017,
+  "make": "Mazda",
+  "model": "MX-5 Cup",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "The Global Mazda MX-5 Cup race car, a single-make spec racer built from a fourth-generation (ND1) MX-5 by Long Road Racing of Statesville, North Carolina, chosen by Mazda as sole builder. The 2017 car is the ND1; the 181 hp ND2 car arrived in 2019. Output is set by sealed engine and series rules."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Sealed 2.0 L SKYACTIV-G four-cylinder",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Mazda Motorsports 2016 spec: 'Sealed SKYACTIV-G 2.0L four-cylinder engine'; series site uses the same wording for the current car."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia: 2.0 L Skyactiv-G (PE-VPS) inline-four."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race-car spec sheets give only '2.0L'."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Engine is sealed and sources conflict or are for other seasons: Mazda's 2016 spec sheet says hp/torque 'not available at this time'; DSPORT says '155 horsepower'; AutoGuide (2016 review) says 160 hp; mx-5cup.com and The Drive give 181 hp for the later ND2 car (2019 on), not the 2017 ND1."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "ND2 rev limit is 7,500 rpm (series site); no ND1 figure found."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure for the 2017 car."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "AutoGuide's 2016 review says 150 lb-ft; not used because it is from a different season and no second source agrees."
+    },
+    "transmission": {
+      "value": "Sealed 6-speed manual (ND1)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Mazda Motorsports 2016 spec and AutoGuide agree; 2017 is the same ND1 car. ND2 (2019 on) switched to a SADEV sequential gearbox (Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        7
+      ],
+      "note": "Wikipedia ND layout; the Cup car is a converted ND road car."
+    },
+    "engine_position": {
+      "value": "front (front mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        7
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No exact car weight. TTAC: series minimum weight is 2,415 lb (with ballast to equalise drivers); DSPORT: about 2,400 lb with driver; AutoGuide: 2,100 lb. These conflict and are not curb weights."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure."
+    },
+    "production_years": {
+      "value": "2016-2018 (ND1); ND2 car from 2019",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "TTAC (Apr 2017): 120 cars built in 2016 and 16 so far in 2017; no cumulative or ND1 total found."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "single_source",
+      "sources": [
+        7
+      ],
+      "note": "Converted from the ND road car (TTAC: starts as a fourth-generation MX-5 Sport; DSPORT says a white Club trim)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Long Road Racing made over 250 changes to turn the street MX-5 into the race car.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The car cost $53,000 in 2016 and $58,900 for 2017.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Long Road Racing built 120 cars in 2016 and 16 more by April 2017, at up to four a week.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Powertrain, ECU, gearbox and limited-slip differential are sealed, with a spec Kooks exhaust and BFGoodrich g-Force slick tires.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 181 hp / 151 lb-ft matches the later ND2 Cup car's 181 hp (2019 on), not a 2017 ND1 car; for the ND1, sources suggest roughly 155-160 hp but none is a firm 2017 figure. In-game 2,374 lb is below the series minimum of 2,415 lb (which includes driver ballast). RWD, front engine and 6 gears are consistent; the real ND1 gearbox is a sealed 6-speed manual.",
+  "notes": "Sources do not agree on power; see power_hp note. Builders' hp quotes on dynos are unknown, so none is recorded. 2018 MX-5 Cup articles and Mazda's 2017-specific spec sheet were not found.",
+  "sources": [
+    {
+      "url": "https://www.mx-5cup.com/about/mx5-car-info",
+      "title": "MX-5 Cup Car Info",
+      "publisher": "MX-5 Cup (Mazda Motorsports series site)",
+      "type": "racing"
+    },
+    {
+      "url": "https://web.archive.org/web/2018/https://www.mazdamotorsports.com/wp-content/uploads/2015/10/Global-Mazda-MX-5-Cup-Car-Specs.pdf",
+      "title": "2016 Global Mazda MX-5 Cup Car Specs",
+      "publisher": "Mazda Motorsports (web.archive.org copy)",
+      "type": "archive"
+    },
+    {
+      "url": "https://thetruthaboutcars.com/2017/04/global-mazda-mx-5-cup-car-built/",
+      "title": "This is How the Global Mazda MX-5 Cup Car Is Built",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://dsportmag.com/the-scene/news-and-updates/global-mx-5-cup-race-car-a-close-up-look-at-mazdas-turn-key-race-car/",
+      "title": "Global MX-5 Cup Race Car: A Close-Up Look at Mazda's Turn-Key Race Car",
+      "publisher": "DSPORT",
+      "type": "press"
+    },
+    {
+      "url": "https://AutoGuide.com/manufacturer/mazda/2016-mazda-mx-5-cup-car-review",
+      "title": "2016 Mazda MX-5 Cup Car Review",
+      "publisher": "AutoGuide",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Global_MX-5_Cup",
+      "title": "Global MX-5 Cup",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thedrive.com/accelerator/27125/2019-mazda-mx-5-cup-nd2-is-a-68000-miata-worth-every-penny",
+      "title": "2019 Mazda MX-5 Cup ND2 Is a $68,000 Miata Worth Every Penny",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

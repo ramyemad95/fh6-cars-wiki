@@ -1,0 +1,225 @@
+{
+  "id": 686,
+  "name": "Nissan GT-R NISMO 'Initial Drive'",
+  "year": 2024,
+  "make": "Nissan",
+  "model": "GT-R NISMO 'Initial Drive'",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the 2024 model year Nissan GT-R NISMO (R35), is real. 'Initial Drive' is a Forza creation: a pre-tuned, unobtainable variant used only in the FH6 Prologue. Specs below are for the real 2024 GT-R NISMO (North American press kit)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VR38DETT 3.8 L twin-turbo V6 with NISMO GT3-derived turbocharger system",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3800,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press kit states 3.8 liters; cc is that figure"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "high-capacity NISMO GT3 twin-turbo system"
+    },
+    "fuel_or_energy": {
+      "value": "premium unleaded (93 AKI)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "600 HP @ 6,800 rpm, US press kit"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the press kit"
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 652,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 481 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 481,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "481 lb-ft @ 3,600-5,600 rpm"
+    },
+    "transmission": {
+      "value": "6-speed dual-clutch sequential rear transaxle with paddle shifters",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "ATTESA E-TS"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press kit: mid-mounted front engine, rear transaxle"
+    },
+    "weight_kg": {
+      "value": 1754,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 3,867 lb curb weight (54/46 front/rear)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure in the press kit"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure in the press kit"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure in the press kit"
+    },
+    "production_years": {
+      "value": "2024 model year",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "North American sales ended in October 2024"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no NISMO-specific production count found"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "body style not stated in the press kit sections read"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2024 NISMO uses new turbochargers taken from the GT-R GT3 race car, plus carbon-fibre roof, hood, fascias and rear wing.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "NISMO's carbon-ceramic brake rotors (16.1 in front, 15.3 in rear) save 36 lb.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan ended North American GT-R sales in October 2024 with the T-spec Takumi and Skyline editions (fewer than 200 units combined).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Production ended on 26 August 2025 after about 18 years and around 48,000 cars (final car: a Midnight Purple T-spec), per Wikipedia.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 600 hp / 481 lb-ft / 3,867 lb / 54% front / AWD / 6 gears match the US press kit exactly (the 'Initial Drive' pre-tune does not change them). Game 0-60 (3.383 s) and top speed (210.6 mph) are game values; Nissan's press kit gave none.",
+  "notes": "US figures; Nissan Japan quotes metric (not looked up). Press kit also lists the Premium/T-spec at 565 hp, a different output. Wikipedia read for production end and the 'no mechanical changes for 2024' statement only. Forza Wiki (game info only) says 'Initial Drive' is used only in the FH6 Prologue.",
+  "sources": [
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/2024-nissan-gt-r-press-kit",
+      "title": "2024 Nissan GT-R Press Kit",
+      "publisher": "Nissan USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "title": "Nissan GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Nissan_GT-R_NISMO_'Initial_Drive'",
+      "title": "Nissan GT-R NISMO 'Initial Drive'",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

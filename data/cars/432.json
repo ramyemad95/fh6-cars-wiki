@@ -1,0 +1,230 @@
+{
+  "name": "Mercedes-AMG GT Black Series",
+  "year": 2021,
+  "make": "Mercedes-AMG",
+  "model": "GT Black Series",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused top variant of the first-generation AMG GT (C190), built 2021-2023, about 1,700 units. This id (432) is the standard unlocked car; the separate id 434 is a pre-tuned Welcome Pack build of the same model, a Forza creation."
+  },
+  "unique_facts": [
+    {
+      "fact": "Maro Engel lapped the Nordschleife in 6:43.616 on 4 November 2020, the fastest road-legal production car at the time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its flat-plane-crank M178 LS2 V8 runs 24.6 psi of boost (GT R: 19.6 psi) and a 7,200 rpm redline, producing 153 hp more than the AMG GT R.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "About 1,700 were built across model years 2021-2023.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on powertrain: in-game 720 hp, 590 lb-ft and RWD equal the real car; 7 gears match. In-game 3,616 lb is above Motor1's 3,500 lb pre-launch estimate (no official weight opened). In-game 0-60 (3.183 s) and top speed (202.4 mph, equals the claimed 202 mph) are close to claims.",
+  "notes": "Differs from id 434 only in game metadata: both baseline entries have identical in-game specs (720 hp, 3,616 lb, 7.4/7.1/6.5/6.2/8.4/4.7 stats). Id 432 is the 2021 model, Epic rarity, 440,000 cr, unlockable normally. Id 434 is labelled 2020 (Forza Motorsport also lists it as 2020, the year of reveal and Nurburgring record), Legendary rarity, 200,000 cr value, unlocked via the Welcome Pack, pre-tuned to S2 900 (per the fan-maintained Forza Wiki). Motor1 estimated base price $395,000 (est). Real car's Nordschleife record was set in 2020 although production started 2021.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/447315/2021-mercedes-amg-gt-black-series-first-drive/",
+      "title": "2021 Mercedes-AMG GT Black Series First Drive",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo flat-plane-crank V8 (M178 LS2)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: M178 LS2; Motor1: twin-turbo 4.0 L V8."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: boost 24.6 psi (GT R 19.6 psi)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "No electric motor mentioned for the Black Series; pure twin-turbo V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid system."
+    },
+    "power_hp": {
+      "value": 720,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 537 kW (730 PS; 720 hp) at 6,700-6,900 rpm; Motor1: 720 hp."
+    },
+    "power_kw": {
+      "value": 537,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6700-6900",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2,000-6,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives this at generation level."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Front-mid placement is not stated on the non-Forza pages opened."
+    },
+    "weight_kg": {
+      "value": 1588,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Converted from Motor1's pre-launch estimate of 3,500 lb ('est'), not a measured or official figure. Wikipedia gives only the generation range 1,554-1,645 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1 gives 0-62 mph 3.2 s; claimed."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on opened pages."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "202 mph claimed."
+    },
+    "production_years": {
+      "value": "2021-2023",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 1700,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: about 1,700 produced."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on opened pages."
+    }
+  },
+  "id": 432,
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,229 @@
+{
+  "id": 597,
+  "name": "Subaru Outback Wilderness",
+  "year": 2024,
+  "make": "Subaru",
+  "model": "Outback Wilderness",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market Outback Wilderness trim, 2024 model year (refreshed front fascia with redesigned bumper, LED fog lights and larger grille); built at Subaru of Indiana Automotive in Lafayette, Indiana. Performance figures below come from Car and Driver's test of the 2022 Wilderness (same drivetrain; C&D says the 2024 Outback carries over unchanged apart from the Wilderness front-end update)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.4 L turbocharged and intercooled DOHC 16-valve flat-4 with direct injection (Subaru 2.4-liter turbo BOXER)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "flat-4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2387,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "C&D: 2387 cm3; Subaru: '2.4-liter'."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_hp": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D spec sheet for the 2022 Wilderness; C&D's 2024 page lists the same 260-hp 2.4 L turbo. Subaru's 2024 releases state 260 hp / 277 lb-ft for the same 2.4 L turbo in the Legacy (source 0) but do not print the Outback figure."
+    },
+    "power_kw": {
+      "value": 194,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 260 hp"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 376,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 277 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 277,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "@ 2000 rpm; same C&D sheet"
+    },
+    "transmission": {
+      "value": "Lineartronic CVT (continuously variable automatic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Subaru Symmetrical All-Wheel Drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: front-engine."
+    },
+    "weight_kg": {
+      "value": 1802,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 3,973 lb, curb weight of C&D's 2022 Wilderness test car."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D test of the 2022 Wilderness; with 1-ft rollout omitted (0.3 s)."
+    },
+    "top_speed_kmh": {
+      "value": 188,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 117 mph, governor-limited (C&D test)."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wilderness trim for 2024 model year per Subaru's release; start of Wilderness production not stated in sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not published in sources opened."
+    },
+    "body_style": {
+      "value": "5-door wagon / crossover",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: 4-door wagon (plus liftgate)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Wilderness has 9.5 in of ground clearance vs 8.7 in on other Outbacks.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Equipped with dual-function X-MODE with exclusive low-speed/low-gradient control and Yokohama Geolandar all-terrain tires; longer-travel front and rear shocks and springs.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Outback is built at Subaru of Indiana Automotive in Lafayette, Indiana.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Subaru's 2024 pricing release lists the Wilderness at $39,960 MSRP.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 260 hp / 277 lb-ft, AWD, front flat-4 2.4 L turbo all match real figures. Game weight 3,922 lb vs 3,973 lb curb measured by C&D (2022 test car): close, not identical. No game 0-60 listed.",
+  "notes": "Weight, 0-60 and top speed come from Car and Driver's 2022 Wilderness test (page for the 2024 Outback); they are not 2024-specific. Subaru's media center 2024 release does not print the Outback's hp; the 260 hp figure is C&D's for the Wilderness, and Subaru's for the same engine in the 2024 Legacy.",
+  "sources": [
+    {
+      "url": "https://media.subaru.com/newsrelease.do?id=2020",
+      "title": "Subaru Announces Pricing on 2024 Outback and Legacy Models (1 Mar 2023)",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.subaru.com/newsrelease.do?id=2159",
+      "title": "2024 Subaru Outback Press Kit",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/subaru/outback-2024",
+      "title": "2024 Subaru Outback Review, Pricing, and Specs (incl. 2022 Outback Wilderness test)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

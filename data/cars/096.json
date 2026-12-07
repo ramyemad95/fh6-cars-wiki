@@ -1,0 +1,249 @@
+{
+  "id": 96,
+  "name": "BMW Isetta 300 Export",
+  "year": 1957,
+  "make": "BMW",
+  "model": "Isetta 300 Export",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "BMW's revised 'Export' Isetta with the 300 cc engine, introduced at the end of 1956. The Isetta was originally designed by Iso (Italy) and licensed to BMW in 1954."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "298 cc single-cylinder four-stroke",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "RM Sotheby's: L-head single-cylinder; BMW Classic: single-cylinder engine. Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "engine_layout": {
+      "value": "I1",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "cylinders": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "displacement_cc": {
+      "value": 298,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "RM Sotheby's lots variously say 297 or 298 cc; Wikipedia text says approximately 297 cc (72 x 73 mm). Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the aspiration in words."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel type in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; not electrified."
+    },
+    "power_hp": {
+      "value": 12.8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Converted from 13 PS at 5,200 rpm (BMW Classic, National Motor Museum and RM Sotheby's all say '13 hp'; Wikipedia says 13 PS). Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives kW."
+    },
+    "power_rpm": {
+      "value": "5200",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "torque_nm": {
+      "value": 18.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 18.4 Nm at 4,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 13.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Converted from 18.4 Nm (Wikipedia's own conversion)."
+    },
+    "transmission": {
+      "value": "4-speed manual (with reverse)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives the layout as RR (rear-engine, rear-wheel drive)."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox layout RR. The game lists it as mid."
+    },
+    "weight_kg": {
+      "value": 353,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox for the BMW 300; type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source gives it."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source gives it; Wikipedia says the Isetta took over 30 s to reach 50 km/h (general Isetta)."
+    },
+    "top_speed_kmh": {
+      "value": 85,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW Group Classic claim (53 mph); Wikipedia also gives 85 km/h."
+    },
+    "production_years": {
+      "value": "1956-1962",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "BMW Classic page: 11/1956-04/1962; the general Export page says 11/1956-05/1962. Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources cover different scopes: BMW says more than 51,000 of this 300 Export; Wikipedia 161,360 for all Isetta 300; RM Sotheby's 161,728 Isettas in total."
+    },
+    "body_style": {
+      "value": "microcar (quadricycle), single front-opening door",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia classes it as a microcar/quadricycle."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "BMW bought the Isetta design and tooling from Iso in 1954; by 1962 BMW had built 161,728 Isettas.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Export update added a new chassis with hydraulic telescopic shock absorbers in place of friction dampers, and the 300 cc engine's lower maximum revs reduced interior noise.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "BMW says the 300 Export was the most popular version of the Isetta, with more than 51,000 built.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1955 it was the first mass-production car to achieve 3 L/100 km fuel consumption (per Wikipedia).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 13 hp matches BMW's 13 PS (about 12.8 hp SAE-converted) and 14 lb-ft matches 18.4 Nm (13.6 lb-ft). 4 gears and RWD match; the game lists the engine as mid, sources say rear. In-game weight 920 lb (417 kg) is higher than the 353 kg Wikipedia figure. In-game top speed 55.9 mph is a little above BMW's 53 mph (85 km/h).",
+  "notes": "The Forza Wiki says 'US-spec nerf bumpers'; no opened real-world source confirmed that. The Newport Car Museum page was not used for specs (its list says 236 cc, contradicting its own text). BMW Classic pages say 'hp' for what is the PS rating.",
+  "sources": [
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-223-1.bmw-isetta-300-export.html",
+      "title": "BMW Isetta 300 Export",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_Isetta",
+      "title": "BMW Isetta",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/as14/lots/r0190-1957-bmw-isetta-300/",
+      "title": "1957 BMW Isetta 300",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/bmw-isetta-300",
+      "title": "BMW Isetta 300",
+      "publisher": "National Motor Museum Trust",
+      "type": "other"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1183-1.bmw-isetta-export.html",
+      "title": "BMW Isetta Export",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

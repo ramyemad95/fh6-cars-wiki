@@ -1,0 +1,255 @@
+{
+  "id": 127,
+  "name": "Chevrolet Nova Super Sport 396",
+  "year": 1969,
+  "make": "Chevrolet",
+  "model": "Nova Super Sport 396",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1969 Chevrolet Nova SS with the optional L78 396 big-block rated 375 hp (the standard SS engine was a 300 hp 350)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "396 cu in (6.5 L) L78 'Turbo-Jet' V8, 11:1 compression, Holley 4-barrel",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Bore x stroke 4.094 x 3.76 in (Wikipedia big-block). 1969 Nova SS used the L78 as the optional big-block (conceptcarz); the 1969 engine was still a true 396. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 6490,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia Nova: 396 cu in (6.49 L); rounded to cc"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from a Holley 4-barrel carburetor and no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from carburetor fuelling."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric component."
+    },
+    "power_hp": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Gross, at 5,600 rpm (rpm from Wikipedia big-block and Nova articles). 1969 L78 = 375 hp per conceptcarz; Wikipedia L78: rated 425 hp in first year, 375 after, with no actual change. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 280 kW"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia gives this for the 396/L78 generally and for the 1968 Nova SS; no 1969-specific page opened."
+    },
+    "torque_nm": {
+      "value": 563,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 563 N-m"
+    },
+    "torque_lbft": {
+      "value": 415,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "at 3,600 rpm [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "transmission": {
+      "value": "4-speed manual (M21 close-ratio or M22); 1968-text sources conflict on whether Turbo-Hydramatic 400 was available with the L78",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Wikipedia Nova (1968 SS text): both 396s offered with M21, M22 or TH400. Over-Drive's 1968 sheet: L78 manual only. No 1969 source opened. In-game car has 4 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight found in the pages opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found in the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": "1969 model year (first year the car was sold simply as 'Nova'; SS 396 option 1968-1970)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: Chevy II name dropped for 1969; 1970 was the final SS 396 year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1969 L78/SS 396 count in the pages opened. conceptcarz: 17,654 1969 Novas had the SS option (all engines); Howstuffworks figures (7,209 / 5,262) were not opened."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Nova SS was a coupe (1968 SS coupes counted); in 1969 SS available on the coupe body."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 1969 the SS 396 used the L78 rated 375 hp / 415 lb-ft in a compact body of 111 in wheelbase.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "1969 SS models were the first Nova SS cars with standard front disc brakes.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1969 Nova SS option went on 17,654 Novas; the Chevy II nameplate had been retired that year.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Dealer Don Yenko used the COPO system to fit 427 engines to Novas; only about 37 Yenko Supernovas are recorded.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 375 hp / 415 lb-ft, 6.5 L V8, front engine, RWD and 4-speed equal the L78 figures. In-game weight 3,470 lb was not checked (no source).",
+  "notes": "Rated gross hp. No source specific to 1969 for transmission or rpm; those use Wikipedia text for 1968 and the Over-Drive 1968 sheet, so treat as less certain. The Over-Drive 1968 sheet and Hagerty/Howstuffworks pages (403) gave no 1969 data.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Nova",
+      "title": "Chevrolet Nova",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_L78",
+      "title": "Chevrolet L78",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_big-block_engine",
+      "title": "Chevrolet big-block engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/vehicle/vehicle/z8952/auction/data.aspx",
+      "title": "1969 Chevrolet Nova SS",
+      "publisher": "conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2026/06/09/1968-chevrolet-nova-fact-sheet/",
+      "title": "1968 Chevrolet Nova Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

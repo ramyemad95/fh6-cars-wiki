@@ -1,0 +1,237 @@
+{
+  "id": 231,
+  "name": "Ford F-150 SVT Raptor",
+  "year": 2011,
+  "make": "Ford",
+  "model": "F-150 SVT Raptor",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation SVT Raptor, Ford's factory desert-runner pickup; the 2011 model made the 6.2 L V8 standard."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L 2-valve SOHC V8 (iron block, aluminum heads, sequential multiport injection), Ford 'Boss' family",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ford calls it the 6.2-liter 2V V8 SOHC; the 'Boss' name is from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 6210,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford spec sheet: 379 cu in / 6,210 cc; bore x stroke 4.02 x 3.74 in."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from Ford's engine description (SOHC, 2 valves per cylinder, sequential multiport injection, no turbo or supercharger mentioned)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Ford's press release describing two spark plugs per cylinder."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 411,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "411 hp @ 5,500 rpm. Standard on the 2011 model; the 2010 base engine was a 5.4 L with 320 hp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 306,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 411 hp (x0.7457); Ford quotes hp only"
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 588,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 434 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 434,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "434 lb-ft @ 4,500 rpm"
+    },
+    "transmission": {
+      "value": "6-speed automatic overdrive with tow/haul mode (6R80)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "4x4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford spec sheet lists layout '4x4' (front axle Torsen limited-slip from 2012; open front axle earlier per Wikipedia)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 2729,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "base curb weight of the SuperCab, 6,016 lb, converted (SuperCrew: 6,210 lb, about 2,817 kg). From Ford's 2012 spec sheet; 2011 truck has the same powertrain."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No reliable acceleration test found; only blog reposts were seen."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure found in an opened primary/press source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2010-2014 (first generation); 6.2 L V8 standard from 2011, SuperCrew added for 2011",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; Ford's Sept 2010 release says the 6.2 L became standard for 2011."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened."
+    },
+    "body_style": {
+      "value": "pickup truck: 2+2-door SuperCab or 4-door SuperCrew (2011 added the SuperCrew)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first F-150 Raptor race truck, the Raptor R, used a similar race-prepped 6.2 L V8 and finished on the podium at the 41st Tecate SCORE Baja 1000 in 2008.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The SVT Raptor was the first Ford with hill descent control; its 'Raptor' name needed an arrangement with Mosler for the name rights.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The first production Raptor (molten orange) sold at auction for $130,000, with proceeds above MSRP going to charity.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "With 411 hp and 434 lb-ft Ford called it the most powerful half-ton pickup on the market for 2011.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match for power: in-game 411 hp / 434 lb-ft equal Ford's figures; 6.2 L V8 and 6-speed automatic match. In-game 6,006 lb is 10 lb under Ford's 6,016 lb SuperCab curb weight, so the game appears to model the SuperCab. In-game AWD vs Ford's '4x4' listing (selectable 4WD; Ford's sheet does not say full-time).",
+  "notes": "Ford's 2012-model-year spec sheet and the Sept 2010 press release were used; 2011 and 2012 share the 6.2 L V8/6R80 powertrain. 6,016 lb SuperCab weight chosen because the in-game weight (6,006 lb) is closest. Ford press release was read from a Ford news-center mirror (ophelia.sdsu.edu). Edmunds, Car and Driver, ford-trucks.com and cars.com were blocked and not used.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20111019185944/http://media.ford.com/images/10031/2012_Raptor_Specs.pdf",
+      "title": "2012 Ford F-150 SVT Raptor Technical Specifications (archived)",
+      "publisher": "Ford Motor Company (media.ford.com, via web.archive.org)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://ophelia.sdsu.edu:8443/ford/03-03-2012/news-center/press-releases-detail/pr-more-power-comes-standard-on-33181.html",
+      "title": "More Power Comes Standard on 6.2-Liter V8 Engine on Tap for 2011 Ford F-150 SVT Raptor (press release, 3 Sept 2010; mirror of Ford news center)",
+      "publisher": "Ford Motor Company",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Raptor",
+      "title": "Ford Raptor",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,206 @@
+{
+  "id": 268,
+  "name": "Formula Drift #777 Nissan 240SX",
+  "year": 1997,
+  "make": "Nissan",
+  "model": "240SX (S14)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real Formula Drift car: Matt Field's #777 Nissan 240SX (S14.5), CX Racing / Nitto Tire livery, built for his third Formula Drift season (Field now runs for Drift Cave Motorsports). LQ9-based supercharged Chevrolet V8 swap."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Chevrolet LQ9 V8 with LS3 components, 408 stroker kit, Vortech YSi supercharger",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed builder spec; PASMAG feature as mirrored by Seibon Carbon."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "From 'V8'."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source says only '408 stroker kit' (no unit stated); not converted."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Vortech YSi supercharger."
+    },
+    "fuel_or_energy": {
+      "value": "E85",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ignite E85 race fuel."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol). Not stated in sources."
+    },
+    "power_hp": {
+      "value": 901,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed (PASMAG ESSENTIALS: 901 hp). Builder claim, not independently dyno-verified."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_lbft": {
+      "value": 888,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed (PASMAG ESSENTIALS)."
+    },
+    "transmission": {
+      "value": "G-Force G101A 4-speed (drift transmission), ACT twin-plate clutch",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Gear count is in the model name G101A per Forza wiki; the PASMAG page lists 'G-Force G101A transmission' only."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Field started in Formula Drift with a stock SR20DET and T28 turbo (quoted in a student-paper piece citing AutoEvolution), then built this LQ9 supercharged S14.5 for his third season.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "At 24 years old Field was said to have built one of the higher-horsepower S-chassis cars in Formula Drift; the car earned him a Formula D podium.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The car was replaced by a #777 Chevrolet Corvette from the 2018 Formula Drift season.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Not a match on engine: in-game is a 7.0 L supercharged V8, 1,251 hp / 1,118 lb-ft, RWD, 3,100 lb. Real documented build is a ~6.x L LQ9-based supercharged V8 claimed at 901 hp / 888 lb-ft; the game's figures are well above the builder claim. RWD not confirmed in the opened sources; weight not found.",
+  "notes": "Base 1997 S14.5 from PASMAG ESSENTIALS. The Bobcat Prowl is a high-school newspaper; used only for history. Team: Drift Cave Motorsports per Formula Drift driver roster (current listing). Season of the build ('third Formula Drift season') not dated in the page; the wiki's 2010-2017 dates were not verified. Drivetrain left null: no opened source states RWD in words.",
+  "sources": [
+    {
+      "url": "https://seiboncarbon.com/feature-stories/pasmag-feature-matt-fields-1997-nissan-240sx-s14-5/",
+      "title": "PASMAG Feature: Matt Field's 1997 Nissan 240SX S14.5",
+      "publisher": "Seibon Carbon (reposting PASMAG)",
+      "type": "press"
+    },
+    {
+      "url": "https://thebobcatprowl.com/5875/sports/formula-drift-highlighting-matt-field/",
+      "title": "Formula Drift: Highlighting Matt Field",
+      "publisher": "The Bobcat Prowl (South Windsor HS)",
+      "type": "other"
+    },
+    {
+      "url": "https://formulad.com/drivers/dean-kearney",
+      "title": "Formula DRIFT drivers list (Matt Field, Drift Cave Motorsports #777)",
+      "publisher": "Formula DRIFT",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,237 @@
+{
+  "id": 571,
+  "name": "Porsche #3 917 LH",
+  "year": 1970,
+  "make": "Porsche",
+  "model": "#3 917 LH",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "The 'Forza Edition' name and its pre-tuned build (4.6 L naturally aspirated V8, 839 hp, R 998 per the Forza Wiki entry) are a Forza creation; no such 917 existed. The real car is the Martini Racing #3 917 LH (long-tail), a purpose-built 1970 Le Mans race car, and real_specs below are for that car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.9 L (4.95 L per Simeone) air-cooled flat-12, naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Simeone: 12-cylinder, 4.95 L; Wikipedia: air-cooled engines, 4,907 cc in its 917 LH-70 table row."
+    },
+    "engine_layout": {
+      "value": "F12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Simeone (museum) and Wikipedia agree; neither is manufacturer/press/auction/racing records."
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Simeone and Wikipedia agree."
+    },
+    "displacement_cc": {
+      "value": 4950,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Simeone: 4.95 L (and 'up to 4,955 cc' for the 917 engine); Wikipedia table: 4,907 cc for the 4.9 L 1970 LH. Value is Simeone's rounded 4.95 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 917 table."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no electric components."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3,
+        1
+      ],
+      "note": "Simeone and Wikipedia's Le Mans article (4.9 L = 600 bhp): ~600; Wikipedia 917 table for the 4.9 L LH-70: 591 hp (the 4.5 L LH-70: 572 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on the pages opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on the pages opened"
+    },
+    "torque_nm": {
+      "value": 548,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Converted from 404 lb-ft (x1.3558)."
+    },
+    "torque_lbft": {
+      "value": 404,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 917 table, 4.9 L LH-70 row."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says the 917 family used 4- or 5-speed manuals; no source states the LH's gearbox."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: layout rear mid-engine, rear-wheel drive (917 family)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine (917 family)."
+    },
+    "weight_kg": {
+      "value": 858,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 917 table, 4.9 L LH-70 row (4.5 L row: 856 kg); weight type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on the pages opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure on the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the 1970 car: Simeone gives nearly 240 mph (about 386 km/h) for qualifying/competition at Le Mans, and 386 km/h for the 1971-body test of 917-043; no figure for the in-game variant, so left null."
+    },
+    "production_years": {
+      "value": "1970 (five long-tail chassis, 917-040 to 044)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Simeone: only five long-tail chassis were made, all in 1970."
+    },
+    "body_style": {
+      "value": "2-door long-tail closed coupe (Langheck)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Chassis 917-043 raced as #3 for Martini International Racing Team at the 1970 24 Hours of Le Mans (drivers Gerard Larrousse and Willi Kauhsen) and finished 2nd, five laps behind the winning 917K.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Its purple/green psychedelic 'hippie car' livery was later voted 'Le Mans Car of the Century' in a public poll.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Only five long-tail chassis were built; 917-043 later set a 3:13.6 lap at the April 1971 Le Mans test, with a 386 km/h top speed per Simeone.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It is on display at the Simeone Foundation Automotive Museum in Philadelphia.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Forza Edition is a game tune, not a real configuration: the in-game V8 / 839 hp / 551 lb-ft / 1,984 lb / 5-speed bear no relation to the real car's 4.9 L air-cooled flat-12 of about 600 hp (591-600 hp per sources). Real weight 858 kg (1,891 lb) per Wikipedia.",
+  "notes": "Which car is '#3': racingsportscars.com and Simeone both show chassis 917-043 as race number 3 at the 1970 Le Mans (Martini International, Larrousse/Kauhsen, 2nd). The chassis number history is contested (Simeone: it was renumbered 917-044 when sold in 1975 and later re-authenticated as 043). Numbers are BoP-free but vary by engine size; the 4.5 L LH-70 spec (572 hp, 856 kg) is also in Wikipedia's table. Wikipedia's 1970 Le Mans article was opened via the API. Base record for id 571 (Forza Edition).",
+  "sources": [
+    {
+      "url": "https://simeonemuseum.org/collection/1970-porsche-917-lh/",
+      "title": "1970 Porsche 917 LH (chassis 917-043)",
+      "publisher": "Simeone Foundation Automotive Museum",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_917",
+      "title": "Porsche 917",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.racingsportscars.com/chassis/results/917-043.html",
+      "title": "All Results of Chassis 917-043",
+      "publisher": "Racing Sports Cars",
+      "type": "racing"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_24_Hours_of_Le_Mans",
+      "title": "1970 24 Hours of Le Mans",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

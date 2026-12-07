@@ -1,0 +1,233 @@
+{
+  "id": 394,
+  "name": "Maserati MC12 Versione Corsa",
+  "year": 2008,
+  "make": "Maserati",
+  "model": "MC12 Versione Corse",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only customer car (Maserati spells it Versione Corse; the game says Corsa), developed from the MC12 GT1 and sold 2006-2007. Not the MC12 road car (50 units) and not the GT1 race car. The 2008 in-game year is Forza's; Maserati dates the car 2006-2007."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,998 cc) 65-degree V12, 48 valves, DOHC, dry sump, longitudinally mounted; MC12 GT1 engine without intake restrictors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 5998,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Maserati says it is 'naturally aspirated'; RM Sotheby's says the same."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source says petrol in words; not recorded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component."
+    },
+    "power_hp": {
+      "value": 745,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 755 PS (Wikipedia: 555 kW, 755 PS, 745 hp @ 8,000 rpm). Maserati says '755hp', RM Sotheby's '755 bhp', the same 755 figure."
+    },
+    "power_kw": {
+      "value": 555,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure for the Versione Corse found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure for the Versione Corse found in the sources opened."
+    },
+    "transmission": {
+      "value": "6-speed electronically actuated Cambiocorsa",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1150,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Maserati: 1,150 kg 'weight without liquids' (dry); its text says just over 2,500 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found. Maserati gives 0-200 km/h (124 mph) in 6.4 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's: 'reportedly capable' of 0-60 mph in 3.3 s."
+    },
+    "top_speed_kmh": {
+      "value": 326,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Maserati spec table."
+    },
+    "production_years": {
+      "value": "2006-2007",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Maserati. Wikipedia says released mid-2006."
+    },
+    "units_built": {
+      "value": 12,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "12 customer cars plus one prototype = 13 (Maserati, RM Sotheby's). Wikipedia says 12 sold plus three more for testing and publicity."
+    },
+    "body_style": {
+      "value": "2-seater mid-engine track-only coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Track-only: it was neither road-legal nor bound by GT racing rules, and Maserati says its V12 was more powerful than the Stradale and GT1 units because it had no intake restrictors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 12 customer cars (plus one prototype) were built; Wikipedia reports each customer paid EUR 1 million.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Maserati stored and maintained the cars and ran organised track days for owners, similar to the Ferrari FXX programme (Wikipedia, RM Sotheby's).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia reports three Versione Corses were later converted to road-legal use by the German tuner Edo Competition.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 756 hp matches the 755 figure Maserati and RM Sotheby's quote (their hp unit is read as PS; converted that is 745 hp). V12 NA, mid engine and 6 gears match. In-game weight 2,646 lb (about 1,200 kg) is heavier than Maserati's dry 1,150 kg (about 2,535 lb). In-game top speed 211.4 mph (about 340 km/h) is above Maserati's 326 km/h. In-game 0-60 of 2.433 s is far faster than RM Sotheby's reported 3.3 s. In-game torque 523 lb-ft has no real source found. RWD not confirmed.",
+  "notes": "Maserati's hp is treated as PS and converted. 'Versione Corse' is Maserati's spelling. Maserati's page also states 0-200 km/h in 6.4 s.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20231129131149/https://www.maserati.com/us/en/brand/maserati-classic-cars/specials/mc12-versione-corse",
+      "title": "MC12 Versione Corse classic cars page, archived copy",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am19/lots/r0149-2005-maserati-mc12-versione-corse/",
+      "title": "2005 Maserati MC12 Versione Corse (Amelia Island 2019)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC12",
+      "title": "Maserati MC12 (section MC12 Versione Corse)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,255 @@
+{
+  "id": 589,
+  "name": "Saleen S7",
+  "year": 2004,
+  "make": "Saleen",
+  "model": "S7",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US hand-built mid-engine supercar. The game models the original naturally aspirated 7.0 L car (2004 model year), not the 2005 Twin Turbo."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Saleen 7.0 L (427 cu in) all-aluminium V8, naturally aspirated (bored-and-stroked Ford small-block derivative)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 7000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "supercars.net: 7000 cc / 427.2 cu in"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "The 2005 S7 Twin Turbo is a separate model; not the game car."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "power_hp": {
+      "value": 575,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "2004 model year: Saleen press release text (soec.org) and conceptcarz both say 575 bhp. Earlier 2000-03 cars were 550 hp (Wikipedia, supercars.net, Velocity Journal); the 2004 upgrade added 25 bhp per the press release text."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "575 bhp @ 5500 rpm per press release text; the 550 bhp earlier rating was @ 6400 rpm."
+    },
+    "torque_nm": {
+      "value": 773,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 570 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 570,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "570 lb-ft @ 4700 rpm per press release text (earlier cars 525 lb-ft @ 4000 rpm per supercars.net)."
+    },
+    "transmission": {
+      "value": "6-speed manual transaxle",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Saleen spec sheet text on myautoworld.com: longitudinal 6-speed all-synchromesh transaxle."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Velocity Journal config '7.0l V8 M6 RWD' (2004 model page lists the older 550 bhp figures)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "supercars.net: mid longitudinal; Wikipedia: mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 1250,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        4,
+        3
+      ],
+      "note": "supercars.net: 1250 kg / 2756 lb curb (Velocity Journal 2750 lb). Wikipedia says 1,300 kg / 2,865 lb. Model-year specific weight not found."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.3,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3,
+        0
+      ],
+      "note": "conceptcarz (2004 page): 3.3 s; Wikipedia: estimated 3.3 s (NA car). supercars.net spec table ~3.5 s while its text claims 2.8 s; myautoworld 'less than 3 s'. All are Saleen claims/estimates, none measured."
+    },
+    "top_speed_kmh": {
+      "value": 354,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "claimed 220 mph, converted; Wikipedia: never confirmed in testing."
+    },
+    "production_years": {
+      "value": "2000-2004 (naturally aspirated S7)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Twin Turbo introduced for 2005 (Wikipedia)."
+    },
+    "units_built": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "conceptcarz: 'just eight examples of the S7 were built for the 2004 model year' (same page also says 30 NA S7 ever built, and soec.org said ~50 delivered by an unknown date, so counts are unreliable)."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The S7 was Saleen's first fully proprietary car and became America's sixth mid-engine production sports car; it debuted 19 August 2000 at the Monterey Historic Races.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "In 2005 the S7 gained twin Garrett turbochargers, raising output to 750 hp (manufacturer estimate 0-60 mph 2.7 s, top speed 248 mph).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Its racing version, the S7-R, won overall at the 2004 FIA GT round at Imola against Ferrari and Maserati factory-backed cars.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Carbon-fibre body on a 4130 steel space frame with aluminium honeycomb panels.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 575 hp / 570 lb-ft, NA 7.0 V8, mid, RWD, 6-speed match the 2004-model-year Saleen figures (soec.org press release text, conceptcarz); in-game 2756 lb matches the supercars.net curb weight (Wikipedia says 2,865 lb). In-game 0-60 of 2.8 s is quicker than the 3.3 s estimate. Not mismatched against the Twin Turbo since the game car is NA.",
+  "notes": "No manufacturer page opened (cars.com, Car and Driver, Dupont Registry were blocked). No fuel type stated on opened pages. Body style not stated.",
+  "sources": [
+    {
+      "url": "https://www.supercars.net/blog/2000%e2%86%922004-saleen-s7/",
+      "title": "2000-2004 Saleen S7",
+      "publisher": "supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://soec.org/?p=283",
+      "title": "2004 S7 upgrade (press release text)",
+      "publisher": "soec.org",
+      "type": "other"
+    },
+    {
+      "url": "https://www.conceptcarz.com/view/vehicle/z8704/view/concepts.aspx",
+      "title": "2004 Saleen S7",
+      "publisher": "conceptcarz.com",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saleen_S7",
+      "title": "Saleen S7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.velocityjournal.com/models/10199/configuration/34973",
+      "title": "2004 Saleen S7 specifications",
+      "publisher": "Velocity Journal",
+      "type": "database"
+    },
+    {
+      "url": "https://a2.myautoworld.com/?p=747",
+      "title": "2004 Saleen S7",
+      "publisher": "myautoworld.com (Saleen spec sheet text)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

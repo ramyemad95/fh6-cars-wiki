@@ -1,0 +1,224 @@
+{
+  "id": 564,
+  "name": "Porsche 944 Turbo",
+  "year": 1989,
+  "make": "Porsche",
+  "model": "944 Turbo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1989 model year 944 Turbo (951). From MY1989 the separate 'Turbo S' name was dropped and all Turbos received the Turbo S engine (250 PS), so the 1989 car matches the game's 247 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5 L turbocharged, intercooled inline-4 (M44/52 Turbo S engine, larger KKK K26-8 turbo)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Porsche: from MY1989 the 944 Turbo got the Turbo S engine. Engine code and turbo from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche: 2.5 L turbo engine; Wikipedia: inline-4"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "follows from inline-four"
+    },
+    "displacement_cc": {
+      "value": 2479,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 2,479 cc. Stuttcars table agrees (2,479 cc) but is also a database/wiki."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 250 PS (x0.9863 = 246.6). Porsche: Turbo S engine 'up to 250 PS' (MY1988 Turbo S), and the 1989 Turbo received that engine. Standard pre-1989 Turbo: 220 PS."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 250 PS (184 kW) at 6,000 rpm"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, Turbo S engine"
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 350 N.m at 4,000 rpm (Turbo S engine)"
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 258 lb-ft at 4,000 rpm (Turbo S engine)"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Stuttcars gives 2,998 lb curb for the Turbo Coupe 1985-91 generally (220 bhp car), not 1989-specific, so not used."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 1988 Turbo S figure found (C&D 5.5 s per Wikipedia; Stuttcars FAQ 5.5 s); standard 1987 Turbo 5.9 s. No source states the 1989 car's own figure."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia: Turbo S factory rated 261 km/h (162 mph); Stuttcars 'just over 160 mph'. Not stated for the 1989 car specifically."
+    },
+    "production_years": {
+      "value": "1985-1991 (Turbo); Turbo S engine standard from MY1989",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche Classic: Turbo built January 1985 to 1991."
+    },
+    "units_built": {
+      "value": 25245,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia and Stuttcars both give 25,245 944 Turbos, all years incl. 1,635 Turbo S; not 1989 alone."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 944 Turbo was the first car to offer airbags as standard (1987 model year, North America).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia calls the 944 Turbo S the fastest production four-cylinder car of its time.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "25,245 944 Turbos were built, 13,982 of them exported to the US.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power: in-game 247 hp equals 250 PS converted; 258 lb-ft matches Wikipedia's Turbo S torque (350 N.m). RWD front-engined I4 turbo 2.5 L match. In-game 3,115 lb is not verified (no 1989-specific weight found).",
+  "notes": "Game car is the 1989 Turbo, which has the Turbo S engine; standard 1986-88 Turbo figures (220 PS / 243 lb-ft) do not apply. Porsche page says the Turbo S was MY1988. Stuttcars (database) FAQ also states Turbo S 250 hp. Stuttcars/Wikipedia count as database/wikipedia sources.",
+  "sources": [
+    {
+      "url": "https://www.porsche.com/germany/accessoriesandservice/classic/models/944/944-turbo/",
+      "title": "Porsche 944 Turbo",
+      "publisher": "Porsche Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.stuttcars.com/porsche-models/944/",
+      "title": "Porsche 944",
+      "publisher": "Stuttcars",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_944",
+      "title": "Porsche 944",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

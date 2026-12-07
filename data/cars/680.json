@@ -1,0 +1,209 @@
+{
+  "id": 680,
+  "name": "Wuling Sunshine S",
+  "year": 2013,
+  "make": "Wuling",
+  "model": "Sunshine S (Hongguang S)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real: Wuling Sunshine S, a redesigned Sunshine microvan with ABS/EBD. The Forza Wiki says the car is really the Wuling Hongguang S; Wikipedia covers it under both names. Sold 5/7/8-seat."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.2 L petrol engine (LMU) with 5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "cylinder count/layout of the 1.2 L not stated in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sources give 1.2 L only, not cc"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 82,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 82 hp (61 kW); standard not stated"
+    },
+    "power_kw": {
+      "value": 61,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "torque_nm": {
+      "value": 115,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 85,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 85 lb-ft"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the S in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says first-gen Sunshine is mid-mounted; not stated for the S"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "production_years": {
+      "value": "2013-2020",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "launched August 2013 (Hongguang S); Sunshine S discontinued 2020 for lack of China 6b engine"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "body_style": {
+      "value": "microvan / compact MPV, 5, 7 or 8 seats",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Sunshine S is a redesign of the base Sunshine with ABS and EBD added.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Hongguang S launched in August 2013, presented in second-tier cities Harbin and Kunming rather than Shanghai or Beijing.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "It was discontinued in 2020 because its engine did not meet China 6b emissions standards.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Sunshine family was China's best-selling vehicle in 2010-2013.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1.2 L, 84 hp (game) vs 82 hp (61 kW) per Wikipedia: close, 2 hp higher. In-game 80 lb-ft vs 85 lb-ft (115 N·m) real. 5-speed manual matches. In-game RWD, front engine, I4 could not be checked (Wikipedia says only the first-gen Sunshine is mid-engined RWD). Weight unverified.",
+  "notes": "Only Wikipedia (two articles) was reachable; both are one source class so everything is single_source. Wikipedia says the 1.2 L LMU and 1.5 L L2B were offered for the Hongguang S; it gives power/torque only for the 1.2 L. No manufacturer page (sgmw.com.cn) was opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Sunshine",
+      "title": "Wuling Sunshine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wuling_Hongguang",
+      "title": "Wuling Hongguang",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

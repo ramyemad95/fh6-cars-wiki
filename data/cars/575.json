@@ -1,0 +1,202 @@
+{
+  "id": 575,
+  "name": "Reliant Supervan III",
+  "year": 1972,
+  "make": "Reliant",
+  "model": "Regal Supervan III",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Van version of the Reliant Regal 3/30, a three-wheeled vehicle. Wikipedia describes a Supervan III as the iconic yellow van of Del Boy and Rodney Trotter in the BBC sitcom Only Fools and Horses (several vans were used in filming), and a light blue 1972 Supervan III as a running gag in Mr. Bean."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "701 cc Reliant OHV four-cylinder petrol (all-alloy)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "reliant.website: 701cc engine; Wikipedia: 701 cc in the Regal from August 1968, based on the reverse-engineered alloy Standard-derived OHV design."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the 701 cc unit on the pages opened (game says I4)."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened."
+    },
+    "displacement_cc": {
+      "value": 701,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and reliant.website agree on 701 cc, but both are non-press/enthusiast sources."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — no source states the Supervan III's own output. Wikipedia gives the 701 cc Regal three-wheeler engine as 'claimed 29.5 bhp' (Rebel unit 35 bhp); the van's engine tune is not stated."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on pages opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly; three-wheeler with single front wheel."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia infobox gives 445 kg (981 lb) kerb for the Regal in general, not for the Supervan III."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "top_speed_kmh": {
+      "value": 113,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted/stated: around 70 mph (113 km/h), reliant.website"
+    },
+    "production_years": {
+      "value": "1968-1973",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "reliant.website brochure caption 'Supervan III 1968 - 1973'; Wikipedia: Regal produced 1952-1973, replaced by Robin in 1973."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Supervan III production figure found."
+    },
+    "body_style": {
+      "value": "three-wheeled van",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A Supervan III is the yellow van belonging to Del Boy and Rodney Trotter in Only Fools and Horses; several vans were used in filming.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Under UK law the Regal counts as a tricycle (under 7 cwt) and can be driven on a full class A motorcycle licence.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Supervan III appeared in 1968 with the 701 cc engine; a 21E version with 21 extras came in April 1969, and a 1970 makeover added black vinyl for a 'Scimitar look'.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A light blue 1972 Supervan III is a recurring gag in Mr. Bean.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial. In-game 32 hp / 0.7 L is close to the claimed 29.5 bhp / 701 cc (the game is higher by ~2.5 hp); in-game 75.4 mph top speed vs about 70 mph; weight (1,004 lb) and torque (38 lb-ft) unverified. Reviewer: real power not stated for the Supervan III; the Regal 701 cc engine is quoted at 29.5 bhp (in-game 32 hp).",
+  "notes": "Real Regal Supervan III specced; the TV connection is from Wikipedia only. Engine bhp is for the Regal three-wheeler generally; reliant.website gives no bhp. Wikipedia and a fan site only, so nothing is marked verified.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliant_Regal",
+      "title": "Reliant Regal",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.reliant.website/supervan.shtml",
+      "title": "Reliant Supervan",
+      "publisher": "reliant.website (enthusiast site)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

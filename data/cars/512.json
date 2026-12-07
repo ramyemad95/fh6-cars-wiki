@@ -1,0 +1,217 @@
+{
+  "id": 512,
+  "name": "Nissan #11 Tomica Skyline Turbo Super Silhouette",
+  "year": 1983,
+  "make": "Nissan",
+  "model": "Skyline Turbo Super Silhouette (KDR30)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Factory-built Group 5 'Super Silhouette' race car (Japan's Super Silhouette series, from 1979) with R30 Skyline body shell over a tubular space frame; Masahiro Hasemi drove it in the 1982 and 1983 seasons. Record is the 1983 Group 5 spec per Nissan; output and setup changed over seasons and Wikipedia's separate 'RS Silhouette Formula' article covers the 1982 car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "LZ20B 2.0 L (2,082 cc) 4-cyl. in-line DOHC turbo (Wikipedia: LZ20BT, twin Garrett T05B)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: LZ20B (4-cyl. in line, DOHC), 2,082cc; 'LZ20B turbo (570PS)'. Twin-turbo detail from Wikipedia only."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2082,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 2,083 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: LZ20B turbo; Wikipedia: twin Garrett T05B turbochargers."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 562,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 570 PS. Nissan: 'Over 419kW (570PS)/7,600rpm', i.e. a minimum figure; Wikipedia: 570 PS (562 hp; 419 kW). Race output, setup/boost dependent."
+    },
+    "power_kw": {
+      "value": 419,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: over 419 kW"
+    },
+    "power_rpm": {
+      "value": "7600",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 539,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: over 539 Nm (55 kgm) @ 6,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 398 lb-ft; equals 539 Nm converted"
+    },
+    "transmission": {
+      "value": "Doug Nash 5-speed (manual)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: Doug Nash 5-speed; B&B triple-plate clutch"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: longitudinally front-mounted"
+    },
+    "weight_kg": {
+      "value": 1005,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (Nissan)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "raced 1982-1983 (Hasemi)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: race debut May 1982; Hasemi drove it in the 1982 and 1983 seasons"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "Group 5 Super Silhouette racing coupe (R30 Skyline-styled body on a tubular space frame)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan: 'same as a production car on the outside ... equivalent of a Formula racing car on the inside'; space frame from Wikipedia."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nissan: raced Super Silhouette from May 1982, winning 2 races in 1982 and 5 in 1983.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan describes it as outwardly a production car but, inside, the equivalent of a Formula racing car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ran 270/590-16 front and 350/700-19 rear tyres and Lockheed 4-pod brakes front and rear (Group 5 specification).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 562 hp = 570 PS converted, 397 lb-ft ~ 398 lb-ft / 539 Nm, 2,315 lb vs 1,005 kg (2,216 lb): the game is about 100 lb heavier than the real curb weight. I4 turbo 2.1 L, front engine, RWD (not stated by Nissan), 5 speed match.",
+  "notes": "Drivetrain left null: no source opened states it for this car (rear-wheel drive is the usual layout but was not stated). Wikipedia's Skyline article also claims the Turbo C road car was the base of a Group C Super Silhouette car (uncited there); not used - Nissan lists this car as Group 5. Output is described by Nissan as 'over 570 PS'; real race output varied with boost.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/skyline_super_silhouette.html",
+      "title": "Nissan Heritage Collection: No.095 Skyline Super Silhouette (1983: KDR30)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_RS_Silhouette_Formula",
+      "title": "Nissan Skyline RS Silhouette Formula",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

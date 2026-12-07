@@ -1,0 +1,232 @@
+{
+  "id": 47,
+  "name": "Audi S1",
+  "year": 2015,
+  "make": "Audi",
+  "model": "S1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Performance version of the first-generation Audi A1 (8X), revealed in February 2014 as Audi's smallest S model; sold as the 3-door S1 and the 5-door S1 Sportback until 2018."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 TFSI turbocharged inline-four, 1,984 cc, dual injection (direct and manifold) with Audi valvelift system; engine code CWZA (EA888)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Engine description from Audi's At-a-glance sheet; code CWZA and EA888 family from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 'high-performance four-cylinder unit'."
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia lists the engine among the VW Group petrol engines; Audi's release only says 'fuel'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; no electrification"
+    },
+    "power_hp": {
+      "value": 228,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from Audi's 231 PS (Audi's English release labels it '231 hp'); equals 170 kW. In-game value 228 matches."
+    },
+    "power_kw": {
+      "value": 170,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Power rpm not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 370,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Available from 1,600 to 3,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 273,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi gives 272.90 lb-ft (conversion of 370 Nm)."
+    },
+    "transmission": {
+      "value": "6-speed manual (long-ratio 6th gear)",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro permanent all-wheel drive with hydraulic multi-plate clutch on the rear axle."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Front/transverse layout is not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1315,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "curb; S1 3-door per Audi (1,340 kg for the S1 Sportback); Audi gives 2,899.08 lb. Equals the in-game 2,899 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi claimed figure for the 3-door S1 (S1 Sportback: 5.9 s)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened (Audi quotes 0-100 km/h = 62.14 mph in 5.8 s)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; electronically limited (Audi gives 155.34 mph)."
+    },
+    "production_years": {
+      "value": "2014-2018",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia engine table; Audi says dealers in Germany from Q2 2014."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No S1 production count in the sources opened (Wikipedia gives only the 1,389,658 total for the whole A1 range)."
+    },
+    "body_style": {
+      "value": "compact hatchback (3-door S1 and 5-door S1 Sportback)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi press names the S1 and the S1 Sportback; door counts per the A1 range."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Revived the 'S1' name of Audi's 1980s Group B rally cars as a road car; Audi called it the first quattro drive in the small compact segment.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A four-link rear axle replaced the A1's compound-link rear suspension, and the 2.0 TFSI's output (231 PS, 370 Nm) was delivered through quattro with a rear-axle multi-plate clutch.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "German launch prices were EUR 29,950 for the S1 and EUR 30,800 for the S1 Sportback, available from Q2 2014.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches (228 hp = 231 PS converted), weight matches (2,899 lb = 1,315 kg), AWD and 6-speed match. Torque mismatch: in-game 241 lb-ft vs Audi 370 Nm = 273 lb-ft. In-game 0-60 5.7 s is faster than Audi's 0-100 km/h 5.8 s (a 62 mph figure); in-game top speed 154.6 mph matches Audi's 250 km/h limit (155 mph).",
+  "notes": "Market: European (Audi Germany) figures; Audi's At-a-glance sheet and release were opened as web.archive.org copies. Audi's power is metric ('hp' = PS). Audi MediaCenter pages are archived copies from 2023.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/press-releases/the-audi-s1-and-the-audi-s1-sportback-656",
+      "title": "The Audi S1 and the Audi S1 Sportback (MediaInfo, 12 Feb 2014, archived)",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/the-audi-s1-and-the-audi-s1-sportback-the-dynamic-benchmark-in-their-class-2680/at-a-glance-2691",
+      "title": "The Audi S1 and the Audi S1 Sportback - At a glance (archived)",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A1",
+      "title": "Audi A1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

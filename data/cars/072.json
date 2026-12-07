@@ -1,0 +1,223 @@
+{
+  "id": 72,
+  "name": "BMW iX xDrive50",
+  "year": 2022,
+  "make": "BMW",
+  "model": "iX xDrive50",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation BMW iX (I20), the brand's electric flagship SUV, derived from the Vision iNext concept; this is the launch-year xDrive50 variant."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2 electric motors (electrically excited synchronous), front and rear, single-speed drive units",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: no combustion engine."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: no combustion engine."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Battery-electric; 111.5 kWh gross."
+    },
+    "electric": {
+      "value": "Front motor 268 hp / 260 lb-ft; rear motor 335 hp / 295 lb-ft; battery 111.5 kWh gross, 106.3 kWh net (US) or 105.2 kWh net (global release)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor figures from BMW USA; the two net-capacity numbers differ between the two BMW pages."
+    },
+    "power_hp": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA combined system output, electric. Global release: 385 kW / 523 hp (PS-based; 523 x 0.9863 = 516). Game market = US."
+    },
+    "power_kw": {
+      "value": 385,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW global release, combined."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable/not stated for an EV."
+    },
+    "torque_nm": {
+      "value": 765,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "combined peak, BMW global release"
+    },
+    "torque_lbft": {
+      "value": 564,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "combined; US page splits it 260 front + 295 rear lb-ft"
+    },
+    "transmission": {
+      "value": "single-speed",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electric all-wheel drive, variable front/rear torque distribution."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric motors on both axles; no single engine position stated."
+    },
+    "weight_kg": {
+      "value": 2567,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, BMW USA: 5,659 lb; converted to kg. Game weight is 5,534 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim (0-100 km/h / 62 mph)"
+    },
+    "zero_60_mph_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim (BMW USA)"
+    },
+    "top_speed_kmh": {
+      "value": 200,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 124 mph (BMW USA); the km/h limit was not stated on the global page opened."
+    },
+    "production_years": {
+      "value": "July 2021 - present (2022 model year US)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: production July 2021-present; BMW global: reaches roads from November 2021, built at Plant Dingolfing."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": "Sports Activity Vehicle (SAV), aluminium spaceframe with CFRP components",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Body is an aluminium spaceframe with carbon-fibre-reinforced plastic (CFRP) components.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The xDrive50 has a 111.5 kWh gross battery and can DC fast charge at up to 200 kW (the xDrive40 up to 150 kW).",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "It grew out of the Vision iNext concept shown at the 2018 LA Auto Show.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 516 hp and 564 lb-ft match BMW USA's combined figures (global 523 hp is the PS figure). AWD and single gear match. In-game weight 5,534 lb is lower than BMW USA's 5,659 lb curb weight; in-game 0-60 of 4.0 s is quicker than BMW's 4.4 s claim; in-game top speed 124.7 mph is close to BMW's 124 mph. Game lists the engine position as mid; BMW does not state one (motors on both axles).",
+  "notes": "EV: displacement, cylinders, aspiration null (electric). Net battery capacity differs between BMW pages (106.3 kWh US vs 105.2 kWh global). The Forza description's '76.6 kWh' battery belongs to the smaller xDrive40, not the xDrive50 (Wikipedia table lists 76.6 kWh in the xDrive40 column; not 111.5).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-ix-xdrive50",
+      "title": "The new 2022 BMW iX xDrive50",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-first-ever-bmw-ix",
+      "title": "The first ever BMW iX",
+      "publisher": "BMW Group Newsroom (Global)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_iX",
+      "title": "BMW iX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,248 @@
+{
+  "name": "Mercedes-AMG Mercedes-AMG ONE",
+  "year": 2021,
+  "make": "Mercedes-AMG",
+  "model": "ONE",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Road-legal hypercar with a Formula 1-derived hybrid powertrain, limited to 275 cars. The production car was revealed in 2022 and built from August 2022; the game's 2021 year follows the Forza Wiki, which quotes the earlier Project ONE show-car blurb."
+  },
+  "unique_facts": [
+    {
+      "fact": "Production was limited to 275 units, all sold at US$2.72 million each.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Its 1.6 L V6 is derived from the Mercedes F1 W06 power unit (PU106B Hybrid); Lewis Hamilton contributed to development.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia lists a Nordschleife lap of 6:35.183 (Maro Engel, November 2022) and 6:29.09 in September 2024.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The engine is rated for only about 50,000 km before refurbishment.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: in-game 1,086 hp is above the real combined 1,049 hp (1,063 PS). In-game 700 lb-ft has no real counterpart (torque is unpublished). AWD, mid-engine, 7 gears and 3,737 lb (equals Wikipedia's lower kerb-weight bound, 1,695 kg) match.",
+  "notes": "Wikipedia fetched in summarised form. Carscoops article internally inconsistent on ICE-only output (566 vs 574 PS); Wikipedia gives 574 PS / 566 hp. Wikipedia 0-200 km/h 7.0 s (Carscoops also 7 s, Race Start); 0-300 km/h 15.6 s (Wikipedia). Assembly: Motor1 says AMG's Coventry (UK) facility, hybrid powertrain built in Brixworth.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_ONE",
+      "title": "Mercedes-AMG ONE",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2022/06/mercedes-amg-one-debuts-with-1049-hp-f1-derived-hybrid-powertrain/",
+      "title": "2023 Mercedes-AMG ONE debuts with 1,049 HP F1-derived 1.6-liter V6 hybrid",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/603438/mercedes-amg-one-production-start/",
+      "title": "Mercedes-AMG One Production Starts, Assembly Is Done By Hand",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L turbocharged 90-degree V6 (PU106B Hybrid, F1 W06-based) + 4 electric motors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: PU106B Hybrid, based on the F1 W06 engine; Carscoops: F1-sourced 1.6 L V6 with electric turbo."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources state 1.6 L only."
+    },
+    "aspiration": {
+      "value": "turbocharged (with electric motor on the turbocharger)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Motor1: gasoline V6 plus four electric motors; Carscoops: plug-in-capable, 8.4 kWh battery."
+    },
+    "electric": {
+      "value": "4 motors: crank-mounted MGU-K 120 kW; turbo-mounted MGU-H 90 kW; two front-axle motors 240 kW combined; 8.4 kWh battery, 18.1 km electric range",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Carscoops for battery and range; Wikipedia agrees on 120/90/240 kW."
+    },
+    "power_hp": {
+      "value": 1049,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Combined output: 782 kW / 1,063 PS (Wikipedia, Carscoops); 1,049 hp is the mechanical-hp figure. Engine alone: 422 kW / 574 PS / 566 hp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 782,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; Carscoops gives an 11,000 rpm rev limit only."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia notes torque was claimed to be unmeasurable due to the complex drivetrain; no figure published."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No manufacturer figure (see torque_nm). In-game 700 lb-ft is not a real value."
+    },
+    "transmission": {
+      "value": "7-speed single-clutch automated manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Carscoops: seven-speed automated manual at the rear axle."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "AMG Performance 4MATIC+ with front-axle torque vectoring (Carscoops)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1695,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia kerb weight 1,695-1,745 kg (3,737-3,847 lb); lower bound recorded. Carscoops and Motor1 give no weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives 2.9 s; Carscoops says AMG does not disclose a 0-100 km/h figure. Treat as unofficial."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "top_speed_kmh": {
+      "value": 352,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "219 mph; electronically limited (Carscoops)."
+    },
+    "production_years": {
+      "value": "2022-2025",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: production August 2022 to 2025; Motor1 (10 Aug 2022) confirms production had begun."
+    },
+    "units_built": {
+      "value": 275,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Run limited to 275; Carscoops says all sold at US$2.72 million."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "id": 431,
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,241 @@
+{
+  "id": 33,
+  "name": "Aston Martin Vulcan AMR Pro",
+  "year": 2017,
+  "make": "Aston Martin",
+  "model": "Vulcan AMR Pro",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Factory aerodynamic upgrade package for the track-only Vulcan (24 cars built), not a separate model; same engine and power as the standard Vulcan. Cars were upgraded by Aston Martin Q from 2017."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.0 L naturally aspirated V12, front mid-mounted, with Xtrac 6-speed sequential gearbox driving the rear wheels",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "GTspirit: 'V12 displacing 7.0-litres'; evo: '7.0-litre V12' at the front."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 6949,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox; manufacturer/press sources give only '7.0-litre'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "GTspirit calls it a naturally aspirated unit; Wikipedia agrees."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not a hybrid; no source mentions electrification"
+    },
+    "power_hp": {
+      "value": 820,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "820 bhp unchanged. Aston Martin: 'the 820BHP Aston Martin Vulcan'; Wikipedia says power is unchanged by the package."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in an opened source other than via PS conversion"
+    },
+    "power_rpm": {
+      "value": "7750",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia (citing Top Gear) for 831 PS."
+    },
+    "torque_nm": {
+      "value": 780,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox, 780 Nm @ 6,500 rpm; text gives the same as 575 lb-ft (converted)."
+    },
+    "torque_lbft": {
+      "value": 575,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia text (citing Top Gear): 575 lb-ft @ 6,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed sequential (Xtrac) with shortened gear ratios",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "Aston Martin: 'Gear ratios shortened to deliver intensified acceleration'."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "evo: six-speed sequential sending power to the rear wheels; Wikipedia: rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front (mid-front, behind the front axle)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "evo: 'mounted at the front within the carbonfibre tub'; Wikipedia: front mid-engine."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Aston Martin's AMR Pro release gives no vehicle weight (only -5 kg for the engine cover); base Vulcan is ~1,350 kg (see record 035)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no AMR Pro-specific figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no AMR Pro-specific figure found; shorter gearing was fitted"
+    },
+    "production_years": {
+      "value": "2017 (upgrade announced 29 June 2017; first customer conversions expected autumn 2017)",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Applied to existing 2015-16 cars."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Upgrade package for existing cars of the 24-car run; number converted not stated."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat track-only coupe",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The AMR Pro package raised downforce from the standard Vulcan's 3,150 N to 4,000 N at 100 mph; for comparison Aston Martin quotes 3,104 N for the 2017 Le Mans-winning Vantage GTE.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "It was revealed on 29 June 2017 at the Goodwood Festival of Speed and fitted to existing cars by Q by Aston Martin Advanced Operations.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The aero centre of pressure moved to 47% from the standard car's 41.5%, and a single-plane rear wing became dual-plane with a 20 mm Gurney.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 820 hp matches the real 820 bhp (unchanged from the standard Vulcan). In-game 590 lb-ft is above Wikipedia's 575 lb-ft (single source). Weight 2,998 lb (~1,360 kg) is the same as the base Vulcan in-game; the real AMR Pro weight is not published in the sources found.",
+  "notes": "Variant: Vulcan with the 2017 AMR Pro kit. Engine, power and gearbox unchanged except shorter gear ratios; engine cover 5 kg lighter. Many spec fields repeat the base Vulcan; see record 035 for sources of engine, torque and weight. Most performance fields null because Aston Martin published only aero numbers.",
+  "sources": [
+    {
+      "url": "https://media.astonmartin.com/vulcan",
+      "title": "Vulcan (Historic Models, 2015)",
+      "publisher": "Aston Martin Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.astonmartin.com/aston-martin-vulcan-amr-pro-wildest-ever-aston-martin-taken-to-new-extremes/",
+      "title": "Aston Martin Vulcan AMR Pro - wildest-ever Aston Martin taken to new extremes (29 June 2017)",
+      "publisher": "Aston Martin Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/aston-martin/vulcan",
+      "title": "Aston Martin Vulcan review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://gtspirit.com/2015/02/25/official-2015-aston-martin-vulcan/",
+      "title": "Official: 2015 Aston Martin Vulcan",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vulcan",
+      "title": "Aston Martin Vulcan",
+      "publisher": "Wikipedia (English, wikitext via API)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

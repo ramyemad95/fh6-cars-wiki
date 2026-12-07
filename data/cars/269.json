@@ -1,0 +1,215 @@
+{
+  "id": 269,
+  "name": "Formula Drift #34 Toyota Supra MkIV",
+  "year": 1995,
+  "make": "Toyota",
+  "model": "Supra (JZA80)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real Formula Drift car: Dan 'Rad Dan' Burkett's #34 RAD Industries 1995 JZA80 Supra, built in his own shop. Started as a naturally-aspirated 5-speed Supra bought in 2014; twin-turbo 3.4 L 2JZ stroker."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Toyota 2JZ-GTE twin-turbo, 3.4 L stroker (BC 94 mm crank), RAD Industries-built",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Drive: '3.4 BC Stroker 2JZ Twin-turbo inline 6'."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "From 'inline 6'."
+    },
+    "displacement_cc": {
+      "value": 3314,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "D Sport spec sheet: 3314.38 cc (86.5 x 94.0 mm). The Drive calls it '3.4' (rounded)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BorgWarner 9280/9274 turbos; plus a 75-shot nitrous system."
+    },
+    "fuel_or_energy": {
+      "value": "Ignite Red race fuel (petrol)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol). Not stated in sources."
+    },
+    "power_hp": {
+      "value": 900,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Claimed 900 hp (The Drive, ~2018). D Sport measured 1,017 whp on a DynoJet at 34 psi (2021 article; wheel not crank figure, nitrous system fitted). Forza wiki cites 957 hp from a YouTube video that was not opened."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only redline stated: 7,850 rpm (D Sport)."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_lbft": {
+      "value": 800,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Claimed 800 lb-ft (The Drive); D Sport dyno: 855 lb-ft at the wheels."
+    },
+    "transmission": {
+      "value": "Samsonas RS90 5-speed sequential; ACT triple-disc clutch; Winters quick-change",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "weight_kg": {
+      "value": 1370,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 3,020 lb ('Vehicle Weight' on the D Sport spec sheet); weight bias 51/49 F/R; unspecified whether with driver/fuel"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race car; base is a 1995 JZA80 per D Sport spec sheet."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Burkett bought the base car in 2014 for $13,000: a naturally aspirated 5-speed Supra with 231,000 miles, which became the only Supra in Formula Drift.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The car dynoed 1,017 whp and 855 lb-ft at 34 psi with a 7,850 rpm redline (DynoJet), per D Sport.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Burkett built the engine himself at his shop, RAD Industries, which exists to fund his Formula Drift program.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power is close: in-game 1,035 hp / 920 lb-ft is above the claimed 900 hp / 800 lb-ft crank figure and near the measured 1,017 whp / 855 lb-ft. In-game 3.4 L I6 turbo and 2,849 lb vs the real 3.3-3.4 L twin-turbo 2JZ and 3,020 lb (game is ~170 lb lighter). Game drivetrain RWD not confirmed in opened sources. In-game 5 gears match the 5-speed sequential.",
+  "notes": "Season matching the in-game car not pinned down: the Forza wiki says 2020 season, which was not verified; sources opened span 2018 (The Drive) and 2021 (D Sport). Drivetrain and engine position left null (not stated in words in opened pages). Base-car specs not researched.",
+  "sources": [
+    {
+      "url": "https://dsportmag.com/the-cars/features/rad-dans-1017-whp-toyota-supra/",
+      "title": "Rad Dan's 1,017 WHP Toyota Supra (page 1 and spec sheet, page 2)",
+      "publisher": "DSPORT Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/watch-this/15341/the-rad-est-supra-in-formula-drift",
+      "title": "The RAD-est Supra in Formula Drift",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/accelerator/18491/take-a-look-at-a-formula-drift-toyota-supra-race-engine",
+      "title": "Take a Look At a Formula Drift Toyota Supra Race Engine",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

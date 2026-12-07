@@ -1,0 +1,234 @@
+{
+  "id": 105,
+  "name": "Chevrolet Corvette E-Ray",
+  "year": 2024,
+  "make": "Chevrolet",
+  "model": "Corvette E-Ray",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2024 model-year Corvette E-Ray, the C8-generation performance hybrid: Stingray-derived 6.2 L V8 driving the rear wheels plus an electric motor on the front axle (first all-wheel-drive Corvette). The game car is the production E-Ray, not a Forza-only variant."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L pushrod V8 (Stingray LT2-derived, 495 hp / 470 lb-ft) + 1 front AC electric motor (160 hp / 125 lb-ft)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D gives V8 and motor outputs; Wikipedia says the 6.2 L engine is reused from the Stingray (LT2)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "V-8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened for the E-Ray give 6.2 L only; exact cc not stated on any E-Ray source (Stingray LT2 record 108 has it)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes the Stingray engine that the E-Ray reuses as naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from C&D: direct-fuel-injected V-8 plus electric motor and lithium-ion battery."
+    },
+    "electric": {
+      "value": "1 front AC motor, 160 hp / 125 lb-ft; liquid-cooled lithium-ion battery pack of 1.1 kWh",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D: 1.1 kWh. Wikipedia: 1.9 kWh. Not stated on the Chevrolet page opened."
+    },
+    "power_hp": {
+      "value": 655,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "combined system output (495 hp V8 + 160 hp motor)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the combined system in sources opened"
+    },
+    "torque_nm": {
+      "value": 807,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 595 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 595,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "combined; C&D gives components 470 + 125 lb-ft"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch automatic (rear); front motor is direct-drive",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (electric front axle, no mechanical link to the rear)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Chevrolet calls it eAWD"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: mid-engine, front-motor"
+    },
+    "weight_kg": {
+      "value": 1798,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3965 lb curb weight (C&D)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h time in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Chevrolet claim and C&D tested figure agree"
+    },
+    "top_speed_kmh": {
+      "value": 295,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "claimed 183 mph (converted)"
+    },
+    "production_years": {
+      "value": "2024 model year onward",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Entered production as a 2024 model-year Corvette; end date not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count in sources opened"
+    },
+    "body_style": {
+      "value": "2-door targa-top coupe (convertible also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D: 2-door targa; Chevrolet lists coupe and convertible trims"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At launch Chevrolet called it the quickest Corvette ever made, and it was the first Corvette with all-wheel drive and the first performance hybrid.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Shuttle mode (up to 15 mph) and Stealth mode (all-electric up to 45 mph, roughly 4 miles of range) run the car without the V8.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "C&D measured 0-60 mph in 2.5 s and 10.6 s at 128 mph in the quarter mile, with a 3965 lb curb weight, roughly 300 lb more than the Z06.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 645 hp / 591 lb-ft vs real 655 hp / 595 lb-ft combined: slightly low. Drivetrain (AWD), mid engine and hybrid V8 match. Game weight 3890 lb vs 3965 lb curb (C&D). Game 0-60 2.321 s is quicker than the real 2.5 s.",
+  "notes": "Chevrolet page is a 2024 archive snapshot (price shown is for a later model year). Same-name check: only one E-Ray in the game (2024).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://www.chevrolet.com/performance/corvette/e-ray",
+      "title": "Corvette E-Ray performance hybrid (Chevrolet.com, archived)",
+      "publisher": "Chevrolet",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.caranddriver.com/reviews/a45484964/2024-chevrolet-corvette-e-ray-test/",
+      "title": "2024 Chevrolet Corvette E-Ray test",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "title": "Chevrolet Corvette (C8) - E-Ray section",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

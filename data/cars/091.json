@@ -1,0 +1,247 @@
+{
+  "id": 91,
+  "name": "BMW 850CSi",
+  "year": 1995,
+  "make": "BMW",
+  "model": "850CSi (E31)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The sportiest production E31 8 Series (S70B56 5.6 L V12 tuned by M GmbH), built Aug 1992 to late 1996, 1,510 units in total; it took over from the E31 M8 prototype, which was never built for sale."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "S70B56 5.6 L V12 (Bosch Motronic 1.7)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia E31 article; engine code also in Wikipedia"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW Classic: 'Twelve-cylinder V-engine'"
+    },
+    "displacement_cc": {
+      "value": 5576,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "AMS: '12-Zylinder-Saugmotor'"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated in an opened source (fuel injection and 'Saugmotor' only)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "power_hp": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 380 PS (BMW Classic: '280 kW/380 bhp', 280 kW = 380 PS; AMS 380 PS). Game's 372 hp not explained by any opened source"
+    },
+    "power_kw": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "power_rpm": {
+      "value": "5300",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 550 Nm @ 4,000 rpm; AMS and e31.net do not state torque"
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 550 Nm"
+    },
+    "transmission": {
+      "value": "6-speed manual (Getrag 560G)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; AMS also: six-speed"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RWD not stated in an opened source (Wikipedia excerpt opened only for the 850CSi section)"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated outright in opened sources"
+    },
+    "weight_kg": {
+      "value": 1865,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "unspecified type; AMS article on an RM Sotheby's auction car"
+    },
+    "zero_100_kmh_s": {
+      "value": 6.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "AMS: 6 seconds (rounded)"
+    },
+    "zero_60_mph_s": {
+      "value": 5.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Road & Track test as quoted by Wikipedia"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "electronically limited (AMS); BMW Classic 250 km/h / 155 mph"
+    },
+    "production_years": {
+      "value": "08/1992-11/1996",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "BMW Classic 08/1992-11/1996; e31.net 'August 1992 until October 1996'; Wikipedia 1992-96 Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\", not treated as authoritative on its own."
+    },
+    "units_built": {
+      "value": 1510,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "AMS and e31.net; BMW Classic says 'around 1,500'; 225 delivered to the USA (AMS and BMW Classic)"
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 1,510 were built from August 1992; about 225 went to the USA as new cars.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "It replaced the E31 M8 prototype as the range-topper: the M8 never went beyond prototype stage.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Europe-market cars had four-wheel steering (Active Rear Axle Kinematics, AHK) of up to 1.8 degrees.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Production ended in 1996 because the S70 could not meet new emission rules without major re-engineering.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 372 hp / 402 lb-ft / 5.6 L V12 / 6 gears: BMW's 380 PS converts to ~375 hp (in-game 372 not stated by any source), torque in-game 402 lb-ft is below Wikipedia's 550 Nm (406 lb-ft) by 4 lb-ft. Drivetrain RWD is plausible but was not confirmed by an opened source. In-game weight 4,240 lb (~1,923 kg) vs AMS 1,865 kg (and e31.net 'almost two tons').",
+  "notes": "Power relies on BMW Group Classic's '380 bhp' being the same as 380 PS (280 kW). BMW Group Classic's page is marked on-site as AI-generated content, so figures were cross-checked with auto motor und sport and Wikipedia. No separate US SAE rating found even though 225 cars were sold in the US. e31.net says production ended October 1996 in text but 11/1996 in its table. AMS and e31.net give 'almost two tons' / 1,865 kg weight.",
+  "sources": [
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-213-1.bmw-850csi.html",
+      "title": "BMW 850CSi",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/bmw-850-csi-e31/",
+      "title": "BMW 850 CSi: 12-Zylinder mit 380 PS",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_8_Series_(E31)",
+      "title": "BMW 8 Series (E31)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://www.e31.net/models.html",
+      "title": "The different models of the 8 series (E31)",
+      "publisher": "e31.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

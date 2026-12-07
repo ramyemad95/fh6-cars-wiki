@@ -1,0 +1,222 @@
+{
+  "id": 542,
+  "name": "Porsche Mission R",
+  "year": 2022,
+  "make": "Porsche",
+  "model": "Mission R",
+  "classification": {
+    "kind": "concept",
+    "is_real": true,
+    "real_world_note": "All-electric GT race-car concept study unveiled at IAA Mobility, 6 September 2021 (Porsche describes it as a study of what customer motorsport could look like in future). Wikipedia describes it as a preview of a potential all-electric GT racing car; specs below are Porsche's claimed figures and no production run is stated in the sources opened. The in-game car is the 2021 study (listed as 2022)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2 permanently excited synchronous electric motors (front and rear axle), direct stator oil cooling",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; no combustion engine."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "electric": {
+      "value": "2 motors; 82 kWh battery behind the driver; 900 V+ system; max charge 350 kW; 5-80% in ~15 min",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: total capacity 82 kWh, voltage more than 900 V, regen up to 800 kW. Wikipedia gives the same 82 kWh."
+    },
+    "power_hp": {
+      "value": 1073,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed qualifying-mode peak system output: more than 800 kW (1,088 PS); hp converted from 1,088 PS (x0.9863). Continuous race-mode output: 500 kW (680 PS), about 671 hp (converted; Wikipedia states 671 hp). Front motor up to 320 kW (435 PS) in race mode."
+    },
+    "power_kw": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'more than 800 kW' peak in qualifying mode (claimed); 500 kW continuous in race mode."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 1000,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'estimated stall torque' 1,000 N.m; not in Porsche's newsroom article opened. Estimate, not a Porsche-stated figure."
+    },
+    "torque_lbft": {
+      "value": 740,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 740 lb-ft for the estimated 1,000 N.m stall torque."
+    },
+    "transmission": {
+      "value": "Straight-toothed input gearbox per axle (identical front/rear) with mechanical limited-slip differentials",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Number of ratios not stated in the source."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "One motor per axle."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; battery sits behind the driver, motors on both axles."
+    },
+    "weight_kg": {
+      "value": 1500,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'around 1,500 kg' (Porsche, unspecified basis, claimed for the concept)."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.5,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed: 'less than 2.5 seconds' (Porsche); Wikipedia: 2.5 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed: 'more than 300 km/h'."
+    },
+    "production_years": {
+      "value": "2021 (unveiled 6 Sept 2021; concept study, not produced)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One concept study; no production run stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated as a body type; Porsche calls it an all-electric GT racing car study."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The battery can charge from 5 to 80 percent in about 15 minutes at up to 350 kW, using 900-volt technology.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Porsche says power stays constant over a race: direct oil cooling of the stator means no thermal de-rating, with 500 kW continuous in race mode.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Developed in roughly nine months by a team of 30, and the identical front/rear motors, gearboxes and inverters were meant to keep customer-racing costs down.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Porsche says its performance level is on a par with the 911 GT3 Cup.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match, with a choice of figure. In-game 671 hp equals the claimed continuous race-mode output (500 kW / 680 PS); Porsche's claimed qualifying peak is far higher (800+ kW, ~1,073 hp). In-game 741 lb-ft matches Wikipedia's estimated 740 lb-ft stall torque. In-game 3,307 lb equals Porsche's 'around 1,500 kg'. AWD and electric drive match. In-game 0-60 of 2.88 s is slower than the claimed sub-2.5 s 0-100 km/h.",
+  "notes": "A concept: all figures are Porsche's claims. In-game year 2022 vs real unveiling 2021. Wikipedia's API extract was used for the second source. Peak figure stored as power_hp; the game uses the continuous figure.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2021/motorsports/porsche-concept-study-motorsports-mission-r-all-electric-gt-racing-car-drive-world-premiere-iaa-mobility-25603.html",
+      "title": "Mission R: Innovative e-motors, high-end battery and 900 volts",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Mission_R",
+      "title": "Porsche Mission R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

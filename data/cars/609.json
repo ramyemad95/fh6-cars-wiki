@@ -1,0 +1,220 @@
+{
+  "id": 609,
+  "name": "Subaru Forester STi Version",
+  "year": 2005,
+  "make": "Subaru",
+  "model": "Forester STi Version (SG9)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "JDM-only second-generation (SG9) Forester STi Version, May 2005-Dec 2005 grade period. Not sold outside Japan."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ255 2.5 L DOHC 16-valve intercooled turbocharged flat-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "221616 lists EJ25 'flat-4 DOHC 16V intercooled turbo'; Wikipedia names the block EJ255 (not the WRX STI's EJ257)."
+    },
+    "engine_layout": {
+      "value": "F4 (flat-4 / boxer)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 2457,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged, intercooled",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: the turbo EJ255 requires premium fuel, 91 octane min (Forester article, US market statement)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, no electrification"
+    },
+    "power_hp": {
+      "value": 261.4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 265 PS x 0.9863 (Wikipedia also states 265 PS = 261 hp). 221616 and TCV both list 265 PS at 5600 rpm."
+    },
+    "power_kw": {
+      "value": 195,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "as listed"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 378,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "378.0 N-m as listed (38.5 kgf-m at 3600 rpm)"
+    },
+    "torque_lbft": {
+      "value": 279,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 378 N-m. Wikipedia text says 186 lb-ft which is inconsistent with 378 N-m and was not used."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "WRX STI-sourced 6-speed per Wikipedia"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — no opened page states the engine position (the earlier 'inferred' rested on general knowledge, not a sourced fact)."
+    },
+    "weight_kg": {
+      "value": 1500,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb weight; May 2005-Dec 2005 grade page and TCV both list 1500 kg (Feb 2004-Jan 2005 version listed 1490 kg)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 5.4 s 0-62 mph but attributes it to the 2006 model, so it is not used for the 2005 car"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 5.2 s but for the 2006 model; not used for the 2005 car"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 140 mph (230 km/h) for the 2006 model only; not used"
+    },
+    "production_years": {
+      "value": "2004-2007",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Wikipedia: launched 2004, Japan only; 221616 lists STi Version grades from Feb 2004 to Jan 2007"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "body_style": {
+      "value": "5-door compact wagon/crossover",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Subaru built the Forester STi for the Japanese market only; it took most of its running gear from the WRX STi, including its 6-speed manual gearbox and Brembo brakes (4-piston front, 2-piston rear).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Its EJ255 block is not the WRX STi's EJ257, but it shares the STI's better-breathing intake manifold, painted matt crinkle red, which gives more power than other EJ255 SG9 Foresters.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 261 hp matches 265 PS; 279 lb-ft matches 378 N-m; 2.5 L turbo, AWD, 6-speed and the 3307 lb (1500 kg) weight all match the JDM spec.",
+  "notes": "No manufacturer or press source reached; all values come from two catalogue databases (agreeing) plus Wikipedia, so single_source. Wikipedia 0-60/top-speed figures are for the 2006 model and were left out.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/forester/200202_200712/10027420/",
+      "title": "Forester SG9 STi Version (May 2005 - Dec 2005) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://www.tc-v.com/specifications/Subaru/Forester/STI%20VERSION_4WD_MT_2.5/28898/",
+      "title": "Subaru Forester STI VERSION 4WD MT 2.5 (2005)",
+      "publisher": "TCV Japanese Vehicle Specifications",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+      "title": "Subaru Forester (Forester STi section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

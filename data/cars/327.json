@@ -1,0 +1,233 @@
+{
+  "id": 327,
+  "name": "Jaguar XJ-S",
+  "year": 1990,
+  "make": "Jaguar",
+  "model": "XJ-S (Forza Edition)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The \"Forza Edition\" name and car are a Forza creation: a pre-tuned game variant with a widebody kit, race livery, LED headlights and a custom interior, not a real Jaguar model. The real base car is the 1990 Jaguar XJ-S, a production grand tourer of the HE V12 era; the specs below are for that stock car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.3 L HE V12, naturally aspirated, 3-speed automatic, rear-wheel drive (US-market 1990 XJS V12)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "carspecs.us lists a 5.30 L, 12-cylinder gas engine; Wikipedia calls the V12 of the HE era (1981-1991) a 5.3 L engine."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "displacement_cc": {
+      "value": 5343,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "From Auto-Data.net page for the 1991-1994 XJS 5.3 (the same 5.3 L V12 family); the 1990 page gives only 5.30 L (carspecs.us)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto-Data.net: naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "carspecs.us: \"gas\" engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 262,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "carspecs.us: 262 hp at 5,000 rpm for the 1990 XJS V12 (US). Wikipedia: HE launch power 295 hp (299 PS) or 263 hp in North America. Auto-Data.net lists 284 hp for 1991-1994 cars. Value is the US 1990 figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "carspecs.us."
+    },
+    "torque_nm": {
+      "value": 393,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 290 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at 3,000 rpm, carspecs.us."
+    },
+    "transmission": {
+      "value": "3-speed automatic (GM TH400)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: standard V12 used the 3-speed GM TH400 automatic. (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Front-engine is not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": 1821,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 4,015 lb curb weight (coupe, carspecs.us). Auto-Data.net gives 1,825 kg for 1991-94 coupes."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "zero_60_mph_s": {
+      "value": 6.96,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "carspecs.us figure (not a named magazine test). Auto-Data.net lists 8.2 s 0-62 mph for 1991-94 cars, so published times vary."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source for the 1990 standard car. Wikipedia gives 260 km/h (160 mph) for the XJR-S only; Auto-Data.net gives 237 km/h (147 mph) for 1991-94 coupes."
+    },
+    "production_years": {
+      "value": "1975-1996 (whole XJ-S run); HE era 1981-1991",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: September 1975 to April 1996."
+    },
+    "units_built": {
+      "value": 115413,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Whole 1975-1996 run (Wikipedia infobox). HE era 1981-1991: 73,207."
+    },
+    "body_style": {
+      "value": "2-door coupe (convertible also offered)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "carspecs.us lists the coupe; Wikipedia: HE-era bodies were coupe, targa (1983-1988) and full convertible (from 1988)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The XJ-S ran from September 1975 to April 1996, 115,413 built in all, and was superseded by the XK8.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 5.3 L V12 was used with a 3-speed GM automatic gearbox; the full convertible arrived in 1988, replacing the XJ-SC targa (5,013 built).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "TWR won the 1984 European Touring Car Championship drivers' title and the Spa 24 Hours with XJ-S cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1988-1993 XJR-S (5.3 L at first, 6.0 L from Sept 1989, 333 PS) was a TWR-developed performance version.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game Forza Edition: 607 hp / 666 lb-ft, 5.3 L V12 NA, front engine, RWD, 3 gears, 2,767 lb, PI 750. Real stock car (US 1990): 262 hp / 290 lb-ft, 3-speed auto, RWD, 4,015 lb. Layout, displacement, drivetrain and gear count match the stock car, but output is more than double and the weight about 1,250 lb lower: the game car is a tuned build (S1 750 preset); the in-game wiki text does not say it is an engine swap.",
+  "notes": "Real values duplicate record 328 (same base car). Real-world power sources conflict (262-295 hp by market/year). Weight in-game 2,767 lb vs real 4,015 lb reflects the game tuning.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJ-S",
+      "title": "Jaguar XJ-S",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carspecs.us/cars/1990/jaguar/xj-series/34673",
+      "title": "1990 Jaguar XJS Coupe (5.3L V12 auto) specs",
+      "publisher": "carspecs.us",
+      "type": "database"
+    },
+    {
+      "url": "https://www.auto-data.net/en/jaguar-xjs-coupe-5.3-284hp-227",
+      "title": "Jaguar XJS Coupe 5.3 (284 Hp) 1991-1994",
+      "publisher": "Auto-Data.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

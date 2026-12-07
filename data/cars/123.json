@@ -1,0 +1,223 @@
+{
+  "id": 123,
+  "name": "Chevrolet El Camino Super Sport 454",
+  "year": 1970,
+  "make": "Chevrolet",
+  "model": "El Camino SS 454",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "1970 El Camino with the SS 454 package and LS6 454 cu in V8, a very small subset of El Caminos (about 500 to 585 by differing estimates)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "LS6 454 cu in (7.4 L) V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, plus Barn Finds and Sports Car Market for the LS6 name."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 7400,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "nominal 7.4 L (454 cu in)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Described as 454 V8 with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "V8 gasoline; not stated explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "gross rating; Sports Car Market notes some call it conservative."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 678,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 678 N m"
+    },
+    "torque_lbft": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "4-speed manual (Muncie M22); TH400 automatic also available",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Barn Finds and SCM: M22 only four-speed behind LS6; SCM: TH400 optional. Game lists 4 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: front engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: front engine"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 in opened sources; Wikipedia gives 13-second quarter mile (uncited)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1970 model year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 585,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Barn Finds: 'about 585' LS6 El Caminos, records lost; Sports Car Market: approximately 500. 47,707 El Caminos of all kinds built for 1970 (Wikipedia)."
+    },
+    "body_style": {
+      "value": "coupe utility (pickup)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "LS6 454 was Chevrolet's most powerful engine of the time, rated 450 hp and 500 lb-ft, installed in only a select few El Caminos.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The M22 'Rock Crusher' was the only four-speed manual Chevrolet fitted behind the LS6.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The 1970 SS 396 actually displaced 402 cu in though badges read 396.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on engine: in-game 450 hp / 500 lb-ft and RWD equal the LS6 ratings (gross hp). Real LS6 weight not found; in-game 3,820 lb unverified.",
+  "notes": "Weight and top speed null: no opened source. Production count conflicts. The in-game name is 'SS 454' package; Wikipedia says the LS6 was a 'select few' option.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_El_Camino",
+      "title": "Chevrolet El Camino",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://barnfinds.com/1970-chevrolet-el-camino-ss-454-ls6",
+      "title": "LS6 4-Speed! 1970 Chevrolet El Camino SS 454",
+      "publisher": "Barn Finds",
+      "type": "press"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/?p=768023",
+      "title": "SCM Analysis: 1970 El Camino SS 454 LS6",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

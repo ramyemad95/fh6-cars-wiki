@@ -1,0 +1,232 @@
+{
+  "id": 428,
+  "name": "McLaren F1 GT",
+  "year": 1997,
+  "make": "McLaren",
+  "model": "F1 GT",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real: the road-going homologation special built so the long-tail 1997 F1 GTR racer's extended bodywork could meet GT1 rules. Wikipedia: 3 produced (2 production cars and 1 development prototype). Not to be confused with the GTR racing car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S70/2 6.1 L naturally aspirated 60° V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GT uses same engine as standard F1 per both sources"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "stated as V8/V12/V6 layout"
+    },
+    "displacement_cc": {
+      "value": 6064,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard F1 engine; GT same"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 618,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "618 hp (627 PS) at 7,400 rpm is the standard F1 figure (Wikipedia, ultimatecarpage 618 bhp); GT-specific output not stated, same engine. supercarnostalgia prints '627bhp at 7500rpm', apparently the PS figure."
+    },
+    "power_kw": {
+      "value": 461,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard F1"
+    },
+    "power_rpm": {
+      "value": 7400,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard F1"
+    },
+    "torque_nm": {
+      "value": 650,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard F1"
+    },
+    "torque_lbft": {
+      "value": 479,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "standard F1 engine"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard F1; GT not separately stated"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1120,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 1,120 kg (2,469 lb); supercarnostalgia says 'reputedly'; unspecified type"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says 'over 240 mph' (uncited); supercarnostalgia estimates ~225 mph; none measured"
+    },
+    "production_years": {
+      "value": "1997",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 3,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 3 (2 production + 1 prototype); supercarnostalgia: 3 incl. prototype followed by two customer cars; agree"
+    },
+    "body_style": {
+      "value": "2-door coupé (long-tail bodywork)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A homologation special: McLaren needed to build only one road car to homologate the longer, wider 1997 GTR bodywork.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Bodywork added 641 mm of length over a standard F1.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Only three were built (two production cars plus a prototype).",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 618 hp / 480 lb-ft / 2,469 lb / RWD / mid V12 NA match the real standard-engine figures (618 hp; 1,120 kg = 2,469 lb per Wikipedia). Game's top speed 225 mph is close to supercarnostalgia's estimate, not a measured value.",
+  "notes": "Game lists the F1 at 627 hp (the PS figure) and the F1 GT at 618 hp. Power for GT inferred from shared engine. 0-60/0-100 not found for the GT; standard F1 0-60 is 3.2 s per ultimatecarpage.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "title": "McLaren F1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/mclaren-f1-gt",
+      "title": "Final Fight - a Historical & Technical Appraisal of the McLaren F1 GT",
+      "publisher": "Supercar Nostalgia",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/349/McLaren-F1.html",
+      "title": "McLaren F1 specs",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

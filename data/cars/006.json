@@ -1,0 +1,266 @@
+{
+  "id": 6,
+  "name": "Acura NSX Type S",
+  "year": 2022,
+  "make": "Acura",
+  "model": "NSX Type S",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Final, limited-run version of the second-generation (NC1) NSX for model year 2022: 350 units worldwide, 300 of them for the US. Every 2022 NSX built at the Performance Manufacturing Center in Marysville, Ohio was a Type S."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L twin-turbo DOHC 75-degree V6 (JNC1) + 3 electric motors (Sport Hybrid SH-AWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Engine code JNC1 from Wikipedia; rest from Acura."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3493,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Acura spec table: 3.5 L / 3,493 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Acura: twin-turbo V6 and hybrid powertrain; lithium-ion hybrid battery."
+    },
+    "electric": {
+      "value": "2 front motors (Twin Motor Unit, 36 hp / 54 lb-ft each) + 1 rear direct-drive motor (47 hp / 109 lb-ft); lithium-ion battery",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Battery capacity in kWh not stated in the sources opened; Acura says usable capacity is 20% higher than the 2021 NSX."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Combined system output, SAE net. Engine alone: 520 hp. Wikipedia's text gives 602 hp / 610 PS; Acura says 600."
+    },
+    "power_kw": {
+      "value": 447,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 600 hp (x0.7457); Acura does not quote kW for the combined output"
+    },
+    "power_rpm": {
+      "value": "6500-6850",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Petrol engine only (520 hp @ 6500-6850 rpm); no rpm is given for the combined 600 hp."
+    },
+    "torque_nm": {
+      "value": 667,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 492 lb-ft (combined)"
+    },
+    "torque_lbft": {
+      "value": 492,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Combined system torque. Engine alone: 443 lb-ft @ 2300-6000 rpm."
+    },
+    "transmission": {
+      "value": "9-speed dual-clutch (DCT); front motors direct-drive",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Sport Hybrid Super Handling All-Wheel Drive (SH-AWD)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mid-mounted, longitudinal."
+    },
+    "weight_kg": {
+      "value": 1770,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb; converted from 3,903 lb (Acura, with Lightweight Package). Standard car: 3,960 lb (Acura). C/D measured its test car (with Lightweight Package) at 3,898 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver test (1-ft rollout omitted). Acura claims 'under 3.0 seconds'."
+    },
+    "top_speed_kmh": {
+      "value": 307,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from Acura's 191 mph maximum speed; Wikipedia gives 307 km/h, electronically limited."
+    },
+    "production_years": {
+      "value": "2022 (model year)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia lists production as 2022 for the Type S; revealed August 2021."
+    },
+    "units_built": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Worldwide: 300 for the US, 15 for Canada (Acura); 30 for Japan (Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "C/D: 2-passenger, 2-door coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Uses turbochargers from the NSX GT3 Evo race car, raising peak boost from 15.2 to 16.1 psi; new injectors flow 25% more fuel.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Only 350 were built: 300 for the US, 15 for Canada and 30 for Japan.",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "VIN #001 sold for US$1.1 million at Mecum's Monterey auction in August 2021, to Rick Hendrick, who had also bought the first production NSX.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Car and Driver reported that only 2,548 second-generation NSXs sold worldwide in five years before the Type S closed out production.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 600 hp / 492 lb-ft equals Acura's combined output; AWD, 9-speed DCT, mid engine and 42% front weight (Acura: 42/58) all match. In-game 3,903 lb equals Acura's curb weight with the Lightweight Package (the standard car is 3,960 lb).",
+  "notes": "US-market spec chosen: the in-game car is the Acura-badged, US-built Type S. Honda Canada's release gives the same powertrain figures. The Car and Driver and Acura newsroom pages were opened with curl, because WebFetch could not reach them.",
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/2022-acura-nsx-revealed-at-monterey-car-week",
+      "title": "Acura Debuts Limited Production 600hp NSX Type S at Monterey Car Week",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/20211025005729/https://www.hondanews.ca/en/acura/press-release/Acura-Debuts-Limited-Production-600hp-NSX-Type-S-at-Monterey-Car-Week-",
+      "title": "Acura Debuts Limited Production 600hp NSX Type S at Monterey Car Week (Canada, archived)",
+      "publisher": "Honda Canada / Acura (hondanews.ca)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a39862681/2022-acura-nsx-type-s-by-the-numbers/",
+      "title": "Tested: 2022 Acura NSX Type S Bids a 600-HP Farewell",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX_(second_generation)",
+      "title": "Honda NSX (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

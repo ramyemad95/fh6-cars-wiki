@@ -1,0 +1,251 @@
+{
+  "id": 129,
+  "name": "Chevrolet Impala Super Sport 409",
+  "year": 1964,
+  "make": "Chevrolet",
+  "model": "Impala Super Sport 409",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1964 Impala Super Sport with the top 409 option: dual four-barrel 425 hp (the in-game 425 hp figure matches this, not the 340 or 400 hp versions)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "409 cu in (6.7 L) W-series 'Turbo-Fire' V8, RPO 587 (L80), 11:1 compression, solid lifters, two Carter AFB 4-barrels",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Bore x stroke 4.3125 x 3.50 in (Over-Drive); 348-409.com: L-80 is the L-31 with dual AFB carburetion. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 6700,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 409 cu in (6.7 L); converted/rounded"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from carburetors (two Carter AFB) and no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from carburetor fuelling."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric component."
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Gross, at 6,000 rpm; dual-quad L80 (the 400 hp L31 was the single-carb 409). [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 317 kW"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "torque_nm": {
+      "value": 576,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 576 N-m"
+    },
+    "torque_lbft": {
+      "value": 425,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4,200 rpm [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Over-Drive lists a 4-speed manual for the 340/400/425 hp 409s (option); standard gearbox for the 425 hp engine not stated. In-game car has 4 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout for the Impala."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "348-409.com lists 3,295 lb for the 8-cyl Impala SS sport coupe, but the basis (curb vs shipping) is not given and conflicts with the in-game 3,877 lb, so not recorded."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": "1964 model year; SS became its own series that year",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree on SS counts: 348-409.com 97,753 V8 SS coupes and 81,897 convertibles (footnote says that includes sixes); Over-Drive says 81,897 shared by both and 'about 18,000' SS convertibles, 'approximately 165,000' SS coupes (typo). 425 hp count not found."
+    },
+    "body_style": {
+      "value": "2-door hardtop Sport Coupe or Convertible Coupe",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Over-Drive: SS available only as Sport Coupe and Convertible. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 1964 the Impala Super Sport became its own series instead of an option package.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "Chevrolet built 8,684 409-cid engines in 1964, the majority going into Super Sports (RM Sotheby's lot text).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Beach Boys' hit single 409 refers to this engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The dual-quad 409 is 425 hp at 6,000 rpm, with 425 lb-ft at 4,200 rpm and 11:1 compression.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 425 hp / 425 lb-ft, 6.7 L V8, front engine, RWD, 4-speed equal the L80 425 hp figures. In-game weight (3,877 lb) not verified.",
+  "notes": "Gross ratings. Wikipedia 1964 text says the 409 was 'dual four-barrel' 425 bhp at 6,000 rpm. The Hagerty and other results from searches were not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Impala",
+      "title": "Chevrolet Impala",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2022/08/02/1964-chevrolet-full-size-cars",
+      "title": "1964 Chevrolet Full Size Cars Fact Sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af13/lots/r135-1964-chevrolet-impala-ss",
+      "title": "1964 Chevrolet Impala SS",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_big-block_engine",
+      "title": "Chevrolet big-block engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.348-409.com/1964factpage.html",
+      "title": "1964 Chevrolet Facts",
+      "publisher": "348-409.com",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

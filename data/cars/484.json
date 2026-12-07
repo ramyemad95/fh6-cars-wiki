@@ -1,0 +1,213 @@
+{
+  "id": 484,
+  "name": "Nissan Fairlady Z",
+  "year": 2003,
+  "make": "Nissan",
+  "model": "Fairlady Z (Z33)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Z33 generation (sold as 350Z overseas, Fairlady Z in Japan), 2003. The market is ambiguous: the game's 287 hp / 273 lb-ft match the US 350Z; this record researches the Japanese-domestic Fairlady Z (280 PS) as requested and notes the US figures."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VQ35DE 3.5 L V6, 4-valve DOHC",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 3,498 cc, naturally aspirated VQ35DE like the coupe models (Heritage page text; its spec table prints VQ35HR, apparently a typo)."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3498,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage: 3,498 cc (roadster page; same engine as coupe per its text)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage: 'naturally aspirated VQ35DE'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Conventional VQ35 V6 gasoline engine; no alternative fuel mentioned."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no electrification."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 280 PS (206 kW), Japan JIS net, per Nissan's Heritage page for the 2003 Fairlady Z Roadster (the coupe uses the same engine per the same text). The US 350Z was 287 hp (291 PS) per Wikipedia."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 206 kW (280 ps) @ 6,200 rpm"
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 363,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 363 N·m (37.0 kgf·m) @ 4,800 rpm"
+    },
+    "torque_lbft": {
+      "value": 268,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 363 N·m"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "JDM 2003 transmission options not stated in the sources opened (Wikipedia lists 6-speed manual and 5-speed automatic for the 350Z range)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front mid-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front mid-engine layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan's 1,635 kg is for the (show-car) roadster; Wikipedia gives a 350Z coupe range 1,414-1,634 kg. No JDM coupe figure picked."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": "2002-2008 (coupe); roadster 2003-2008",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production total found."
+    },
+    "body_style": {
+      "value": "2-door coupe (hatchback)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 2-door hatchback coupe / 2-door roadster."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 350Z was unveiled at the 2001 Tokyo Motor Show as a pre-production model and released in Japan in July 2002 as the Fairlady Z.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Nissan's Heritage Collection notes the Z33 arrived two years after the Z32 was discontinued in 2000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Z33 roadster, added in 2003, uses a traditional electrically operated soft top that opens in about 20 seconds.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 287 hp / 273 lb-ft matches the US-market 350Z (287 hp / 274 lb-ft per Wikipedia), not the JDM Fairlady Z (280 PS = 276 hp, 363 N·m = 268 lb-ft). RWD, front engine and V6 match.",
+  "notes": "Fairlady Z (JDM) per assignment. Power is single_source because the manufacturer page is for the roadster and describes the coupe engine only in text; JIS vs SAE ratings differ.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/383_fairlady_z_roadster.html",
+      "title": "Nissan Fairlady Z Roadster (2003: HZ33)",
+      "publisher": "Nissan Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "title": "Nissan 350Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

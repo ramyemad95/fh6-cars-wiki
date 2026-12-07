@@ -1,0 +1,254 @@
+{
+  "id": 193,
+  "name": "Ferrari F50",
+  "year": 1995,
+  "make": "Ferrari",
+  "model": "F50",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Ferrari's flagship road supercar of 1995-1997, built in a run of 349 (Wikipedia, RM Sotheby's, Supercars.net) to celebrate Ferrari's 50th anniversary; the engine derives from the 1990 Ferrari 641 Formula One V12. This is the road car, not the F50 GT race derivative (separate record)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.7 L (4,698.5 cc) naturally aspirated 65-degree V12, Tipo F130B, DOHC, 5 valves per cylinder",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia and Supercars.net agree; both derive it from the 1990 Formula 1 V12."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V12"
+    },
+    "displacement_cc": {
+      "value": 4698,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 4,698.50 cc; Supercars.net 4,698 cc; RM Sotheby's says 4.7 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia's description of a naturally aspirated Ferrari V12 sports car with no mention of other fuel; no source states 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric component."
+    },
+    "power_hp": {
+      "value": 513,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 520 PS (513 hp, 382 kW) at 8,500 rpm. RM Sotheby's states 512 hp; Supercars.net states '520 hp / 512 PS' (unit labelling inconsistent). Ferrari quotes 520 CV; 513 is mechanical hp (520 x 0.9863)."
+    },
+    "power_kw": {
+      "value": 382,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 382 kW."
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia and Supercars.net: at 8,500 rpm."
+    },
+    "torque_nm": {
+      "value": 471,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 471 N.m at 6,500 rpm; Supercars.net 470 N.m."
+    },
+    "torque_lbft": {
+      "value": 347,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 6,500 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM Sotheby's: six-speed manual with limited-slip differential."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: rear-wheel drive; Supercars.net: six-speed manual, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1230,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia labels 1,230 kg (2,712 lb) as curb weight; Supercars.net says 1,230 kg dry and 1,380 kg curb; RM Sotheby's says 'just over 3,000 lb unladen'. Weight type therefore uncertain; 1,230 kg is most likely a dry figure."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia and Supercars.net both give 3.8 s (claimed/quoted, not an independent test). Also 0-100 mph 8.5 s (Wikipedia) vs 9.2 s (Supercars.net)."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed. Wikipedia 325 km/h (202 mph, labelled claimed); RM Sotheby's 202 mph."
+    },
+    "production_years": {
+      "value": "1995-1997",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: last car July 1997. RM Sotheby's states only that its example was completed Feb 1996."
+    },
+    "units_built": {
+      "value": 349,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM Sotheby's: 349 built, 55 for the US."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat targa-top coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its V12 was developed from the 3.5 L V12 of the 1990 Ferrari 641 F1 car, and the engine was first used in the 1994 Ferrari 333 SP sports prototype.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 349 were built; 55 of them were delivered new to the US.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "RM Sotheby's reports it was about four seconds faster around Fiorano than the F40, and quotes Luca di Montezemolo calling it the first and last Formula 1 car with two seats.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "No power steering, power-assisted brakes, ABS or electronic aids.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 513 hp / 347 lb-ft matches Wikipedia's 513 hp / 347 lb-ft; RWD, mid engine, 6-speed, 4.7 L V12 match. In-game 2,976 lb (about 1,350 kg) lies between the 1,230 kg figure and the 1,380 kg curb figure given by Supercars.net, closer to the latter. In-game 202 mph top speed equals the claimed figure.",
+  "notes": "Ferrari's own page could not be opened (ferrari.com returned 403), so no manufacturer source; confidence is capped accordingly. Supercars.net is an enthusiast site, typed 'other'.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F50",
+      "title": "Ferrari F50",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo21/lots/r0065-1995-ferrari-f50/",
+      "title": "1995 Ferrari F50 (chassis 104262)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1995-ferrari-f50/",
+      "title": "1995 Ferrari F50",
+      "publisher": "Supercars.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,239 @@
+{
+  "id": 213,
+  "name": "Ford Focus ST",
+  "year": 2022,
+  "make": "Ford",
+  "model": "Focus ST",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (Mk4, C519) Focus ST petrol hatchback as sold in Europe after the 2022 facelift. It was never sold in North America."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L EcoBoost turbocharged inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2261,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo spec table"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid system on the ST)"
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "UK 'bhp' figure 276 = converted from 280 PS (Wikipedia, 280 PS)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no kW figure in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no rpm figure in sources opened"
+    },
+    "torque_nm": {
+      "value": 420,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Auto Express 420 Nm on overboost; evo gives 310 lb ft, which is the same figure converted"
+    },
+    "torque_lbft": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo 310 lb ft; Auto Express 420 Nm"
+    },
+    "transmission": {
+      "value": "6-speed manual (7-speed automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "with electronically controlled limited-slip differential (eLSD)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the generation: front-engine, front-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 1433,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "kerb weight, hatchback (evo); estate 1,468 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only 0-62 mph claim found (5.7 s); see zero_60 note"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sources give 0-62 mph (5.7 s, claimed, evo and Auto Express); no 0-60 mph figure"
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 155 mph"
+    },
+    "production_years": {
+      "value": "mid-2019 launch (Focus production in Europe ended November 2025)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2022 facelift added SYNC 4 touchscreen and Ford Performance seats (Auto Express)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "body_style": {
+      "value": "5-door hatchback (estate also offered)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo lists hatchback and estate kerb weights"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Focus ST EcoBoost was the first front-wheel-drive Ford with an electronic limited-slip differential (eLSD).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 2022 update changed the tech, not the engine: a 13.2-inch SYNC 4 screen with wireless Apple CarPlay/Android Auto and Ford Performance sports seats replaced the earlier Recaro seats.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Its 2.3 L EcoBoost was chosen over the 2.0 L engines of rivals like the Hyundai i30 N; Auto Express links the extra capacity to its strong torque.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 276 hp equals the 280 PS / 276 bhp rating; 310 lb-ft equals 420 Nm; FWD, I4 2.3 L turbo and 6-speed all match. In-game 3,168 lb (1,437 kg) is close to evo's 1,433 kg hatchback kerb weight.",
+  "notes": "European-market 2.3 EcoBoost hatchback chosen. No manufacturer source could be opened (Ford media pages redirect/deny). Auto Express page opened with WebFetch; evo spec page likewise. Wikipedia gives 280 PS only. Acceleration figures are 0-62 mph claims, not 0-60.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(fourth_generation)",
+      "title": "Ford Focus (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/focus/st/engine-gearbox-and-technical-specs",
+      "title": "Ford Focus ST engine, gearbox and technical specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ford/focus/358457/new-ford-focus-st-2022-review",
+      "title": "New Ford Focus ST 2022 review",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

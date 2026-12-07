@@ -1,0 +1,240 @@
+{
+  "id": 646,
+  "name": "Toyota Chaser GT Twin Turbo",
+  "year": 1991,
+  "make": "Toyota",
+  "model": "Chaser GT Twin Turbo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real JDM car: the GT Twin Turbo of the fourth-generation (X80, JZX81) Chaser after its August 1990 facelift. The game's 1JZ-GTE matches the post-Aug-1990 JZX81, not the earlier 1G-GTE GX81 (210 PS)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1JZ-GTE 2.5 L parallel twin-turbo inline-6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Toyota: 1JZ-GTE replaced the 2.0 L units in Aug 1990; 'twin-turbo' per Toyota 75 Years page"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: straight-six / 1JZ"
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2491,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo (parallel)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Toyota 75 Years: 'twin-turbo 1JZ-GTE'; Wikipedia: parallel twin CT12A turbos"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated explicitly in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid/electric system)"
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 280 PS (206 kW) at 6200 rpm"
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 362.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "37.0 kgf·m at 4800 rpm as printed by Toyota; Wikipedia gives 363 N·m at 4800 rpm"
+    },
+    "torque_lbft": {
+      "value": 267.6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 362.8 N·m"
+    },
+    "transmission": {
+      "value": "4-speed ECT-S automatic with 2-way overdrive (this catalogue entry)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "only the automatic entry was opened; manual availability not checked"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Toyota lists FR"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from Toyota's 'FR' drivetrain code"
+    },
+    "weight_kg": {
+      "value": 1540,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb mass, 4-speed automatic"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found (Japanese 180 km/h limiter not checked in any opened source)"
+    },
+    "production_years": {
+      "value": "1990-1992",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "1JZ-GTE GT Twin Turbo on sale Aug 1990 - Oct 1992 per Toyota catalogue listing; the X80 generation ran 1988-1992"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production figure for this trim in sources opened"
+    },
+    "body_style": {
+      "value": "4-door pillared hardtop",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Toyota 75 Years: only available body type was a 4-door hardtop"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The August 1990 update swapped the 2.0 L 1G-GTE (210 PS) for the new 2.5 L 1JZ-GTE rated 280 PS, making it the most powerful engine across the Chaser, Mark II and Cresta trio.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "280 PS was the maximum horsepower allowed under Japanese regulations at the time.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The GT Twin Turbo shared its rear double-wishbone suspension with the Soarer and had a limited-slip differential; Supra A70 bucket seats were offered only on GT Twin Turbo cars.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 276 hp / 267 lb-ft / RWD / 4-speed / I6 twin-turbo match Toyota's 280 PS (276 hp converted) and 362.8 N·m (267.6 lb-ft converted). In-game weight 3395 lb = 1540 kg matches Toyota's curb mass. In-game year 1991 fits the post-Aug-1990 JZX81.",
+  "notes": "Toyota catalogue entry (E-JZX81, Aug 1990). Toyota's 75 Years page (archived 2023) names the 1JZ-GTE and 280 PS in text but its spec table shows the original 1988 GX81 (1G-GTE, 210 PS); it is not used for the 1991 car's table values. Wikipedia and Toyota agree on 280 PS / ~363 N·m at 4800 rpm. Forza's official text calls the torque 268 lb-ft, consistent with conversion. Source 4 is the catalogue listing page giving the Aug 1990-Oct 1992 sale period.",
+  "sources": [
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CHASER/199008/1001290/",
+      "title": "Chaser GT Twin Turbo (Aug 1990 - Oct 1992) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Chaser",
+      "title": "Toyota Chaser - Fourth generation (X80)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20231204011255/https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html",
+      "title": "75 Years of Toyota - Chaser Hardtop, 4th generation",
+      "publisher": "Toyota Motor Corporation (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_JZ_engine",
+      "title": "Toyota JZ engine - 1JZ-GTE",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CHASER/",
+      "title": "Chaser (Toyota) vehicle information, catalogue index",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

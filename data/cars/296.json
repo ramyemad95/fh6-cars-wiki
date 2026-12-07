@@ -1,0 +1,264 @@
+{
+  "id": 296,
+  "name": "Honda Civic Type R",
+  "year": 2004,
+  "make": "Honda",
+  "model": "Civic Type R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (EP3, 7th-gen Civic) Type R, Japan-spec K20A version (215 PS, helical LSD), built in Swindon UK for Japan. Not the 200 PS European-spec car. Game year 2004 corresponds to the facelifted EP3."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L K20A DOHC i-VTEC inline-4 (Japan-spec, 215 PS)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: 2.0-liter DOHC i-VTEC; engine code K20A (JDM) vs K20A2 (Europe) from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: I4; evo lists in-line 4-cyl for the UK-spec car (same engine family)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "From 'I4' / 'in-line 4-cyl'."
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Carfolio (Japan-spec) 1998 cc; evo gives 1998cc for the UK-spec car."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Carfolio: naturally aspirated petrol."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Carfolio: naturally aspirated petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV; not applicable."
+    },
+    "power_hp": {
+      "value": 212,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 215 PS (Honda). Wikipedia gives 215 PS (212.1 hp). The Europe-spec K20A2 is 200 PS - not this car."
+    },
+    "power_kw": {
+      "value": 158,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: 158 kW (215 PS)."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Carfolio, JIS net; Honda's release opened gives no rpm."
+    },
+    "torque_nm": {
+      "value": 202,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda: 202 N-m (20.6 kgm); carfolio gives it at 7000 rpm."
+    },
+    "torque_lbft": {
+      "value": 149,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from Honda's 202 N-m; carfolio also lists 149 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed manual (close-ratio) with torque-responsive helical limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: Type R drivetrain is front-engine, front-wheel drive; evo: six-speed manual, front-wheel drive (UK-spec; same layout)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia 'front-engine, front-wheel drive (FF layout)'; carfolio: engine located in the front."
+    },
+    "weight_kg": {
+      "value": 1190,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "curb. Carfolio (Japan-spec) 1190 kg; Wikipedia range 1,190-1,205 kg; FastestLaps (Japan-spec) 1210 kg; evo gives 1204 kg for the UK-spec car."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.4,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "FastestLaps, Japan-spec; source of the figure not stated."
+    },
+    "zero_60_mph_s": {
+      "value": 5.8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim as reported by Wikipedia (JDM, both pre- and post-facelift); EU car 6.4-6.5 s."
+    },
+    "top_speed_kmh": {
+      "value": 227,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim as reported by Wikipedia (JDM); FastestLaps lists 242 km/h."
+    },
+    "production_years": {
+      "value": "2001-2005 (EP3 overall); Japan sales began 6 Dec 2001",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: Japanese sales start 6 Dec 2001; Wikipedia: production 2001-2005. Facelift 2003 (Europe) / Jan 2004 per Wikipedia 'Facelift 2003-2005'."
+    },
+    "units_built": {
+      "value": 1464,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Japan received 1,464 units (Europe 24,334; 25,798 total)."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda built the Japan-market Civic Type R in England (Honda UK plant) for export to Japan, which Honda called a first for the company.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: Japan got 1,464 of the 25,798 EP3s built; Europe got 24,334.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Japan-spec K20A made 215 PS vs 200 PS (K20A2) in Europe, and Japan cars had the helical limited-slip differential and red Recaro seats; Honda's 2001 release lists the helical LSD.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 212 hp equals the Japan-spec 215 PS (212 hp, Honda); 149 lb-ft equals Honda's 202 N-m converted; FWD matches. In-game 2,624 lb equals the 1,190 kg curb figure (Carfolio / low end of Wikipedia's range). The in-game car is the Japan-spec EP3 (not the 200 PS European car).",
+  "notes": "Honda's global release opened is the 2001 launch (pre-facelift); Wikipedia lists the same K20A 215 PS for the model and the facelift changed steering, suspension, lights and a lighter clutch/flywheel, so the 2004 car is assumed to keep it, but no 2004 facelift Honda Japan release was opened (honda.co.jp returned 403). Europe-spec comparison: Honda Europe 2004 release gives 200 PS at 7,400 rpm, 196 Nm; evo gives 197 bhp, 1,204 kg, 0-62 mph 6.6 s for the UK car - not used for this record.",
+  "sources": [
+    {
+      "url": "https://global.honda/en/newsroom/news/2001/4011018c-civic-eng.html",
+      "title": "Honda Announces a Full Model Change for the Civic TYPE R",
+      "publisher": "Honda Motor Co. (global newsroom, 18 Oct 2001)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carfolio.com/honda-civic-type-r-dangan-88627",
+      "title": "2001 Civic Type R LA-EP3 (Japan-market) specifications",
+      "publisher": "Carfolio",
+      "type": "database"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic-type-r/6254/honda-civic-type-r-ep3-review-history-and-specs",
+      "title": "Used Honda Civic Type R (EP3, 2001 - 2005) review, specs and buying guide",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://fastestlaps.com/models/honda-civic-type-r-ep3",
+      "title": "Honda Civic Type R EP3 Japanese spec",
+      "publisher": "FastestLaps",
+      "type": "database"
+    },
+    {
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/34269/civic-04-3-door-type-r-2004",
+      "title": "Civic 04 - 3 door Type R 2004",
+      "publisher": "Honda Motor Europe",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

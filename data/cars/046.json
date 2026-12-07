@@ -1,0 +1,252 @@
+{
+  "id": 46,
+  "name": "Audi RS 6 Avant",
+  "year": 2015,
+  "make": "Audi",
+  "model": "RS 6 Avant (C7)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation (C7, Typ 4G) RS 6 Avant, standard 560 PS version (the 605 PS 'performance' came later). Avant only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L TFSI twin-turbo V8 with cylinder on demand",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3993,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia wikitext; Audi and GTspirit say '4.0 TFSI' / four liters only."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: petrol."
+    },
+    "electric": {
+      "value": "none (not a hybrid)",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Neither source describes any electric assistance for the C7; Audi names the 48 V mild hybrid as new with the C8 ('first time in its history')."
+    },
+    "power_hp": {
+      "value": 552,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 560 PS (GTspirit's reprint of Audi's release says '560hp', which is the PS figure; Wikipedia gives 412 kW; Audi's history release says 20 PS less than the 580 PS C6). Standard RS 6 Avant, not the 605 PS 'performance'."
+    },
+    "power_kw": {
+      "value": 412,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "5700-6700",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "GTspirit/Audi release text; Wikipedia gives 5700-6600."
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Constant 1,750-5,500 rpm per Audi release text."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 700 Nm."
+    },
+    "transmission": {
+      "value": "8-speed tiptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "quattro permanent all-wheel drive with self-locking centre differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine layout; Audi says the engine sits about 15 cm further back than in the C6 (front axle carries 55% of mass)."
+    },
+    "weight_kg": {
+      "value": 1935,
+      "confidence": "conflicting",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "auto-data.net kerb weight 1,935 kg (= 4,266 lb, equal to the in-game figure); Wikipedia infobox 1,950 kg (unsourced). Audi: ~120 kg lighter than the C6 (Audi history release) / roughly 100 kg (GTspirit)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure found in sources opened (car not sold in the US)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically limited; 280 km/h with Dynamic package, 305 km/h with Dynamic plus (Audi history release: instrument panel showed 305 km/h)."
+    },
+    "production_years": {
+      "value": "2013-2018",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; Audi: introduced in 2013. In-game year is 2015 (same standard spec)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in sources opened."
+    },
+    "body_style": {
+      "value": "5-door Avant (estate/wagon)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Saloon was discontinued with this generation."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Smallest engine in RS 6 history (4.0 L V8 replacing the C6's 5.0 L V10), cutting about 120 kg and fuel use by 30% versus its predecessor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Cylinder on demand turns the V8 into a four-cylinder at light load.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "First RS 6 with standard air suspension; the engine sits about 15 cm further back, reducing front weight bias from about 60% to 55%.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Not sold in the US; the Audi RS 7 Sportback filled that role there.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 552 hp matches the converted 560 PS (552 hp); 516 lb-ft matches 700 Nm; AWD and 8-speed match. In-game weight 4,266 lb equals auto-data.net's 1,935 kg kerb weight (Wikipedia says 1,950 kg).",
+  "notes": "Weight conflict is small. No 0-60 time found. The Audi figures are European (PS), which is the only market this car was sold in per Audi.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/press-releases/20-years-four-generations-audi-rs-6-superior-performance-with-an-everyday-look-14768",
+      "title": "20 years, four generations – Audi RS 6: Superior performance with an everyday look (media release, 25 Jul 2022)",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://gtspirit.com/2012/12/05/official-2013-audi-rs-6-avant/",
+      "title": "Official: 2013 Audi RS6 Avant (reprint of Audi's 5 Dec 2012 release text)",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_6",
+      "title": "Audi RS 6 (English Wikipedia, read as raw wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/audi-rs6-avant-c7-4.0-tfsi-v8-560hp-quattro-tiptronic-19126",
+      "title": "Audi RS6 Avant (C7) 4.0 TFSI V8 (560 Hp) quattro tiptronic",
+      "publisher": "auto-data.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

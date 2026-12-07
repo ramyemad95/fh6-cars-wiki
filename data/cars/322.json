@@ -1,0 +1,245 @@
+{
+  "id": 322,
+  "name": "Jaguar XKR-S GT",
+  "year": 2015,
+  "make": "Jaguar",
+  "model": "XKR-S GT",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused limited run of the XK (X150) XKR-S coupe, unveiled at the 2013 New York show; UK deliveries began October 2013 (Wikipedia). The in-game year of 2015 is the game's listing; the opened sources date the car to 2013."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L supercharged V8 (AJ-V8 Gen III R)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 5000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Jaguar: 5,000 cc, bore/stroke 92.5/93 mm"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not named in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric assistance mentioned in any opened source; treated as not applicable"
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 550 PS (Jaguar: 550 PS / 405 kW); Wikipedia also gives 542 hp (550 PS) for the XKR-S engine"
+    },
+    "power_kw": {
+      "value": 405,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jaguar release"
+    },
+    "power_rpm": {
+      "value": "6000-6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jaguar: 550 PS at 6,000-6,500 rpm"
+    },
+    "torque_nm": {
+      "value": 680,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 2,500-5,500 rpm (Jaguar)"
+    },
+    "torque_lbft": {
+      "value": 502,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jaguar release states 502 lb/ft; supercars.net gives 501.5"
+    },
+    "transmission": {
+      "value": "6-speed automatic with active electronic differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no opened page states the driven wheels explicitly"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on any opened page"
+    },
+    "weight_kg": {
+      "value": 1753,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "curb, from supercars.net (3,865 lb); Jaguar's releases give no weight"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jaguar gives only 0-60 mph; no 0-100 km/h figure found for the GT"
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar's NY and UK releases both state 3.9 s"
+    },
+    "top_speed_kmh": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 186 mph (electronically limited, per Jaguar)"
+    },
+    "production_years": {
+      "value": "2013",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Unveiled March 2013, UK deliveries from October 2013 (Wikipedia); end of production not found"
+    },
+    "units_built": {
+      "value": 45,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0,
+        1
+      ],
+      "note": "Wikipedia: 45 worldwide (30 US/Canada, 10 UK). Jaguar's releases name only 30 for North America ('initial run') and 10 for the UK, which sums to 40; the remainder is not explained in opened pages."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: limited version of the XKR-S coupe"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the first production Jaguar fitted with a carbon-ceramic brake system (398 mm front / 380 mm rear discs).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Jaguar quoted a 7 min 40 s Nurburgring lap, a new record for a road-legal Jaguar.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Jaguar called it the rarest 'R' model in the 25-year history of its R performance cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The aero kit generates up to 145 kg (320 lb) of downforce at the 186 mph limiter, and spring rates are 68% stiffer at the front than the XKR-S.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 542 hp matches Jaguar's 550 PS (converted); in-game 501 lb-ft matches 502 lb-ft / 680 Nm. In-game weight 3,977 lb (about 1,804 kg) is heavier than supercars.net's 3,865 lb (1,753 kg), a single-source figure. In-game 0-60 of 3.88 s matches Jaguar's 3.9 s. In-game top speed 193 mph exceeds the real 186 mph limiter. 6 gears match; RWD and front engine are not confirmed by the sources opened.",
+  "notes": "Wikipedia gives 4.2 s 0-60 for the standard XKR-S, not the GT. Wikipedia quotes the 2013 car's units as 45 vs Jaguar's 30+10; see units_built.",
+  "sources": [
+    {
+      "url": "https://media.jlr.com/jaguar/news/2013/03/jaguar-xkr-s-gt-unveiled-new-york",
+      "title": "Jaguar XKR-S GT Unveiled in New York (March 2013)",
+      "publisher": "Jaguar Media Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.jlr.com/archive-jaguar/en-gb/news/2013/07/jaguar-announces-limited-uk-sales-record-breaking-xkr-s-gt",
+      "title": "Jaguar Announces Limited UK Sales Of Record-Breaking XKR-S GT (July 2013)",
+      "publisher": "Jaguar Media Newsroom (archive)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XK_(X150)",
+      "title": "Jaguar XK (X150)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2013-jaguar-xkr-s-gt",
+      "title": "2013 Jaguar XKR-S GT",
+      "publisher": "Supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

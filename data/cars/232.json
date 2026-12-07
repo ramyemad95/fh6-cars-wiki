@@ -1,0 +1,233 @@
+{
+  "id": 232,
+  "name": "Ford Transit SuperSportVan",
+  "year": 2011,
+  "make": "Ford",
+  "model": "Transit SuperSportVan",
+  "classification": {
+    "kind": "one_off",
+    "is_real": true,
+    "real_world_note": "A one-off 'special project' built by Ford Europe on the short-wheelbase third-generation Transit SportVan, unveiled at the April 2011 Commercial Vehicle Show at the Birmingham NEC with the 3.2 L five-cylinder diesel, Le Mans bonnet stripes, twin exhausts, wide arches and side skirts."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.2 L Duratorq TDCi turbodiesel inline-5 (from larger Transit models)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "I5",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from nominal 3.2 L"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 3.2L turbocharged Duratorq I5."
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 197,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "converted from 200 PS (x0.9863). Top Gear's '200bhp' equals the PS figure. Wikipedia states 198 horsepower."
+    },
+    "power_kw": {
+      "value": 147,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia lists the 3.2 L Transit diesel as 147 kW (200 PS)."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": 470,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "ZerCustoms (crediting Ford): 470 Nm at 1,700-2,500 rpm; Top Gear gives 347 lb-ft, the same value converted."
+    },
+    "torque_lbft": {
+      "value": 347,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Top Gear; equals 470 Nm."
+    },
+    "transmission": {
+      "value": "6-speed",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 6-speed transmission; manual/automatic not stated in sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "ZerCustoms: Ford released no performance figures."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ford released no performance figures."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ford released no performance figures."
+    },
+    "production_years": {
+      "value": "2011 (unveiled April 2011)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "One-off."
+    },
+    "body_style": {
+      "value": "Short-wheelbase panel van (based on the Transit SportVan)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled as a one-off at the Commercial Vehicle Show, Birmingham NEC, April 2011.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Uses the 3.2 L five-cylinder diesel, the largest engine in Ford's van range, in a short-wheelbase body to get the best power-to-weight.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Has 'Le Mans' bonnet stripes and twin exhausts; the standard SportVan base has sat-nav and LED cargo lights.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close. In-game 198 hp (matches Wikipedia's 198 hp; Ford's 200 PS = 197 hp) and 346 lb-ft (Ford 470 Nm = 347 lb-ft) match. In-game I5 turbo diesel 3.2 L matches. In-game RWD and 6 gears: 6-speed matches Wikipedia; RWD could not be checked from the sources opened.",
+  "notes": "Ford press release not opened directly; ZerCustoms cites Ford as its source. Drivetrain, weight and performance not found.",
+  "sources": [
+    {
+      "url": "https://www.topgear.com/car-news/ford-unveils-one-transit-supersportvan",
+      "title": "Ford unveils one-off Transit SuperSportVan",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "http://www.zercustoms.com/news/Ford-Transit-SuperSportVan.html",
+      "title": "Ford Transit SuperSportVan",
+      "publisher": "ZerCustoms (source credited: Ford)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Transit",
+      "title": "Ford Transit",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ford/transit/358248/ford-pro-electric-supervan-fastest-ford-transit-youve-ever-seen",
+      "title": "Ford Pro Electric SuperVan is the fastest Ford Transit you've ever seen",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

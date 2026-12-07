@@ -1,0 +1,225 @@
+{
+  "id": 183,
+  "name": "Ferrari FXX K",
+  "year": 2014,
+  "make": "Ferrari",
+  "model": "FXX K",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only. Ferrari XX Programme / Corse Clienti car sold to selected clients, not road-legal and not for competition. Unveiled 2014 as the XX-Programme successor to the Enzo-based FXX; track variant of the LaFerrari."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "F140 6.3 L V12 + HY-KERS electric motor (hybrid)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM: 6.3-litre V-12 with 187 bhp electric motor"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sources opened say only '6.3 litres'; exact cc not stated for this car"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "hybrid (V12 combustion + electric motor)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "HY-KERS electric motor, 190 PS / 140 kW / 187 hp",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: 187 bhp"
+    },
+    "power_hp": {
+      "value": 1036,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 1,050 PS combined (Wikipedia); RM Sotheby's states 1,035 bhp. V12 alone 860 PS (848 hp) + electric 190 PS."
+    },
+    "power_kw": {
+      "value": 772,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "combined, as given by Wikipedia"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'over 900 N·m' combined, Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, combined"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "weight_kg": {
+      "value": 1165,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry, Wikipedia. RM Sotheby's text says 'around 1,255 kg' (about the LaFerrari's claimed dry weight) - disagrees"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 350 km/h (217 mph)"
+    },
+    "production_years": {
+      "value": "2015-2017",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 40,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says 40; RM Sotheby's Monaco 2026 lot says approx. 60 FXX K (+ approx. 20 delivered new as Evo); another RM lot text mentions thirty-eight"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled at the Finali Mondiali at Yas Marina Circuit in 2014 as part of Ferrari's XX Programme; 'not meant for competition'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Combined output of 1,050 PS: 860 PS V12 plus a 190 PS KERS motor; claimed 540 kg downforce at 200 km/h.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Fiorano lap of 1:14, five seconds faster than the LaFerrari, per RM Sotheby's.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,036 hp matches the real 1,050 PS (=1,036 hp). Torque 664 lb-ft matches Wikipedia. Weight 2,831 lb (1,284 kg) vs real 1,165 kg dry: game is heavier (kerb vs dry not established). Drivetrain/engine position not stated by sources opened.",
+  "notes": "Total 848 hp V12 + 187 hp electric = 1,035 hp per RM. Drivetrain, engine position, transmission, aspiration, 0-100 not stated in sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_FXX-K",
+      "title": "Ferrari FXX-K",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad19/lots/r0027-2015-ferrari-fxx-k/",
+      "title": "2015 Ferrari FXX K (Abu Dhabi 2019)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0036-2018-ferrari-fxxk-evo/",
+      "title": "2018 Ferrari FXX-K Evo (Monaco 2026)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

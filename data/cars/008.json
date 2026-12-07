@@ -1,0 +1,257 @@
+{
+  "id": 8,
+  "name": "Acura Integra Type R",
+  "year": 2001,
+  "make": "Acura",
+  "model": "Integra Type R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "US-market third-generation Integra Type R (DC2, chassis 1994-2001 generation) for model year 2001; not the 2002+ RSX (DC5) and not the 2023 Integra. Acura describes it as limited production."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L DOHC 16-valve VTEC in-line 4-cylinder (B18C5)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Engine code B18C5 from Wikipedia B-engine page; rest from Acura."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1797,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Acura: 110 cu in (1797 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Acura intro release: 'normally aspirated'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: premium unleaded, 91 octane."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Plain petrol engine in Acura spec sheet; no electric components."
+    },
+    "power_hp": {
+      "value": 195,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE net, 195 hp @ 8,000 rpm (Acura). Japan-market Type R was 200 PS (Wikipedia)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states kW for the US car."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Acura gives 8,000 rpm in both releases; Wikipedia's B-engine page says 7,800 rpm."
+    },
+    "torque_nm": {
+      "value": 176,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 130 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 130,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Acura spec sheet: 130 lb-ft @ 7,500 rpm; Acura's press release says 7,300 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual (close-ratio)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: front engine, front-wheel drive with helical limited-slip differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Acura: transverse-mounted, front engine."
+    },
+    "weight_kg": {
+      "value": 1197,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; Acura 2,639 lb (1,197 kg), 62/38 front/rear. Acura says 33 lb (15 kg) lighter than the GS-R."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 test I could open for the 2001 car (MotorWeek mentions a 1997 Type R test only in passing, no number)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "US Type R: 1997-1998 and 2000-2001",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia; the 2001 car was the final year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "3-door liftback coupe",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Acura calls it the 'Integra Type R Sports Coupe'; Wikipedia: liftback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Acura calls the Type R 'limited production' and says the engine is among the highest-rated normally aspirated mass-produced engines for horsepower per liter.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Offered in only two colors for 2001: Nighthawk Black and Phoenix Yellow.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Weight savings came from deleting sunroof, vanity mirrors, cruise control and some insulation, yet it was only 33 lb (15 kg) lighter than the GS-R; ride height was lowered 15 mm.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia states it was the only Type R ever sold in North America with the Acura badge; the US car made 195 hp versus 200 PS in Japan.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 195 hp / 130 lb-ft, 1.8 L NA I4, FWD, 5 speeds, 2,639 lb and 62% front weight all equal Acura's published US 2001 figures.",
+  "notes": "US spec; the in-game 'Acura' badge and 195 hp point to the US car. Many spec pages for this car (Cars.com, Hagerty) blocked access. Wikipedia's Type R text is on the main Honda Integra article, third-generation section.",
+  "sources": [
+    {
+      "url": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications",
+      "title": "2001 Acura Integra Type R Specifications",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://acuranews.com/en-US/releases/release-4af2b96a68f18e8a5ff6a6004c34c885-acura-integra-type-r-heating-up-the-high-performance-market",
+      "title": "Acura Integra Type R: Heating Up the High Performance Market",
+      "publisher": "Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://hondanews.com/en-US/releases/release-7b0d03d783f6d642dbbefc6b2a08adfb-2001-acura-integra-introduction-2",
+      "title": "2001 Acura Integra Introduction (Type R)",
+      "publisher": "Honda/Acura Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Integra",
+      "title": "Honda Integra (Integra Type R section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_B_engine",
+      "title": "Honda B engine (B18C5)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

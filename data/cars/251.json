@@ -1,0 +1,246 @@
+{
+  "id": 251,
+  "name": "Ford Mustang Boss 302",
+  "year": 1969,
+  "make": "Ford",
+  "model": "Mustang Boss 302",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Homologation special for SCCA Trans-Am racing: a 1969 Mustang fitted with the unique 'G-code' Boss 302 engine. Wikipedia counts 1,628 Boss 302s sold through 1969 (7,013 in 1970); the second-generation 2012-2013 Boss 302 is a different car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "302 cu in (4.9 L) 'Boss 302' OHV V8 (G-code): thin-wall high-nickel block, solid lifters, 4-bolt mains, canted-valve heads, 4-barrel carburetor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia for engine design; carfolio confirms 10.5:1 compression, 1 four-barrel carb, overhead-valve V8. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 4942,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio 4,942 cc; Wikipedia: 302 cu in (4.9 L)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio lists the engine as naturally aspirated; carburetted, no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from carfolio's naturally aspirated petrol engine type and carburetor."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "290 hp SAE GROSS (carfolio: 5,800 rpm gross; Wikipedia: rated 290 hp). Net output would be lower. Period lore says it was under-rated; Wikipedia says Hot Rod dyno-tested an exact-spec rebuild at 372 hp (6,800 rpm). Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "power_kw": {
+      "value": 216,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "216 kW per Wikipedia and carfolio (gross). Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "power_rpm": {
+      "value": "5800",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio."
+    },
+    "torque_nm": {
+      "value": 393,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "gross; carfolio."
+    },
+    "torque_lbft": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "gross, @ 4,300 rpm; carfolio. Not stated by Wikipedia's Boss 302 page."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: engine only sold with a 4-speed manual. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1550,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb per carfolio (3,417 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 6.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio lists 6.5 s (Wikipedia gives 6.9 s for the 1970 model, not the 1969)."
+    },
+    "top_speed_kmh": {
+      "value": 195,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "carfolio: 195 km/h (121 mph) claimed."
+    },
+    "production_years": {
+      "value": "1969-1970",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": 1628,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia first-gen Mustang article: 1,628 Boss 302s sold through 1969 (and 859 Boss 429s)."
+    },
+    "body_style": {
+      "value": "2-door coupé (fixed-head)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: 2-door fixed-head coupé; styled by Larry Shinoda per Wikipedia."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built to homologate the engine for SCCA Trans-Am, Ford's answer to the Chevrolet Camaro Z/28.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Styled by Larry Shinoda, formerly of GM; named after 'the boss's car', for Ford president Semon 'Bunkie' Knudsen. Among the first production cars with both front spoiler and rear wing.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Parnelli Jones won the 1970 Trans-Am title for Ford with a Bud Moore Boss 302, narrowly beating Penske's AMC Javelins.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 290 hp rating is thought to understate the engine: Hot Rod's 2010 rebuild to original spec made 372 hp at 6,800 rpm.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on the rating: in-game 290 hp / 290 lb-ft equals the real SAE GROSS rating (290 hp @ 5,800, 290 lb-ft @ 4,300); net output would be lower. In-game 4-speed, RWD, front V8 and 4.9 L match. In-game weight 3,250 lb vs carfolio's 3,417 lb curb: about 170 lb lighter in game.",
+  "notes": "Gross vs net: 1960s ratings are SAE gross. Engine option: G-code Boss 302 (the only engine offered). 1969 model; the 1970 refresh changed headlights, smaller intake valves and added hockey-stick stripes. Wikipedia pages were opened through the Wikipedia API.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_Boss_302",
+      "title": "Ford Mustang Boss 302",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carfolio.com/ford-mustang-boss-302-69399",
+      "title": "1969 Ford Mustang Boss 302: detailed specifications, performance and economy data",
+      "publisher": "Carfolio",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)",
+      "title": "Ford Mustang (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Windsor_engine",
+      "title": "Ford Windsor engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

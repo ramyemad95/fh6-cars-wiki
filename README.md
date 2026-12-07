@@ -1,0 +1,24 @@
+# FH6 Cars Wiki
+
+Real-world specs for every car in Forza Horizon 6 (689 cars), each figure tied to a source.
+
+Open `site/index.html` in a browser: search, filter by engine type, aspiration, power band, power-to-weight,
+drivetrain, engine position, game-vs-real power gap, decade, country and kind (production / race / concept /
+fictional…). Click a car for its specs, sources, confidence per figure, and what makes it special.
+
+## Layout
+- `RESEARCH.md` — the research rules (sources, verification levels, record format).
+- `data/source_fh6_cars.wiki` — the Forza Wiki car list as downloaded (roster source).
+- `data/roster.json`, `data/baseline.json` — the 689 cars with in-game data from the Forza Wiki (game data, not real-world).
+- `data/wiki_pages.json` — Forza Wiki page text for every car.
+- `data/batches.json` — the 7 research batches (one session each).
+- `data/cars/NNN.json` — one researched record per car.
+- `site/template.html` → `site/index.html` — the wiki page (data embedded, works offline).
+
+## Commands
+```bash
+python3 -I scripts/progress.py              # research progress per batch
+python3 -I scripts/validate.py data/cars    # check every record against the rules
+python3 -I scripts/build_site.py            # rebuild site/index.html from the records
+```
+Rebuilding the roster from the Forza Wiki: `scripts/parse_roster.py`, `scripts/fetch_pages.py`, `scripts/build_baseline.py`.

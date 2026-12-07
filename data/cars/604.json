@@ -1,0 +1,248 @@
+{
+  "id": 604,
+  "name": "Subaru BRZ",
+  "year": 2013,
+  "make": "Subaru",
+  "model": "BRZ",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (ZC6) Subaru BRZ, 2013 model year, US specification. Toyota sells the twin as the 86 / GT86 (Scion FR-S in the US)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L naturally aspirated horizontally opposed 4-cylinder (FA20), DOHC 16-valve, direct + port injection (Toyota D-4S)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Subaru: 1,998 cc; Car and Driver: 1998 cm3."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Subaru: 'naturally aspirated 200 horsepower BOXER engine'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium, 93 AKI)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "US-market SAE hp, 200 hp @ 7,000 rpm. Japan-market cars are quoted at 200 PS (about 197 hp) per Wikipedia (range 200-207 PS across editions)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 205,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 151 lb-ft (x1.3558)"
+    },
+    "torque_lbft": {
+      "value": 151,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "151 lb-ft @ 6,400 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (standard); optional 6-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Torsen limited-slip differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver: front-engine, rear-wheel-drive; Wikipedia agrees."
+    },
+    "weight_kg": {
+      "value": 1253,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb, converted from 2,762 lb (US, 6-speed manual Premium; Subaru said 'estimated 2,762 pounds' in Jan 2012, spec sheet confirms). Limited manual 2,776 lb; automatics 2,809/2,822 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Car and Driver published only an estimate range (6.0-6.2 s); not a single figure for this car, so not recorded."
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 143 mph; Car and Driver estimate (C/D est), not measured."
+    },
+    "production_years": {
+      "value": "2012-2020 (BRZ, first generation; 2013-2020 US model years)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door 2+2 sports coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Subaru said the 2013 BRZ was the lightest closed rear-wheel-drive sports car in the U.S. market, at an estimated 2,762 lb.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Centre of gravity of just 18.1 inches, among the lowest of any production car, thanks to the low-mounted, shorter FA-series boxer (about 2.4 in lower than the Impreza's engine).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The FA20 engine was developed for this car and not shared with other Subaru models at launch; Toyota supplied its D-4S injection system, and Toyota sold the twin as the 86/GT86/Scion FR-S.",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 200 hp, 151 lb-ft, RWD, 2.0 L naturally aspirated flat-four and 2,764 lb match the US-market Subaru figures (Subaru's own curb weight is 2,762 lb Premium manual, so the game is 2 lb off). The in-game car follows US (SAE hp) rather than the Japanese 200 PS figure.",
+  "notes": "First generation only (2.0 L); the 2022 second-generation 2.4 L BRZ is ids 598/599. US-market data; JDM/EU cars are quoted in PS.",
+  "sources": [
+    {
+      "url": "https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2013_SubaruBRZspecs.pdf",
+      "title": "2013 Subaru Impreza BRZ Specifications",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.subaru.com/pressrelease/1/2013-subaru-brz-sports-car-makes-u.s-debut",
+      "title": "2013 Subaru BRZ sports car makes U.S. debut",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://www.caranddriver.com/reviews/2013-subaru-brz-sports-car-first-drive-review",
+      "title": "2013 Subaru BRZ First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86 / Subaru BRZ (first generation section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

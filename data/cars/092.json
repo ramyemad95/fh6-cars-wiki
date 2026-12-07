@@ -1,0 +1,266 @@
+{
+  "id": 92,
+  "name": "BMW M3",
+  "year": 1988,
+  "make": "BMW",
+  "model": "M3",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "First-generation (E30) M3, a homologation special for Group A/DTM touring-car racing. The game's 192 hp / 170 lb-ft match the catalyst-equipped North American version (AK03), not the 200 PS European non-catalyst car or the Evolution/Sport Evolution editions."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S14B23 2.3 L inline-4, DOHC 16-valve",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "BMW Classic: in-line four, S14B23, 2,302 cc; evo: four valves per cylinder."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\" whose production dates disagree with other sources, so it is not treated as authoritative on its own."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\" whose production dates disagree with other sources, so it is not treated as authoritative on its own."
+    },
+    "displacement_cc": {
+      "value": 2302,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Reviewer: downgraded from verified — the only manufacturer source is a BMW Group Classic page labelled \"created using AI\" whose production dates disagree with other sources, so it is not treated as authoritative on its own."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "UltimateSpecs US page; no forced induction is mentioned by BMW Classic, evo or Jalopnik."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        6
+      ],
+      "note": "Wikipedia's BMW S14 article: DOHC four-cylinder petrol engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable / none mentioned."
+    },
+    "power_hp": {
+      "value": 192,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        5
+      ],
+      "note": "US-spec (catalyst, code AK03) rating: 192 hp SAE, about 195 PS DIN, per BMW M Registry; Wikipedia's production table also lists US spec as 192 hp. Jalopnik gives '195 HP' without naming a market; BMW Classic: 195 hp with catalyst / 200 hp without (PS); UltimateSpecs US page: 192 PS (189 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "kW is not given for the US 192 hp SAE rating in the opened sources (BMW Classic gives 143 kW for the 195 PS catalyst version)."
+    },
+    "power_rpm": {
+      "value": "6750",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 231,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "UltimateSpecs US page: 231 Nm (170 lb-ft) at 4,750 rpm."
+    },
+    "torque_lbft": {
+      "value": 170,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW M Registry: 170 lb-ft at 4,750 rpm for the NA / early cat car; Jalopnik: 170 lb-ft (at 4,600 rpm, market not named)."
+    },
+    "transmission": {
+      "value": "5-speed manual (Getrag; US cars had a conventional shift pattern and overdrive fifth, not the European dogleg)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        5
+      ],
+      "note": "Jalopnik: US-spec had no dogleg; Wikipedia names the Getrag 265."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia infobox: front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources conflict and name no clear market: UltimateSpecs US page 1,240 kg (2,734 lb) kerb; Jalopnik 2,850 lb curb (about 1,293 kg); Wikipedia infobox range 1,165-1,360 kg for the generation."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "UltimateSpecs lists 7.6 s for 0-62 mph, which is inconsistent with its 6.9 s 0-60 mph figure, so no 0-100 km/h value is recorded."
+    },
+    "zero_60_mph_s": {
+      "value": 6.9,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Jalopnik: 'supposedly' 6.9 s; UltimateSpecs US page: 6.90 s. Not an instrumented test in an opened source."
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        1,
+        4
+      ],
+      "note": "BMW Classic: 230 km/h / 143 mph (its page lists the 195 hp cat and 200 hp non-cat versions together); Jalopnik and UltimateSpecs also say 143 mph. Claimed. Wikipedia gives 146 mph for the early catalyst cars."
+    },
+    "production_years": {
+      "value": "1986-1991",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        5
+      ],
+      "note": "Wikipedia: March 1986 to June 1991; BMW Classic page: 09/1986 to 12/1990. UltimateSpecs lists the US-spec car as 1988-1991."
+    },
+    "units_built": {
+      "value": 5300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        5
+      ],
+      "note": "North American (US-spec, AK03) cars: 5,300 = 5,115 US + 185 Canada (BMW M Registry); Jalopnik says just over 5,000 sold in the US. Total E30 M3 production: 17,970 (BMW M Registry, Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia infobox lists a two-door sedan (coupé) and a convertible; the US-spec production row is the coupé."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The E30 M3 existed to homologate the car for touring-car racing: 5,000 road cars had to be built, and about 17,970 were made in total.",
+      "sources": [
+        3,
+        0
+      ]
+    },
+    {
+      "fact": "The racing version won the German, British, Italian, European and World Touring Car championships.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The S14 four-cylinder uses a shortened version of the four-valve head from the M1 and M635CSi; a prototype was shown at Frankfurt in September 1985.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "North America received 5,300 cars (5,115 US, 185 Canada), rated at 192 hp SAE.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 192 hp, 170 lb-ft, 2.3 L I4, front engine, RWD and 5 gears match the US-spec E30 M3 (SAE rating). In-game weight 2,762 lb (about 1,253 kg) lies between UltimateSpecs's 1,240 kg and Jalopnik's 2,850 lb (about 1,293 kg). In-game 0-60 6.78 s is close to the 6.9 s claim; in-game 155.4 mph top speed is well above the real 143 mph (claimed).",
+  "notes": "The Hagerty buyer's guide and Car and Driver's E30 coverage could not be opened (403 / not found), so the US-spec rating rests on BMW M Registry and Wikipedia (single_source). BMW Group Classic's page is labelled 'created using AI'.",
+  "sources": [
+    {
+      "url": "https://bmwmregistry.com/model_faq.php?id=8",
+      "title": "FAQ E30 M3",
+      "publisher": "BMW M Registry (enthusiast club, fan-maintained)",
+      "type": "other"
+    },
+    {
+      "url": "https://jalopnik.com/1988-bmw-m3-the-jalopnik-classic-review-1441764299",
+      "title": "1988 BMW M3: The Jalopnik Classic Review",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-239-1.bmw-m3-e30.html",
+      "title": "BMW M3 (E30)",
+      "publisher": "BMW Group Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://evo.co.uk/bmw/3-series/10266/birth-of-an-icon-1986-bmw-e30-m3",
+      "title": "Birth of an icon: 1986 BMW E30 M3",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/se/car-specs/BMW/1476/BMW-E30-3-Series-M3(US).html",
+      "title": "BMW E30 3 Series M3 (US) specifications",
+      "publisher": "UltimateSpecs",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_S14",
+      "title": "BMW S14",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

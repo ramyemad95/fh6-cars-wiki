@@ -1,0 +1,239 @@
+{
+  "id": 58,
+  "name": "Audi RS 4 Avant",
+  "year": 2001,
+  "make": "Audi",
+  "model": "RS 4 Avant",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (B5, Typ 8D) RS 4 Avant, built by quattro GmbH; not sold in the US."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.7 L biturbo V6, 5 valves per cylinder (30-valve), by Cosworth",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Cosworth detail from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2671,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Audi: 2.7 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes six individual ignition coils and multipoint sequential fuel injection (spark ignition)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional petrol engine; no electric drive mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 380 hp/PS (280 kW); C&D SAE net 375 bhp @ 6,100 rpm."
+    },
+    "power_kw": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 279-280 kW; Wikipedia says 280 kW at 7,000 rpm (differs from C&D's 6,100 rpm)."
+    },
+    "power_rpm": {
+      "value": "6100",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D; Wikipedia gives 7,000 rpm."
+    },
+    "torque_nm": {
+      "value": 440,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia 440 Nm; C&D 325 lb-ft (converts to about 441 Nm)."
+    },
+    "torque_lbft": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D, at 2,500 rpm (steady to 6,000 rpm)."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "quattro."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: front-engine."
+    },
+    "weight_kg": {
+      "value": 1633,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D curb 3,600 lb (converted); Wikipedia 1,620 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D: 62 mph in 4.9 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "C&D gives 0-62 mph (4.9 s), not 0-60."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Electronically limited; C&D: 155 mph chip limit."
+    },
+    "production_years": {
+      "value": "1999-2001",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; sales from 2000."
+    },
+    "units_built": {
+      "value": "just over 6,000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: planned 3,000, 'just over 6,000' sold; Wikipedia 6,030 (citation needed)."
+    },
+    "body_style": {
+      "value": "5-door estate (Avant)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Audi planned 3,000 units but sold just over 6,000; production at Neckarsulm ran 15 months at about 25 cars a day.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Engine developed with Cosworth; output raised from the S4's 195 kW (265 hp) to 280 kW (380 hp).",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Car and Driver called it the most powerful production Audi yet, and noted no RS4s were headed for America.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 375 hp matches C&D's SAE 375 bhp (Audi 380 PS); 324 lb-ft vs 325 lb-ft and 6 gears, AWD match; 3,571 lb = 1,620 kg matches Wikipedia. Game 0-60 4.47 s and 175.6 mph are simulated (real: 4.9 s 0-62 mph, 155 mph limited).",
+  "notes": "Conflict: power rpm (C&D 6,100 vs Wikipedia 7,000) and weight (C&D 3,600 lb vs Wikipedia 1,620 kg).",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/40-years-audi-sport-gmbh-15337/from-bestseller-to-legend-15342",
+      "title": "40 years of Audi Sport GmbH: From bestseller to legend (RS 4 Avant B5)",
+      "publisher": "Audi AG (audi.com / MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://www.caranddriver.com/reviews/a15146447/2000-audi-rs4-avant-quattro-mini-test-road-test",
+      "title": "2000 Audi RS4 Avant Quattro (Sep 2000; archived copy)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4",
+      "title": "Audi RS 4 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

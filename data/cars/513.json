@@ -1,0 +1,222 @@
+{
+  "name": "Nissan 240RS",
+  "year": 1983,
+  "make": "Nissan",
+  "model": "240RS (BS110)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Group B rally car based on the S110 Silvia. About 200 customer/homologation cars were built in competition spec (not road-trimmed). The in-game 265 hp matches the works rally spec (275 PS) rather than the 240 PS customer/homologation car, so the rally spec is recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "FJ24 2.34 L (2,340 cc) 4-valve DOHC inline-4, carbureted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: FJ24 (4-cyl., 4-valve DOHC) 2,340 cc. Works cars used 'FJ24 rev.'; the 1985 Safari Rally car was 2,391 cc (Wikipedia)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: fuel supply was by carburetor."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 271,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 275 PS for the works rally 'FJ24 rev.' (Nissan text; Wikipedia: 275 PS, some say 280). Nissan's page table says 250 ps/7,600 rpm and its text says 240 ps for the standard customer spec; Silodrome says 270 bhp in race trim. Game value 265 hp is not stated by any source."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan table gives 184 kW only for the 250 ps figure; no kW for 275 PS."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "rpm for the 275 PS works engine not stated (7,600 rpm appears only with Nissan's 250 ps table figure)"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan table: 250 Nm (25.5 kgm) at 6,000 rpm, tied to the 250 ps row; none for 275 PS."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "see torque_nm"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened (game: 5-speed)"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FR layout"
+    },
+    "weight_kg": {
+      "value": 1020,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "curb, Nissan's restored works car page; Wikipedia infobox says 970 kg. Game weight 2,249 lb = 1,020 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Homologation cars built from 1983; works rally use 1983-1986 (Wikipedia)"
+    },
+    "units_built": {
+      "value": "more than 200",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 'more than 200'; Wikipedia: about 200, theories 150 LHD / 50 RHD"
+    },
+    "body_style": {
+      "value": "2-door notchback coupe (S110 Silvia shell)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Best WRC result was second place at Rally New Zealand in 1983.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Customer cars were sold in full competition spec, ready to rally, unlike other Group B homologation road cars.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The FJ24 is a competition engine with almost no common parts with the road FJ20E; the name reflects a 2,400 cc engine of about 240 hp.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A Group 4 Silvia with the LZ20B (215 PS) finished 3rd overall at the 1982 Safari Rally, a test bed for the 240RS.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match, not exact. In-game 265 hp is closest to the works rally spec (275 PS = 271 hp; Silodrome 270 bhp), not the 240 PS customer car. In-game 2.3 L I4 NA, RWD and 2,249 lb (1,020 kg) match Nissan's page. In-game 184 lb-ft is not confirmed (Nissan's 250 Nm = 184 lb-ft appears for the 250 ps table row).",
+  "notes": "Road vs rally decision: even the 'road' 240RS was a competition-spec homologation car, so the in-game spec was judged by hp: 265 hp fits the 275 PS works car. Output figures differ between sources on the same Nissan page (250/240/275 PS). Silodrome: 'only made 270 bhp in race trim' (press).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE/286_nissan_240rs.html",
+      "title": "Nissan 240RS (1982: BS110)",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_240RS",
+      "title": "Nissan 240RS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://silodrome.com/nissan-240-rs/",
+      "title": "The Nissan 240 RS - A Mighty Group B Rally Underdog",
+      "publisher": "Silodrome",
+      "type": "press"
+    }
+  ],
+  "id": 513,
+  "researched_on": "2026-12-07"
+}

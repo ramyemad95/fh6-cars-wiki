@@ -1,0 +1,211 @@
+{
+  "id": 497,
+  "name": "Nissan Silvia K's",
+  "year": 1994,
+  "make": "Nissan",
+  "model": "Silvia K's",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "S14 'zenki' (early) Silvia K's, the top turbo grade. Nissan's Heritage Collection car is the 1994 K's Type S (rear spoiler standard), which shares the engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "SR20DET 2.0 L DOHC 4-valve turbocharged inline-4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage: SR20DET (4-cyl. inline, 4-valve DOHC with turbo)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia SR20DET table (1998 cc); Heritage page for this car gives no cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol car, no electric component."
+    },
+    "power_hp": {
+      "value": 217,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Nissan's 220 PS (162 kW); Wikipedia also gives 217 hp."
+    },
+    "power_kw": {
+      "value": 162,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 274,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "28.0 kgf-m at 4,800 rpm"
+    },
+    "torque_lbft": {
+      "value": 202,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 274 N-m; Wikipedia also 202 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia S14 infobox."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1220,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb weight of the K's Type S (Nissan Heritage)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1993-1996 (zenki; S14 launched October 1993)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: S14 Japan production Oct 1993 - Nov 1998; facelift in 1996 ended the zenki."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The S14 Silvia K's's SR20DET got Nissan's variable cam timing (N-VCT) and a larger T28 turbo (Wikipedia).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Nissan's S14 was enlarged to the standard-size class from the compact S13 for roadholding, comfort and collision safety (Nissan Heritage).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was sold overseas as the 240SX (Nissan Heritage).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power, torque, RWD and 5 gears match: in-game 217 hp = 220 PS converted, 202 lb-ft = 274 N-m. Weight mismatch: in-game 2,789 lb (1,265 kg) vs Nissan's 1,220 kg curb for the K's Type S.",
+  "notes": "Nissan Heritage car is the K's Type S (1994); the game car is named plain K's. Weight varies by grade (the Gulliver catalog lists 1,230 kg for a 5MT K's, May 1995 - June 1996, not used as a source).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/silvia_ks_s14.html",
+      "title": "Nissan Heritage Collection: Silvia K's Type S (1994: S14)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

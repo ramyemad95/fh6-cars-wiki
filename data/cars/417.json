@@ -1,0 +1,249 @@
+{
+  "id": 417,
+  "name": "McLaren W1",
+  "year": 2025,
+  "make": "McLaren",
+  "model": "W1",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: McLaren's hybrid hypercar successor to the F1 and P1, limited to 399 units. Unveiled 6 October 2024."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,988 cc twin-turbo flat-plane V8 (MHP-8) + McLaren F1 E-Motor (radial flux)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Goodwood: 4.0-litre twin-turbo V8 (928 PS alone) + 347 PS (255 kW) motor"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3988,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Goodwood says 4.0 litre"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V8 plus electric motor and 1.384 kWh battery"
+    },
+    "electric": {
+      "value": "255 kW (347 PS) motor; 1.384 kWh battery (Wikipedia: 4.98 MJ)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 1258,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 1,275 PS combined (Wikipedia and Goodwood both give 1,275 PS; Wikipedia lists 1,258 hp). The Drive prints '1,275 hp', which is the PS figure."
+    },
+    "power_kw": {
+      "value": 938,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "combined"
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "combined output at 9,000 rpm"
+    },
+    "torque_nm": {
+      "value": 1340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 988,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia body text says 990"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia category list says AWD but its text and The Drive say rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "longitudinal mid-engine"
+    },
+    "weight_kg": {
+      "value": 1399,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 1,399 kg dry; Goodwood: 1,399 kg unspecified; The Drive: 3,084 lb (=1,399 kg) labelled curb"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Goodwood gives 0-62 mph 2.7 s"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: estimated 350 km/h (220 mph); The Drive: electronically limited to 217 mph"
+    },
+    "production_years": {
+      "value": "unveiled Oct 2024; Wikipedia infobox: production began January 2026",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 399,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "limit"
+    },
+    "body_style": {
+      "value": "2-door coupe, gull-wing (dihedral) doors",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled on 6 October 2024; production is limited to 399 units.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Active rear wing that raises, lowers and rotates, with a DRS mode; wind-tunnel total downforce up to 1,000 kgf (9.8 kN) per Wikipedia.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Combined 1,275 PS: 928 PS from the V8 plus 347 PS from the electric motor.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1258 hp / 987 lb-ft matches real (1,275 PS = 1,258 hp; 988 lb-ft); RWD, mid V8 and 8-speed match. In-game weight 3187 lb is above the real 3,084 lb (1,399 kg).",
+  "notes": "0-186 mph in 12.7 s per Goodwood; 0-124 mph 5.8 s per The Drive. Price about GBP 2m / USD 2.1m. Top speed conflict noted. Aerocell claim in Forza text was not checked (term not on the pages opened).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_W1",
+      "title": "McLaren W1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/road/news/the-1275ps-mclaren-w1-is-our-first-glimpse-at-the-next-era-of-hypercars/",
+      "title": "The 1275PS McLaren W1 is our first glimpse at the next era of hypercars",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/new-2-1-million-mclaren-w1-is-a-rear-drive-hybrid-with-a-great-power-to-weight-ratio",
+      "title": "New $2.1 Million McLaren W1 Is a Rear-Drive Hybrid",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

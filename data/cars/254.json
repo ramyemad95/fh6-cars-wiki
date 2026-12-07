@@ -1,0 +1,255 @@
+{
+  "id": 254,
+  "name": "Ford #2 GT40 Mk II",
+  "year": 1966,
+  "make": "Ford",
+  "model": "GT40 Mk II",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "The #2 Shelby American GT40 Mk II, chassis P/1046, driven by Bruce McLaren and Chris Amon to win the 1966 24 Hours of Le Mans (distance 4,843.09 km). It was awarded the win after the staged 1-2-3 finish because it started further back on the grid and so covered more distance. Specs below are for the 427 Mk II race car in general; P/1046-specific engine and weight figures were not found."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.0 L (427 cu in) Ford FE big-block V8, side-oiler, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "follows from V8"
+    },
+    "displacement_cc": {
+      "value": 6982,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage: 6,982 cc; supercars.net says 6,997 cc; both 427 cu in."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel type."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 485,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "485 bhp @ 6,200 rpm (Ultimatecarpage and supercars.net). RM Sotheby's: Holman-Moody engines 'generally developed 450 bhp'; a 1967 test engine 'capable of 490 bhp'. 1967 Mk IIB twin-Holley engines gained 15 hp (Wikipedia). Race output varied by tune."
+    },
+    "power_kw": {
+      "value": 362,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage: 362 kW."
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 644,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_lbft": {
+      "value": 475,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage: 3,200-3,600 rpm; supercars.net: 5,000 rpm (rpm conflict only)."
+    },
+    "transmission": {
+      "value": "4-speed manual (Kar Kraft-built Ford T-44 / KKL-108)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the driven wheels in words; mid-engine layout alone does not prove RWD (reviewer removed an unsourced RWD value). Game lists RWD."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia/Ultimatecarpage describe the GT40 as mid-engined."
+    },
+    "weight_kg": {
+      "value": 1207,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage: 1,207 kg (2,661 lb); supercars.net: 1,111 kg (2,450 lb) curb; Wikipedia says the J-car (2,660 lb) was 300 lb lighter than the Mk II, implying about 2,960 lb (~1,343 kg, calculated, not stated)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 346,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage: 346 km/h (215 mph); supercars.net: about 205 mph (330 km/h)."
+    },
+    "production_years": {
+      "value": "1966",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Mk II raced in 1966; Mk IIB from 1967."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflicting: RM Sotheby's says only eight Mk IIs were built; Ultimatecarpage says 11 plus two prototypes."
+    },
+    "body_style": {
+      "value": "2-door closed prototype coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Chassis P/1046 won the 1966 24 Hours of Le Mans with Bruce McLaren and Chris Amon, covering 4,843.09 km at an average of 125.39 mph (201.80 km/h), giving Ford its first Le Mans victory.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Ford finished 1-2-3 in 1966; the McLaren/Amon car was declared winner over the Miles/Hulme car after an orchestrated near dead heat, because it started further back and covered more distance.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "P/1046 was painted black with silver stripes, unlike the white-striped sister cars, and was one of four brand-new Mk IIs raced at Le Mans in 1966; it later retired at Daytona 1967 with a broken gearbox.",
+      "sources": [
+        3,
+        5
+      ]
+    },
+    {
+      "fact": "The car was later owned by George Stauffer (1980-2010), restored to Le Mans-winning configuration and present at the 2016 Le Mans 24 Hours.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 485 hp / 475 lb-ft equal the Ultimatecarpage and supercars.net figures; RWD and mid engine match. In-game weight 2,682 lb (1,216 kg) is near Ultimatecarpage's 1,207 kg but not supercars.net's 1,111 kg.",
+  "notes": "Specs are for the Mk II type, not measured from chassis P/1046. Source indices: 0 Wikipedia (GT40), 1 Ultimatecarpage, 2 supercars.net, 3 racingsportscars, 4 Goodwood, 5 Supercar Nostalgia. Drivetrain RWD is not explicitly worded in any opened page; confidence reduced accordingly. Race-number #2 confirmed by racingsportscars.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_GT40",
+      "title": "Ford GT40",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/1089/Ford-GT40-Mk-II.html",
+      "title": "Ford GT40 Mk II",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1966-ford-gt40-mark-ii/",
+      "title": "1966 Ford GT40 Mark II",
+      "publisher": "supercars.net",
+      "type": "press"
+    },
+    {
+      "url": "https://www.racingsportscars.com/chassis/results/GT40%20P__1046.html",
+      "title": "All Results of Chassis GT40 P/1046",
+      "publisher": "Racing Sports Cars",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/race/historic/the-amazing-life-and-times-of-fords-le-mans-66-gt40s/",
+      "title": "The amazing life and times of Ford's Le Mans 66 GT40s",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/ford-gt40-mk2-chassis-p1046",
+      "title": "Ford GT40 Mk2 chassis P/1046",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

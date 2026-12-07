@@ -1,0 +1,254 @@
+{
+  "id": 215,
+  "name": "Ford Bronco Raptor",
+  "year": 2022,
+  "make": "Ford",
+  "model": "Bronco Raptor",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production Raptor-badged performance trim of the sixth-generation Bronco, introduced for 2022 as a four-door only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbo EcoBoost 60-degree V6, direct injection, compacted-graphite iron block, aluminum head",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2956,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car and Driver: 2956 cm3; Ford: 180.0 cu in (about 2,950 cc)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford lists recommended fuel as regular unleaded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 418,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "418 hp @ 5,750 rpm (Car and Driver). Ford's spec PDF left power as 'TBD'; Ford CEO Jim Farley announced 418 hp / 440 lb-ft on Twitter (reported by Jalopnik)."
+    },
+    "power_kw": {
+      "value": 312,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 418 hp (x0.7457); sources quote hp only"
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 597,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 440 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 440,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "440 lb-ft @ 2,750 rpm (Car and Driver)."
+    },
+    "transmission": {
+      "value": "10-speed SelectShift automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "4WD (2-speed transfer case, torque-on-demand 4x4 with mechanical lock; electronic locking diffs)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford: 'Front engine 3.0-liter twin turbo EcoBoost V6'."
+    },
+    "weight_kg": {
+      "value": 2614,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, Car and Driver: 5,764 lb, converted"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test; quarter mile 14.4 s @ 94 mph."
+    },
+    "top_speed_kmh": {
+      "value": 183,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "governor-limited 114 mph (Car and Driver), converted"
+    },
+    "production_years": {
+      "value": "introduced for the 2022 model year",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; four-door only."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door SUV (four-door only)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Developed internally under the codename 'Warthog' before Ford chose the established Raptor name.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Rides on 37-inch BFGoodrich All-Terrain T/A KO2 tires with a FOX Live Valve-equipped Raptor HOSS 4.0 suspension; Wikipedia gives 13.1 in of ground clearance and an 85.7 in width.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Ford's launch target was only 'more than 400 hp'; the CEO later confirmed 418 hp and 440 lb-ft.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Car and Driver recorded 0-60 mph in 5.6 s and a governor-limited 114 mph top speed.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 418 hp / 440 lb-ft equal the real ratings; 3.0 L twin-turbo V6, front engine, AWD (real 4x4), 10-speed automatic all match. In-game 5,733 lb is 31 lb under Car and Driver's 5,764 lb curb weight.",
+  "notes": "Ford's 2022 spec sheet (pre-launch) shows horsepower/torque as 'TBD', so power comes from Car and Driver plus Ford CEO confirmation. Car and Driver's page title says 2027 but its spec table is labelled 2022 Ford Bronco Raptor. 'Mid/High Package' differences not researched.",
+  "sources": [
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/2022-Ford-Bronco-Raptor-Technical-Specifications.pdf",
+      "title": "2022 Ford Bronco Raptor Technical Specifications",
+      "publisher": "Ford (From the Road media library)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/ford/bronco-raptor",
+      "title": "Ford Bronco Raptor - Test Results and Specs (2022 Ford Bronco Raptor)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Bronco",
+      "title": "Ford Bronco",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/2022-ford-bronco-raptor-makes-418-hp-and-440-lb-ft-of-t-1848974533",
+      "title": "2022 Ford Bronco Raptor Makes 418 HP And 440 LB-FT Of Torque",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Raptor",
+      "title": "Ford Raptor",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

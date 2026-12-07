@@ -1,0 +1,239 @@
+{
+  "id": 145,
+  "name": "DeBerti Ford Mustang GT",
+  "year": 2018,
+  "make": "DeBerti",
+  "model": "Ford Mustang GT",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real widebody 2018 Mustang GT fastback built by Brad DeBerti (DeBerti Design) for Ford's 2017 SEMA booth (one of seven custom 2018 Mustangs). DeBerti's own blog calls it a '2019 Ford Mustang GT'; Ford and Ford Authority call it a 2018."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ford 5.0 L Coyote V8 (Ti-VCT) with Roush supercharger",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "note": "Ford lists base 5.0-liter Ti-VCT V8; Autoblog, builder blog and the builder's video say Roush supercharger"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "stated as 5.0-liter (nominal)"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 727,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Brad DeBerti in Air Design USA video: 'Roush supercharger... 727 horsepower'; channel description says 727 hp. Builder claim; not a dyno sheet. Note Autoblog says Roush's own supercharged 5.0 car makes 729 hp"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no torque figure published"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "production_years": {
+      "value": "2017",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "revealed at SEMA, late Oct/Nov 2017, 2018-model Mustang"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "single SEMA build; no count stated"
+    },
+    "body_style": {
+      "value": "2-door fastback coupe, widebody",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ford: 2018 Mustang GT Fastback; rear widened 3 in and front 2 in per builder video"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Rear is widened to fit 18-inch-wide Mickey Thompson tires on 20x14 Forgiato wheels, with a Currie 9-inch rear end and Watson Racing independent rear suspension.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Shown at Ford's 2017 SEMA booth as one of seven customized 2018 Mustangs; Brad DeBerti says it won Best in Show at the Ford booth.",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "Custom hood designed by Brad DeBerti and fabricated by Ice Nine, with a DeBerti billet grille and Air Design rear wing.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "According to DeBerti, it was the first DeBerti-designed car released in Forza (fall 2018).",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: in-game 750 hp vs builder's 727 hp (Forza wiki's 750 was not found in any source I opened). Torque (653 lb-ft), RWD, 3,820 lb weight could not be checked. 5.0 L V8, supercharged, 6-speed manual match.",
+  "notes": "Fordauthority/Ford Performance/Autoblog read via web.archive.org copies. Mustangforums (blocked) not used. Drivetrain left null (not stated; Currie 9-inch rear end suggests rear drive). Wide-body maker conflict: Ford/Ford Authority credit TS Designs wide-body kit, the builder video says they cut and widened their own fenders. Base car: 2018 Mustang GT with 5.0 Ti-VCT V8, 6-speed manual (Ford).",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20201125040003/http://performance.ford.com/enthusiasts/media-room/2017/10/sema-builds-for-mustang.html",
+      "title": "The Magnificent Seven: Ford to Showcase Specialty Mustangs at 2017 SEMA Show (archived)",
+      "publisher": "Ford Performance",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://web.archive.org/web/20190327232157/https://www.autoblog.com/2017/10/21/sema-ford-mustang-custom-tuner/",
+      "title": "Ford's SEMA Mustangs (Autoblog, archived)",
+      "publisher": "Autoblog",
+      "type": "press"
+    },
+    {
+      "url": "http://web.archive.org/web/20250808170527/https://fordauthority.com/2017/10/deberti-designs-sinister-looking-2018-mustang-gt-for-sema-2017/",
+      "title": "DeBerti Design's Sinister-Looking 2018 Mustang GT For SEMA 2017 (archived)",
+      "publisher": "Ford Authority",
+      "type": "press"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xykpokjf4_E",
+      "title": "Inside Brad DeBerti's 727HP Widebody Mustang! SEMA Best in Show",
+      "publisher": "Air Design USA (YouTube)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles (March 13, 2020)",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

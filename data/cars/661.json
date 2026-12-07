@@ -1,0 +1,222 @@
+{
+  "id": 661,
+  "name": "Vauxhall Astra VXR",
+  "year": 2006,
+  "make": "Vauxhall",
+  "model": "Astra VXR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "UK-market performance version of the Mk5 (H) Astra Sport Hatch; the Opel equivalent was the OPC. Built on the Astra Sport Hatch with chassis set up for UK roads with Lotus involvement (Car Enthusiast)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged 4-cylinder (Z20LEH)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives engine code Z20LEH (Family II); Car Enthusiast: 'blown four-pot two-litre'"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "four-cylinder; inline layout not stated explicitly"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2.0 L only stated; cc not found"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 237,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "bhp; Wikipedia: 240 PS (177 kW, 237 bhp)"
+    },
+    "power_kw": {
+      "value": 177,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 320,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 236,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car Enthusiast: six-speed gearbox"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1393,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "kerb per Car Enthusiast test"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 6.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car Enthusiast listed 6.2 s; reviewer felt it slightly quicker"
+    },
+    "top_speed_kmh": {
+      "value": 245,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 152 mph"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3-door hatchback (Sport Hatch)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: VXR offered only on the three-door Sport Hatch"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Vauxhall worked with Lotus on the chassis, set up specifically for UK roads (Car Enthusiast).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia notes the flagship VXR was available on the three-door Sport Hatch only; in Australia/NZ it was sold as the HSV VXR until late 2009.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Priced at GBP 19,120 on the road when tested.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 236 hp / 236 lb-ft FWD turbo I4 vs real 237 bhp (240 PS) / 236 lb-ft (320 N.m): torque matches; hp is 1 lower than 237. Weight 3071 lb (~1393 kg) matches the 1393 kg test figure.",
+  "notes": "Production years of the 2006 VXR not stated in sources opened. Top Gear spec and Parkers pages were blocked. Wikipedia text read only to its first 100k characters.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opel_Astra",
+      "title": "Opel Astra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carenthusiast.com/reviews/article/1489/-/2006-Vauxhall-Astra/Road+test+-+Mk5+VXR.html",
+      "title": "2006 Vauxhall Astra VXR road test",
+      "publisher": "Car Enthusiast",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/vauxhall/astra/8114/vauxhall-astra-vxr",
+      "title": "Vauxhall Astra VXR",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

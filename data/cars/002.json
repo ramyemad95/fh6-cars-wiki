@@ -1,0 +1,263 @@
+{
+  "id": 2,
+  "name": "Abarth 695 Biposto",
+  "year": 2016,
+  "make": "Abarth",
+  "model": "695 Biposto",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-oriented two-seat Abarth 500 (Fiat 500 derivative) launched at Geneva 2014, sold to mid-2016 per Auto-Data. Abarth stated it is 'not a Limited Edition', although it was allocated out for 2014."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.4 L T-Jet turbocharged inline-four, 4 valves per cylinder, GT1446 turbo, 9.8:1 compression",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Turbo designation 'GT1446' as printed on the manufacturer sheet; maker not stated there."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1368,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto-Data lists petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 187,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "converted from 190 PS (x0.9863); Abarth quotes 190 HP/CV."
+    },
+    "power_kw": {
+      "value": 140,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Auto-Data says 5,750 rpm; manufacturer sheet and auto motor und sport say 5,500."
+    },
+    "torque_nm": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "250 Nm at 3,000 rpm (Sport mode) per manufacturer sheet; Auto-Data says 2,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 184,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 250 Nm"
+    },
+    "transmission": {
+      "value": "5-speed manual; optional dog-ring H-pattern gearbox with self-locking clutch-plate differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (transverse)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto-Data: front transverse."
+    },
+    "weight_kg": {
+      "value": 997,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Manufacturer 'peso en vacio' (empty weight); Auto-Data calls it kerb. 5.2 kg/HP claim."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Manufacturer claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Manufacturer claim."
+    },
+    "production_years": {
+      "value": "2014-2016",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto-Data: Sept 2014 - June 2016. auto motor und sport lists a test car dated 2016-2018, so the end date is uncertain."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No unit count found; Abarth says it is not a Limited Edition and that 2014 production was fully allocated."
+    },
+    "body_style": {
+      "value": "3-door hatchback, 2-seat",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto-Data: 3-door hatchback; manufacturer sheet: 2 seats (rear seats removed)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Abarth called it the fastest street-legal Abarth ever built and claimed the first road car in its category with a dog-ring H-pattern gearbox.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Race-derived kit includes Akrapovic exhaust with titanium tailpipes, Brembo brakes (305x28 mm front discs), Extreme Shox adjustable dampers, Abarth Corsa by Sabelt seats and a Poggipolini titanium rear roll bar.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Debuted at Geneva 2014, fifty years after the first Abarth 695 (30 HP, 699.5 cc) appeared at Geneva in 1964.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Abarth states it is 'not a Limited Edition' but a car for 'special' drivers.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close match. Game 186 hp / 183 lb-ft vs real 190 PS (187 hp) / 184 lb-ft; FWD, 5 gears and weight (2,198 lb = 997 kg) match the Abarth sheet. Front weight split (64%) not found in sources.",
+  "notes": "Manufacturer Spanish technical sheet (2014) and Stellantis Geneva press release opened with plain curl; both give the same figures. 2016 in-game year taken as the car still on sale at the end of the production run.",
+  "sources": [
+    {
+      "url": "https://www.media.stellantis.com/uploads/es/ES/2014/ABARTH/FICHAS/141202_Ab_695_biposto_Ficha_te_769_cnica.pdf",
+      "title": "Abarth 695 biposto 1.4 T-Jet 190 CV - Ficha tecnica",
+      "publisher": "Stellantis Media (Abarth Spain)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.media.stellantis.com/em-en/abarth/press/abarth-695-biposto-the-fastest-street-legal-abarth-ever",
+      "title": "Abarth 695 biposto: the fastest street-legal Abarth ever (4 Mar 2014)",
+      "publisher": "Stellantis Media (Abarth EMEA)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.auto-data.net/en/abarth-695-biposto-1.4-t-jet-190hp-24925",
+      "title": "Abarth 695 Biposto 1.4 T-Jet (190 Hp) 2014-2016",
+      "publisher": "Auto-Data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/fahrbericht/abarth-695-biposto-im-fahrbericht-strassenrenner-schlaegt-voll-ein/technische-daten/",
+      "title": "Abarth 695 Biposto - Technische Daten",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

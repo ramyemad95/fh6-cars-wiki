@@ -1,0 +1,218 @@
+{
+  "id": 437,
+  "name": "Mercedes-AMG GT 4-Door Coupé",
+  "year": 2018,
+  "make": "Mercedes-AMG",
+  "model": "GT 63 S 4-Door Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (X290) AMG GT 4-Door Coupé. The in-game 630 hp / 663 lb-ft figures correspond to the GT 63 S (the GT 63 makes 577 hp); unveiled 2018, US model year 2019."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (M177), handcrafted AMG",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 630,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GT 63 S: 630 hp @ 5,500-6,500 rpm (MBUSA); Wikipedia 639 PS."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5500-6500",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 2,500-4,500 rpm; Wikipedia 900 Nm."
+    },
+    "transmission": {
+      "value": "AMG SPEEDSHIFT MCT 9-speed",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "AMG Performance 4MATIC+ (rear-biased, fully variable)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine layout."
+    },
+    "weight_kg": {
+      "value": 2158,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from 4,758 lb (MBUSA table for the GT 63 S, column read from a flattened text layout, GT 63 = 4,716 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: reportedly 3.2 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim, GT 63 S."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 315 km/h (196 mph) as stated by the manufacturer."
+    },
+    "production_years": {
+      "value": "2018- (X290 first generation, unveiled 2018)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door (five-door liftback) coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: marketed as five-door variant of the AMG GT."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Despite the name, it is closely related to the AMG E 63 sedan with an AMG-specific rear frame and a different front axle.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Introduced with a standard electronically controlled rear differential, rear-wheel steering and optional Drift Mode on the 63 models.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Auto Bild measured 0-100 km/h in 3.0 s for the GT 63 S.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 630 hp / 663 lb-ft / AWD match the GT 63 S (630 hp / 664 lb-ft). In-game 4,508 lb differs from MBUSA's 4,758 lb curb weight for the GT 63 S.",
+  "notes": "Weight conversion: 4,758 lb x 0.4536. The MBUSA brochure table was read after PDF text extraction, so the weight column assignment is inferred from position. The mbusa.com spec release URL cited by the Forza Wiki returned 404.",
+  "sources": [
+    {
+      "url": "https://Mbusa.Com/content/dam/mb-nafta/us/brochures/pdf/MY19_AMG_GT_4Door_Coupe_WebPDF_041619.pdf",
+      "title": "2019 Mercedes-AMG GT 4-Door Coupe brochure",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_4-Door_Coup%C3%A9",
+      "title": "Mercedes-AMG GT 4-Door Coupé",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

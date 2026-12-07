@@ -1,0 +1,235 @@
+{
+  "id": 101,
+  "name": "Cadillac ATS-V",
+  "year": 2016,
+  "make": "Cadillac",
+  "model": "ATS-V",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2016 model-year Cadillac ATS-V, offered as a sedan and a coupe (rear-wheel drive only). The game and the Forza Wiki do not say which body is modelled (the wiki text calls it a coupe); the powertrain figures are identical for both. The ATS-V was replaced by the CT4-V (sedan)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L twin-turbocharged V6 (LF4), titanium connecting rods, higher-flow injectors",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D (via Yahoo): LF4, up to 18 psi boost. Wikipedia: 3.6 L twin-turbo."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '3.6 L' is stated in the pages opened for this car; the exact cc was not found, so it is left blank rather than copied from the CT4-V Blackwing."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the direct-injection twin-turbo 3.6 L V6 described by Car and Driver (no diesel/electric)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric/hybrid system."
+    },
+    "power_hp": {
+      "value": 464,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE-certified; the early LA show estimate was 455 hp (MotorAuthority)."
+    },
+    "power_kw": {
+      "value": 346,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 603,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "torque_lbft": {
+      "value": 445,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia says 445; in-game 444 is the Forza Wiki rounding."
+    },
+    "transmission": {
+      "value": "6-speed Tremec TR6060 manual or 8-speed 8L90 automatic",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; MotorAuthority confirms the eight-speed automatic."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: available exclusively in rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the front-engine rear-drive ATS-V (hood vent air extraction mentioned by Wikipedia)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight found in the sources opened (Forza Wiki lists 3,700 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.8,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed by Cadillac: 3.8 s with the 8-speed (MotorAuthority); Wikipedia says 3.9 s."
+    },
+    "top_speed_kmh": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed: 189 mph with the 8-speed (MotorAuthority; converted); Wikipedia also gives 189 mph (304 km/h)."
+    },
+    "production_years": {
+      "value": "2015-2019",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: production started March 2015; discontinued 2019."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "sedan or coupe (both offered; game body not specified)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: coupe revealed Nov 2014, four-door eight days later."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Cadillac raised the official output from the 455 hp show estimate to an SAE-verified 464 hp and 445 lb-ft.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Boost in the engine was up 6 psi to 18 psi over the CTS Vsport engine it was derived from.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its GT3 race version, the ATS-V.R, won the 2015 Pirelli World Challenge GT driver's title with Johnny O'Connell.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Chief engineer Tony Roma also led the third-generation CTS-V.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly a match. In-game 464 hp / 444 lb-ft, V6 twin-turbo 3.6 L, RWD and 6 gears (manual) match the SAE figures (torque 445 real vs 444). In-game 0-60 4.17 s and 185 mph top speed are Forza's own measurements; the real claim is 3.8-3.9 s and 189 mph. Real weight not found to check 3,700 lb.",
+  "notes": "Body style ambiguity: sedan vs coupe not distinguishable in game data. Sources opened: MotorAuthority (via Yahoo), C&D January 2015 first look (via Yahoo), Wikipedia (ATS article).",
+  "sources": [
+    {
+      "url": "https://autos.yahoo.com/news/2016-cadillac-ats-v-twin-turbo-v-6-154133146.html",
+      "title": "2016 Cadillac ATS-V Twin-Turbo V-6 Output Cranked Up To 464 HP",
+      "publisher": "MotorAuthority (via Yahoo Autos)",
+      "type": "press"
+    },
+    {
+      "url": "https://autos.yahoo.com/2016-cadillac-ats-v-dissected-121600966.html",
+      "title": "2016 Cadillac ATS-V Dissected",
+      "publisher": "Car and Driver (via Yahoo Autos)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_ATS",
+      "title": "Cadillac ATS (ATS-V section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,205 @@
+{
+  "id": 276,
+  "name": "GMC Jimmy",
+  "year": 1970,
+  "make": "GMC",
+  "model": "Jimmy",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 1970 GMC Jimmy is the GMC-badged first-generation full-size K5 Blazer (1969-1972), a shortened C/K half-ton truck with a removable top."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Options: 250/292 I6, 307/350 V8 (350 cu in = 5.7 L small-block V8 is the one matching the game)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Engine choices listed for the first-generation Blazer/Jimmy; the K5 article does not give a 1970 Jimmy-specific output."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Chevrolet small-block V8 / inline-six options; not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened gives a 1970 Jimmy-specific output. For C/K pickups the 350 V8 is listed at 250 hp gross @ 4600 (gross, pickup table, 1969-72); 307 V8 200 hp; 292 I6 170 hp; 250 I6 155 hp. Not applied because it is a pickup range."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Same: pickup table lists 350 V8 at 350 lb-ft gross @ 3000; not Jimmy-specific."
+    },
+    "transmission": {
+      "value": "Options: 3-speed TH-350 automatic, 3-speed manual, 4-speed SM465 manual (350 V8 only with SM465 or TH350)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "4WD (part-time); RWD added for 1970",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1969 was part-time 4WD only; a rear-drive model was added for 1970."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front engine layout."
+    },
+    "weight_kg": {
+      "value": 1760,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; 3,875 lb for the first-generation Blazer (Wikipedia, 1969 figure). Not 1970/Jimmy specific."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1970-1991 as GMC Jimmy (first generation 1969-1972)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door SUV with removable top",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 1970 the K5 Blazer was rebadged as the GMC Jimmy and a rear-wheel-drive model was added.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Blazer/Jimmy was a shortened version of the half-ton K10 pickup, with wheelbase cut from 115 in to 104 in.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The SM465 4-speed's 'granny gear' first gear is 6.55:1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Action-Line Blazer/Jimmy was among the first widely produced SUVs.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot compare power/torque: no Jimmy-specific 1970 output was found. In-game 300 hp / 335 lb-ft is higher than the C/K pickup 350 V8's gross 250 hp / 350 lb-ft (not applicable as a Jimmy figure). In-game AWD matches the part-time 4WD; V8 5.7 L matches the 350 option.",
+  "notes": "Only Wikipedia was usable: carsforsale.com blocked automated access, Barrett-Jackson pages returned no content, no GMC 1970 brochure found. Hence mostly single_source/null.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer",
+      "title": "Chevrolet K5 Blazer (GMC Jimmy)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation)",
+      "title": "Chevrolet C/K (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

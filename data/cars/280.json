@@ -1,0 +1,228 @@
+{
+  "id": 280,
+  "name": "Hennessey Ford F-150 VelociRaptor 6x6",
+  "year": 2019,
+  "make": "Hennessey",
+  "model": "F-150 VelociRaptor 6x6",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Hennessey Performance conversion of the 2017-2020 Ford F-150 Raptor (four-door) into a six-wheeled pickup with the VelociRaptor 600 engine package; a limited run of up to 50."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ford 3.5 L twin-turbo EcoBoost V6 with Hennessey VelociRaptor 600 (HPE600) upgrade: larger turbos, remapped ECU, stainless exhaust, air-to-air intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Stated as V6."
+    },
+    "displacement_cc": {
+      "value": 3500,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Converted from the stated 3.5 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Hennessey: '600+ HP upgrade' (no exact number on the archived page); Digital Trends: 600 hp (stock 450 hp); The Drive: 602 hp. Manufacturer claim, not measured."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources conflict (see torque_lbft); not converted."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources conflict: Digital Trends says 602 lb-ft, The Drive says 622 lb-ft (stock 510 lb-ft per Digital Trends); no manufacturer figure on the archived page. Left null rather than choosing one."
+    },
+    "transmission": {
+      "value": "10-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "6x6 - all six wheels driven (three axles, lockable)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "The Drive: all three axles lockable; Digital Trends: output goes to all six wheels. Hennessey: 6X6 locking rear axles."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a 0-60 mph claim found."
+    },
+    "zero_60_mph_s": {
+      "value": 4.9,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Hennessey claim reported by both The Drive and Digital Trends; not measured."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "announced Dec 2017 as a limited run; production reported starting 2019",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Concept 2016, SEMA one-off 2017 (The Drive); 'finally entering production' May 2019 (Digital Trends)."
+    },
+    "units_built": {
+      "value": 50,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Planned limit of 50; actual number built not found."
+    },
+    "body_style": {
+      "value": "4-door crew-cab pickup with extra axle and longer bed",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Based on the four-door F-150 Raptor."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Adds a third axle and a longer bed to the four-door F-150 Raptor; all three axles can be locked.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Price started at $349,000 including the donor truck; Hennessey planned only 50.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Shown as a concept in 2016 and as a one-off at SEMA 2017 before Hennessey announced a limited run in December 2017.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partly matches. In-game 600 hp matches Hennessey's '600+ hp' and Digital Trends (The Drive says 602). In-game 622 lb-ft matches The Drive but Digital Trends says 602 lb-ft, so sources conflict. 3.5 L twin-turbo V6 and 10 speeds match. In-game AWD is a simplification of the real 6x6 drive. In-game 6,697 lb has no real source found.",
+  "notes": "Hennessey's own page was only available as a 2019 archive copy and gives no exact hp/torque. All figures are Hennessey claims relayed by the press.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2019/http://hennesseyperformance.com/vehicles/ford/f-150-raptor/2017-ford-f-150-raptor/velociraptor-6x6/",
+      "title": "Hennessey VelociRaptor 6X6 (archived 2019)",
+      "publisher": "Hennessey Performance",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/truck-stop/17117/hennessey-will-now-sell-you-a-velociraptor-6x6",
+      "title": "Hennessey Will Now Sell You a VelociRaptor 6x6",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cars/hennessey-ford-raptor-6x6-pictures-specs-performance/",
+      "title": "Hennessey's VelociRaptor 6x6 turns the F-150 into an unstoppable off-road beast",
+      "publisher": "Digital Trends",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,230 @@
+{
+  "id": 97,
+  "name": "Buick Regal GNX",
+  "year": 1987,
+  "make": "Buick",
+  "model": "Regal GNX",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "1987 Buick GNX (Grand National Experimental): 547 Grand Nationals were sent to ASC/McLaren and converted into GNXs for the final year of the rear-drive G-body Regal. A real production car; the game models this 1987 car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L (3,791 cc) turbocharged and intercooled V6, Garrett T-3 turbocharger with ceramic impeller, GNX-specific EPROM",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Displacement/turbo from Wikipedia (Regal article); GNX-specific turbo/intercooler from Wikipedia and RM Sotheby's."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3791,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 3,791 cc (3.8 L; 231.3 cu in) turbo V6 used in the turbo Regals."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia's description of a sequentially fuel-injected, distributor-less (spark) ignition 3.8 L V6."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric/hybrid system."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Factory rating, 276 hp (280 PS, 206 kW) @ 4400 rpm per Wikipedia; RM Sotheby's says 'over 275 hp'. Wikipedia says the actual output is about 300 bhp (304 PS), which is the in-game figure; the car was officially underrated."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, for the rated 276 hp."
+    },
+    "power_rpm": {
+      "value": "4400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Rated 276 hp @ 4400 rpm."
+    },
+    "torque_nm": {
+      "value": 488,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, for rated 360 lb-ft @ 3000 rpm. Actual torque stated there: 420 lb-ft (569 N·m)."
+    },
+    "torque_lbft": {
+      "value": 360,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Rated; Wikipedia and RM Sotheby's agree. Wikipedia gives actual output as 420 lb-ft."
+    },
+    "transmission": {
+      "value": "4-speed automatic (Turbo Hydra-Matic 200-4R, reprogrammed, custom torque converter)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: final year of the rear-wheel-drive G-body Regal; torque-arm rear suspension."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the front-engined, rear-drive G-body layout (engine bay hood/fender vents; rear-drive Regal)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No tested 0-60 in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "1987 (model year)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Final year of the RWD G-body Regal."
+    },
+    "units_built": {
+      "value": 547,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and RM Sotheby's agree; originally slated for 200 (RM Sotheby's)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the Grand National and GNX are coupes."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Every GNX began as a Grand National sent to ASC/McLaren for conversion; 547 were built, though only about 200 were originally planned.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Special parts: Garrett T-3 turbo with ceramic impeller, larger Cermatel-coated intercooler, low-restriction exhaust, and a torque-arm rear suspension with a GNX-only differential cover.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Buick rated it at 276 hp / 360 lb-ft, but Wikipedia gives actual output as about 300 bhp and 420 lb-ft.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The black GNX is on the cover of Kendrick Lamar's 2024 album GNX.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 300 hp matches the car's actual output (Wikipedia), not Buick's 276 hp rating; in-game 380 lb-ft matches neither the rated 360 nor the actual 420 lb-ft. RWD, front engine, V6 turbo, 3.8 L and 4-speed automatic match. In-game weight (3,545 lb) could not be checked.",
+  "notes": "Hagerty and Car and Driver pages for a GNX were not opened (Hagerty returned 403). Wikipedia's torque/power split between rated and actual is single-sourced, so rated hp is labelled conflicting. Pages opened with curl / Wikipedia API.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Buick_Regal",
+      "title": "Buick Regal (GNX section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/hf25/lots/r0146-1987-buick-gnx/",
+      "title": "1987 Buick GNX (Hershey 2025)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

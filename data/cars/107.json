@@ -1,0 +1,255 @@
+{
+  "id": 107,
+  "name": "Chevrolet Corvette Z06",
+  "year": 2023,
+  "make": "Chevrolet",
+  "model": "Corvette Z06 (C8)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2023 C8-generation Corvette Z06 with the flat-plane-crank LT6 V8. Not the 2015 C7 Z06 (id 113), which is supercharged and front-engined."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.5 L LT6 DOHC flat-plane-crank V8 (hand-built)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 5463,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: 333 cu in / 5463 cc; GM says 5.5 L"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Chevrolet page refers to a naturally aspirated engine; Wikipedia agrees"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from C&D: direct-fuel-injected V-8, no electrification listed"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, no electric assistance"
+    },
+    "power_hp": {
+      "value": 670,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "GM tested per SAE J1349"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": "8400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 623,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GM: 623 Nm"
+    },
+    "torque_lbft": {
+      "value": 460,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "@ 6300 rpm"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch automatic (M1L), 5.56:1 final drive",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 1663,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 3666 lb curb (C&D, Z07-package coupe tested); a non-Z07 car will weigh differently"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h time in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.6,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Chevrolet claim and C&D test (Z07 coupe)"
+    },
+    "top_speed_kmh": {
+      "value": 304,
+      "confidence": "conflicting",
+      "sources": [
+        4,
+        3
+      ],
+      "note": "converted from 189 mph (C&D 'mfr's claim', with Z07 aero); Wikipedia says 195 mph"
+    },
+    "production_years": {
+      "value": "2023 model year onward",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "entered production in 2022 as a 2023 model"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count in sources opened"
+    },
+    "body_style": {
+      "value": "2-door targa coupe (convertible also offered)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia states the LT6 became the most powerful naturally aspirated production V8, surpassing the Mercedes SLS AMG Black Series engine.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Flat-plane crankshaft V8 with an 8,600 rpm redline, hand-assembled at the Performance Build Center in Bowling Green, Kentucky.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "C&D measured 0-60 mph in 2.6 s and 10.5 s at 131 mph in the quarter mile (Z07 coupe); skidpad 1.16 g.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Optional carbon-fibre wheels cut 41 lb (18.6 kg) of unsprung mass.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 670 hp / 460 lb-ft, mid-engine RWD and 5.5 L NA V8 match the manufacturer. Game weight 3557 lb vs 3666 lb curb for the Z07 test car (base-car weight not found). Game top speed 186.8 mph vs claimed 189-195 mph.",
+  "notes": "Z07 package is a test-car detail in C&D figures; the game car's package is not specified. Other top speed claim: 195 mph (Wikipedia).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2021/oct/1026-corvette-z06.html",
+      "title": "2023 Corvette Z06 press release and spec sheet",
+      "publisher": "Chevrolet Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.chevrolet.com/performance/corvette/z06",
+      "title": "Corvette Z06 (Chevrolet.com, archived)",
+      "publisher": "Chevrolet",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.caranddriver.com/reviews/a41411338/2023-chevrolet-corvette-z06-by-the-numbers/",
+      "title": "2023 Chevrolet Corvette Z06 by the numbers",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)",
+      "title": "Chevrolet Corvette (C8) - Z06 section",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.caranddriver.com/reviews/a45484964/2024-chevrolet-corvette-e-ray-test/",
+      "title": "2024 Chevrolet Corvette E-Ray test (Z06 comparison)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

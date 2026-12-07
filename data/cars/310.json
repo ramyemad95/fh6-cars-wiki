@@ -1,0 +1,219 @@
+{
+  "id": 310,
+  "name": "Honda City E II",
+  "year": 1984,
+  "make": "Honda",
+  "model": "City E II",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (AA) Honda City, naturally aspirated E II trim. NOT the Turbo or Turbo II (100 / 110 PS, wider FA body); the in-game 1.2 L N/A, 62 hp car matches the E-family carburetted engine. The E and E II were replaced by the E III in March 1985."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1,231 cc ER inline-4, 12-valve CVCC-II SOHC, single two-barrel Keihin carburetor",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia power/spec table for 'City E, U, R with A/T (AA)'. The table does not name the E II separately."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1231,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: carburetor engine; turbos were separate Turbo/Turbo II models."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: carburetor."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 62,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia table: 63 PS (46 kW; 62 hp) at 5,000 rpm for City E, U, R with A/T (AA); no row names E II specifically."
+    },
+    "power_kw": {
+      "value": 46,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 98,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "10.0 kgf-m"
+    },
+    "torque_lbft": {
+      "value": 72,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 3,000 rpm"
+    },
+    "transmission": {
+      "value": "4/5-speed manual, Hypershift or Hondamatic automatic across the range",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Range-wide; E II's own gearbox not stated."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Table gives 655-710 kg for E, U, R-A/T; no figure for E II alone."
+    },
+    "zero_100_kmh_s": {
+      "value": 12.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia table, same column (E, U, R with A/T)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 141,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same table column."
+    },
+    "production_years": {
+      "value": "1981-1986 (generation); E II replaced March 1985",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The City's 'Tallboy' design let four adults fit in a car under 3.4 m long.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It could be bought with the Motocompo, a 50 cc folding scooter designed to fit in its luggage area.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Naturally aspirated City engines gained fibre-reinforced metal cylinder liners from the March 1985 facelift, a world first in series production.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 62 hp / 72 lb-ft / FWD / front engine / 1.2 L equal the Wikipedia figures for the N/A City (63 PS, 10 kgf-m).",
+  "notes": "Only Wikipedia (City and City (AA) articles) was used; no E II-specific spec page was found, hence single_source and the column caveat.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_City_(AA)",
+      "title": "Honda City (AA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_City",
+      "title": "Honda City",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

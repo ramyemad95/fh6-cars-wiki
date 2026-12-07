@@ -1,0 +1,234 @@
+{
+  "id": 557,
+  "name": "Porsche Carrera GT",
+  "year": 2003,
+  "make": "Porsche",
+  "model": "Carrera GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production Carrera GT (project code 980), built at Leipzig 2003-2006 (Wikipedia). It grew out of the 2000 Paris show concept."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.7 L (5,733 cc) 68-degree DOHC V10 (980/01), dry sump",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; evo confirms 68-degree V10, dry-sumped (it prints 5773 cc, apparently a typo)."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5733,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 5,733 cc; evo prints 5773 cc, which looks like a transposition."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states aspiration explicitly; left null rather than assumed."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated on the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric components mentioned; not applicable."
+    },
+    "power_hp": {
+      "value": 605,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US-market figure: TTAC 605 hp; evo lists 604 bhp @ 8,000 rpm. Wikipedia gives 450 kW (= 612 PS)."
+    },
+    "power_kw": {
+      "value": 450,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 590,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 590 Nm at 5,750 rpm."
+    },
+    "torque_lbft": {
+      "value": 435,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 590 Nm = 435 lb-ft; evo 435 lb ft."
+    },
+    "transmission": {
+      "value": "6-speed manual (twin-plate ceramic clutch)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine; TTAC: engine mounted just behind the driver's head."
+    },
+    "weight_kg": {
+      "value": 1380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Weight type unspecified in all three; TTAC gives 3,043 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on the pages opened"
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, citing a June 2004 Car and Driver road test (the C&D page itself was not opened)."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 'official top speed' 330 km/h; evo claims 206 mph."
+    },
+    "production_years": {
+      "value": "2003-2006",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; first US sales 31 January 2004."
+    },
+    "units_built": {
+      "value": 1270,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1,270 produced; production ended 6 May 2006."
+    },
+    "body_style": {
+      "value": "2-door targa roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The V10 descends from Porsche's cancelled LMP2000 Le Mans prototype, itself based on a V10 Porsche built for the Footwork F1 team in 1992.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A planned run of 1,500 was cut short in 2005 by US airbag rules; 1,270 were built.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The V10 weighs only 215 kg and is bolted to the carbon-fibre chassis as an integral part; a ceramic composite clutch handles its 435 lb ft.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 605 hp matches the US-market figure (TTAC 605 hp; evo 604 bhp), 435 lb-ft matches, RWD mid V10 and 6-speed match. In-game 3,258 lb (1,478 kg) is about 98 kg heavier than the 1,380 kg / 3,043 lb the sources give.",
+  "notes": "Aspiration and fuel left null because no opened page states them. Porsche's own pages were not reachable (porsche.com returned 403), so no manufacturer source; hence few 'verified' tags. Car and Driver and Cars.com pages were not opened (403 / not found).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "title": "Porsche Carrera GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thetruthaboutcars.com/2004/10/porsche-carrera-gt/",
+      "title": "Porsche Carrera GT Review",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/porsche/carrera-gt/8591/porsche-carrera-gt",
+      "title": "Porsche Carrera GT",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

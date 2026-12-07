@@ -1,0 +1,255 @@
+{
+  "id": 687,
+  "name": "Porsche 911 GT2 'Initial Drive'",
+  "year": 1995,
+  "make": "Porsche",
+  "model": "911 GT2 'Initial Drive'",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The base car is the real Porsche 911 GT2 (type 993), the rear-wheel-drive road-legal version of the 993 Turbo-based GT2 race car, built in small numbers for homologation. 'Initial Drive' is a Forza Horizon 6 creation: a pre-tuned, unobtainable variant used only in the game's prologue. Specs below are for the 1995 road car (430 PS)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M64/60 R 3.6 L air-cooled twin-turbo boxer (flat-6)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: air-cooled OHC boxer engine M64/60 R with twin turbochargers"
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimate Car Page engine type 'B6'; Porsche says boxer engine"
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "from the 'B6' engine type"
+    },
+    "displacement_cc": {
+      "value": 3600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 424,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 430 PS (Porsche); Wikipedia also 424 hp; Ultimate Car Page quotes 430 bhp, equal to the PS figure. 1998 model year: 450 PS"
+    },
+    "power_kw": {
+      "value": 316,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche: 316 kW (430 PS); Ultimate Car Page lists 321 kW"
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: 540 Nm @ 4,500 rpm; Ultimate Car Page: 572 Nm (422 lb-ft); Wikipedia gives 586 Nm only for the 1998 450 PS version"
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Porsche's 540 Nm; Ultimate Car Page gives 422 lb-ft"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: six-speed gearbox; UCP: G50 6-speed manual"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: Porsche developed rear-wheel drive for the GT2"
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UCP: rear, longitudinally mounted"
+    },
+    "weight_kg": {
+      "value": 1295,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche 'unladen' 1,295 kg (permissible gross 1,575 kg); UCP also 1,295 kg / 2,855 lb; standard (kerb/DIN) not specified"
+    },
+    "zero_100_kmh_s": {
+      "value": 4.4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche"
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimate Car Page; UCP also lists 0-100 mph 8.7 s"
+    },
+    "top_speed_kmh": {
+      "value": 295,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche 295 km/h; Ultimate Car Page 301 km/h (187 mph)"
+    },
+    "production_years": {
+      "value": "1995-1997",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: 1995-1997; Ultimate Car Page: 1995-1996"
+    },
+    "units_built": {
+      "value": 172,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Porsche: 172 in the first production run (430 PS) plus 21 in a second series with 450 PS. Ultimate Car Page and Wikipedia say 57 road-legal cars; counts differ by definition"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche calls the GT2 the first of its GT series cars; it was built as the rear-drive 993 Turbo derivative with a Clubsport option.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: the GT2 was the racing version of the 993 Turbo for the FIA GT2 class; street-legal examples were built for homologation and are now highly prized.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Rear-wheel drive was used because racing bodies had curbed all-wheel drive, which also saved weight.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia notes a 993 GT2 served as the Formula One safety car in 1995.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 424 hp equals the 430 PS road car converted. 398 lb-ft equals Porsche's 540 Nm converted (Ultimate Car Page says 572 Nm / 422 lb-ft). RWD and 6-speed match. Weight 2855 lb equals 1,295 kg. Rear engine matches. Pre-tuned in-game 0-60 3.63 s vs 3.9 s (UCP) and 0-100 km/h 4.4 s (Porsche); top speed 180 mph (about 290 km/h) vs 295/301 km/h real.",
+  "notes": "Porsche's newsroom page is a 2024 article on a one-off Coppa Florio GT2, but its spec table describes the series GT2 (Typ 993); it gives no homologation data. Production counts and torque conflict between sources, as noted per field. UCP is a spec database.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2024/scene-passion/porsche-911-993-gt2-coppa-florio-36266.html",
+      "title": "Exclusive and individual: Porsche 911 GT2 - Coppa Florio (spec table, GT2 Typ 993)",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/826/Porsche-911-GT2.html",
+      "title": "Porsche 911 GT2 specifications",
+      "publisher": "Ultimate Car Page",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(993)",
+      "title": "Porsche 911 (993) - GT2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Porsche_911_GT2_'Initial_Drive'",
+      "title": "Porsche 911 GT2 'Initial Drive'",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

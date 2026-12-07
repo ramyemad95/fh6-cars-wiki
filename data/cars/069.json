@@ -1,0 +1,261 @@
+{
+  "name": "BMW M2",
+  "year": 2023,
+  "make": "BMW",
+  "model": "M2 Forza Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "'Forza Edition' is a game-original, pre-tuned variant (A-class 700 preset with a Skills Boost) that exists only in Forza Horizon 6; the car itself and all specs below are those of the real second-generation BMW M2 (G87) sold from April 2023. The 'Forza Edition' name and its tuning are a Forza creation, not a BMW model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbo inline-6 (S58B30T0), M TwinPower Turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "BMW Canada: S58 'M TwinPower Turbo inline 6-cylinder engine'; engine code S58B30T0 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2993,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "BMW Canada and BMW USA: 2,993 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox: 'twin-turbo I6'. BMW's own wording is 'M TwinPower Turbo technology'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "BMW (2025-update release) calls it a 'six-cylinder in-line petrol engine'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened; no hybrid or electric assistance is mentioned in them."
+    },
+    "power_hp": {
+      "value": 453,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "BMW Canada: 453 hp at 6,250 rpm (SAE-style North American rating); Motor1 text also 453 hp. BMW global quotes '338 kW/460 hp' (metric hp = PS); 460 PS converts to about 454 hp. BMW's 2025 model-year update raised output to 480 PS (BMW global) / 473 hp (BMW USA); that is not the 2023 car."
+    },
+    "power_kw": {
+      "value": 338,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW global 2022 release: 338 kW/460 hp."
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "BMW global: 550 Nm (405 lb-ft), 2,650-5,870 rpm."
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "BMW Canada: 406 lb-ft between 2,650 and 5,870 rpm; BMW global converts 550 Nm as 405 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed manual (optional) or 8-speed M Steptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW global lists the 8-speed as standard and the 6-speed manual as optional; in the US the manual is the base transmission (BMW USA)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "BMW USA 2025-model-year release: 'rear-wheel-drive'. The 2023 releases opened do not use the word; no AWD M2 was offered for 2023."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states engine position."
+    },
+    "weight_kg": {
+      "value": 1730,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Kerb weight, 6-speed manual (BMW Canada); automatic 1,754 kg. Motor1 gives curb 3,814 lb manual / 3,867 lb automatic (=1,730 / 1,754 kg converted)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Manufacturer claim, 6-speed manual; automatic 4.1 s."
+    },
+    "zero_60_mph_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Claim quoted by Motor1 for the manual; 3.9 s for the 8-speed automatic."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically limited, manufacturer claim (155 mph); 285 km/h (177 mph) with optional M Driver's Package."
+    },
+    "production_years": {
+      "value": "2023-present",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox. BMW global release: market launch from April 2023."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "BMW USA: '2 doors / 4 seats', sports coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built at BMW's San Luis Potosi plant in Mexico, alongside the 2 Series Coupe.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Top speed is limited to 250 km/h, rising to 285 km/h (177 mph) with the optional M Driver's Package.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Compared with the first-generation M2 it has a 2.1 in longer wheelbase, is 4.1 in longer and 1.3 in wider.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "BMW offered a 6-speed manual with 550 Nm as an option next to the 8-speed M Steptronic; the 2025 refresh later raised the automatic's torque to 600 Nm and power to 480 PS.",
+      "sources": [
+        0,
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "The in-game car is a pre-tuned Forza creation but its listed base figures match the real G87 M2: 453 hp (BMW North American rating; metric 460 hp/PS), 405 lb-ft (550 Nm), RWD, front I6 twin-turbo, 6 gears. In-game weight 3,644 lb (about 1,653 kg) is lighter than BMW's 1,730 kg manual kerb weight; the in-game 0-60 4.127 s and 192.7 mph reflect the A700 tune and are not real figures (BMW claims 4.1 s manual, 250 km/h limited).",
+  "notes": "Real-world specs are for the base 2023 G87 M2, not for any 'Forza Edition' (which has no real-world existence). Source ordering shared with the standard M2 record (id 70).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-all-new-bmw-m2",
+      "title": "The all-new BMW M2 (global release, 12 Oct 2022)",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/the-all-new-bmw-m2-purebred-driving-pleasure-intensely-concentrated-en-ca",
+      "title": "The all-new BMW M2: purebred driving pleasure, intensely concentrated (BMW Canada, 12 Oct 2022)",
+      "publisher": "BMW Group Newsroom (Canada)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/new-2025-bmw-m2",
+      "title": "New 2025 BMW M2 (BMW USA)",
+      "publisher": "BMW Group Newsroom (Americas)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/660102/2023-bmw-m2-first-drive/",
+      "title": "2023 BMW M2 First Drive",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "title": "BMW M2 (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m2",
+      "title": "The new BMW M2 (global release, 13 June 2024, 2025 model year update)",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "id": 69,
+  "researched_on": "2026-12-07"
+}

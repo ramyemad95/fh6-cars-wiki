@@ -1,0 +1,247 @@
+{
+  "id": 381,
+  "name": "Lexus LFA",
+  "year": 2010,
+  "make": "Lexus",
+  "model": "LFA Forza Edition",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The 'Forza Edition' is a Forza creation: a pre-tuned game variant with its own bodykit, livery and engine setup that Lexus never built. The real base car is the 2010 Lexus LFA, limited to 500 units, and the figures below are for that stock car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.8 L high-revving V10 (1LR-GUE, developed with Yamaha)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Designation and Yamaha co-development from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4805,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 4,805 cc; Lexus states 4.8 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Toyota UK media page."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrical drive described."
+    },
+    "power_hp": {
+      "value": 552,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "US figure at 8,700 rpm. Wikipedia lists 553 hp / 560 PS; Lexus's 552 is used."
+    },
+    "power_kw": {
+      "value": 412,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia (412 kW = 560 PS)."
+    },
+    "power_rpm": {
+      "value": "8700",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 480,
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Toyota UK page: 480 Nm at 6,800 rpm."
+    },
+    "torque_lbft": {
+      "value": 354,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 6,800 rpm."
+    },
+    "transmission": {
+      "value": "6-speed Automated Sequential Gearbox (ASG) with paddle shifters",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia layout: front mid-engine, rear-wheel drive; rear-mounted transaxle."
+    },
+    "engine_position": {
+      "value": "front mid-engine",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 'front mid-engine placement'. Lexus gives 48:52 front/rear weight distribution."
+    },
+    "weight_kg": {
+      "value": 1580,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox: 3,483 lb (converted), citing Car and Driver; weight type unspecified. Not corroborated."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Lexus."
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lexus claim. Wikipedia reports C/D measured 3.6 s with launch control and Insideline 3.9 s without."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 202 mph (Lexus claim)."
+    },
+    "production_years": {
+      "value": "December 2010 - December 2012",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Lexus: production begins December 2010. End date from Wikipedia, which gives both 14 and 17 December 2012."
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Worldwide, Lexus stated."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 500 were built worldwide, hand-built to customer specification, with production starting December 2010.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Chassis and bodywork are carbon fibre reinforced plastic; the V10 has a 9,000 rpm redline and the car claims a 202 mph top speed.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "A GAZOO Racing LFA won its class (SP8) at the 2012 Nurburgring 24 Hours, finishing 15th overall with an 8:44 fastest lap.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Nurburgring Package car lapped the Nordschleife in 7:14.64 in 2011 (Wikipedia).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Not a real car: the Forza Edition is a game-only pre-tuned variant. Real LFA: 552 hp, 354 lb-ft, 6-speed ASG, RWD, front mid V10. In-game Forza Edition: 750 hp (about 198 hp more), 500 lb-ft (146 more), 2,778 lb (about 485 lb below Wikipedia's 3,483 lb real weight), at PI 900. Layout, 4.8 L V10, 6 gears and RWD match the real car. The extra output and the weight cut are the game's tuning, not factory figures. In-game the car has no stated 0-60 or top speed here, and Lexus's own 3.6 s / 202 mph claims refer to the stock car.",
+  "notes": "Both LFA records describe the same real base car (2010-2012, US-market figures). Weight is the weakest field: Wikipedia's 3,483 lb is uncorroborated. The real GAZOO Racing LFA (source 2) is a race-prepared car, not the Forza Edition.",
+  "sources": [
+    {
+      "url": "https://pressroom.lexus.com/lexus-announces-price-of-all-new-lfa-supercar/",
+      "title": "Lexus Announces Price of All-New LFA Supercar (24 Feb 2010)",
+      "publisher": "Lexus USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pressroom.lexus.com/lexus-lfa-supercar-to-make-north-american-debut-at-2009-sema-and-los-angeles-international-auto-shows/",
+      "title": "Lexus LFA Supercar to Make North American Debut at 2009 SEMA and Los Angeles Auto Shows",
+      "publisher": "Lexus USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.toyota.co.uk/gazoo-racing-lexus-lfa/",
+      "title": "GAZOO Racing Lexus LFA (20 June 2012)",
+      "publisher": "Toyota UK Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus_LFA",
+      "title": "Lexus LFA",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

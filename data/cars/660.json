@@ -1,0 +1,220 @@
+{
+  "id": 660,
+  "name": "Ultima Evolution Coupe 1020",
+  "year": 2015,
+  "make": "Ultima",
+  "model": "Evolution Coupe 1020",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real: the 1,020 bhp supercharged LS-based top model of the Ultima Evolution, unveiled 9 April 2015 as successor to the Ultima GTR; sold as a kit or factory-built (small-volume British maker, built in Hinckley). No production count found."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Supercharged 6.8 L Chevrolet LS-based V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: Chevrolet-sourced 6.8 L supercharged V8; Wikipedia: LS-based, 6.8 L"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "6.8 L stated by evo and Wikipedia text; Wikipedia's table gives 6,997 cc - sources disagree, so no cc value"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 1020,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "bhp; Wikipedia 761 kW / 1,030 PS"
+    },
+    "power_kw": {
+      "value": 761,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 1247,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 920,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "Porsche 6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "rear mid-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid (rear mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 950,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "kerb per Wikipedia; evo 950 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.3,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "evo 2.3 s (Ultima claim); Wikipedia 2.5 s manufacturer-claimed"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "claims differ: Wikipedia 'over 210 mph' (gearing limited), evo/Ultima 'beyond 240 mph'"
+    },
+    "production_years": {
+      "value": "2015-present",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "coupe (butterfly doors; convertible also offered)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled 9 April 2015 as the successor to the Ultima GTR.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Range-topping fully built price GBP 95,995; kit price from GBP 38,000 and a 350 bhp entry model at GBP 65,995 (evo).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Quarter mile claimed in 9.8 s at 144 mph and 0-100 mph in 5.2 s (Wikipedia, manufacturer figures).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1020 hp, 920 lb-ft, 2,094 lb (950 kg), mid-engine RWD, 6-speed all match the real figures; displacement 6.8 L matches the text figure.",
+  "notes": "Ultima's own site page returned 404 so no manufacturer source. 'Chevrolet' per evo; Wikipedia says only 'LS based GM small-block'.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ultima_Evolution",
+      "title": "Ultima Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://evo.co.uk/news/15706/ultima-evolution-unveiled-with-1020bhp",
+      "title": "Ultima Evolution unveiled with 1020bhp",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,205 @@
+{
+  "id": 673,
+  "name": "Volkswagen Pickup LX",
+  "year": 1982,
+  "make": "Volkswagen",
+  "model": "Pickup LX (Rabbit Pickup / Caddy)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: the Volkswagen Typ 14 (Golf Mk1-based) pickup, sold in the US as the Rabbit Pickup with LX among the trim levels. Specs: the US 1982 Rabbit Pickup could be had with several engines, and the sources opened do not state which engine a specific 1982 LX had, so engine/power are left null."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US-market options listed by Wikipedia: 1.6 petrol 78 hp (1979-80), 1.7 petrol 78 hp (1981-84), 1.5 diesel 48 hp (1980), 1.6 diesel 52 hp (1981-84); California-spec 76 hp (1.6) and 74 hp (1.7). No source opened ties the 1982 LX to one of them. The game's 52 hp matches the 1.6 diesel."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "depends on engine; see engine note"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Diesel Army: 71 lb-ft at 3,000 rpm for the 1.6 diesel (52 hp at 4,800 rpm), but the 1982 LX engine is not confirmed"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia: curb weight 1,000-1,100 kg (2,205-2,425 lb) for the Typ 14 across engines; Autopian: 2,046 lb, year/variant unstated"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "US: 1979-1984 (Rabbit Pickup); Typ 14 also built in South Africa 1981-2007 and Yugoslavia 1982-1992",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia, Autopian and Diesel Army agree on 1979/1980 start and 1984 end for the US"
+    },
+    "units_built": {
+      "value": "more than 207,000 (all Typ 14 worldwide)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "body_style": {
+      "value": "compact pickup truck",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Sold as the Rabbit Pickup in North America and as the Caddy in Europe, built at New Stanton (Westmoreland), Pennsylvania, for the US.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The US-built pickup debuted in 1979 for the 1980 model year and stayed on sale until 1984; the diesel grew from 1.5 L (48 hp) to 1.6 L (52 hp) in 1981.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Trim levels such as LX and Sportruck were available; Wikipedia pictures a 1981 Rabbit Diesel LX.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Caddy version built in Yugoslavia from 1982 ran until 1992 and in South Africa until 2007.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1.6 L diesel, 52 hp / 72 lb-ft, 5-speed, FWD, 2,174 lb: 52 hp matches the real 1.6 diesel (Wikipedia, Diesel Army), torque is 1 lb-ft above Diesel Army's 71 lb-ft, and the in-game weight lies inside Wikipedia's 2,205-2,425 lb range only approximately (slightly below). Whether the real 1982 LX had this engine is not established by the sources opened. The game's 'naturally aspirated' tag is consistent with a non-turbo diesel.",
+  "notes": "Forza's own description (which says the 1.7 L economy engine had an E gear) is a game-side text and was not used. Rabbit Pickup page on the Wikipedia Rabbit article did not cover the pickup; the Caddy article did. classic.com and encyclopedia pages were blocked or not opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Caddy",
+      "title": "Volkswagen Caddy (Typ 14)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.dieselarmy.com/features/theres-a-place-in-our-hearts-for-the-diesel-volkswagen-rabbit/",
+      "title": "There's A Place In Our Hearts For The Diesel Volkswagen Rabbit",
+      "publisher": "Diesel Army",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theautopian.com/four-decades-ago-volkswagen-built-a-humble-capable-diesel-pickup-unlike-nothing-on-the-market-today/",
+      "title": "Four decades ago Volkswagen built a humble, capable diesel pickup",
+      "publisher": "The Autopian",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

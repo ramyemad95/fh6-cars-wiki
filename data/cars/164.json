@@ -1,0 +1,234 @@
+{
+  "id": 164,
+  "name": "Dodge Dart HEMI Super Stock",
+  "year": 1968,
+  "make": "Dodge",
+  "model": "Dart HEMI Super Stock",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Factory-backed 1968 drag car (code L023 / LO23): Chrysler had Hurst Performance fit the 426 Hemi, fibreglass panels and a stripped interior to Dart A-body cars; about 80 were built and sold 'for supervised acceleration trials', not street use."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in Hemi V8, two Holley 4-barrel carburettors on cross-ram manifold, 10.25:1",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives the carburettors and compression; Street Muscle 426 Hemi."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6974,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 426 cu in"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from two carburettors on a cross-ram manifold with no forced induction mentioned (Wikipedia)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from carburettors (Wikipedia)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; Wikipedia: 425 hp at 5,000 rpm. Many accounts consider the rating conservative."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 490 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 490,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,000 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual (A-833, Dana 60, 4.88) or 3-speed TorqueFlite automatic (4.86)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1361,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "approx. 3,000 lb as stated by Wikipedia (1,361 kg given) and Street Muscle; kind unspecified"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1968",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "one-year-only program"
+    },
+    "units_built": {
+      "value": 80,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia also mentions a 'pilot run of fifty' in one section; 80 is the figure in all three sources' main statements."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 80 were built, in 1968 only, with Hurst Performance in Madison Heights, Michigan doing the conversions.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Sold with disclaimers that the cars were for 'supervised acceleration trials', not street use.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Engineers claimed 130 mph in under 11 seconds, quarter-mile times in the 10-11 second range.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Fibreglass hood and fenders, acid-dipped steel doors and removal of the console, heater, radio and rear-seat items kept weight around 3,000 lb.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power (425 hp), torque (490 lb-ft), displacement and weight (3,020 lb in game vs about 3,000 lb); drivetrain and engine position not stated in opened sources.",
+  "notes": "Drivetrain, engine position, body style, 0-60 and top speed null: not stated in the pages opened. Quarter-mile claims in the 10-11 s range (Wikipedia). Mecum pages returned 403.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Dart",
+      "title": "Dodge Dart",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.streetmusclemag.com/features/car-features/muscle-cars-you-should-know-1968-dodge-hemi-dart-super-stock/",
+      "title": "Muscle Cars You Should Know: 1968 Dodge Hemi Dart Super Stock",
+      "publisher": "Street Muscle",
+      "type": "press"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/profile/1968-dodge-dart-lo23-dick-landy-super-stock",
+      "title": "1968 Dodge Dart LO23 Dick Landy Super Stock",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

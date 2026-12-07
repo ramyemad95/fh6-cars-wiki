@@ -1,0 +1,228 @@
+{
+  "id": 63,
+  "name": "BAC Mono",
+  "year": 2014,
+  "make": "BAC",
+  "model": "Mono",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Original 2.3 L Mono (2011-2016); the 2.5 L 305 bhp Mono (W) came in 2016."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L Cosworth-modified Ford Duratec naturally aspirated inline-four",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "BAC: 2.3 litre engine producing 280bhp."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2261,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 2.3 L (2261 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: naturally aspirated petrol engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "bhp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "7700",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 279,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 206 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "transmission": {
+      "value": "6-speed sequential (paddle shift)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "PistonHeads: six-speed, upshift paddle; drivetrain 'lifted from a Formula 3 car'."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout (RMR)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 540,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "unspecified type; 2011-2015 model."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 0-62 mph 2.8 s (BAC spec, claimed), not 0-60."
+    },
+    "top_speed_kmh": {
+      "value": 274,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "claimed 170 mph, converted."
+    },
+    "production_years": {
+      "value": "2011-2016",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BAC lists the original Mono as 2011-2016 with the 2.3 L; Wikipedia gives 2011-2015 for the Cosworth engine."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in opened sources."
+    },
+    "body_style": {
+      "value": "single-seat open-top road-legal sports car",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A single-seater, road-legal car whose drivetrain PistonHeads says was lifted from a Formula 3 car.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The tub is not carbon but passes the FIA rollover tests applied to F1 cars in 2009; body panels are carbon fibre.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Top Gear named it Stig's Car of the Year 2011.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Weighs about 540 kg (2011-2015), giving about 518 bhp per tonne.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 280 hp, 206 lb-ft, RWD, mid engine, 6 gears and 48% front weight match; game weight 1354 lb (~614 kg) is heavier than the real 540 kg.",
+  "notes": "Wikipedia's 0-62 mph 2.8 s and 170 mph come from BAC's spec page, which could not be opened (404 / archive unreachable). Original BAC specs.php page returned 404. 'Production count 50 in 2014' from the Forza text is unsourced, so left null.",
+  "sources": [
+    {
+      "url": "https://www.bac-mono.com/model-heritage-evolution",
+      "title": "BAC Model Heritage & Evolution",
+      "publisher": "BAC",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/general/driven-bac-mono/24284",
+      "title": "Driven: BAC Mono (7 Sep 2011)",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Briggs_Automotive_Company",
+      "title": "Briggs Automotive Company (BAC Mono section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

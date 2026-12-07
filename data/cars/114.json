@@ -1,0 +1,233 @@
+{
+  "id": 114,
+  "name": "Chevrolet Camaro Z/28",
+  "year": 2015,
+  "make": "Chevrolet",
+  "model": "Camaro Z/28",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused fifth-generation Camaro Z/28 (revealed 2013 for model year 2014, sold through 2015), not the sixth-generation cars. Powered by the 7.0 L LS7."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.0 L (427 cu in) LS7 naturally aspirated V8, dry-sump, co-developed with Corvette Racing",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": 7008,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Chevrolet: 'naturally aspirated' LS7; Edmunds: naturally aspirated"
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium unleaded required)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Edmunds: gasoline, premium required"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor."
+    },
+    "power_hp": {
+      "value": 505,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Edmunds spec table; Chevrolet's 2013 preliminary spec sheet gave only '500 (est.)' / at least 500 hp, and Edmunds says 505 hp (same as Corvette Z06 LS7)"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Chevrolet's preliminary sheet gives 373 kW only for the 500 hp estimate; none for 505 hp."
+    },
+    "power_rpm": {
+      "value": "6300",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 652,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 481 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 481,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "@ 4800 rpm; Chevrolet's preliminary estimate was 470 lb-ft; Edmunds says revised exhaust manifolds add 11 lb-ft over the Z06"
+    },
+    "transmission": {
+      "value": "Tremec TR6060 6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'front-engine, rear-drive coupe' (Chevrolet)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1740,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, 'mfr. claim' 3,837 lb, converted"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.95,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia figure (source not verified); the game's own blurb says 4.4 s"
+    },
+    "top_speed_kmh": {
+      "value": 303,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 188 mph (303 km/h)"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Model years 2014-2015 are not stated in the sources opened that describe the Z/28 (2014 reveal; Wikipedia lists the whole fifth generation as 2009-2015)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened."
+    },
+    "body_style": {
+      "value": "2+2 coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Chevrolet: four-passenger coupe; Edmunds: 2dr 4-passenger coupe"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Weighed about 300 lb less than the supercharged ZL1 and about 100 lb less than the Camaro SS, via items like thinner rear glass, no air conditioning, no fog lights and a smaller battery.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First production use of Pirelli P Zero Trofeo R tires, with 305/30ZR19 fronts that Chevrolet called believed to be the widest front tire on any production car; brakes are Brembo carbon-ceramic.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Edmunds reported that GM's fastest drivers were nearly 3 seconds quicker per lap around GM's Milford Road Course in the 505 hp Z/28 than in the 580 hp supercharged fifth-gen ZL1.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Named after the 1967 Camaro Z/28, built to compete in SCCA Trans-Am 2; Motor Trend gave the modern Z/28 its 2014 Best Driver's Car award.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 505 hp / 481 lb-ft, RWD, front engine, 6 gears, 7.0 L naturally aspirated and 3,837 lb all equal Edmunds' figures (3,837 lb listed as manufacturer claim). In-game 52% front weight not checked.",
+  "notes": "Chevrolet pages read via web.archive.org (live blocked). Chevrolet's 2013 reveal lists 500 hp / 470 lb-ft (est.) which were later revised; the 505 / 481 figures come from Edmunds only, so marked single_source. Wikipedia's Z/28 0-60 3.95 s differs from the game wiki's 4.4 s quote.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2013/http://media.gm.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2013/Mar/nyas/27mar-chevrolet/0327-2014-camaro-z28.html",
+      "title": "2014 Camaro Z/28 the Most Track-capable Camaro Ever (archived, with preliminary specifications)",
+      "publisher": "Chevrolet / GM Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2015/https://www.edmunds.com/car-reviews/features/2014-chevrolet-camaro-z28-first-ride.html",
+      "title": "2014 Chevrolet Camaro Z/28 First Ride (archived)",
+      "publisher": "Edmunds",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fifth_generation)",
+      "title": "Chevrolet Camaro (fifth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

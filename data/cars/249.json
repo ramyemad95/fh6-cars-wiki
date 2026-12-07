@@ -1,0 +1,243 @@
+{
+  "id": 249,
+  "name": "Ford XB Falcon GT",
+  "year": 1973,
+  "make": "Ford",
+  "model": "XB Falcon GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top-performance model of the Australian-built XB Falcon range (1973-1976), powered by the 351 Cleveland V8. It was the last Falcon GT until the 1992 EB II GT. The Mad Max 'Pursuit Special' was a modified XB GT hardtop."
+  },
+  "unique_facts": [
+    {
+      "fact": "First Falcon GT fitted with four-wheel disc brakes.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Last Falcon GT for almost 20 years, until the 25th Anniversary EB II GT of October 1992; 2,899 XB GTs were built (1,950 sedans and 949 hardtops), the most of any GT generation.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "In the 1979 film Mad Max, the Pursuit Special was a 351 cu in version of a 1973 Ford XB GT Falcon Hardtop.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Allan Moffat won the 1976 Australian Touring Car Championship in an XB Falcon GT Hardtop.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 5.8 L V8, 300 hp / 380 lb-ft equals the published 351 cu in (5.763 L) Cleveland at 300 bhp DIN and 380 lb-ft (515 Nm); 4-speed manual matches the available gearbox. RWD is not stated outright in the sources (inferred from the front-engine/live-axle layout). Weight mismatch: in-game 3,047 lb vs published 3,500 lb (1,587 kg), about 450 lb lighter in game.",
+  "notes": "Wikipedia's XB GT power/torque figures cite the same Unique Cars and Parts page, so they are not independent corroboration; power and torque are therefore single_source. Launch date differs: Unique Cars says production ran July 1973 to June 1976, Wikipedia's Falcon GT page says launched September 1973. The page does not say whether the figures are gross or net. 0-60 mph is given on the source as '0-60mph (0-100 km/h) - 8.1 seconds', so it is recorded as the 0-60 mph figure only. The XB GT came as a sedan and as a hardtop; the in-game body style is not stated in the baseline. 400 m time (source): 15.8 s. Not opened: Hardtop Hub (page needed JavaScript), Ford brochures.",
+  "sources": [
+    {
+      "url": "https://uniquecarsandparts.com.au/ford_falcon_xb_gt_technical_specifications/",
+      "title": "Ford Falcon XB GT Coupe Technical Specifications (archived article)",
+      "publisher": "Unique Cars and Parts",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Falcon_GT",
+      "title": "Ford Falcon GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Falcon_(XB)",
+      "title": "Ford Falcon (XB)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "351 cu in (5.763 L) Cleveland V8, pushrod OHV, Autolite 4-barrel carburettor",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Falcon GT page also lists a 351 cu in Cleveland V8 at 300 bhp."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 5763,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Source: 5.763 litre (351 cu in)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the source's single 4-barrel downdraft carburettor with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the carburettor and 11.0:1 compression ratio listed; no fuel named."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "300 bhp DIN @ 5400 rpm; Wikipedia repeats it but cites the same page."
+    },
+    "power_kw": {
+      "value": 224,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "DIN, as published"
+    },
+    "power_rpm": {
+      "value": "5400",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 515,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DIN @ 3400 rpm"
+    },
+    "torque_lbft": {
+      "value": 380,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as published"
+    },
+    "transmission": {
+      "value": "4-speed all-synchro manual or 3-speed FMX automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the source's front-mounted longitudinal engine with a 9-inch limited-slip rear axle on a live-axle (Hotchkiss) rear suspension."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Front mounted, longitudinal."
+    },
+    "weight_kg": {
+      "value": 1587,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as published (3,500 lb); type unspecified"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Source equates '0-60mph (0-100 km/h)' in one figure; recorded under 0-60 mph only."
+    },
+    "zero_60_mph_s": {
+      "value": 8.1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Source: '0-60mph (0-100 km/h) - 8.1 seconds'; tester not named."
+    },
+    "top_speed_kmh": {
+      "value": 193,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as published (120 mph)"
+    },
+    "production_years": {
+      "value": "1973-1976",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Unique Cars: July 1973 to June 1976; Wikipedia: launched September 1973, XB series to 1976. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": 2899,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,950 sedans + 949 hardtops Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "body_style": {
+      "value": "4-door sedan or 2-door hardtop (the XB GT was built in both)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

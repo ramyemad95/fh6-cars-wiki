@@ -1,0 +1,242 @@
+{
+  "id": 651,
+  "name": "Toyota FJ40",
+  "year": 1979,
+  "make": "Toyota",
+  "model": "FJ40",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The J40-series Land Cruiser short-wheelbase 'FJ40' (petrol, 4WD), 1979 model with the 4.2 L 2F inline-six."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2F 4.2 L inline-six petrol",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 2F 4.2 L I6, 1975-1984; auto-data: 4230 cc inline 6; downgraded from verified: sources are wiki/database only"
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "displacement_cc": {
+      "value": 4230,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data; Wikipedia says 4.2 L"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 133,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 99 kW (135 PS; 133 hp); auto-data lists '135 Hp' at 3600 rpm, which equals the PS figure; downgraded from verified: sources are wiki/database only"
+    },
+    "power_kw": {
+      "value": 99,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "3600",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 284,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 284 N·m (210 lb-ft); auto-data 271 N·m at 1800 rpm"
+    },
+    "torque_lbft": {
+      "value": 210,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 4-speed manual from 1974 (5-speed from 1984); downgraded from verified: sources are wiki/database only"
+    },
+    "drivetrain": {
+      "value": "4WD with two-speed transfer case",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine layout"
+    },
+    "weight_kg": {
+      "value": 1710,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, auto-data 4.2 L 135 hp hard top; Toyota Global lists 1,480 kg curb for the 1960 F-engine FJ40"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 130,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data"
+    },
+    "production_years": {
+      "value": "J40 series 1960-1984; 2F engine 1975-1984",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "auto-data lists the 135 hp 4.2 as 1975-1983"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door off-road (hard top)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The FJ40 went on sale in August 1960 and stayed in production for 24 years worldwide.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "It was the short-wheelbase (2,285 mm) version of the J40 chassis, the same chassis as the previous generation.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The 2F 4.2 L six was not sold in Japan; the Brazilian Bandeirante derivative stayed in production until 2001.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Toyota assembled J40s in Japan, Brazil, Venezuela, Indonesia and Malaysia.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque are close: in-game 135 hp / 210 lb-ft versus Wikipedia's 133 hp (135 PS) / 210 lb-ft (the 135 matches the PS figure). I6 4.2 L, 4-speed manual and 4WD match. Weight: in-game 3,417 lb (about 1,550 kg) is below the 1,710 kg auto-data figure; the 1,480 kg Toyota Global figure is for a 1960 spec.",
+  "notes": "Torque conflict: Wikipedia 284 N·m vs auto-data 271 N·m. Wikipedia's J40 article does not give a weight. Toyota Global's FJ40 page is for the 1960 3.9 L F engine (125 PS, 3878 cc, 1480 kg). Hagerty blocked.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J40)",
+      "title": "Toyota Land Cruiser (J40)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/toyota-land-cruiser-j40-hard-top-4.2-135hp-4wd-3752",
+      "title": "Toyota Land Cruiser (J40) Hard top 4.2 (135 Hp) 4WD",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012611/",
+      "title": "FJ40 (Vehicle Lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

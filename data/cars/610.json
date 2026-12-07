@@ -1,0 +1,213 @@
+{
+  "id": 610,
+  "name": "Subaru IMPREZA WRX STI",
+  "year": 2004,
+  "make": "Subaru",
+  "model": "Impreza WRX STI",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production car: the Japanese-market (2.0 L EJ20) second-generation GD-chassis Impreza WRX STI, 'blobeye' facelift. The Forza Wiki identifies the in-game car as the Japanese-spec model. Several revisions were sold in 2004; the June 2004 model-year revision is recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ20 2.0 L twin-scroll turbocharged horizontally opposed 4-cylinder",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Catalog: EJ20 turbo boxer; Subaru 2002 release: WRX STI adopted a twin-scroll turbocharger."
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1994,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged (twin-scroll)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the catalog listing a turbocharged EJ20 4-cylinder boxer; the sources do not say 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — RESEARCH.md does not allow a spec database as the only source for a headline number. Kurumaerabi catalogue (database) lists 280 PS (= 276 hp converted) for this grade; no manufacturer/press/Wikipedia page opened ties a figure to this exact model. Earlier note: Converted from 280 PS (206 kW) at 6,400 rpm, catalog for the June 2004 model. Subaru's 2002 release does not state power. Japanese 'gentlemen's agreement' figure in PS."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "See power_hp (catalogue-only: 206 kW / 280 PS)."
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 412,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Catalog, June 2004 model: 412 N·m (42 kgf·m) at 4,400 rpm. Earlier GDB STI (from Nov 2002) had 394 N·m (40.2 kgf·m) per Subaru's 1 Nov 2002 release; June 2005 model 422 N·m."
+    },
+    "torque_lbft": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Converted from 412 N·m."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Catalog: full-time 4WD. Subaru 2002 release: DCCD electronically controlled 4WD available."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened; left null rather than assumed."
+    },
+    "weight_kg": {
+      "value": 1460,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Curb weight per catalog, June 2004 model."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "June 2004 - June 2005 (this model revision)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Subaru release: Impreza sedan WRX STi."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 'blobeye' STI (Nov 2002 update) gained a twin-scroll turbo, a 4-2 equal-length exhaust and a torque rise to 394 N·m (40.2 kgf·m) per Subaru's release.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Nov 2002 update introduced Subaru's first electronically controlled 4WD centre differential (DCCD, with auto mode) on a manual-transmission car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: Subaru of America began selling the WRX STi for the 2004 model year, with the 2.5 L EJ257 instead of the Japanese 2.0 L.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 278 hp / 290 lb-ft, AWD, 6-speed, 3,270 lb: in-game hp is about 2 hp above the real 280 PS (276 hp); torque 290 lb-ft (393 N·m) is below the June 2004 catalog 412 N·m (304 lb-ft) but close to the 394 N·m of the Nov 2002 revision; drivetrain and gearbox match; in-game weight 1,483 kg exceeds the 1,460 kg catalog curb weight. Reviewer: real power left null (catalogue-only 280 PS = 276 hp).",
+  "notes": "Ambiguity: more than one GDB revision was sold in 2004 (394 N·m before June 2004, 412 N·m from June 2004). I recorded the June 2004 revision because it is the one catalog sources label 2004; power 280 PS is sourced only for that revision. The US-market 2004 STI (2.5 L EJ257) is a different car and is not recorded here. Subaru's 2004 release was not located.",
+  "sources": [
+    {
+      "url": "https://www.subaru.co.jp/news/archives/02_10_12/02_11_01.htm",
+      "title": "Subaru Impreza series improved (news release, 1 Nov 2002; Japanese)",
+      "publisher": "Fuji Heavy Industries (Subaru)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/subaru/5984/fmc001/60818/",
+      "title": "Subaru Impreza WRX, June 2004 model, 2.0 WRX STI 4WD (catalog specs)",
+      "publisher": "Kurumaerabi",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_(second_generation)",
+      "title": "Subaru Impreza (second generation) (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

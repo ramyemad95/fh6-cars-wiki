@@ -1,0 +1,213 @@
+{
+  "id": 472,
+  "name": "Mitsubishi Montero Exceed 2800 TD",
+  "year": 1995,
+  "make": "Mitsubishi",
+  "model": "Montero Exceed 2800 TD",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Japanese-market second-generation Mitsubishi Pajero (V46WG) in top 'Exceed' grade with the 2.8 L intercooled turbo-diesel. 'Montero Exceed 2800 TD' is the Forza name."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.8 L 4M40 SOHC intercooled turbo-diesel inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Catalog lists 2,800 cc (nominal)."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Catalog: fuel 軽油 (light oil/diesel)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 123,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 125 PS (x0.9863); catalog: 125 PS (92 kW) @ 4,000 rpm; Wikipedia: 92 kW."
+    },
+    "power_kw": {
+      "value": 92,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "4000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 294,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Catalog: 30 kgf-m (294.2 N-m) @ 2,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 217,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 294.2 N-m"
+    },
+    "transmission": {
+      "value": "4-speed automatic (ELC)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "This Exceed grade; the XJ grade had a 5-speed manual."
+    },
+    "drivetrain": {
+      "value": "4WD (Super Select full-time/part-time 4WD)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Catalog lists FULL4WD; Wikipedia says Super Select 4WD debuted on the second generation."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia Pajero infobox: front-engine, four-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 2150,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "unspecified (catalog 車両重量); the 1995-96 Super Exceed is 2,170 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sourced figure."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sourced figure."
+    },
+    "production_years": {
+      "value": "1991-1999 (second-generation Pajero in Japan); this Exceed grade listed Aug 1995-May 1996",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sourced figure."
+    },
+    "body_style": {
+      "value": "5-door SUV wagon (mid-roof wide, long wheelbase 2,725 mm)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 'Exceed' badge was introduced in September 1987 as the Pajero's flagship grade with two-tone paint, alloy wheels and extra luxury equipment.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The second-generation Pajero (launched 22 January 1991) introduced Super Select 4WD, Multi-Mode ABS and electronic shock absorbers, described by Wikipedia as firsts on Japanese four-wheel drives; the 2.8 L intercooled turbo-diesel arrived in July 1993.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 123 hp matches 125 PS converted. In-game 215 lb-ft vs 217 lb-ft converted from 294.2 N-m (close). I4 turbo, AWD, front engine, 4 gears match the 4-speed automatic. In-game weight 4,696 lb (2,130 kg) vs catalog 2,150 kg (close). In-game 'Montero' is the export name; the car is the JDM Exceed.",
+  "notes": "Specs rest on a Japanese used-car catalog (database) plus Wikipedia, so everything is single_source; no press or manufacturer page opened for this variant. The catalog's 1998-99 Exceed Geo lists 140 PS, so the 125 PS applies to the 1995-96 grade only.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/mitsubishi/pajero/199101_199909/4004297/",
+      "title": "Pajero Mid-roof Wide Exceed V46WG (Aug 1995-May 1996) price/spec data",
+      "publisher": "Gulliver used-car catalog (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Pajero",
+      "title": "Mitsubishi Pajero (second generation section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

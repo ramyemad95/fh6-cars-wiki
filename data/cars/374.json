@@ -1,0 +1,235 @@
+{
+  "id": 374,
+  "name": "Lancia Stratos HF Stradale",
+  "year": 1974,
+  "make": "Lancia",
+  "model": "Stratos HF Stradale",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The road-going homologation version of the Stratos rally car (not the Group 4 rally car or Group 5 silhouette racer): around 492 were built so Lancia could homologate it for Group 4. Bertone designed and built the body; Lancia did final assembly."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ferrari Dino 2.4 L V6 (road tune, 190 PS)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2418,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercarnostalgia gives 2418 cc (Tipo 236E); Wikipedia and RM say only 2.4 L."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by any opened source for the road car."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by any opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 188,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 190 PS = 188 bhp (140 kW) at 7,000 rpm; supercarnostalgia: 190 bhp at 7,000 rpm. 188 stored as stated by Wikipedia (190 PS x 0.9863 would give 187)."
+    },
+    "power_kw": {
+      "value": 140,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 226,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 226 N.m (166 lbf.ft) at 4,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 166,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 4,000 rpm"
+    },
+    "transmission": {
+      "value": "5-speed manual (Ferrari-supplied, ZF limited-slip differential)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the drivetrain explicitly (mid/rear-engined; not stated as RWD)."
+    },
+    "engine_position": {
+      "value": "mid (rear mid-engined)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 980,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercarnostalgia, labelled manufacturer figure; type (kerb/dry) unspecified. Wikipedia's 900-950 kg is a general figure that appears alongside the rally-car text, so not used."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.8,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 6.8 s; supercarnostalgia gives 0-62 mph in 6.4 s (manufacturer figure)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure found; 0-62 mph 6.4 s (supercarnostalgia) and 0-100 km/h 6.8 s (Wikipedia) conflict."
+    },
+    "top_speed_kmh": {
+      "value": 232,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 232 km/h (144 mph); supercarnostalgia 143 mph."
+    },
+    "production_years": {
+      "value": "1973-1975",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: production of the 500 cars commenced 1973, ended 1975. RM: production officially began 1 July 1972, homologated 1 Oct 1974, assembly continued through 1975. supercarnostalgia: official construction July 1973-July 1974."
+    },
+    "units_built": {
+      "value": 492,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "'Somewhere around 492' (RM); Wikipedia 'thought only 492'. 500 were required for Group 4 homologation."
+    },
+    "body_style": {
+      "value": "rear mid-engined sports car, Bertone body (steel monocoque/spaceframe with fibreglass panels)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the first car designed from scratch to compete in rallying, rather than adapted from a road car, and won the World Rally Championship in 1974, 1975 and 1976.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Group 4 homologation needed 500 cars; RM Sotheby's says around 492 were completed and only 183 by the end of 1974, and Wikipedia says the requirement later fell to 400.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The road car used the Ferrari Dino V6; Enzo Ferrari was reluctant to supply it for a car seen as a rival to his Dino, but eventually delivered 500 engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The body was designed by Marcello Gandini of Bertone, who also designed the Lamborghini Miura.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game car is the road Stradale and matches closely: 2.4 L V6, mid engine, 5 gears, 190 hp (sources: 188 bhp/190 PS-190 bhp), 165 lb-ft (real 166), weight 2161 lb (about 980 kg, matches supercarnostalgia). RWD in-game is not confirmed by an opened source. In-game 0-60 6.665 s and top speed 145.3 mph are close to but not identical to quoted figures (6.8 s 0-100 km/h; 143-144 mph).",
+  "notes": "Rally-car figures (275-320 hp, 900-950 kg per Wikipedia) deliberately not used. Forza's official description calls it 'tamed for the street', consistent with the road car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_Stratos",
+      "title": "Lancia Stratos",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo18/lots/r0095-1974-lancia-stratos-hf-stradale-by-bertone",
+      "title": "1974 Lancia Stratos HF Stradale by Bertone (Monterey 2018)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lancia-stratos-hf-stradale",
+      "title": "Special Stages Redefined - a Historical & Technical Appraisal of the Lancia Stratos HF Stradale",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

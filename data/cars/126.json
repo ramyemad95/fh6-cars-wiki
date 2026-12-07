@@ -1,0 +1,224 @@
+{
+  "id": 126,
+  "name": "Chevrolet Camaro Super Sport Coupe",
+  "year": 1969,
+  "make": "Chevrolet",
+  "model": "Camaro SS Coupe",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1969 first-generation Camaro SS coupe; the in-game engine (6.5 L, 375 hp, 415 lb-ft) corresponds to the SS 396 with the L78 option. Forza names it 'Super Sport Coupe'; Chevrolet's SS was an option package, not a separate model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "396 cu in (6.5 L) L78 Turbo-Jet big-block V8, Holley four-barrel, solid lifters",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "In-game 6.5 L / 375 hp matches the L78; the SS package also offered a 350 (295 bhp) and the L35 396 (325 bhp)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from the stated 6.5 L (396 cu in), rounded"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Single Holley four-barrel, no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the carburetted gasoline V8 described in the source(s)."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Not applicable: conventional petrol engine, no electrification mentioned."
+    },
+    "power_hp": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "L78, at 5600 rpm (Wikipedia: 375 bhp / 380 PS); SAE gross."
+    },
+    "power_kw": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 280 kW"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 563,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 563 N-m"
+    },
+    "torque_lbft": {
+      "value": 415,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 3600 rpm (Wikipedia)"
+    },
+    "transmission": {
+      "value": "4-speed manual (RM car: wide-ratio four-speed); Turbo 400 automatic optional on SS 396",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes the generation as rear-wheel drive (F-body, RWD platform)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Front-engine, rear-drive layout of this model."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight in sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1969 model year (extended to November 1969)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM lot: RS/SS 396 coupe. Game car is the coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1969 model had all-new sheet metal except hood, trunk lid and roof, and this styling was used for 1969 only.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The L78 was rated 375 hp, the most powerful big-block a customer could order short of the COPO cars (per RM Sotheby's).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "1969 model year ran into November 1969 because of manufacturing problems delaying the second generation.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 375 hp / 415 lb-ft / 6.5 L V8 / front RWD match the L78 SS 396. In-game 3,527 lb not verified.",
+  "notes": "Assumes the game models the L78 SS 396 (the figures match exactly); SS 350 would be 295 bhp. MotorTrend page cited by Forza Wiki was blocked.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(first_generation)",
+      "title": "Chevrolet Camaro (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl16/lots/r0139-1969-chevrolet-camaro-rsss-396/",
+      "title": "1969 Chevrolet Camaro RS/SS 396 (Fort Lauderdale 2016)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

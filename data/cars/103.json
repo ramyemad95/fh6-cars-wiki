@@ -1,0 +1,210 @@
+{
+  "id": 103,
+  "name": "Can-Am Maverick X RS Turbo R",
+  "year": 2018,
+  "make": "Can-Am",
+  "model": "Maverick X RS Turbo R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real BRP side-by-side (Maverick X3 X rs Turbo R). Figures here come from BRP's 2019 spec sheet for the 4-seat MAX variant (same 172 hp engine) and BRP/Rotax's 2018 launch release; the 2-seat 2018 sheet could not be opened."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Rotax ACE 900 cc turbocharged, intercooled, liquid-cooled triple, 172 hp",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BRP sheet is for the 2019 MAX; release is for 2018 Turbo R"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "sheet says 'triple-cylinder'; inline arrangement not stated"
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "'Triple-cylinder engine'"
+    },
+    "displacement_cc": {
+      "value": 900,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "nominal '900 cc'"
+    },
+    "aspiration": {
+      "value": "turbocharged with integrated intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 172,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BRP rating; prior 2017 model was 154 hp"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "QRS-X CVT (L/H/N/R/P)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "2019 MAX sheet"
+    },
+    "drivetrain": {
+      "value": "selectable 2WD / 4WD with lockable front differential (Smart-Lok)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "not permanent AWD"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2-seat dry weight not found; 2019 MAX X rs Turbo R sheet gives estimated dry 838.6 kg (1,848.7 lb), a different 4-seat vehicle"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim in launch release"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "side-by-side vehicle (SSV), 72 in wide with X rs package, 135 in wheelbase (MAX)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Rotax ACE engine reconfigured for 172 hp in 2018, 12% more power and 10% more torque than the previous version.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "X rs package has 22 in of suspension travel front and rear with FOX PODIUM RC2 shocks (2019 MAX sheet).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Prior 2017 Maverick X3 Turbo R was rated 154 hp.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "172 hp matches BRP. Game AWD vs real selectable 2WD/4WD (close). Game 1,655 lb and mid engine position not verifiable from sources opened. Game torque 124 lb-ft not stated by BRP (only +10%).",
+  "notes": "BRP and GlobeNewswire/ir.brp.com pages returned 403; the Rotax copy of the release and the BRP spec PDF were used. torque, engine position, top speed null.",
+  "sources": [
+    {
+      "url": "https://can-am.brp.com/content/dam/canam-offroad/Global/MY2019/Documents/Spec-En/Maverick-X3-MAX/2019_Maverick-X3-MAX-X-rs-Turbo%20R_EN.pdf",
+      "title": "2019 Maverick X3 MAX X rs Turbo R spec sheet",
+      "publisher": "BRP / Can-Am",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rotax.com/detail/id-2018-can-am-off-road-lineup-adds-power-and-diversity.html",
+      "title": "2018 Can-Am Off-Road lineup adds power and diversity",
+      "publisher": "Rotax (BRP)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://utvguide.net/?p=3730",
+      "title": "2017 Can-Am Maverick X3 X rs Turbo R",
+      "publisher": "UTV Guide",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

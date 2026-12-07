@@ -1,0 +1,242 @@
+{
+  "id": 165,
+  "name": "Eunos Cosmo",
+  "year": 1990,
+  "make": "Eunos",
+  "model": "Cosmo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (Series JC) Mazda Cosmo, sold in Japan only through Mazda's Eunos channel from 1990-1995. The in-game car is the 20B-REW triple-rotor version, the only three-rotor engine ever fitted to a production car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "20B-REW 3-rotor Wankel (1,962 cc), sequential twin-turbo (Hitachi)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia (en and ja, not independent). Wikipedia en labels it 20B-RE in one sentence and 20B-REW elsewhere."
+    },
+    "engine_layout": {
+      "value": "3-rotor rotary",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine: no cylinders (three rotors)."
+    },
+    "displacement_cc": {
+      "value": 1962,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia (en/ja): 1,962 cc; PistonHeads: 1,952 cc (equivalent 3,904 cc)."
+    },
+    "aspiration": {
+      "value": "sequential twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: Wikipedia notes heavy fuel consumption of the turbo rotary; no other fuel mentioned."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable - not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 280 PS (Wikipedia en and ja; en also gives 276 hp / 206 kW). PistonHeads lists '280hp' and says the true figure is nearer 320 (the Japanese gentlemen's-agreement cap)."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia en."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 403,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia en 403 N-m; ja 41.0 kgf-m at 3,000 rpm (~402 N-m); PistonHeads 296 lb-ft at 3,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 297,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia en 297 lb-ft; PistonHeads 296 lb-ft (in-game 296)."
+    },
+    "transmission": {
+      "value": "4-speed automatic (electronically controlled, manual-shift mode)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Japanese Wikipedia: rear-wheel drive, front engine."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened give only a range for the whole JC model (1,490-1,640 kg, Japanese Wikipedia), not a stated 20B figure."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.2,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "PistonHeads: 'expect 0-62 mph in 6.2 seconds' - an estimate, not a measured test."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 figure in the sources opened (0-62 mph estimate recorded under 0-100 km/h)."
+    },
+    "top_speed_kmh": {
+      "value": 180,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Electronically limited (Wikipedia en); 255 km/h claimed unrestricted (Wikipedia), 'over 150 mph' unrestricted (PistonHeads)."
+    },
+    "production_years": {
+      "value": "Feb 1990 - Sep 1995",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia en for the whole JC range; Japanese Wikipedia dates launch April 1990."
+    },
+    "units_built": {
+      "value": 3937,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "PistonHeads: 3,937 of 8,853 were 20B; Wikipedia en: 8,875 total, roughly 40% 20B (~3,550)."
+    },
+    "body_style": {
+      "value": "2+2 coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It is the only Mazda, and the only production car, fitted with a three-rotor engine.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Its twin sequential turbos were the first Japanese-built series-production sequential twin-turbo system, before the FD RX-7 got one in 1992.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was the first production car with built-in GPS navigation, shown on a CRT colour touchscreen alongside climate, phone, TV and CD controls.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sold only in Japan; the official 280 PS figure reflected Japan's gentlemen's agreement, and PistonHeads suggests the real output was nearer 320.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 276 hp (=280 PS), 296 lb-ft, RWD, front engine, 4-speed automatic and twin-turbo 3-rotor all match. In-game 2.0 L is the nominal 1,962 cc. In-game weight 3,549 lb (1,610 kg) lies within the 1,490-1,640 kg model range (Japanese Wikipedia).",
+  "notes": "JDM 20B-REW (Type S/Type E share engine). Wikipedia en and ja treated as one source family. Japanese manufacturer catalogue pages (gazoo.com) were blocked, so 280 PS lacks a manufacturer-source value.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Cosmo",
+      "title": "Mazda Cosmo (Series JC section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/ユーノス・コスモ",
+      "title": "ユーノス・コスモ",
+      "publisher": "Wikipedia (Japanese)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/general/eunos-cosmo-20b-type-s-spotted/32718",
+      "title": "Eunos Cosmo 20B Type S spotted",
+      "publisher": "PistonHeads",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

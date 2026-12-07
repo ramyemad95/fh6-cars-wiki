@@ -1,0 +1,232 @@
+{
+  "id": 474,
+  "name": "Mitsubishi #269 Attacking the Clock Racing Minicab Time Attack",
+  "year": 1990,
+  "make": "Mitsubishi",
+  "model": "#269 Attacking the Clock Racing Minicab Time Attack",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "A real one-off time-attack build of a 4th-generation Mitsubishi Minicab kei truck by Attacking the Clock Racing, shown at SEMA 2023."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Original Mitsubishi 3G83 three-cylinder (660 cc class), carburetted, with upgraded carburetors; turbo Suzuki Hayabusa motorcycle engine swap planned but not done",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Build sheet (via forum post) lists '660cc Mitsubishi 3G83 (original engine), upgraded carburetors'. Wikipedia lists the 4th-gen Minicab 3G83 as 657 cc I3."
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Top Gear: 'tiny three-cylinder engine'; Wikipedia: 3G83 I3."
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 657,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia's figure for the 3G83. The build sheet rounds to '660cc'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the build sheet: original carburetted 3G83 with 'upgraded carburetors' and a turbo engine swap listed only as future work. Not stated in words."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from 'carburetors' on the build sheet."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a fan forum post gives 'peak power 40 horsepower', flagged on that page as 'loosely estimated'; not from the builder or press. Left null. Same post estimates 250 hp for the planned turbo Hayabusa swap (not built)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only the same loose forum estimate (55 N-m); left null."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Top Gear: 'A four-speed manual gearbox.'"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the build. Wikipedia says the 4th-gen Minicab came as 2WD (front-engine, rear-drive) and 4WD; the build has a custom 4-link rear end but no source says which wheels are driven."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia lists the 4th-gen Minicab as front-engine; the build keeps the original engine (build sheet)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1984-1991 (donor 4th-gen Minicab, June 1984 - January 1991); build shown at SEMA, November 2023",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "One-off build by Attacking the Clock Racing."
+    },
+    "body_style": {
+      "value": "kei pickup truck",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by Shawn Bassett of Attacking the Clock Racing (Florida) as a time-attack car and shown at the Toyo Treadpass at SEMA 2023.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Started life as an old fish-market Minicab kei truck; it carries an APR GT-100 wing, custom diffuser, 4-link rear end and 225/45R15 Toyo tires on 15x8 Work Meister wheels.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Jalopnik covered it running laps of Virginia International Raceway in a Gears and Gasoline 'Track Tested' episode, calling it 'hella slow' with times 'deep into the 3-minute range'.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot be fully compared: no sourced real power/torque/weight. The game's 39 hp / 38 lb-ft is close to the forum's loose 40 hp / 55 N-m (about 41 lb-ft) estimate but that is not a sourced figure. Game: 3-cylinder, 4-speed, front-engine and 0.7 L match the sources; game RWD is unconfirmed.",
+  "notes": "Year conflict: the builder's own feed calls it a '1990 Mitsubishi Minicab Time Attack build'; Top Gear calls it a '1991 Mitsubishi Minicab'. Game uses 1990. The builder's own build pages (attackingtheclockracing.com) are behind a Cloudflare check and were not opened; the feed (an RSS/Atom page) was. Top Gear's own site returned 403, so the Philippines edition of its feature was used.",
+  "sources": [
+    {
+      "url": "https://ccdiscussion.com/t/time-attack-mitsubishi-minicab/77834",
+      "title": "Time Attack Mitsubishi Minicab (forum post quoting Top Gear and the build sheet)",
+      "publisher": "Car Crushers forum (ccdiscussion.com)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.topgear.com.ph/features/feature-articles/mitsubishi-minicab-modification-tguk-a2620-20250517",
+      "title": "Mitsubishi Minicab modification (Top Gear UK feature, Philippines edition)",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.attackingtheclockracing.com/blogs/builds.atom",
+      "title": "SEMA 23: Time Attack Kei Truck at Toyo Treadpass (builds feed)",
+      "publisher": "Attacking the Clock Racing",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Minicab",
+      "title": "Mitsubishi Minicab",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/this-racing-kei-truck-may-be-ugly-and-uncomfortable-bu-1851516738",
+      "title": "This Racing Kei Truck May Be Ugly And Uncomfortable, But At Least It's Slow",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

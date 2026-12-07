@@ -1,0 +1,212 @@
+{
+  "id": 278,
+  "name": "GR GR GT (Prototype)",
+  "year": 2025,
+  "make": "GR (Toyota Gazoo Racing)",
+  "model": "GR GT (Prototype)",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "Toyota's GR GT prototype, publicly premiered 5 December 2025; production planned around 2027. All figures are 'prototype development targets' per Toyota. A GR GT3 race car is a separate model; the game's car is the road prototype."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 (dry sump) with transaxle-integrated single electric motor hybrid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 3998,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Toyota's prototype spec table; bore x stroke 87.5 x 83.1 mm."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; Toyota says hybrid with V8 engine."
+    },
+    "electric": {
+      "value": "single transaxle-integrated electric motor (motor-generator)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_hp": {
+      "value": 641,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from Toyota's development target of '650 PS or greater' (system output); a target, not a measured figure."
+    },
+    "power_kw": {
+      "value": 478,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 650 PS; target."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": 850,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota target 'maximum system torque 850 Nm or greater'."
+    },
+    "torque_lbft": {
+      "value": 627,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 850 Nm; target."
+    },
+    "transmission": {
+      "value": "newly developed 8-speed automatic (wet-start clutch, in rear transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Toyota: front-engine, rear-wheel-drive; Wikipedia describes it as front mid-engine."
+    },
+    "weight_kg": {
+      "value": 1750,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota target 'vehicle weight 1,750 kg or lower', 45:55 front/rear; target."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota target 'top speed 320 km/h or greater'."
+    },
+    "production_years": {
+      "value": "planned from around 2027",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota: launch 'around 2027'."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door sports coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Toyota's first all-aluminum body frame, with a V8 and rear transaxle linked by a CFRP torque tube.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Toyota positions it as a successor in spirit to the Toyota 2000GT and Lexus LFA; LFA veterans passed skills to younger engineers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was developed by a team including Akio Toyoda ('Master Driver Morizo') and drivers Tatsuya Kataoka, Hiroaki Ishiura and Naoya Gamou.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 700 hp / 645 lb-ft vs Toyota's targets of 650 PS (641 hp) / 850 Nm (627 lb-ft): hp is higher, and Toyota's 'or greater' leaves room, but 700 hp is not a published figure. In-game weight 3,803 lb (1,725 kg) is consistent with '1,750 kg or lower'. RWD and 8-speed auto match; in-game top speed 211.7 mph (341 km/h) exceeds the 320 km/h target.",
+  "notes": "Everything is a manufacturer pre-production target, so power/torque/weight/top speed are single_source (claimed/target), not verified. 0-100 and production count not stated. Wikipedia lists 650 PS target as combined output.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/newsroom/toyota/43622107.html",
+      "title": "TOYOTA GAZOO Racing World Premieres GR GT & GR GT3",
+      "publisher": "Toyota Motor Corporation (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_GT",
+      "title": "Toyota GR GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

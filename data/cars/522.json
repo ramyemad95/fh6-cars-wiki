@@ -1,0 +1,273 @@
+{
+  "id": 522,
+  "name": "Pagani Huayra BC Coupe",
+  "year": 2016,
+  "make": "Pagani",
+  "model": "Huayra BC",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused, lightweight Huayra named after Benny Caiola, Pagani's first customer; 20 planned (all sold)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L twin-turbo V12 (Mercedes-AMG M158, uprated)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5980,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and ultimatecarpage: 5,980 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component mentioned."
+    },
+    "power_hp": {
+      "value": 754,
+      "confidence": "verified",
+      "sources": [
+        4,
+        0,
+        1
+      ],
+      "note": "Converted from Pagani's 764 CV at 6,200 rpm (764 x 0.9863 = 754). Wikipedia gives 764 PS/754 hp; ultimatecarpage 753 bhp. Press-launch figures were higher: Carscoops 789 hp, evo c.800 bhp. Base Huayra figure is what the game uses."
+    },
+    "power_kw": {
+      "value": 562,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia/ultimatecarpage 562 kW."
+    },
+    "power_rpm": {
+      "value": "5900-6200",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 5,900 rpm; ultimatecarpage and evo 6,200 rpm."
+    },
+    "torque_nm": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        4,
+        0,
+        1
+      ],
+      "note": "Pagani: 1000 Nm at 4,000 rpm. Press-launch figure 811 lb-ft (~1,100 Nm) from Carscoops and evo."
+    },
+    "torque_lbft": {
+      "value": 738,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "738 lb-ft = Pagani's 1000 Nm converted (also Wikipedia, ultimatecarpage); launch press gave 811 lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed Xtrac single-clutch automated sequential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Carscoops: sends power to the rear wheels; Wikipedia infobox: rear mid-engine, rear-wheel drive (Huayra)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Huayra: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1218,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Dry (Wikipedia: 1,218 kg / 2,685 lb), 132 kg lighter than the 1,350 kg standard Huayra."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "evo estimated 0-62 mph 2.8 s (Pagani had not confirmed)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only an estimated 0-62 mph time found, listed in zero_100."
+    },
+    "top_speed_kmh": {
+      "value": 354,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Converted from evo's estimated 220 mph; not confirmed by Pagani."
+    },
+    "production_years": {
+      "value": "2016-2019",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 2017-2019; ultimatecarpage 2016-2017; revealed at Geneva 2016."
+    },
+    "units_built": {
+      "value": 20,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "20 planned and sold (Wikipedia, ultimatecarpage, Carscoops, evo); Wikipedia text says 30 were produced, infobox says 29."
+    },
+    "body_style": {
+      "value": "2-door coupe, gull-wing doors",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Named after Benny Caiola, Pagani's first customer.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Dry weight of 1,218 kg is 132 kg below the standard Huayra.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Seven-speed Xtrac gearbox with carbon synchronisers cuts shift time from 150 ms to 75 ms.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "All 20 planned cars were sold before launch at about EUR 2.3 million each.",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 740 hp / 737 lb-ft matches the base Huayra rather than the BC's 754-800 hp; real BC torque 738 lb-ft (or 811 per press kit). In-game 2,685 lb equals the real dry 1,218 kg; RWD, 7 gears and mid engine match.",
+  "notes": "Sources disagree on BC power and torque (press-launch 789-800 hp vs 754 hp in later listings); recorded the figure two later sources agree on. The BC Roadster is a different car. Reviewer: Pagani's own Huayra BC page (opened 2026-12-07) states 764 CV/rpm 6200 and 1000 Nm/4000, so power and torque_nm are manufacturer-verified; the higher launch-press figures are kept in field notes.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pagani_Huayra",
+      "title": "Pagani Huayra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/6904/Pagani-Huayra-BC.html",
+      "title": "Pagani Huayra BC",
+      "publisher": "ultimatecarpage.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.carscoops.com/2016/02/pagani-launches-lighter-huayra-bc-with/",
+      "title": "Pagani Launches Lighter Huayra BC With 789hp",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "http://www.evo.co.uk/pagani/huayra/17388/pagani-huayra-bc-review-lighter-more-powerful-faster-look-out-laferrari",
+      "title": "Pagani Huayra BC review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pagani.com/huayra-bc/",
+      "title": "Huayra BC",
+      "publisher": "Pagani Automobili",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

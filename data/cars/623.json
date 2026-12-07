@@ -1,0 +1,223 @@
+{
+  "id": 623,
+  "name": "Toyota GR Yaris",
+  "year": 2021,
+  "make": "Toyota",
+  "model": "GR Yaris",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production homologation special for Toyota's WRC programme (first-generation GR Yaris, 2020-2023 pre-facelift). In-game 257 hp / 265 lb-ft matches the European-market 192 kW / 360 N·m spec, not the 200 kW / 370 N·m Japan-market one."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "G16E-GTS 1.6 L turbocharged three-cylinder (direct/port injection)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-3",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1618,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric drive)"
+    },
+    "power_hp": {
+      "value": 257,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 192 kW (EU spec). Toyota Europe quotes '261 DIN hp/192 kW' (261 PS); Wikipedia: 192-200 kW (257-268 hp) depending on market. 257 hp = in-game value"
+    },
+    "power_kw": {
+      "value": 192,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "EU spec; Japan-market 200 kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 360,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "EU spec; Wikipedia range 360-370 N·m by market"
+    },
+    "torque_lbft": {
+      "value": 266,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists 266 lb-ft for 360 N·m (low end of 266-273)"
+    },
+    "transmission": {
+      "value": "6-speed manual (iMT)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (GR-FOUR permanent four-wheel drive)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1280,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "kerb, EU press figure"
+    },
+    "zero_100_kmh_s": {
+      "value": 5.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota: 'less than 5.5 s' (claimed); Wikipedia 5.2-5.5 s claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "electronically limited"
+    },
+    "production_years": {
+      "value": "production started September 2020",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: production extended on 30 July 2021 for two years; facelift Jan 2024"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Toyota's official homologation model for the next Yaris WRC car and its first WRC homologation model since the Celica GT-Four ended production in 1999.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built on a dedicated 'GR Factory' line at the Motomachi plant, staffed by master craftsmen; rear is based on the E210 Corolla platform.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Named 2021 UK Car of the Year and What Car? Hot Hatch of the Year (January 2021).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 257 hp / 265 lb-ft / AWD / 6-speed match the EU spec (192 kW = 257 hp; 360 N·m = ~266 lb-ft). Game weight 2,888 lb (~1,310 kg) is ~30 kg above Toyota Europe's 1,280 kg kerb figure.",
+  "notes": "Toyota Europe page states '261 DIN hp/192 kW' and no PS label; 261 DIN hp is the PS figure. Facelift (2024) is 300 hp so does not match the game. Hook messages suggesting insane-search were ignored.",
+  "sources": [
+    {
+      "url": "https://newsroom.toyota.eu/new-toyota-gr-yaris--forged-in-the-heat-of-world-rally-competition-0/",
+      "title": "New Toyota GR Yaris: forged in the heat of world rally competition",
+      "publisher": "Toyota Motor Europe (newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
+      "title": "Toyota GR Yaris",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,231 @@
+{
+  "id": 574,
+  "name": "Ram 1500 TRX",
+  "year": 2024,
+  "make": "Ram",
+  "model": "1500 TRX",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final model year (2024) of the original supercharged-Hemi Ram 1500 TRX; production ran December 2020 to February 2024 (Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged Hemi V8 (Hellcat-derived)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "follows from V8"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 6.2 L; exact cc not stated"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1 spec table: premium fuel economy ratings (premium gasoline implied)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 702,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE; Wikipedia: 702 hp for the original 2021-2024 trucks"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": 881,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 650 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "8-speed ZF 8HP95 automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1: ZF-sourced eight-speed automatic; Wikipedia: ZF 8HP95"
+    },
+    "drivetrain": {
+      "value": "4WD/AWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1 spec table: four-wheel drive (2021 test); game lists AWD"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "front-engine pickup; Hemi V8 in engine bay"
+    },
+    "weight_kg": {
+      "value": 2880,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; Wikipedia 6,350 lb (2,880 kg) for the TRX; Motor1 spec table 6,350 lb (2021)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources conflict: Motor1 table 4.5 s vs text 'less than four seconds' (2021 truck). Not recorded."
+    },
+    "top_speed_kmh": {
+      "value": 190,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 118 mph, Motor1 spec table (2021 truck)"
+    },
+    "production_years": {
+      "value": "Dec 2020 - Feb 2024 (model years 2021-2024); revived for 2027",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "2024 Final Edition about 4,000 and Special Edition est. 380 (Wikipedia); total not stated."
+    },
+    "body_style": {
+      "value": "crew-cab pickup truck, 5 ft 7 in bed",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: only offered with the 5-foot-7-inch box"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The TRX was previewed by the 2016 Ram Rebel TRX concept.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The last original TRX was built on February 16, 2024; the 2024 Final Edition ran to about 4,000 units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia says the truck was discontinued because the Hellcat Hemi could not be modified to meet tougher emissions standards.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The American Council for an Energy-Efficient Economy ranked it the worst-performing mass-market vehicle for 2021, 2022 and 2023.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power, torque, 8 gears, supercharged 6.2 V8 match (702 hp / 650 lb-ft). In-game weight 6,443 lb differs from the 6,350 lb in both sources. In-game 3.586 s 0-60 not comparable to the conflicting published figures.",
+  "notes": "Wikipedia page 'Ram 1500 TRX' used; its figures cover the 2021-2024 generation. Motor1 review is of the 2021 truck. Car and Driver, Ram, Lithia, Yahoo pages could not be opened. Motor1 and Wikipedia are not both independent of specs for 2024 specifically, but Wikipedia states 702 hp for all original model years.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_1500_TRX",
+      "title": "Ram 1500 TRX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/517324/2021-ram-trx-review/",
+      "title": "2021 Ram TRX Review",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

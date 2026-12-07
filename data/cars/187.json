@@ -1,0 +1,258 @@
+{
+  "id": 187,
+  "name": "Ferrari 599XX",
+  "year": 2010,
+  "make": "Ferrari",
+  "model": "599XX",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only car of Ferrari's XX Programme based on the 599 GTB Fiorano, unveiled at Geneva 2009. Never road-homologated; per RM Sotheby's, Ferrari kept the cars and ran them for customers at non-competitive Corse Clienti events where they raced only against the clock. Counted as limited_production (29-50 cars; sources disagree) rather than race, as it did not compete in a championship. This is the pre-Evolution 2009-11 car; the Evo package (id 186) is a later upgrade."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,999 cc) naturally aspirated V12, modified Tipo F140C, DOHC, port fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "RM: 5,999 cc V12, DOHC, port injection; modified Tipo F140C."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 5999,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM: 5,999 cc; UCP spec page: 5,998 cc (slight disagreement)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from a naturally aspirated DOHC V12 with port fuel injection (RM); fuel not named."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol only)."
+    },
+    "power_hp": {
+      "value": 720,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Wikipedia: 720 hp (730 PS) @ 9,000 rpm; UCP: 720 bhp / 537 kW @ 9,000 rpm. RM states '730 horsepower' (730 bhp) - probably the 730 PS figure; UCP's car page quotes a target of 700 hp. 720 hp = 730 PS x 0.9863 is the best-supported value; the Evo (id 186) is quoted as 740 hp (+10)."
+    },
+    "power_kw": {
+      "value": 537,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UCP: 537 kW. Wikipedia gives 540 kW."
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: rev limiter raised to 9,000 rpm; UCP @ 9,000 rpm."
+    },
+    "torque_nm": {
+      "value": 686,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UCP: 686 Nm."
+    },
+    "torque_lbft": {
+      "value": 506,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": "UCP 506 ft lbs; RM 506 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed paddle-operated automated manual; gear change 60 ms",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia/UCP car page: 60 ms shift time."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the driven wheels of the base 599XX in words (UCP lists RWD only on the Evoluzione page)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        4
+      ],
+      "note": "RM calls the 599XX the front-engine follow-up to the Enzo-based FXX."
+    },
+    "weight_kg": {
+      "value": 1345,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UCP, basis (dry/kerb) not stated. The Wikipedia text gives no weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Wikipedia: 0-100 km/h in 2.9 s; RM Lot 137 says the base 599XX reaches 100 km/h in 2.9 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-100 km/h given."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 315 km/h (196 mph), redline-limited."
+    },
+    "production_years": {
+      "value": "2009-2011",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UCP; unveiled at the Geneva Motor Show 2009 (Wikipedia, UCP)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflicting: RM Villa Erba lot says 'just 29 examples'; RM Lot 137 says approximately 45; RM Evo lot says fewer than 50. Not resolved."
+    },
+    "body_style": {
+      "value": "2-door coupe (track-only)",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM: never road-homologated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ran 0-100 km/h in 2.9 s and lapped the Nurburgring in 6:58.16 (announced at the 2010 Beijing show), later beaten by the Pagani Zonda R at 6:47.50.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Downforce is 280 kg at 200 km/h and 630 kg at 300 km/h; shift time is 60 ms.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "A 2013 RM sale lot (chassis 170895) had reportedly seen one track session and was stored at the Maranello factory; it was eligible for the Evoluzione upgrade.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Real 720 hp (730 PS) / 506 lb-ft vs game 691 hp / 479 lb-ft: game is lower on both (about 29 hp, 27 lb-ft). Game weight 3,115 lb (1,413 kg) vs UCP 1,345 kg (basis unstated). Front V12 6.0 L NA matches; RWD not confirmed by an opened source.",
+  "notes": "Distinguishing from id 186: this is the original 2009-11 599XX (about 720 hp/506 lb-ft, 1,345 kg per UCP; Fiorano lap not stated in a source opened for it), without the Evo aero/exhaust package. Ferrari's own page could not be opened (corse-clienti pages need JavaScript; auto.ferrari.com does not resolve; web.archive.org blocked). RM lists '730 hp' while Wikipedia/UCP give 720 hp - consistent only if RM quotes PS.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_599XX",
+      "title": "Ferrari 599XX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/4074/Ferrari-599XX.html",
+      "title": "2009-2011 Ferrari 599XX Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/4074/Ferrari-599XX.html",
+      "title": "2009-2011 Ferrari 599XX",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ve13/lots/r134-2010-ferrari-599xx/",
+      "title": "2010 Ferrari 599XX (Villa Erba 2013, Lot 132)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/id25/lots/r0038-2012-ferrari-599xx-evo/",
+      "title": "2012 Ferrari 599XX Evo (Lot 137)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/ferrari/599/12103/ferrari-599xx-evolution",
+      "title": "Ferrari 599XX Evolution",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

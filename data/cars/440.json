@@ -1,0 +1,222 @@
+{
+  "id": 440,
+  "name": "Mercedes-AMG GT S",
+  "year": 2015,
+  "make": "Mercedes-AMG",
+  "model": "GT S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (C190) Mercedes-AMG GT S, 2015 launch model, EU spec."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L M178 twin-turbo V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "4.0 L stated; exact cc not given in sources opened"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 503,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "503 hp = 510 PS / 375 kW (Wikipedia); AutoTrader.ca also 503 hp"
+    },
+    "power_kw": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 650,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia also gives 651 N·m in variant section"
+    },
+    "torque_lbft": {
+      "value": 479,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed AMG Speedshift dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (behind front axle, inside wheelbase)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1645,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, 'all-in curb weight of 1645 kg in this spec' (AutoTrader.ca test car); Wikipedia gives 1,554-1,645 kg for the whole first generation"
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer claim"
+    },
+    "zero_60_mph_s": {
+      "value": 3.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Car and Driver test, as quoted by Wikipedia (0-97 km/h)"
+    },
+    "top_speed_kmh": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "production_years": {
+      "value": "2015-2020",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GT S variant; whole generation Oct 2014-Sep 2022"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no GT S total given; only 375 GT S Edition 1 cars"
+    },
+    "body_style": {
+      "value": "2-door coupe (fastback)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Edition 1 launch run of the GT S: 375 examples sold worldwide.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 4.0 L V8 is, per AutoTrader.ca, based on the 2.0 L four-cylinder turbos from the CLA/GLA 45 AMG.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 503 hp / 479 lb-ft / RWD / front V8 twin-turbo match the real car. In-game weight 3573 lb (1621 kg) is lighter than the 1645 kg (3627 lb) test curb weight. In-game 0-60 3.56 s is slower than real 3.0 s C/D.",
+  "notes": "Power converted nowhere: 503 hp is stated directly. Kerb weight varies by source/spec.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autotrader.ca/editorial/expert-reviews/mercedes-benz/model/first-drive-2016-mercedes-amg-gt-s/",
+      "title": "First Drive: 2016 Mercedes-AMG GT S",
+      "publisher": "AutoTrader.ca",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

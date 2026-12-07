@@ -1,0 +1,212 @@
+{
+  "id": 595,
+  "name": "SIERRA Cars #23 Yokohama ALPHA",
+  "year": 2020,
+  "make": "SIERRA Cars",
+  "model": "Alpha",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "SIERRA Alpha: single-seat, open-wheel tube-chassis car built by Utah's SIERRA Cars; USMR (2020) describes it as the 'ultimate asphalt car' of the range, powered by a Suzuki Hayabusa engine, and also a customer-available model. Founder Cole Powelson raced a turbocharged Alpha at Pikes Peak (2020) and the Mt. Washington hillclimb (2021). The '#23 Yokohama' livery/number could not be tied to a real car in the sources opened and may be a Forza/Hot Wheels livery. Power figures are builder claims."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Suzuki Hayabusa motorcycle engine, turbocharged (Garrett G25-600 58 mm turbo on Powelson's Pikes Peak car)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Garrett: '1300cc Sierra Car engine ... Hayabusa engine', boosted by G25-600. USMR describes the Alpha's Hayabusa engine without mentioning a turbo."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "displacement_cc": {
+      "value": 1300,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Garrett: '1300cc' (as quoted, a rounded figure)."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Garrett; applies to Powelson's 2020 Pikes Peak car."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled per the wheel-horsepower rule. Garrett describes the output as 'close to 600 horsepower to the wheels' (whp); US Manufacturing Report ('capable of 600 HP') and White Mountains TV ('600 horsepower') do not state crank vs wheel. No engine/crank figure found. Earlier note: Builder claim. USMR: Hayabusa engine 'capable of 600 HP'; White Mountains TV: '600 horsepower Suzuki Hayabusa motorcycle engine'. Garrett says the turbo delivers 'close to 600 horsepower to the wheels' (i.e. a wheel figure, which would not be crank power). Forza's own text quotes 450 hp - not a source. Treat as unverified claim."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "transmission": {
+      "value": "6-speed sequential (paddle-shifted)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Garrett: 6-speed sequential; USMR: six-speed paddle-shifter."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened; Forza says RWD."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened; Forza says mid."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the Alpha's weight (Forza's text says 1,100 lb; not a source)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": 2.2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Garrett claim for the Alpha; not a measured test."
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 140 mph; Garrett claim."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated. Pikes Peak 2020 run (Garrett, Sept 2020) shows the Alpha existed in 2020."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No per-model count; USMR gives 17 cars of all models built in-house by April 2020."
+    },
+    "body_style": {
+      "value": "single-seat open-wheel racecar",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "White Mountains TV: 'a single-seat, open wheel racecar that he and his company designed and built'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Cole Powelson climbed Pikes Peak in a turbocharged Sierra Alpha in 9:37.449 at the 2020 race: 4th overall, 3rd in class, his first sub-10-minute run.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "At the 2021 Mt. Washington hillclimb Powelson finished second overall in 6:07.731, behind Travis Pastrana's 5:28.670 in a Subaru (open-wheel class result; the car's exact model is not named in the results page).",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "Garrett says the Alpha makes twice its weight in downforce with large carbon-fibre wings.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game: 600 hp / 287 lb-ft, 1150 lb, turbo 1.3 L I4, RWD, mid, 6 gears, 0-60 2.95 s. The 600 hp matches the builder's claim (which may be a wheel figure per Garrett); torque and weight not stated in any source opened. Real claimed 0-60 is 2.2 s (Garrett) vs game 2.95 s; claimed top speed 140 mph vs game 172.3 mph. Reviewer: real crank power is not published; the ~600 hp figure is at the wheels, so the in-game power cannot be checked.",
+  "notes": "Forza's description attributes a 2021 record to Mount Washington; the actually sourced results are Pikes Peak 2020 (9:37.449) and Mt. Washington 2021 (2nd overall, 6:07.731). The sierra-cars.com site has been taken over; not used. The #23 Yokohama livery is not verified. ~600 whp (Garrett: 'close to 600 horsepower to the wheels').",
+  "sources": [
+    {
+      "url": "https://www.garrettmotion.com/news/newsroom/article/pikes-peak-sub-10-minute-club-cole-powelson-sierra-alpha-g25-660/",
+      "title": "Pikes Peak Sub 10 Minute Club: Cole Powelson (4 Sep 2020)",
+      "publisher": "Garrett Motion",
+      "type": "press"
+    },
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars Profile (US Manufacturing Report, 23 Apr 2020)",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    },
+    {
+      "url": "https://whitemountains.tv/for-immediate-release-field-of-80-drivers-announced-for-climb-to-the-clouds/",
+      "title": "Field of 80 Drivers Announced for Climb to the Clouds",
+      "publisher": "White Mountains TV (Mt. Washington Auto Road release)",
+      "type": "press"
+    },
+    {
+      "url": "https://rallyracingnews.com/mt-wash21-results.html",
+      "title": "Mount Washington Hillclimb 'Climb to the Clouds' 2021 Results",
+      "publisher": "Rally Racing News",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

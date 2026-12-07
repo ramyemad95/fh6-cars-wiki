@@ -1,0 +1,235 @@
+{
+  "id": 321,
+  "name": "Hyundai Veloster N",
+  "year": 2019,
+  "make": "Hyundai",
+  "model": "Veloster N",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 2019 Veloster N with the Performance Package (275 hp), six-speed manual."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L direct-injected turbocharged in-line 4 (Theta II T-GDi)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '2.0 L'; no exact cc found."
+    },
+    "aspiration": {
+      "value": "turbocharged (twin-scroll)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the 'direct-injected turbocharged' engine description in Hyundai's release (gasoline direct injection); no opened page says 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: conventional ICE."
+    },
+    "power_hp": {
+      "value": 275,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Performance Package, 'up to'/estimated at launch; standard car 250 hp at 6,000 rpm (Hyundai). Wikipedia: 275 hp = 279 PS for North America."
+    },
+    "power_kw": {
+      "value": 205,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, 275 hp (205 kW)."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 353,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 353 N·m (260 lbf·ft) at 1,450-4,700 rpm."
+    },
+    "torque_lbft": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "1,450-4,700 rpm with Performance Package (1,450-4,000 standard), Hyundai."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "An 8-speed wet DCT was added for 2020 (Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: front-engine, front-wheel-drive layout (model-wide)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: front-engine, front-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": 1409,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb; converted from 3,106 lb (Motor1 spec box). Wikipedia gives a range of 1,377-1,475 kg (3,036-3,252 lb) across the second generation."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.1,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "claimed, 275 PS manual: Motor1 '6.1 seconds to 62 mph with launch control'; Wikipedia 0-62 mph 6.1 s (0-62 mph, not 0-100 km/h exactly)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motor1 only estimates 5.9-6.0 s to 60 mph; no measured figure from an opened source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 250 km/h only for the 250 PS variant; no figure found for the 275 PS car."
+    },
+    "production_years": {
+      "value": "2018-2022 (second generation; N from model year 2019)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only total US Veloster sales (12,849 in 2019); no Veloster N figure."
+    },
+    "body_style": {
+      "value": "3+1-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the first Hyundai N model sold in North America.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Compression ratio is 9.5:1, high for a turbo engine; it has an electronically controlled suspension and an N Corner Carving limited-slip differential.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "N stands for Namyang and the Nurburgring, where all N cars get final tuning; Albert Biermann, formerly head of BMW M, was Hyundai's R&D vice president.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "In 2021 the 275 PS Performance Package became standard (Wikipedia).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 275 hp, 260 lb-ft, FWD, front engine and 6 gears match the Performance Package car. Game weight 3,106 lb equals Motor1's quoted 3,106 lb. Game 0-60 5.2 s is a game value; the real claimed figure is about 6.1 s to 62 mph (not a like-for-like match).",
+  "notes": "Facts about Biermann's role come from the Motor1 first-drive text. Wikipedia: assembled in Ulsan, South Korea (model-wide).",
+  "sources": [
+    {
+      "url": "https://www.hyundai-n.com/en/brand/press/hyundai-introduces-2019-veloster-n-first-u.s.-market-n-brand-high-performance-model-20191024",
+      "title": "Hyundai Introduces 2019 Veloster N, First U.S. Market N-Brand High-Performance Model (press release, 24 Oct 2018)",
+      "publisher": "Hyundai Motor America / Hyundai N",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/258693/2019-hyundai-veloster-n-first-drive/",
+      "title": "2019 Hyundai Veloster N First Drive",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Veloster",
+      "title": "Hyundai Veloster",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

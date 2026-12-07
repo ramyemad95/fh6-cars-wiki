@@ -1,0 +1,237 @@
+{
+  "id": 293,
+  "name": "Honda NSX-R GT",
+  "year": 2005,
+  "make": "Honda",
+  "model": "NSX-R GT",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Homologation special of the NA2 NSX-R, built in February 2005 (5 cars) so the NSX race car could use longer, wider aero bodywork in Super GT. Japan only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.2 L naturally aspirated DOHC VTEC V6 (C32B), same unit as the NSX-R",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: same 3.2 L DOHC V6 as the NSX-R; supercars.net: C32B 3,179 cc (it mislabels it \"inline-6\"); Supercar Nostalgia: all-alloy DOHC 90 degree V6."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3179,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 290,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "Supercar Nostalgia: Honda officially quoted 290 bhp at 7,100 rpm, unchanged from the NSX-R (said to be a formality; real output higher). supercars.net lists 206 kW / 276.2 bhp at 7,300 rpm. 290 chosen as the officially quoted figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree (7,100 vs 7,300 rpm)."
+    },
+    "torque_nm": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 224,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "224 lb-ft at 5,300 rpm in both."
+    },
+    "transmission": {
+      "value": "6-speed manual, LSD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: mid-ship layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Supercar Nostalgia says same weight as NSX-R (NSX-R ~1,270 kg); Wikipedia says only speculated to be lighter. No stated figure for the GT itself."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "approx. 280 km/h (174 mph); supercars.net figure"
+    },
+    "production_years": {
+      "value": "2005",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Built February 2005, revealed March 2005."
+    },
+    "units_built": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Only one sold to a customer (Yoshiaki Yoshida) per Supercar Nostalgia; Wikipedia also says only one sold."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia: the NSX-R is based on the coupé and the GT is a limited edition of it."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production was approved solely so the NSX race car could meet Super GT homologation, which required at least five production cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only one of the five was sold to a customer: Yoshiaki Yoshida, head of DHC Corp.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Body is 180 mm longer and 90 mm wider than the NSX-R, with extended front lip and large rear diffuser; the rear-window snorkel is non-functional on the road car but feeds the throttle bodies on the race car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Mechanically identical to the NSX-R; the changes are bodywork (carbon nose, bigger intakes and skirts, rear sub-spoiler).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Torque matches (224 lb-ft). In-game 276 hp matches supercars.net (276.2 bhp) but not the officially quoted 290 hp (sources conflict). RWD matches. In-game 2,800 lb equals the NSX-R curb weight (1,270 kg), not a sourced GT figure.",
+  "notes": "In-game top speed 177 mph vs ~174 mph (claimed) in supercars.net. Supercars.net also lists a $470,000 price; other reports differ, not recorded.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+      "title": "Honda NSX (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2005-honda-nsx-r-gt/",
+      "title": "2005 Honda NSX-R GT",
+      "publisher": "Supercars.net",
+      "type": "press"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/honda-nsx-type-r-gt",
+      "title": "Honda NSX Type R GT",
+      "publisher": "Supercar Nostalgia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

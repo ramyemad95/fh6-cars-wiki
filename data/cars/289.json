@@ -1,0 +1,242 @@
+{
+  "id": 289,
+  "name": "Honda Civic Type R",
+  "year": 2015,
+  "make": "Honda",
+  "model": "Civic Type R (FK2)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation Civic Type R (FK2), the first with a factory turbocharged engine; built in Swindon, UK and sold in Europe and Japan, not North America. Based on the ninth-generation Civic hatchback."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L VTEC TURBO direct-injected turbocharged petrol inline-four (K20C1)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Code K20C1 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo: in-line 4-cyl."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1996,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda Europe: 'turbocharged 2.0 litre VTEC TURBO petrol engine'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not an electrified car; no electric component stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 306,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Honda's 310 PS (x0.9863); evo quotes 306 bhp. European-market car."
+    },
+    "power_kw": {
+      "value": 228,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 228 kW (310 PS)."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: 400 N-m at 2,500 rpm; evo: 295 lb-ft at 2,500-4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 295,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: Type R series is front-engine, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1378,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo spec panel, basis (kerb/dry) not stated; Wikipedia infobox gives 1,380 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed by Honda (0-100 km/h); evo repeats 5.7 s for 0-62 mph."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-62 mph / 0-100 km/h figures found."
+    },
+    "top_speed_kmh": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed by Honda ('where permitted'), = 167 mph; evo lists 167 mph."
+    },
+    "production_years": {
+      "value": "2015-2017",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda calls it a hot hatch/hatchback; Wikipedia: 5-door hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First factory-turbocharged Civic Type R; Honda said its engine delivered more power, torque and response than any previous Honda production car engine.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "A development version lapped the Nurburgring Nordschleife in 7:50.63 in May 2014, a front-wheel-drive production-spec record at the time.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Brembo front brakes use four-piston calipers on 350 mm drilled discs; a +R mode sharpens chassis and engine response.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Launched at the 2015 Geneva show at GBP 29,995 in the UK.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 306 hp / 295 lb-ft equal Honda's 310 PS / 400 Nm (306 hp / 295 lb-ft converted; evo quotes 306 bhp / 295 lb-ft); FWD matches. Real weight about 1,378 kg (evo) = 3,038 lb vs in-game 3,047 lb.",
+  "notes": "Honda's global newsroom page returned 403; the Honda Europe press release was used instead. The Wikipedia FK2 text includes some specifics (peak boost, 1.5 bar) that were not used because their cited sources were not opened.",
+  "sources": [
+    {
+      "url": "https://hondanews.eu/eu/en/cars/media/pressreleases/43867/a-hot-hatch-icon-reborn-all-new-honda-civic-type-r-engineered-to-be-a-race-car-for-the-road",
+      "title": "A hot-hatch icon reborn: All-new Honda Civic Type R engineered to be a 'race car for the road' (2 March 2015)",
+      "publisher": "Honda Motor Europe",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic-type-r/16277/used-honda-civic-type-r-fk2-2015-2017-review-the-forgotten-hardcore-focus",
+      "title": "Used Honda Civic Type R FK2 (2015-2017) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R (FK2 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

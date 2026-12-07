@@ -1,0 +1,240 @@
+{
+  "id": 170,
+  "name": "Ferrari SF90 Stradale",
+  "year": 2020,
+  "make": "Ferrari",
+  "model": "SF90 Stradale",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Ferrari's first series-production plug-in hybrid and first road car with all-wheel drive among its sports cars; named for the 90th anniversary of Scuderia Ferrari."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,990 cc twin-turbo 90-degree V8 (F154 FA) plus three electric motors, plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: V8 90 degrees, 3990 cc, three motors. Code F154 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3990,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: twin-turbocharged V8; Ferrari page says 'V8 turbo'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "3 electric motors (1 rear, 2 front), 220 cv / 162 kW, 7.9 kWh Li-ion battery, 25 km electric range",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 986,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 1,000 CV combined (x0.9863 = 986.3). V8 alone 780 CV; Wikipedia also gives 986 hp."
+    },
+    "power_kw": {
+      "value": 735,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 735 kW (1,000 PS); Ferrari quotes CV and 162 kW for electric motors only."
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 1,000 cv at 7,500 rpm."
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: max torque 800 Nm at 6,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 800 Nm; Wikipedia gives 590 lb-ft"
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch (F1)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: E4WD, two electric motors on the front axle."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: engine mid-mounted."
+    },
+    "weight_kg": {
+      "value": 1570,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry weight (Ferrari); 1.57 kg/cv dry weight-to-power. Weight distribution 45% front / 55% rear."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari quotes 0-100 km/h only; no 0-60 mph test opened."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari maximum speed."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "body_style": {
+      "value": "2-door mid-engined berlinetta (coupe)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first Ferrari to use plug-in hybrid architecture, and the first Ferrari sports car with four-wheel drive from front electric motors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its 780 cv V8 was the most powerful 8-cylinder in Ferrari history at launch; the three motors add 220 cv.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari says it laps Fiorano in 79 seconds; Wikipedia says it was the fastest Ferrari road car at Fiorano as of 2020, seven tenths faster than LaFerrari.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Electric-only eDrive uses the two front motors to 135 km/h and provides reverse, since the gearbox has no reverse gear.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches (986 hp). In-game torque 912 lb-ft does NOT match: Ferrari's torque is 800 Nm (590 lb-ft); 912 is an apparent error. In-game weight 3,684 lb (about 1,671 kg) is above Ferrari's 1,570 kg dry. AWD, mid engine, 45% front and 8 gears match.",
+  "notes": "Ferrari quotes CV, converted. Ferrari weight is dry. Ferrari page read via web.archive.org copy (ferrari.com returns 403); spec table is embedded in the page. Production years/units not found.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.ferrari.com/en-EN/auto/sf90-stradale",
+      "title": "Ferrari SF90 Stradale (archived)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale",
+      "title": "Ferrari SF90 Stradale",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

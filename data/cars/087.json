@@ -1,0 +1,242 @@
+{
+  "id": 87,
+  "name": "BMW M3",
+  "year": 2005,
+  "make": "BMW",
+  "model": "M3",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "E46 M3 coupé, standard (not CSL) with the 3.2 L S54 straight-six. The game's 333 hp / 262 lb-ft are the US-market SAE figures. The lighter 360 PS M3 CSL (about 1,383 built in 2003, not sold in North America) is a different car and is not what the game models."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S54 3.2 L inline-6, DOHC 24-valve, aluminium block and head",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine code S54 from BMW M Registry; layout and valvetrain from Car and Driver."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 3246,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Car and Driver ranks the engine among 'naturally aspirated engines' by power per litre; Wikipedia calls the S54 a naturally aspirated straight-six."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the opened sources (Car and Driver only says port fuel injection)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable / none mentioned."
+    },
+    "power_hp": {
+      "value": 333,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market SAE rating: 333 hp. BMW M Registry lists the standard European rating as 343 hp (DIN, i.e. PS) / 333 hp (SAE); the CSL is 360 PS."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given for the US rating in the opened sources (Wikipedia's 252 kW is the 343 PS rating)."
+    },
+    "power_rpm": {
+      "value": "7900",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 355,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 262 lb-ft (Wikipedia's US figure)."
+    },
+    "torque_lbft": {
+      "value": 262,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "262 lb-ft at 4,900 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (SMG II automated manual optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car and Driver spec table lists 6-speed manual; SMG II option per BMW M Registry."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 1565,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 3,450 lb curb weight in Car and Driver's specification table (US 2001 M3)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure for the US-rated car in the opened sources."
+    },
+    "zero_60_mph_s": {
+      "value": 4.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Manufacturer's estimate quoted by Car and Driver ('BMW estimates ... 4.8 seconds'); C&D said it thought the numbers accurate."
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 155 mph governor limit (manufacturer's performance rating)."
+    },
+    "production_years": {
+      "value": "2000-2006",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "BMW M Registry: North American coupé 02/2001 to 05/2006; Wikipedia: E46 M3 production September 2000 to August 2006 (Europe from 09/2000)."
+    },
+    "units_built": {
+      "value": 26202,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "North American coupés only (BL93). All E46 M3 production was 85,766 (Wikipedia/BMW M Registry)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car and Driver's spec table says '2-door sedan'; Wikipedia and BMW M Registry list the car as a coupé."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Car and Driver ranked the 3.2 L six third in power per litre (103 hp/L) among naturally aspirated engines, behind only the Honda S2000 and Ferrari 360 Modena.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unlike the E36 generation, North American E46 M3s used the same S54 engine as the rest of the world, rated 333 hp and 262 lb-ft in the US.",
+      "sources": [
+        2,
+        0
+      ]
+    },
+    {
+      "fact": "The S54 introduced electronic throttle control (drive-by-wire) with individual throttle bodies on an M3 six.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "BMW M Registry counts 85,766 E46 M3s built; the M3 CSL special was limited to 1,383 cars in 2003.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 333 hp, 262 lb-ft, 3.2 L I6, front engine, RWD and 6 gears match the US-market standard E46 M3. It is not the CSL (360 PS / 273 lb-ft) and not the European 343 PS rating. In-game weight 3,415 lb is about 35 lb lighter than Car and Driver's 3,450 lb curb figure.",
+  "notes": "Car and Driver's page is a 2001 first-drive spec box (2001 model year); the 2005 model year was not checked separately. Car and Driver was opened with plain curl (WebFetch is blocked for that site). MotorTrend (source 3) was opened but gave no numeric specs; it only supports the existence of the CSL/GTR variants.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a15139599/2001-bmw-m3-first-drive-review/",
+      "title": "First Drive of a Future Icon: The E46 BMW M3 (Dec 2001, 2001 BMW M3 specifications)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://bmwmregistry.com/model_faq.php?id=19",
+      "title": "FAQ E46 M3",
+      "publisher": "BMW M Registry (enthusiast club, fan-maintained)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motortrend.com/news/news071707-bmw-m3-a-brief-history/",
+      "title": "BMW M3: A Brief History of the Ultimate Driving Machine",
+      "publisher": "MotorTrend",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

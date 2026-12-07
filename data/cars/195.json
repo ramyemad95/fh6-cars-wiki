@@ -1,0 +1,228 @@
+{
+  "id": 195,
+  "name": "Ferrari 512 TR",
+  "year": 1992,
+  "make": "Ferrari",
+  "model": "512 TR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Re-engineered Testarossa introduced at the Los Angeles show; built 1991-1994 (RM Sotheby's, Wikipedia), 2,261 units per Wikipedia."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.9-litre (4,943 cc) Tipo F113 D flat-12, rear mid-mounted",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's confirms 4.9-litre flat-12; the code F113 D is Wikipedia only."
+    },
+    "engine_layout": {
+      "value": "flat-12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 4943,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 4.9 L (4,943 cc). RM Sotheby's states 4.9 litres only."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 422,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 428 PS (422 hp; 315 kW) at 6,750 rpm. RM Sotheby's lots say '428 hp', which equals the PS number. 428 x 0.9863 = 422, so 422 mechanical hp chosen; converted from 428 PS."
+    },
+    "power_kw": {
+      "value": 315,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6750",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 491,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, at 5,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 362,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 362 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 1656,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia (3,650 lb); weight type not specified. In-game 3,690 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia. RM Sotheby's says 0-60 mph in under 5.0 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 'under 5.0 s' (RM Sotheby's), no exact figure."
+    },
+    "top_speed_kmh": {
+      "value": 314,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 313.8 km/h (195.0 mph). RM Sotheby's: 'exceeding 190 mph'."
+    },
+    "production_years": {
+      "value": "1991-1994",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 2261,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia 2,261; RM Sotheby's 'approximately 2,300' and 'about 2,280'."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia gives 41% front / 59% rear weight distribution and a 10.0:1 compression ratio (up from 9.3:1 in the Testarossa).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Succeeded the Testarossa and was in turn followed by the F512 M (501 built, 75 for North America).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A one-owner 1992 car with 30,619 miles sold for $242,000 at RM Sotheby's.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 421 hp is about the Wikipedia 422 hp (428 PS) figure; in-game 360 lb-ft is close to 362 lb-ft; RWD, mid engine, 5 gears match. In-game 3,690 lb is slightly above Wikipedia's 3,650 lb. The in-game engine layout is listed as F12 (flat-12) which matches.",
+  "notes": "Market version not distinguishable: sources give the single 428 PS figure. No manufacturer page could be opened. Most numeric values rest on Wikipedia alone, so most are single_source; aspiration and fuel left null.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_512_TR",
+      "title": "Ferrari Testarossa",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0225/lots/r0003-1992-ferrari-512-tr/",
+      "title": "1992 Ferrari 512 TR (Shift Online North America, lot 114)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl17/lots/r0043-1992-ferrari-512-tr/",
+      "title": "1992 Ferrari 512 TR (Fort Lauderdale 2017)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,234 @@
+{
+  "id": 648,
+  "name": "Toyota MR2 SC",
+  "year": 1989,
+  "make": "Toyota",
+  "model": "MR2 SC",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: the first-generation (AW11) Toyota MR2 with the supercharged 4A-GZE, offered in Japan from 1986 and North America from 1988."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4A-GZE 1.6 L Roots-type supercharged inline-4 with intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota lists the 1.6 L engines as in-line 4 (4A-GELU; the supercharged version is a variant)"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1587,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 145,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 145 hp (147 PS; 108 kW) at 6,400 rpm; TTAC: 145 horsepower. Toyota Japan quotes the supercharged version as 145 PS"
+    },
+    "power_kw": {
+      "value": 108,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 186,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 186 N.m (19 kg.m); Toyota lineage page gives 19.0 kgm for the supercharged version (consistent)"
+    },
+    "torque_lbft": {
+      "value": 137,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 137 lb-ft at 4,400 rpm; TTAC lists '137' without a unit"
+    },
+    "transmission": {
+      "value": "5-speed manual or 4-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear-mid-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1131,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: up to 2,494 lb (1,131 kg); unspecified basis"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 6.5,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "TTAC: 6.5 s with manual (7 s automatic); tester/source unstated"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no reliable figure found"
+    },
+    "production_years": {
+      "value": "1986-1989 (supercharged; Japan 1986, North America 1988)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota: coupe; T-bar roof option from 1986"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The supercharged 4A-GZE used a small Roots-type supercharger and a Denso intercooler.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The MR2 won the 1984-85 Car of the Year Japan award.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Toyota calls it Japan's first mass-produced compact passenger car with a midship engine.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: 145 hp in-game = 145 hp real. Torque 140 lb-ft in-game vs 137 lb-ft real, slightly high. RWD, mid engine, 5-speed, 1.6 L supercharged I4 match. Weight 2,620 lb (~1,188 kg) in-game is above the 1,131 kg quoted.",
+  "notes": "evo's MR2 page covers only the naturally aspirated car. Curbside Classic and Autoblog returned 403. Weight and 0-60 are single-source and market unspecified.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_MR2",
+      "title": "Toyota MR2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000661/index.html",
+      "title": "MR2 (1st generation) - Vehicle Lineage",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thetruthaboutcars.com/2019/09/rare-rides-an-original-1988-toyota-mr2-the-supercharged-one/?print=1",
+      "title": "Rare Rides: An Original 1988 Toyota MR2 - the Supercharged One",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,213 @@
+{
+  "id": 461,
+  "name": "MINI Cooper S",
+  "year": 1965,
+  "make": "MINI",
+  "model": "Cooper S (classic BMC Mini, 1275 S Mk I)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The classic BMC (Austin/Morris) Mini Cooper S, not the modern BMW MINI. In-game 1.3 L / 75 hp matches the 1,275 cc 1275 S."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1,275 cc OHV inline-4, twin SU carburettors (A-series)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's: inline four-cylinder"
+    },
+    "displacement_cc": {
+      "value": 1275,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from RM Sotheby's 'twin SU carburetors' with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from carburettor engine (RM Sotheby's)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 76,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia timeline: 1275 S has 76 bhp; RM Sotheby's lot says 78 bhp. In-game is 75."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Mini infobox layout FF."
+    },
+    "engine_position": {
+      "value": "front (transverse)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: engine mounted transversely, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1964-1971",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "1275 S introduced April 1964; 1,275 cc Cooper S models continued until 1971 (Wikipedia)."
+    },
+    "units_built": {
+      "value": 2384,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's: 'only 2,384 true Mk I Mini Cooper 1275 S models ever produced'. Wikipedia separately gives ~19,000 Mk I Cooper S across 970/1071/1275 cc."
+    },
+    "body_style": {
+      "value": "2-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mini Cooper and Cooper S won the Monte Carlo Rally in 1964, 1965 and 1967.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Only 2,384 true Mk I 1275 S models were built, per RM Sotheby's.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Mini's engine sits transversely in a front-wheel-drive layout, a departure from convention.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 75 hp / 1.3 L I4 / FWD / 4-speed matches real figures within sources' 76-78 bhp spread. In-game torque 80 lb-ft not checked (no source states real torque). Weight 1480 lb in-game not checked.",
+  "notes": "Torque, weight, 0-60 and top speed null: no openable source stated them for the 1275 S (Hagerty and Iconic Auctioneers pages returned 403). Wikipedia's 645 kg kerb weight is for the Mark III 1275 cc, not used.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo11/lots/r160-1965-austin-mini-cooper-1275-s",
+      "title": "1965 Austin Mini Cooper 1275 S",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini",
+      "title": "Mini",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,241 @@
+{
+  "id": 28,
+  "name": "Aston Martin Valkyrie AMR Pro",
+  "year": 2022,
+  "make": "Aston Martin",
+  "model": "Valkyrie AMR Pro",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only, non-hybrid version of the Valkyrie, 40 cars. Not the Valkyrie AMR-LMH Le Mans race car, which came later."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L naturally aspirated V12 (Cosworth), hybrid system removed",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        5
+      ],
+      "note": "Gulf News: 6.5-litre NA V12 with the road car's hybrid dropped to save weight."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '6.5-litre'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        1,
+        5
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel in words; hybrid system removed per Gulf News."
+    },
+    "electric": {
+      "value": "none - hybrid system removed",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Gulf News."
+    },
+    "power_hp": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "About 1,000 bhp. Aston Martin: 'on target to develop 1000nhp' [sic]; Gulf News 1,000 bhp; Autosport 'over 1,000bhp'; Motor1 DE 1,000 PS. Wikipedia says up to 1,100 hp (estimates); not used."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "AMR Pro-specific rpm not stated; the road V12 peaks at 10,500 rpm (see id 27); AM says it revs to 11,000 rpm."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No AMR Pro-specific torque found in opened sources."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "see torque_nm"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources for AMR Pro"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure published in opened sources"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Unveiled in production-intent form in 2021; deliveries 2022 (Autosport Feb 2022); exact build dates not found."
+    },
+    "units_built": {
+      "value": 40,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "Gulf News and Motor1 DE: 40 cars (DE adds two prototypes); Auto Express: 40. Wikipedia notes the original 2018 plan was 25."
+    },
+    "body_style": {
+      "value": "track-only 2-door coupe, left-hand drive",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Gulf News: all left-hand drive; track-only per Auto Express."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Aston Martin claims twice the downforce of the road Valkyrie and more than 3 G of lateral acceleration.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 40-car run is track-only; Aston Martin targets a lap of Circuit de la Sarthe in 3 min 20 s, which Autosport says would match Hypercar-class pace.",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "First announced at the 2018 Geneva Motor Show; production run later grew from 25 (Wikipedia) to 40.",
+      "sources": [
+        3,
+        6
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,000 hp matches the real ~1,000 bhp. In-game 545 lb-ft (~739 Nm) is close to the V12's 740 Nm quoted by Aston Martin for the road car's engine, but no AMR Pro-specific torque was found. In-game weight 2,370 lb (~1,075 kg) cannot be checked (no published weight). Mid-engine RWD not confirmed by an AMR Pro source.",
+  "notes": "Variant: production-intent 2021-22 AMR Pro. Most numeric specs null because Aston Martin published almost no AMR Pro technical data. AM page says wheelbase 380 mm longer, Motor1 DE says 266 mm longer wheelbase and 380 mm longer length (conflict; not recorded). Track 96/115 mm wider (Motor1 DE).",
+  "sources": [
+    {
+      "url": "https://www.astonmartin.com/en/models/valkyrie-amr-pro/models-overlay-page---blistering-performance?m=1",
+      "title": "Valkyrie AMR Pro - Blistering performance",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://gulfnews.com/auto/news/aston-martin-valkyrie-amr-pro-pushes-hypercar-performance-to-the-limit-1.1626099735603",
+      "title": "Aston Martin Valkyrie AMR Pro pushes hypercar performance to the limit",
+      "publisher": "Gulf News",
+      "type": "press"
+    },
+    {
+      "url": "https://de.motor1.com/news/516732/aston-martin-valkyrie-amr-pro/",
+      "title": "Aston Martin Valkyrie AMR Pro debütiert mit 1.000 PS",
+      "publisher": "Motor1 Germany",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/aston-martin-reveals-details-of-overhauled-1000bhp-valkyrie-amr-pro/6618148/",
+      "title": "Aston Martin reveals details of overhauled 1,000bhp Valkyrie AMR Pro (11 Feb 2022)",
+      "publisher": "Autosport",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/aston-martin/valkyrie/94896/aston-martin-valkyrie-specs-and-full-details-production-begins",
+      "title": "Aston Martin Valkyrie specs and full details: production begins",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://media.astonmartin.com/aston-martin-valkyrie-the-ultimate-hybrid-powertrain-for-the-ultimate-hypercar/",
+      "title": "Aston Martin Valkyrie - the ultimate hybrid powertrain for the ultimate hypercar",
+      "publisher": "Aston Martin Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie",
+      "title": "Aston Martin Valkyrie",
+      "publisher": "Wikipedia (English, wikitext via API)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

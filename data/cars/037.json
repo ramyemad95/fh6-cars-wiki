@@ -1,0 +1,251 @@
+{
+  "id": 37,
+  "name": "Aston Martin DB5",
+  "year": 1964,
+  "make": "Aston Martin",
+  "model": "DB5",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard-engine DB5 (282 bhp); Vantage-spec cars were a rare option."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,995 cc all-aluminium DOHC inline-six (Tadek Marek design, '400' engine), three SU carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Vantage option had triple Webers."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3995,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from RM Sotheby's: engine fed by 'three SU carburetors' as standard; no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from carburettor-fed engine (three SU carburetors)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; 1960s petrol car"
+    },
+    "power_hp": {
+      "value": 282,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "bhp at 5,500 rpm, standard engine. Vantage option: 314 bhp (Bonhams) / 325 hp (RM London)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 390,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 288 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 288,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia, standard coupe, at 3,850 rpm; its infobox gives 280-288 lb-ft across variants."
+    },
+    "transmission": {
+      "value": "5-speed ZF manual (first ~50 cars 4-speed with overdrive; 3-speed auto optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1502,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "unspecified type; Wikipedia, standard coupe (3311 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 8.1,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "RM Sotheby's 8.1 s; Wikipedia (citing Autocar 1964) 8 s."
+    },
+    "top_speed_kmh": {
+      "value": 227,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "RM Sotheby's 141 mph converted; Wikipedia (Autocar) 145 mph."
+    },
+    "production_years": {
+      "value": "1963-1965",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Bonhams: July 1963 to September 1965."
+    },
+    "units_built": {
+      "value": 1021,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "RM London and Bonhams: 1,021 incl. 123 convertibles (Bonhams adds 12 shooting brakes); RM Monterey: 886; Wikipedia: 1,059."
+    },
+    "body_style": {
+      "value": "2-door 2+2 grand tourer coupe (Touring Superleggera aluminium body); convertible also built",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced in July 1963; first Aston Martin Bond car, appearing in Goldfinger (1964) and four more Bond films.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Body is Carrozzeria Touring's Superleggera type: aluminium panels over a tubular steel skeleton on a platform chassis.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Only 65 DB5s got the 314 bhp triple-Weber Vantage engine, available from September 1964.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The 4.0-litre engine is the same unit as the 4-litre prototype raced at Le Mans in 1962 and 1963 (Autocar, 1965, quoted by Bonhams).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 282 hp matches the standard 282 bhp; game 282 lb-ft vs Wikipedia's 288 lb-ft for the standard coupe; 3230 lb (~1465 kg) vs 1502 kg (3311 lb) per Wikipedia; 5 gears, front engine, RWD match. Game 0-60 8.04 s and 142.5 mph are close to RM's 8.1 s / 141 mph.",
+  "notes": "Production figures differ widely between sources. Torque and weight rest on Wikipedia only (Autocar/Carfolio not opened). Hagerty blocked automated access (403).",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo14/lots/r178-1964-aston-martin-db5/",
+      "title": "1964 Aston Martin DB5, Monterey 2014 lot 137",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf11/lots/r131-1964-aston-martin-db5/",
+      "title": "1964 Aston Martin DB5, London 2011 lot 277",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/24124/lot/107/left-hand-drive1965-aston-martin-db5-vantage-saloon-chassis-no-db52214l",
+      "title": "1965 Aston Martin DB5 Vantage Saloon, DB5/2214/L",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+      "title": "Aston Martin DB5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

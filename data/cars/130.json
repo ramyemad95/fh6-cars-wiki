@@ -1,0 +1,232 @@
+{
+  "id": 130,
+  "name": "Chevrolet Corvette",
+  "year": 1960,
+  "make": "Chevrolet",
+  "model": "Corvette",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1960 first-generation (C1, 'solid axle') Corvette with the 290 hp fuel-injected 283 V8, which is what the in-game figures match."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "283 cu in (4.6 L) Rochester fuel-injected V8 (290 hp 'Fuelie')",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 4600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from the stated 4.6 L / 283 cu in, rounded"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Mechanical fuel injection; no supercharger or turbo mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Fuel-injected V8 of the time (Rochester system)."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Not applicable: conventional petrol engine, no electrification mentioned."
+    },
+    "power_hp": {
+      "value": 290,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 6200 rpm, SAE gross; the 1960 Corvette also offered 250 hp FI and carburetted engines (RM: FI offered at 250 and 290 hp)."
+    },
+    "power_kw": {
+      "value": 216,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 216 kW"
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 393,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 393 N-m, @ 4400 rpm"
+    },
+    "torque_lbft": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives this for the 290 hp FI 283 (in the 1957 section); same engine rating carried through 1960 (Wikipedia 1959: ratings unchanged)."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: for 1960 all fuel-injection engines required manual transmissions; RM: optional four-speed."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia describes the generation as rear-wheel drive (F-body, RWD platform)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Front-engine, rear-drive layout of this model."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight in sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM: the fastest fuel-injected cars; not a measurement of a specific car."
+    },
+    "top_speed_kmh": {
+      "value": 212,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from RM's 132 mph for the fastest fuel-injected cars"
+    },
+    "production_years": {
+      "value": "1960 model year (C1 generation 1953-1962)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 759,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's: 759 examples with Rochester Ramjet fuel injection built for 1960 (not total 1960 production)."
+    },
+    "body_style": {
+      "value": "2-door roadster/convertible",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1960 options include power convertible top; C1 is a roadster."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 759 of the 1960 Corvettes had Rochester Ramjet fuel injection (RM Sotheby's).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Advertised as 'one HP per cubic inch', the 290 hp 283 was one of the first mass-produced engines to claim it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "RM says the fastest fuel-injected cars did 0-60 mph in 5.7 s and 0-100 in 16.7 s, with a 132 mph top speed.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 290 hp / 290 lb-ft / 4.6 L V8 / front RWD / 4 gears match the 290 hp fuel-injected 283. Game 3,080 lb not verified.",
+  "notes": "Game car assumed to be the 290 hp FI variant because hp/torque match. Torque is single-source (Wikipedia generic 290 hp 283 entry).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)",
+      "title": "Chevrolet Corvette (C1)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af13/lots/r335-1960-chevrolet-corvette-fuelinjected",
+      "title": "1960 Chevrolet Corvette Fuel-Injected (Auburn Fall 2013)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

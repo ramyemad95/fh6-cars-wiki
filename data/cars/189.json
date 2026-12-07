@@ -1,0 +1,241 @@
+{
+  "id": 189,
+  "name": "Ferrari 430 Scuderia",
+  "year": 2007,
+  "make": "Ferrari",
+  "model": "430 Scuderia",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Lightweight, higher-output road-going version of the F430, unveiled by Michael Schumacher at the 2007 Frankfurt show and built 2007-2010 (UCP). Not a numbered limited run in the sources opened, so classed as production."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.3 L (4,308 cc) naturally aspirated 90-degree V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From V8."
+    },
+    "displacement_cc": {
+      "value": 4308,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia gives the F430 V8 as 4,308 cc; UCP: 4,308 cc (Wikipedia and UCP are not independent for the verified level)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from a naturally aspirated V8 road car; fuel not named in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol only)."
+    },
+    "power_hp": {
+      "value": 503,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 510 PS (375 kW; 503 hp) @ 8,500 rpm; Ferrari quotes CV, 510 CV x 0.9863 = 503 hp (converted from 510 CV/PS). UCP prints '510 bhp / 380 kW' for the same rpm - probably the PS figure, not a different hp rating."
+    },
+    "power_kw": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 375 kW. UCP gives 380 kW."
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 471,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 471 N.m; UCP gives 470 Nm."
+    },
+    "torque_lbft": {
+      "value": 347,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 347 lb-ft @ 5,250 rpm; UCP 347 ft lbs."
+    },
+    "transmission": {
+      "value": "6-speed F1 single-clutch automated manual (F1-SuperFast2 software, 60 ms shifts)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's F430 infobox: rear mid-engine, rear-wheel drive (family level, not Scuderia-specific)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia F430 infobox: longitudinal rear mid-engine (family level)."
+    },
+    "weight_kg": {
+      "value": 1250,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Dry weight 1,250 kg (2,775 lb) per UCP car page text. UCP's spec page lists 1,350 kg (basis unstated) and Wikipedia's infobox lists a 1,429 kg curb weight; Wikipedia text says 100 kg lighter than a standard F430."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UCP car page: 0-100 km/h in 3.6 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 3.1 s (UCP spec page gives 3.5 s)."
+    },
+    "top_speed_kmh": {
+      "value": 319,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 319 km/h (198 mph); UCP 320 km/h (199 mph)."
+    },
+    "production_years": {
+      "value": "2007-2010",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UCP; Wikipedia gives no Scuderia-specific span."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Scuderia-specific unit count in the sources opened (Wikipedia: ~16,750 F430s overall)."
+    },
+    "body_style": {
+      "value": "2-door berlinetta",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes it as a berlinetta/coupe variant of the F430 (UCP describes 'coupe')."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled by Michael Schumacher at the 2007 Frankfurt Auto Show as successor to the 360 Challenge Stradale.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "About 100 kg lighter and 20 PS stronger than the standard F430, cutting the weight-to-power ratio from 2.96 to 2.5 kg/hp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Uses an ion-sensing knock detection system allowing higher compression and gearbox software with 60 ms shifts; its stability control combines F1-Trac from the 599 GTB with the E-Diff.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 503 hp / 346 lb-ft vs real 503 hp (510 PS) / 347 lb-ft: match within 1 lb-ft. Game weight 3,150 lb (1,429 kg) equals Wikipedia's infobox curb weight; dry weight is 1,250 kg (UCP). Mid V8 RWD matches.",
+  "notes": "Both sources are non-independent (Wikipedia + UCP), so nothing is 'verified' beyond layout. Ferrari's own page and a press review were not opened. Only the 2008-era coupe is covered; the later Scuderia Spider 16M is a different car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F430",
+      "title": "Ferrari F430 (430 Scuderia section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/3285/Ferrari-430-Scuderia.html",
+      "title": "2007-2010 Ferrari 430 Scuderia Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/3285/Ferrari-430-Scuderia.html",
+      "title": "2007-2010 Ferrari 430 Scuderia",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,229 @@
+{
+  "id": 429,
+  "name": "McLaren F1",
+  "year": 1993,
+  "make": "McLaren",
+  "model": "F1",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real: the standard McLaren F1 road car, 1992-1998."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S70/2 6,064 cc 60° V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "stated as V8/V12/V6 layout"
+    },
+    "displacement_cc": {
+      "value": 6064,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "ultimatecarpage 6,064 cc; Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 618,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "618 hp = 627 PS; 461 kW at 7,400 rpm. Game's 627 is the PS figure.; Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "power_kw": {
+      "value": 461,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "power_rpm": {
+      "value": 7400,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "torque_nm": {
+      "value": 650,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "ultimatecarpage 651 Nm"
+    },
+    "torque_lbft": {
+      "value": 479,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 479, ultimatecarpage 480; Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1140,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry per Wikipedia (1,260 kg kerb); ultimatecarpage 1,140 kg unspecified; Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "top_speed_kmh": {
+      "value": 386,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "XP5 prototype record, raised limiter: 240.1 mph two-way avg (Wikipedia); ultimatecarpage 386 km/h; Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    },
+    "production_years": {
+      "value": "1992-1998",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "ultimatecarpage 1993-1998"
+    },
+    "units_built": {
+      "value": 106,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 106 total incl 5 prototypes, 64 road; ultimatecarpage 107 incl. 65 road cars"
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia + enthusiast database only (no press/manufacturer page opened)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "In 1998 the XP5 prototype with a raised rev limiter set a 240.1 mph (386.4 km/h) two-way average, a production-car record.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Modified F1 GTR racers won the 1995 24 Hours of Le Mans.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 627 hp is the PS figure (618 hp real); torque 480 lb-ft matches; drivetrain/layout match. Game weight 2,840 lb is close to the 2,778 lb kerb figure on Wikipedia, not the 2,513 lb dry.",
+  "notes": "Variant-level data apply to the standard road car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "title": "McLaren F1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/349/McLaren-F1.html",
+      "title": "McLaren F1 specs",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

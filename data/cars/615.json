@@ -1,0 +1,215 @@
+{
+  "id": 615,
+  "name": "Subaru LEGACY RS",
+  "year": 1990,
+  "make": "Subaru",
+  "model": "Legacy RS (BC5)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "JDM first-generation Legacy RS sedan (BC5), the launch flagship with the 220 PS EJ20 turbo and 5-speed manual only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ20 2.0 L DOHC 16-valve intercooled turbocharged flat-4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "F4 (flat-4 / boxer)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives '2.0-liter' only and the catalogue rounds to 2000 cc; no page opened for this grade states the exact cc"
+    },
+    "aspiration": {
+      "value": "turbocharged, intercooled",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel not stated on the pages opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, no electrification"
+    },
+    "power_hp": {
+      "value": 217.0,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 220 PS x 0.9863; 220 PS at 6400 rpm (162 kW) per 221616 and Wikipedia"
+    },
+    "power_kw": {
+      "value": 162,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 269.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "as listed (27.5 kgf-m at 4000 rpm)"
+    },
+    "torque_lbft": {
+      "value": 199,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 269.7 N-m"
+    },
+    "transmission": {
+      "value": "5-speed manual (only transmission offered on the RS)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (full-time, viscous centre diff)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — no opened page states the engine position (the earlier 'inferred' rested on general knowledge, not a sourced fact)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "1290 kg (Feb 1989-May 1990 listing) vs 1300 kg (May 1990-Jun 1991 listing), both from 221616; not collapsed to one value because the 1990 model year straddles both listings and neither matches the in-game number"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "production_years": {
+      "value": "from February 1989",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RS introduced 1 Feb 1989 in Japan; end of RS production not stated; catalogue lists RS entries through June 1992"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "STi prepared Legacy RS cars that ran 100,000 km in 18 days at the Arizona Test Center under FIA supervision in January 1989, setting a speed endurance record averaging 138.78 mph.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "STi's first car, the Legacy RS Type RA (launched Nov 1989), was limited to 100 units.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 217 hp / 199 lb-ft / AWD / 5-speed matches 220 PS / 269.7 N-m. In-game weight 2990 lb (1356 kg) is 56-66 kg heavier than the catalogue's 1290/1300 kg.",
+  "notes": "Single_source only (database + Wikipedia); no manufacturer/press source reached. Torque 27.5 kgf-m converted from the catalogue's 269.7 N-m.",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/legacy/198902_199310/4501013/",
+      "title": "Legacy BC5 RS (May 1990 - Jun 1991) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://221616.com/catalog/subaru/legacy/198902_199310/4501037/",
+      "title": "Legacy BC5 RS (Feb 1989 - May 1990) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Legacy_(first_generation)",
+      "title": "Subaru Legacy (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

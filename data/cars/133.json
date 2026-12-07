@@ -1,0 +1,229 @@
+{
+  "id": 133,
+  "name": "Chevrolet Corvette",
+  "year": 1953,
+  "make": "Chevrolet",
+  "model": "Corvette",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The very first production Corvette, 1953 model year: 300 hand-built Polo White roadsters with the 'Blue Flame' six and Powerglide."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "235 cu in (3.85 L) 'Blue Flame' OHV inline-six, three Carter side-draft carburetors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3850,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from the stated 3.85 L / 235 cu in"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carburetted; supercharger only became an optional dealer fit in 1954."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from the carburetted gasoline V8 described in the source(s)."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Not applicable: conventional petrol engine, no electrification mentioned."
+    },
+    "power_hp": {
+      "value": 150,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and RM Sotheby's both say 150. The Forza description says 160, which neither source supports."
+    },
+    "power_kw": {
+      "value": 112,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 112 kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the sources opened."
+    },
+    "transmission": {
+      "value": "2-speed Powerglide automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia describes the generation as rear-wheel drive (F-body, RWD platform)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Front-engine, rear-drive layout of this model."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM Sotheby's lot gives no weight; Wikipedia gives only 53/47 weight distribution and a 102 in wheelbase."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 11.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, no tester named."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1953 (300 built; model year 1953)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "All hand-built, Polo White with red interior."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 300 were built in 1953, all Polo White with a red interior, hand-assembled in Flint, Michigan.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "It was GM's first fiberglass-bodied production car; GM reportedly spent over US$1.5 million on the project (RM).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Corvette was nearly cancelled by GM; the 1955 V8 and Zora Arkus-Duntov helped save it.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: in-game 160 hp / 223 lb-ft vs sourced 150 hp (Wikipedia and RM Sotheby's); torque unsourced. Game 3.9 L I6, RWD, 2-speed, front engine match; game 53% front weight matches Wikipedia's 53/47 distribution; 2,900 lb weight unverified; game 0-60 of 10.8 s vs Wikipedia 11.5 s.",
+  "notes": "Forza's 160 hp comes from its own description; not verified by any source opened. Wikipedia mentions front-to-rear weight distribution 53/47.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)",
+      "title": "Chevrolet Corvette (C1)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/dd13/lots/r110-1953-chevrolet-corvette/",
+      "title": "1953 Chevrolet Corvette (RM Sotheby's)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

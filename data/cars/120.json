@@ -1,0 +1,229 @@
+{
+  "id": 120,
+  "name": "Chevrolet Camaro Z28",
+  "year": 1979,
+  "make": "Chevrolet",
+  "model": "Camaro Z28",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1979 model-year Camaro Z28 of the second generation (1970-1981). Real car; the 1979 Z28 was the best-selling Z28 year and came with front spoiler and fender flares."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "350 cu in (5.7 L) LM1 V8, four-barrel Quadrajet carburetor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives the LM1 350 4bbl for the 1977-78 Z28 and 350 V8 for the Z28 through 1980; Muscle Car Facts lists the 1979 Z28 as LM1 350 4bbl."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 5733,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UltimateSpecs: 5733 cm3 (349.8 cu in)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Carburetted 350 V8, no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the carburetted gasoline V8 described in the source(s)."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Not applicable: conventional petrol engine, no electrification mentioned."
+    },
+    "power_hp": {
+      "value": 175,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Muscle Car Facts engine table: 175 hp @ 4000 rpm (its spec box says 170 hp). UltimateSpecs lists 177 hp / 130 kW (likely the metric PS-style figure; 172 hp California). Wikipedia gives 175 hp for the 1980 Z28 350 and 185 hp for the 1977-78 LM1; no 1979 figure in Wikipedia."
+    },
+    "power_kw": {
+      "value": 129,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 175 hp (Muscle Car Facts lists 128.8 kW via search; computed x0.7457 here)"
+    },
+    "power_rpm": {
+      "value": "4000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 366,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 270 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "@ 2400 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual or 3-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UltimateSpecs lists Z28 versions with 3-speed automatic and 4-speed manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes the generation as rear-wheel drive (F-body, RWD platform)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Front-engine, rear-drive layout of this model."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Z28-specific curb weight found in sources opened (UltimateSpecs gives only a 1,540-1,625 kg range for the whole 1979 Camaro line)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1979 model year (Z28 sold as its own model 1977-1981 within the second generation, 1970-1981)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: second generation built 1970-1981; Z28 reintroduced as its own model in 1977."
+    },
+    "units_built": {
+      "value": 84877,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Z28 production for 1979 per Muscle Car Facts (record); total 1979 Camaro production 282,571 (Muscle Car Facts and Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Second-generation Camaro coupe; Wikipedia notes T-top optional on later years. Convertible not available in this generation."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "1979 Camaro sales of 282,571 were the highest of any Camaro generation, before or since (per Wikipedia).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Z28 was reintroduced as its own model in spring 1977 after the RPO Z28 package was dropped for 1975.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Muscle Car Facts reports 84,877 Z28s built for 1979, a record for the model.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 175 hp / 270 lb-ft / front-engine RWD / V8 5.7 L matches the Muscle Car Facts engine table (UltimateSpecs lists 177 hp; Muscle Car Facts' own spec box says 170). Game weight 3,560 lb and 4 gears not verified (no weight found).",
+  "notes": "Wikipedia's Camaro article has no 1979 Z28 hp figure; the 175 hp is single-source and sources disagree (170/172/175/177), hence conflicting. Another Camaro Z28 in this set (id 124) is the 1970 first-year second-gen LT-1 car, a different year and engine. nastyz28.com (cited by the Forza Wiki) redirected to a paywall proxy and was not used; Hagerty/MotorTrend/oldride were blocked.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation)",
+      "title": "Chevrolet Camaro (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.musclecarfacts.com/?p=55",
+      "title": "1979 Camaro",
+      "publisher": "Muscle Car Facts",
+      "type": "other"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/car-specs/Chevrolet/M13344/Camaro-2nd-Gen-1979",
+      "title": "Chevrolet Camaro 2nd Gen 1979",
+      "publisher": "UltimateSpecs",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

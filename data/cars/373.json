@@ -1,0 +1,243 @@
+{
+  "id": 373,
+  "name": "Lancia 037 Stradale",
+  "year": 1982,
+  "make": "Lancia",
+  "model": "Rally 037 Stradale",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The Stradale is the road-going homologation version of the Group B Lancia Rally 037; the game's 202 hp matches the road car, not the 255-325 PS rally cars."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Tipo 232 AR4 1,995 cc DOHC 16-valve inline-4 with Abarth Volumex (Roots-type) supercharger",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 1995,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "aspiration": {
+      "value": "supercharged (Volumex Roots-type)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from the sourced single Weber carburettor on a road-car four-cylinder."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 202,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 205 PS (Wikipedia: 205 PS (151 kW; 202 hp) at 7,000 rpm); RM Sotheby's says '205 bhp', the same figure as the PS number. Rally cars: Evo 1 255-280 PS, Evo 2 310-325 PS."
+    },
+    "power_kw": {
+      "value": 151,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 226,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia technical table, at 5,000 rpm; the article text gives 225 N·m / 166 lb·ft."
+    },
+    "torque_lbft": {
+      "value": 167,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia technical table."
+    },
+    "transmission": {
+      "value": "5-speed manual (ZF)",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: ZF with Abarth-ZF locking differential."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1170,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia technical table, road car (infobox 960 kg is the race-spec figure)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Girardo (dealer) says 'less than 6 seconds' 0-100 km/h, Wikipedia says 7.0 s to 60 mph: they conflict and neither is an exact figure."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflicts with the Girardo claim; see zero_100_kmh_s."
+    },
+    "top_speed_kmh": {
+      "value": 220,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 'over 220 km/h (137 mph)'."
+    },
+    "production_years": {
+      "value": "1982-1984",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia, for the 037 overall; homologated 1 April 1982 and shown at Turin 1982 per RM/Girardo."
+    },
+    "units_built": {
+      "value": 207,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Stradale: RM Sotheby's (2016) 'one of only 207'; Girardo 207; Wikipedia 207 to 222 including prototypes; another RM lot says 'the 22nd of 217 examples'."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 037 won the 1983 World Rally Championship manufacturers' title, the last WRC title won by a two-wheel-drive car (RM Sotheby's).",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "Group B homologation needed 200 road cars; RM Sotheby's says 207 had been completed by 1 April 1982.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "It used a Roots-type Volumex supercharger rather than a turbo to improve throttle response.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Enrico Fumia styled the car at Pininfarina, with Abarth doing most of the design work (Wikipedia).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 202 hp matches the converted 205 PS. In-game 172 lb-ft is above Wikipedia's 167 lb-ft. In-game weight 2,540 lb (about 1,152 kg) is close to 1,170 kg. In-game top speed 156.3 mph is well above the 137 mph (220 km/h) stated by Wikipedia ('over'). RWD, mid engine and supercharged 2.0 I4 match.",
+  "notes": "The first RM URL in the game's wiki references (mc16/monaco/lots/.../1079973) returned 404; the working RM URLs use auctions/mc16/... Girardo is a dealer, typed as other. The Girardo and RM pages also confirm Turin 1982 launch.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mc16/lots/r229-1982-lancia-rally-037-stradale/",
+      "title": "1982 Lancia Rally 037 Stradale (Monaco 2016)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo23/lots/r0193-1982-lancia-rally-037-stradale/",
+      "title": "1982 Lancia Rally 037 Stradale (Monterey 2023)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://girardo.com/car/1983-lancia-037-stradale/",
+      "title": "1983 Lancia 037 Stradale",
+      "publisher": "Girardo & Co",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_037",
+      "title": "Lancia 037",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

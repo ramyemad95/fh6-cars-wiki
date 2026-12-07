@@ -1,0 +1,230 @@
+{
+  "id": 214,
+  "name": "Ford F-150 Lightning",
+  "year": 2022,
+  "make": "Ford",
+  "model": "F-150 Lightning",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production battery-electric version of the F-150; the in-game car is the Platinum trim (named 'F-150 Lightning Platinum' in Forza Horizon 5) with the 131 kWh extended-range battery."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Dual-motor electric: two inboard three-phase fixed-magnet AC motors (front and rear), 131 kWh usable extended-range lithium-ion battery",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Platinum is sold only with the extended-range battery (Ford spec sheet lists it as standard on Platinum)."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; no combustion engine."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "fuel_or_energy": {
+      "value": "electric (battery)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "electric": {
+      "value": "2 motors (one per axle, 'Dual eMotor'); 131 kWh usable battery (extended range, standard on Platinum); EPA range 300 mi for Platinum",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "From Ford's technical spec sheet (model year 2023; the same trucks and figures were tested by Car and Driver as a 2022 Platinum)."
+    },
+    "power_hp": {
+      "value": 580,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Extended-range battery, 'targeted peak power' 580 hp / 433 kW (Ford sheet, MY2023). Ford's original May 2021 target was 563 hp (Car and Driver launch report); the figure was later raised to 580 hp. Standard-range battery: 452 hp."
+    },
+    "power_kw": {
+      "value": 433,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford sheet: 580 hp / 433 kW, calculated at peak battery power"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable / not stated (electric motors)."
+    },
+    "torque_nm": {
+      "value": 1050,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ford sheet: 775 lb-ft / 1050 Nm"
+    },
+    "torque_lbft": {
+      "value": 775,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Same for both batteries."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No transmission details in the sources opened."
+    },
+    "drivetrain": {
+      "value": "AWD (dual motor, front and rear; four-wheel drive)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric motors drive both axles (front and rear, transverse-mounted per Ford); no single engine position."
+    },
+    "weight_kg": {
+      "value": 3109,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb weight of Car and Driver's tested truck: 6,855 lb, converted (C/D identifies a Platinum with a 1,500 lb battery pack). Wikipedia (citing Ford's 2024 spec page) gives a 6,015-6,893 lb range for the model line."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 4.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test; quarter mile 12.7 s."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2022 model year (first truck built 18 April 2022; first customer delivery 26 May 2022)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; Ford announced in Dec 2025 it would stop building the Lightning (same article)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door SuperCrew pickup with 5.5 ft bed",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Car and Driver measured 0-60 mph in 4.0 s and a 12.7 s quarter mile for a Platinum weighing 6,855 lb, of which about 1,500 lb is the battery pack.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ford first claimed 563 hp for the extended-range truck at the May 2021 reveal, later raising the production rating to 580 hp (and 426 to 452 hp for the standard battery).",
+      "sources": [
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "fact": "First pickup was built on 18 April 2022 and the first customer delivery was on 26 May 2022; Ford announced in December 2025 that it would stop manufacturing it.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Third F-150 to wear the Lightning badge after the two performance pickups, and the first with an electric drivetrain; Ford's sheet lists up to 9.6 kW vehicle power-out.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Torque and drivetrain match (775 lb-ft; AWD). In-game 563 hp equals Ford's original 2021 launch target; the production Platinum is rated 580 hp, so the game is about 17 hp low. In-game 7,070 lb is about 215 lb above Car and Driver's 6,855 lb measured weight (and under Ford's 6,893 lb maximum for the line, per Wikipedia). The game lists the engine position as 'Mid'; Ford's sheet shows motors on both axles.",
+  "notes": "Platinum trim assumed from the Forza Wiki (game name was 'Platinum' in FH5). The Ford spec PDF is for model year 2023 (the truck is unchanged in hp/torque/battery); the 2022 Car and Driver test independently confirms 580 hp and 131 kWh. Car and Driver pages were read through a Yahoo Autos syndication copy because the original was blocked. A Wikipedia sentence (from MotorTrend/others) puts 0-60 'mid-four-second range' as Ford's claim; not used.",
+  "sources": [
+    {
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2023/specs/2023-Ford-F-150-Lightning-Technical-Specifications.pdf",
+      "title": "2023 Ford F-150 Lightning Technical Specifications",
+      "publisher": "Ford (From the Road media library)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://autos.yahoo.com/tested-2022-ford-f-150-110000413.html",
+      "title": "Tested: 2022 Ford F-150 Lightning Is Revolutionary and Yet Feels Surprisingly Familiar (Car and Driver, syndicated)",
+      "publisher": "Car and Driver via Yahoo Autos",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-150_Lightning",
+      "title": "Ford F-150 Lightning",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autos.yahoo.com/563-hp-2022-ford-f-013000344.html",
+      "title": "563-HP 2022 Ford F-150 Lightning Turns America's Top Seller Electric (Car and Driver, 20 May 2021, syndicated)",
+      "publisher": "Car and Driver via Yahoo Autos",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

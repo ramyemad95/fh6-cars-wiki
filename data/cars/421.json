@@ -1,0 +1,239 @@
+{
+  "id": 421,
+  "name": "McLaren 620R",
+  "year": 2021,
+  "make": "McLaren",
+  "model": "620R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: road-legal version of the 570S GT4 race car, limited to 350 planned units (Wikipedia: 225 built)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L twin-turbo V8 (M838TE), shared with the 570S GT4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 3.8 L M838T E for the 570S"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "3.8 L stated; exact cc not found"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "twin-turbo V8, no hybrid system mentioned"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 612,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 620 PS (Wikipedia: 612 hp); Motor1 611 hp, Auto Express 610 bhp"
+    },
+    "power_kw": {
+      "value": 456,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 620,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 457,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (SSG)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1282,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "dry, claimed; 2,826 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "200 mph"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "unveiled Dec 2019 per Wikipedia; production years not found"
+    },
+    "units_built": {
+      "value": 350,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "350 planned (Motor1, Wikipedia); Wikipedia and Auto Express say 225 built"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "road-legal derivative of the 570S GT4"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Road-legal version of the 570S GT4 race car, sharing its Monocell II carbon tub and engine.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Dry weight is 31 kg below a standard 570S per Motor1.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "0-200 km/h in 8.1 s versus 9.5 s for the standard 570S.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 612 hp / 457 lb-ft match real. In-game weight 3131 lb is well above the claimed dry 2,826 lb (likely curb); engine position not found.",
+  "notes": "Prices: USD 299,000 / GBP 250,000 (Motor1). Auto Express: R Pack GBP 25,000 extra.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "title": "McLaren 570S (620R section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/386768/2020-mclaren-620r-revealed/",
+      "title": "McLaren 620R Revealed As Limited-Edition Race Car For The Road",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/mclaren/570s/108610/limited-edition-mclaren-620r-upgraded-new-r-pack",
+      "title": "Limited-edition McLaren 620R upgraded with new R Pack",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

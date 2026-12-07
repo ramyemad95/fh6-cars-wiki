@@ -1,0 +1,233 @@
+{
+  "id": 12,
+  "name": "Alfa Romeo Giulietta Quadrifoglio Verde",
+  "year": 2011,
+  "make": "Alfa Romeo",
+  "model": "Giulietta Quadrifoglio Verde",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top version of the Giulietta (940) hatchback, 2010-2016; the 2011 car is the original 235 PS 1750 TBi (the 240 PS TCT update came in 2014)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.75 L (1750 TBi) turbocharged direct-injection inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1742,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 1,742 cc; evo 1,742cc (2014 car, same engine family)"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a turbocharged TBi direct-injection engine; no electrification mentioned."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 232,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 235 PS; Wikipedia: 235 PS (173 kW; 232 hp) at 5,500 rpm; Auto Bild: 235 PS at 5,500/min"
+    },
+    "power_kw": {
+      "value": 173,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "340 Nm at 1,900 rpm"
+    },
+    "torque_lbft": {
+      "value": 251,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 251 lbf-ft"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto Bild; 2014 update added TCT dual-clutch (Wikipedia, evo)"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "weight_kg": {
+      "value": 1395,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto Bild Leergewicht (kerb); evo lists 1,320 kg for the 2014 car"
+    },
+    "zero_100_kmh_s": {
+      "value": 6.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not given"
+    },
+    "top_speed_kmh": {
+      "value": 242,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "production_years": {
+      "value": "2010-2016 (235 PS version 2010-2013)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on opened pages"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its 1.75 L engine size echoes Alfa Romeo's early cars that used 1.75 L engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ride height lowered 15 mm front and 10 mm rear, with 330 mm front and 278 mm rear discs and 225/40 R18 tyres.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sold in the UK first as the Giulietta Cloverleaf, then Quadrifoglio Verde, renamed Veloce in 2016; the 2014 update came as a Launch Edition (about 700 units per Wikipedia, 999 per evo).",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 231 hp matches real 235 PS (232 hp); in-game 251 lb-ft matches real 251 lb-ft (340 Nm); FWD matches; 6 gears matches the 6-speed manual. In-game weight 2,910 lb (1,320 kg) is lower than Auto Bild's 1,395 kg kerb.",
+  "notes": "Conflict: Launch Edition numbers differ (Wikipedia ~700, evo 999 incl. 100 for UK); not a spec. Diario Motor corroborates 235 CV / 340 Nm / 6.8 s. Wikipedia gives no weight for this variant. In-game weight 1,320 kg equals evo's figure for the 2014 car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(940)",
+      "title": "Alfa Romeo Giulietta (940)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autobild.de/artikel/alfa-giulietta-qv-fahrbericht-3649478.html",
+      "title": "Alfa Giulietta QV Fahrbericht",
+      "publisher": "Auto Bild",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/alfa-romeo/giulietta/qv",
+      "title": "Alfa Romeo Giulietta QV review, prices and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.diariomotor.com/2011/09/12/alfa-romeo-giulietta-quadrifoglio-verde-prueba-de-motor-y-prestaciones-i/alfa-romeo-giulietta-qv-prueba-dm-31",
+      "title": "Alfa Romeo Giulietta Quadrifoglio Verde prueba",
+      "publisher": "Diario Motor",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

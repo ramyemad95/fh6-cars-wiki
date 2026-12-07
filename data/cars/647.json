@@ -1,0 +1,253 @@
+{
+  "id": 647,
+  "name": "Toyota Sera",
+  "year": 1991,
+  "make": "Toyota",
+  "model": "Sera",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real JDM car: the Toyota Sera (EXY10), a Japan-only 3-door coupé on the Starlet platform, production version of the 1987 AXV-II concept."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5E-FHE 1.5 L inline-4, DOHC",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Toyota 75 Years: in-line 4-cylinder DOHC; Wikipedia says 16-valve unleaded petrol"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1496,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia lists a single 5E-FHE engine with no forced induction mentioned; not stated outright"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: unleaded petrol engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid/electric system)"
+    },
+    "power_hp": {
+      "value": 108,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 110 PS (91 kW) at 6400 rpm; Wikipedia instead gives 104 hp"
+    },
+    "power_kw": {
+      "value": 81,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "toyota.jp states '110ps(91kW)', but 110 PS = 81 kW; the 91 kW figure appears to be an error on the source page. 81 kW is the value consistent with the PS rating."
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 132,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "13.5 kgf·m at 5200 rpm as printed by Toyota"
+    },
+    "torque_lbft": {
+      "value": 97.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 132 N·m; Wikipedia says 97 lb-ft"
+    },
+    "transmission": {
+      "value": "4-speed automatic with 2-way overdrive (5-speed manual also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "in-game car has 4 gears"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front-engine, front-wheel-drive, transverse"
+    },
+    "weight_kg": {
+      "value": 930,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "curb mass, 4-speed automatic (May 1991 entry); 5-speed manual is 890 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no manufacturer or measured figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found (Japanese 180 km/h limiter not checked in any opened source)"
+    },
+    "production_years": {
+      "value": "1990-1995",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: Feb 1990 - Dec 1995; Toyota catalogue lists 1990 Mar - 1996 Jan model-year entries"
+    },
+    "units_built": {
+      "value": 15941,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 15,941 built Feb 1990 - Dec 1995, citing Toyota's 75 Years site; 15,852 registered in Japan"
+    },
+    "body_style": {
+      "value": "3-door 2+2 liftback coupé with butterfly doors",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Sera was the production version of the AXV-II concept shown at the 1987 Tokyo Motor Show; its roof-wrapping glass doors swing up and forward (butterfly style).",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "McLaren F1 designer Gordon Murray cited the Sera as the inspiration for the F1's door arrangement, according to Wikipedia citing Car magazine.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "15,941 were built between February 1990 and December 1995, and it was sold only through Toyota Auto Store dealers in Japan.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 108 hp / 97 lb-ft / FWD / 4-speed / I4 NA match Toyota's 110 PS (108 hp converted) and 132 N·m (97.4 lb-ft converted). In-game weight 2050 lb = 930 kg matches the 4-speed automatic's curb mass. Wikipedia's own 104 hp figure differs from Toyota's 110 PS.",
+  "notes": "Toyota 75 Years page (Sera) lists 890 kg and 110 PS for the base 5MT-grade table; toyota.jp catalogue May 1991 entries: 5MT 890 kg, 4AT 930 kg, both 110 PS / 13.5 kgf·m. Wikipedia quotes 104 hp and 930 kg; Toyota's PS figure used for power. Toyota's catalogue entries opened were the May 1991 ones (matching the in-game year); the 1990 launch entries were not opened.",
+  "sources": [
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SERA/199105/1010282/",
+      "title": "Sera base grade (May 1991, 5MT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SERA/199105/1010283/",
+      "title": "Sera base grade (May 1991, 4AT) vehicle information",
+      "publisher": "Toyota Motor Corporation (toyota.jp used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60009860/index.html",
+      "title": "75 Years of Toyota - Sera, 1st generation",
+      "publisher": "Toyota Motor Corporation (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sera",
+      "title": "Toyota Sera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,219 @@
+{
+  "id": 441,
+  "name": "Mercedes-Benz X-Class",
+  "year": 2018,
+  "make": "Mercedes-Benz",
+  "model": "X-Class",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Mid-size pickup built on the Nissan Navara (D23) platform. In-game engine (2.3 L twin-turbo I4, 188 hp, 332 lb-ft) matches the X 250 d 4MATIC, so that trim is recorded."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L OM699 twin-turbo inline-4 (X 250 d)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "displacement_cc": {
+      "value": 2298,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "diesel implied by 'd' name; not explicitly confirmed in text I read"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 188,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 140 kW (190 PS; 188 hp) at 3,750; auto-data '190 Hp' is the PS figure; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "power_kw": {
+      "value": 140,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "3750",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "torque_nm": {
+      "value": 450,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1,500-2,500 rpm; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "torque_lbft": {
+      "value": 332,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia also lists a 6-speed manual for X 250 d; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "drivetrain": {
+      "value": "AWD (4MATIC)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "weight_kg": {
+      "value": 2259,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "as listed by auto-data (kerb); other variants differ"
+    },
+    "zero_100_kmh_s": {
+      "value": 11.8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "database figure"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "top_speed_kmh": {
+      "value": 175,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "production_years": {
+      "value": "Nov 2017-May 2020",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no total; Wikipedia gives sales of 16,700 (2018) and ~15,300 (2019)"
+    },
+    "body_style": {
+      "value": "mid-size pickup truck, 4 doors",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Based on the Nissan Navara (D23) on the Nissan F-Alpha platform.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Assembled at Nissan Motor Ibérica in Barcelona, Spain; production halted May 2020 over slow sales.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 188 hp / 332 lb-ft / AWD / I4 twin-turbo match the real X 250 d 4MATIC. In-game weight 4764 lb (2161 kg) is lighter than the 2259 kg database kerb weight.",
+  "notes": "Trim chosen from in-game engine. 0-100 and top speed are database values, not manufacturer.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_X-Class",
+      "title": "Mercedes-Benz X-Class",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/mercedes-benz-x-class-x-250d-190hp-4matic-automatic-30991",
+      "title": "Mercedes-Benz X-class X 250d (190 Hp) 4MATIC Automatic",
+      "publisher": "auto-data.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

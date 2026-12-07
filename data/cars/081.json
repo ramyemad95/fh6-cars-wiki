@@ -1,0 +1,231 @@
+{
+  "id": 81,
+  "name": "BMW M5",
+  "year": 2012,
+  "make": "BMW",
+  "model": "M5 (F10)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fifth-generation M5, chassis code F10 (production 2011-2016; model years 2012-2016). Not the F90 M5 CS, E60 or E39."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4-litre twin-turbo V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: V8 petrol engine, 4,395 cc; S63 code per Wikipedia"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4395,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: twin-turbocharged V8, first turbocharged M5"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid system mentioned in sources."
+    },
+    "power_hp": {
+      "value": 552,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 560 PS (BMW 'hp' = 412 kW = 560 PS; x0.9863). No separate US SAE rating found in sources opened."
+    },
+    "power_kw": {
+      "value": 412,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "6000-7000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 680,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 502,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: 680 Nm (502 lb-ft), 1,500-5,750 rpm"
+    },
+    "transmission": {
+      "value": "7-speed M dual-clutch (Drivelogic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US/Canada also offered a 6-speed manual (Wikipedia)"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW pages give only 3.3 kg/hp power-to-weight. Wikipedia quotes 1,945 kg (citation needed) and 4,387 lb (2014 brochure); neither is a 2012 curb weight from a reliable source."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer claim"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW pages give only 0-100 km/h (4.4 s)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "limited; 305 km/h (190 mph) with M Driver's Package; manufacturer claim"
+    },
+    "production_years": {
+      "value": "2011-2016",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "model years 2012-2016"
+    },
+    "units_built": {
+      "value": 19533,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "all markets; 8,088 North America"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First turbocharged M5 and the first M5 with a dual-clutch transmission.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Its S63 twin-turbo V8 is an upgraded version of the engine first used in the 2010 E70 X5 M.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "19,533 built in total, 8,088 for North America.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 552 hp equals BMW's 560 PS converted (x0.9863); 502 lb-ft, RWD, 7 gears and front engine match. In-game 4,123 lb and 52% front weight could not be checked (no reliable 2012 curb weight found).",
+  "notes": "BMW's press 'hp' is a metric figure (412 kW = 560 PS), so the SAE-style conversion was used. 2014+ Competition Package: 423 kW, later 441 kW (Wikipedia), not this car. BMW fuel consumption 9.9 l/100 km, 232 g/km CO2 (EU cycle).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m5_20260721135252334",
+      "title": "The new BMW M5 (2011 press release, global newsroom)",
+      "publisher": "BMW Group PressClub Global",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-m5_20260728124400834",
+      "title": "The new BMW M5 (US press kit, Sept 2011)",
+      "publisher": "BMW Group Newsroom Americas",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5 (Wikipedia, wikitext via API, sections E39/E60/F10/F90)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

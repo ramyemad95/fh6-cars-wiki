@@ -1,0 +1,232 @@
+{
+  "id": 17,
+  "name": "Alfa Romeo 33 Stradale",
+  "year": 1968,
+  "make": "Alfa Romeo",
+  "model": "33 Stradale",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Hand-built road-going version of the Tipo 33 race car, designed by Franco Scaglione and built by Carrozzeria Marazzi; 18 examples in 1967-1969. Road-car specs recorded here, not the race 33/2."
+  },
+  "unique_facts": [
+    {
+      "fact": "Considered the first road-going production car with forward- and upward-opening butterfly doors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Auto Motor und Sport measured 252 km/h and 24.0 s for the standing kilometre in 1968, the fastest commercially available car over that distance at the time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "At US$17,000 in 1968 it was the most expensive car sold to the public.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 18 were built (Wikipedia and CAR); six concept cars by Bertone, Pininfarina and Italdesign used Stradale chassis (Wikipedia).",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 245 hp / 148 lb-ft is above the 227 hp / 152 lb-ft road figures (game torque is lower); the first production car's datasheet shows 243 PS (about 240 hp), close to the game's 245. Mid engine, RWD, V8 and 6-speed match. Game weight 1,543 lb equals 700 kg (matches CAR text). Game top speed 171.6 mph is above the claimed 160-163 mph.",
+  "notes": "Output varies car to car (hand built). Quoted hp: Wikipedia lists 227 hp as the PS-to-hp conversion of 230 PS; CAR also says 227 bhp. A second official source (Alfa/Stellantis) with numeric specs could not be opened; Stellantis media pages returned no text via curl. Wikipedia was read through its API.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale",
+      "title": "Alfa Romeo 33 Stradale",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carmagazine.co.uk/features/car-culture/happy-50th-birthday-alfa-romeo-33-stradale",
+      "title": "Happy 50th birthday, Alfa Romeo 33 Stradale",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "1,995 cc all-aluminium DOHC V8, SPICA mechanical fuel injection, dry sump, twin spark plugs per cylinder, flat-plane crank",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; CAR confirms 2.0 V8 four-cam all-alloy."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1995,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CAR says '2,0 V8'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia describes mechanical fuel injection with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: twin spark plugs per cylinder, fuel injection."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric motor."
+    },
+    "power_hp": {
+      "value": 227,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Road trim: 230 PS (227 hp) at 8,800 rpm per Wikipedia; CAR: 227 bhp. Race trim 270 PS. Hand-built, so output varies per car (first production car datasheet: 243 PS @ 9,400 rpm)."
+    },
+    "power_kw": {
+      "value": 169,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 230 PS (227 hp; 169 kW)."
+    },
+    "power_rpm": {
+      "value": "8800",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 206 N-m at 7,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 152,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 152 lb-ft at 7,000 rpm; CAR: 152 lb ft."
+    },
+    "transmission": {
+      "value": "6-speed manual (Colotti)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR: 6-speed manual, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: mid-engine sports car."
+    },
+    "weight_kg": {
+      "value": 700,
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "CAR text says 700 kg while its spec box says 680 kg (aluminium). Weight type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR: 0-62 mph 5.5 s (estimate). Wikipedia: under six seconds to 100 km/h."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a 0-62 mph (about 100 km/h) estimate was found."
+    },
+    "top_speed_kmh": {
+      "value": 260,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Claimed 260 km/h (160 mph). CAR: 163 mph. Auto Motor und Sport measured 252 km/h (156.6 mph) in 1968 and 24.0 s for the standing kilometre."
+    },
+    "production_years": {
+      "value": "1967-1969",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 18,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: Marazzi claims 18 chassis, of which 8 became production cars and others concept cars; exact count is uncertain."
+    },
+    "body_style": {
+      "value": "2-door mid-engine coupé with butterfly doors",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: forward- and upward-opening butterfly doors, aluminium body; 'coupé' is my reading of the closed canopy description."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

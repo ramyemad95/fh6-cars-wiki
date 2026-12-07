@@ -1,0 +1,215 @@
+{
+  "id": 144,
+  "name": "DeBerti Chevrolet Silverado 1500 Drift Truck",
+  "year": 2018,
+  "make": "DeBerti",
+  "model": "Chevrolet Silverado 1500 Drift Truck",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real Formula Drift-style drift truck built by Doug and Brad DeBerti (DeBerti Design) for their Discovery show Twin Turbos. A Silverado cab and a small amount of factory frame sit on a fully custom DeBerti chassis. Shown at Thermo-Tec's 2018 SEMA booth and offered for sale by DeBerti in July 2020."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Whipple-supercharged GM LS engine ('1000 HP Whipple supercharged LS')",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "builder pages; exact LS variant and displacement not stated"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "'LS' engine named but V8 layout not stated in the pages opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by builder (in-game 7.0 L is the Forza wiki's figure)"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Whipple supercharger with Whipple cooling system"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel not stated; Aeromotive fuel pump and Fuel Safe cell listed"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "builder claim (DeBerti pages '1000 HP'); The Shop Mag quotes 'over 1,000 horsepower'"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "transmission": {
+      "value": "6-speed 6XD sequential, with carbon-fiber QA1 driveshaft and Ford 9-inch rear",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no weight published; Shop Mag says weight cut to 'a small fraction of the original'"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "production_years": {
+      "value": "2018",
+      "confidence": "verified",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "SEMA 2018 display; Forza release winter 2018"
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "builder: 'the only truck like this'"
+    },
+    "body_style": {
+      "value": "single-cab Silverado pickup on custom chassis",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "builder: 'utilized a cab and a small amount of the factory frame'; Shop Mag: Silverado single-cab"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Steering angle of 74 degrees, using drift geometry mirrored from Justin Pawlak's Formula Drift Mustang.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Builder claims it is a fully built FD-style drift truck with 1000 hp, drag-race axles and a Ford 9-inch.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Brad DeBerti says it can drift sideways at more than 100 mph.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The two-episode build is documented in season 1 of Twin Turbos; DeBerti listed it for sale at US$115,000 in July 2020.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power: in-game 1,005 hp vs builder's 1000 hp: close match. Torque (in game 912 lb-ft), displacement (7.0 L), weight (3,500 lb) and RWD could not be checked; no published values. In-game supercharged matches.",
+  "notes": "Builder pages are DeBerti's own Shopify blog. Forza Wiki says the Silverado is a 'RWD drift truck'; drivetrain left null since DeBerti pages do not say. The Shop Mag text was read via WebFetch summary (booth 23013, Oct 30-Nov 2 2018). Base truck model year not stated.",
+  "sources": [
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-drift-truck-for-sale",
+      "title": "DeBerti Drift Truck FOR SALE (July 1, 2020)",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles (March 13, 2020)",
+      "publisher": "DeBerti",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://theshopmag.com/news/thermo-tec-booth-feature-twin-turbos-drift-truck/",
+      "title": "Thermo-Tec Booth to Feature 'Twin Turbos' Drift Truck",
+      "publisher": "The Shop Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,239 @@
+{
+  "id": 288,
+  "name": "Honda S660 Alpha",
+  "year": 2016,
+  "make": "Honda",
+  "model": "S660 Alpha",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Alpha (alpha) is the higher trim of the kei-class S660; same powertrain as the Beta. Game car taken as the 6-speed manual."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "658 cc DOHC turbocharged inline-3 (S07A) mounted transversely mid-ship",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "S07A code from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 658,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 63,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Converted from 64 PS (47 kW) x 0.9863; kei-class limit."
+    },
+    "power_kw": {
+      "value": 47,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 104,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "At 2,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 77,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Converted from 104 Nm."
+    },
+    "transmission": {
+      "value": "6-speed manual (7-speed paddle CVT also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mid-ship engine, rear-wheel drive (MR)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 830,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "6MT car; CVT 850 kg. Weight type not specified by the sources."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "April 2015 - March 2022",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Sales began 2 April 2015 (Honda); production ended March 2022 (Wikipedia)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only partial yearly figures (2015: 9,296; 2016: 10,298; 2017: 4,075; later 3,000 or fewer per year) on Wikipedia; no total. Concept Edition limited to 660 (Honda)."
+    },
+    "body_style": {
+      "value": "2-door open-top roadster (targa/roll-top)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda billed it as the world's first kei car with a 6-speed manual gearbox (its own research, March 2015).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Mid-engine layout gives a 45:55 front-rear weight balance.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Development lead Ryo Mukumoto became Honda's youngest lead engineer at 22 after winning an in-house contest.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 63 hp / 77 lb-ft equal 47 kW (64 PS) / 104 Nm; I3 turbo 0.7 L (658 cc), mid engine, RWD, 6 gears and 45% front weight match; 1,830 lb equals the 830 kg 6MT weight. Game 0-60 and top speed are game values with no real source.",
+  "notes": "Honda's press release has no power/torque numbers; those come from Openers and Wikipedia. Top speed not stated in sources opened (kei cars are typically limited, not verified here).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://global.honda/en/newsroom/news/2015/4150330eng-s660.html",
+      "title": "Honda to Begin Sales of All-New S660 Open-top Sports-type Mini-vehicle (archived)",
+      "publisher": "Honda Global",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://openers.jp/en/car/car_impression/1002510",
+      "title": "A Drive in the Honda S660, Japan's Tiniest Mid-Engine Sports Car",
+      "publisher": "Openers",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S660",
+      "title": "Honda S660",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

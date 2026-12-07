@@ -1,0 +1,243 @@
+{
+  "id": 549,
+  "name": "Porsche 911 GT2 RS",
+  "year": 2018,
+  "make": "Porsche",
+  "model": "911 GT2 RS (991.2)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "991.2-generation GT2 RS, unveiled 2017 and sold as a 2018 model; the most powerful production 911 at the time. A run of 1,000 was planned."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L twin-turbo (VTG) flat-six, water-cooled",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "flat-six",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "From 'flat-six'."
+    },
+    "displacement_cc": {
+      "value": 3800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 3,800 cc; Porsche US '3.8 liter'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 691,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Converted from Porsche's 515 kW (the newsroom writes '700-hp', which is the PS figure). Wikipedia: 700 PS / 691 hp. In-game 691 hp."
+    },
+    "power_kw": {
+      "value": 515,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 750,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 750 N-m @ 2,200-4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 553,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "7-speed PDK dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche US names PDK (first GT2 with PDK); '7-speed' from Wikipedia."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1470,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "With a full fuel tank (Porsche; 3,241 lb in the US press kit). Weissach package saves 30 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Porsche claim."
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche claim."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Porsche claim (211 mph)."
+    },
+    "production_years": {
+      "value": "2017-2019",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Unveiled June 2017; production was due to end Feb 2019 and was restarted to replace four cars lost at sea."
+    },
+    "units_built": {
+      "value": 1000,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Planned run per Wikipedia; actual figure not found."
+    },
+    "body_style": {
+      "value": "2-door coupe (two-seater)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Newsroom: 'rear-wheel drive Coupe'; two-seater."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "On 25 Oct 2018, Lars Kern lapped the Nordschleife in 6:40.33 in a Manthey Racing-prepared GT2 RS MR; the stock car did 6:47.3 in Sept 2017, a production-car record at the time.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "First 911 GT2 fitted with the PDK dual-clutch transmission.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Porsche's US press kit calls it the fastest and most powerful street legal 911 of all time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Four cars were lost when the Grande America sank in March 2019, so Porsche restarted production to rebuild them.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power (691 hp), torque (553 lb-ft), RWD, 7 gears. Weight differs: in-game 3,197 lb vs Porsche's 3,241 lb (1,470 kg full tank); the Weissach car would be about 3,175 lb. In-game 0-60 2.767 s vs Porsche's 2.7 s claim.",
+  "notes": "Base (non-Weissach) car assumed. Engine position not stated in the pages opened, so left null.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:7b4d72bf-075f-4af0-bdbc-88491ef75b14/PCNA18_0106_us.pdf.PDF",
+      "title": "2018 911 GT2 RS press kit",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-gt2-rs-world-premiere-festival-of-speed-2017-goodwood-13892.html",
+      "title": "Porsche unveils the most powerful 911 of all time",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT2",
+      "title": "Porsche 911 GT2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

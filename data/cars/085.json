@@ -1,0 +1,257 @@
+{
+  "id": 85,
+  "name": "BMW M3",
+  "year": 2008,
+  "make": "BMW",
+  "model": "M3",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "E92 (fourth-generation) M3 coupé with the 4.0 L S65 V8, 2008 model year, six-speed manual (matches the game's 6 gears). Not the 2010 M3 GTS (separate car, id 83)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S65B40 4.0 L V8 (3,999 cc)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Engine code S65B40 from BMW M Registry / Wikipedia; displacement and layout from BMW."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3999,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: the S65 is a naturally aspirated V8 petrol engine."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable / none mentioned in the opened sources."
+    },
+    "power_hp": {
+      "value": 414,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "BMW's global release says 309 kW / 420 hp, which is the PS figure (420 x 0.9863 = 414). evo and BMW M Registry (414 hp SAE) give 414 bhp/hp separately."
+    },
+    "power_kw": {
+      "value": 309,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8300",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "BMW's release gives only the 8,400 rpm maximum engine speed."
+    },
+    "torque_nm": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_lbft": {
+      "value": 295,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "295 lb-ft at 3,900 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (7-speed M DCT optional from April 2008)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "BMW's launch release lists the six-speed manual; M DCT availability from April 2008 per Wikipedia. In-game car has 6 gears, so the manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: rear-wheel drive with Variable M Limited-Slip Differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox: front-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1580,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo kerb weight for the E92 coupé (saloon 1,605 kg). Wikipedia's infobox range for the generation is 1,580-1,810 kg. BMW's release does not state a weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Six-speed manual coupé. evo gives 0-62 mph 4.8 s. Wikipedia (citing BMW) gives 4.6 s with the DCT."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the opened sources (BMW and evo give 0-100 km/h / 0-62 mph)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW: 250 km/h (155 mph), electronically limited; evo lists 155 mph for the coupé. Manufacturer claim."
+    },
+    "production_years": {
+      "value": "2007-2013",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "BMW M Registry: coupé 05/2007 to 06/2013; Wikipedia: coupés until July 2013."
+    },
+    "units_built": {
+      "value": 40092,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "All E92 M3 coupés, all markets (14,775 + 9,518 + 15,799 per BMW M Registry), which includes 138 M3 GTS. North American coupés: 15,799."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The E9x M3 is the only series-production M3 powered by a V8; the 4.0 L S65 revs to an 8,400 rpm redline.",
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "fact": "The S65 has an individual throttle butterfly for each cylinder.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The M DCT (7-speed dual-clutch) arrived in April 2008, making the E9x M3 the first BMW with a dual-clutch transmission.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The S65 is derived from the V10 of the E60 M5 and its block comes from BMW's Landshut foundry.",
+      "sources": [
+        4,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 414 hp, 295 lb-ft, 4.0 L NA V8, front engine, RWD and 6 gears match the real car (414 hp is the SAE/converted figure of BMW's 420 PS). In-game weight 3,649 lb (about 1,655 kg) is heavier than evo's 1,580 kg kerb figure. In-game 0-60 4.06 s and 186 mph top speed are game-simulated (real car: 0-62 mph 4.8 s, 155 mph limited, claimed).",
+  "notes": "Wikipedia's 'first BMW with DCT' claim cites a BMW press item that was not opened separately. BMW's US 2008 M3 press kit page was opened but only links to PDFs, so no US-spec figures were taken from it.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m3",
+      "title": "The new BMW M3 (2 July 2007)",
+      "publisher": "BMW Group PressClub",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/bmw/m3/6837/bmw-m3-2007-2013-e92-review-and-specs-for-v8-coupe",
+      "title": "BMW M3 (2007-2013, E92) review and specs for V8 coupe",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://bmwmregistry.com/model_faq.php?id=50",
+      "title": "FAQ E90 + E92 + E93 M3",
+      "publisher": "BMW M Registry (enthusiast club, fan-maintained)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_S65",
+      "title": "BMW S65",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

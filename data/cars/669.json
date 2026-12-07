@@ -1,0 +1,221 @@
+{
+  "id": 669,
+  "name": "Volkswagen Corrado VR6",
+  "year": 1995,
+  "make": "Volkswagen",
+  "model": "Corrado VR6",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production coupé (Karmann-built, 1988-1995). The in-game figures (2.8 L, 178 hp) match the US/Canada-market VR6 (sold as the Corrado SLC), not the 2.9 L European VR6; specs below are for the US 2.8 L car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VR6 2.8 L 12-valve narrow-angle V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US/Canada market"
+    },
+    "engine_layout": {
+      "value": "VR6 (narrow-angle V6, 15 degree bank angle, single cylinder head)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US engine stated only as 2.8 L; exact cc not given in sources opened (the European engine is stated as 2,861 cc)"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: all Corrados featured petrol engines"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric drive)"
+    },
+    "power_hp": {
+      "value": 178,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US/Canada 2.8 L VR6; Wikipedia gives 178 hp (133 kW; 180 PS)"
+    },
+    "power_kw": {
+      "value": 133,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US 2.8 L torque not stated in sources opened. European 2.9 L: 245 N·m at 4,200 rpm (Wikipedia)"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US 2.8 L torque not stated in sources opened. European 2.9 L: 181 lb-ft (Wikipedia), 180 lb-ft (evo)"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "all Corrados front-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "front-engine, front-wheel-drive layout"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no kerb weight in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure for the US 2.8 L car; evo quotes a claimed 6.7 s to 62 mph for the European 2.9 L VR6"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1988-1995 (Corrado overall); VR6 from 1992; US sales ended after 1994",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia: 3,500 US VR6 SLCs brought in for 1992; 97,521 Corrados of all types built over the run; no VR6-only total"
+    },
+    "body_style": {
+      "value": "3-door 2+2 coupé/liftback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced the VR6 narrow-angle V6 (15 degree bank, single cylinder head) to the American market; the US VR6 was announced October 1991 and sold as the Corrado SLC.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "North America got a 2.8 L 178 hp VR6 while Europe got a 2,861 cc engine rated 190 PS at 5,800 rpm.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "97,521 Corrados were built in total, about 50,000 of them sold in the United States.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The active rear spoiler rises above 100 km/h (45 mph in the North American market).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Engine layout, 2.8 L displacement, 178 hp, FWD and front engine match the US-market VR6. Torque (177 lb-ft in game) could not be sourced for the US engine. Year: the US Corrado ended after 1994 and the 1995 cars were European-market (2.9 L, 190 PS), so the 1995 label with US-spec numbers is a game simplification.",
+  "notes": "US 2.8 L vs EU 2.9 L checked: the game matches the US 2.8 L figures. 178 hp is stated by Wikipedia and Consumer Guide. Forza Wiki used for game data only.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Corrado",
+      "title": "Volkswagen Corrado",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://blog.consumerguide.com/review-flashback-1993-volkswagen-corrado/",
+      "title": "Review Flashback: 1993 Volkswagen Corrado",
+      "publisher": "Consumer Guide",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/features/20766/volkswagen-corrado-vr6-review-history-and-specs",
+      "title": "Volkswagen Corrado VR6 review, history and specs",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

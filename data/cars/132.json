@@ -1,0 +1,236 @@
+{
+  "id": 132,
+  "name": "Chevrolet 150 Utility Sedan",
+  "year": 1955,
+  "make": "Chevrolet",
+  "model": "150 Utility Sedan",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1955 One-Fifty, the entry series; Utility Sedan is the two-door three-passenger body. Game car uses the base 162 hp 265 V8."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "265 cu in (4.3 L) 'Turbo-Fire' OHV V8, 8.0:1 compression, Rochester 2-barrel (RPO 325)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bore x stroke 3.75 x 3.00 in (Over-Drive). [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "displacement_cc": {
+      "value": 4340,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 265 cu in (Wikipedia: 4.3 L)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a Rochester two-barrel carburetor and no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from carburetor fuelling."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric component."
+    },
+    "power_hp": {
+      "value": 162,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Gross, at 4,400 rpm. The 180 hp four-barrel was optional. [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": 121,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 121 kW"
+    },
+    "power_rpm": {
+      "value": "4400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 348,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 257 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 257,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 2,200 rpm"
+    },
+    "transmission": {
+      "value": "3-speed manual (standard); overdrive manual and 2-speed Powerglide optional",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Over-Drive says this applies to the 1955 Chevrolet line generally. In-game car has 3 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight found in the pages opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": "1955 model year (One-Fifty 1953-1957)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 11196,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "1955 2-door utility sedan"
+    },
+    "body_style": {
+      "value": "2-door utility sedan, 3-passenger, no rear seat",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The utility sedan was a three-passenger sedan with no rear seat, used mostly by salespeople and utility companies; 11,196 were sold in 1955.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1950s business sedan was renamed the utility sedan for 1955.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 150 offered a 265 V8 for the first time in 1955, 162 hp standard or 180 hp optional.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The inline-six was rated 123 hp (136 hp with stronger valve springs) versus 162 hp for the base V8.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 162 hp / 257 lb-ft, 4.3 L V8, front engine, RWD and 3 gears (3-speed manual) agree. In-game weight (3,309 lb) not verified.",
+  "notes": "Power rated 162 hp base V8; Over-Drive sheet is for the 1955 line generally, not utility sedan only. Torque rpm from same table.",
+  "sources": [
+    {
+      "url": "https://over-drive-magazine.com/2023/05/23/1955-chevrolet-full-size-cars-fact-sheet",
+      "title": "1955 Chevrolet Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_150",
+      "title": "Chevrolet 150",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air",
+      "title": "Chevrolet Bel Air",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

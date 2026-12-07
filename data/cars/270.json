@@ -1,0 +1,218 @@
+{
+  "id": 270,
+  "name": "Formula Drift #98 BMW 325i",
+  "year": 1989,
+  "make": "BMW",
+  "model": "325i (E30)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real Formula Drift car: Andy Hateley's #98 Hateley Motorsports E30, a self-built, tube-frame, LS3-powered BMW that debuted in Formula Drift Pro 2 in 2014. The Drifted/Hateley sources call the base a 1989 E30 (225i/E30 chassis)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Chevrolet LS3 crate V8 with Magnuson supercharger (original build)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Hateley Motorsports: 'originally built with an LS3 crate engine and a Magnuson Supercharger'. Planned for 2018: RHS 427ci block, Comp Cams parts. Drifted (2014, before supercharger) lists plain LS3."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Isle of Cars: 6.2 L V8 Chevrolet LS3 Supercharged."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "From 'V8'."
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Isle of Cars: '6.2L V8 Chevrolet LS3'; stated in litres, kept as 6.2 L. Fan/aggregator source."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Magnuson supercharger."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol). Not stated in sources."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wheel-horsepower rule: the quoted figure is at the wheels (or of unstated basis alongside a wheel figure), not crank power, so power_hp is null. See notes."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_lbft": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Drifted 2014 listing: 500 TQ (LS3, earlier setup)."
+    },
+    "transmission": {
+      "value": "Tex Racing SR-1 4-speed, Winters quick-change differential",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Hateley spent about four to five years building the car himself, learning fabrication and welding along the way, with a tube-frame front and rear end for quick crash repair.",
+      "sources": [
+        0,
+        4,
+        1
+      ]
+    },
+    {
+      "fact": "He originally planned an LS1, then an S54, then a supercharged 4.4 BMW V8, before buying a crate LS3 from Jegs in late December 2012.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Hateley last competed in Formula D in 2007 in a 350Z; 2014 was his re-entry, in Pro 2 with this E30.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Not a match on engine: in-game is a 6.2 L supercharged V8, 750 hp / 750 lb-ft, RWD, 2,800 lb. Real: 6.2 L LS3 V8 supercharged confirmed in layout, but claimed output is 500-625 hp (625 whp claim) and 500 lb-ft; the game is well above. Drivetrain and weight not found in opened sources. Reviewer: the 625 hp is a wheel figure, so real crank power is unknown.",
+  "notes": "Wiki says 2017 season and a Tex SR1; sources opened support the E30 LS3 build 2014 onward, Tex Racing SR-1 and Magnuson supercharger, but none I could open is dated 2017 and two LS1Tech articles/5series.net were blocked (Cloudflare), so the supercharged-car feature was not read. Drivetrain left null. Base-car specs not researched. Hateley now runs an E46 (Formula Drift driver page). Power (moved here from power_hp by reviewer, was 625): Hateley Motorsports site: 625 HP 'to the wheels' with LS3 + Magnuson (claimed; it is a wheel figure). Drifted (2014, LS3): 500 HP / 500 TQ. Planned 2018 RHS 427ci: 650+ hp at crank NA, 800+ expected with supercharger (projection). Forza wiki's '580-625 hp' not checked; The Drive's 580 hp M62 E30 is a different car (Gerson Junginger).",
+  "sources": [
+    {
+      "url": "https://www.hateleymotorsports.com/about-the-e30",
+      "title": "About the E30/E46",
+      "publisher": "Hateley Motorsports",
+      "type": "racing"
+    },
+    {
+      "url": "https://pasmag.com/features/people-opinion/formula-d-pro-2-rundown",
+      "title": "Formula D Pro 2 Rundown",
+      "publisher": "PASMAG",
+      "type": "press"
+    },
+    {
+      "url": "https://drifted.com/driver-andy-hateley-photo-snaps",
+      "title": "SNAPSHOTS: Andy Hateley's BMW E30 from FD Pro2",
+      "publisher": "Drifted",
+      "type": "press"
+    },
+    {
+      "url": "https://isleofcars.com/bmw/e30/the-hateley-motorsports",
+      "title": "The Hateley Motorsports E30",
+      "publisher": "Isle of Cars",
+      "type": "other"
+    },
+    {
+      "url": "http://www.amdrift.com/2014/02/andy-hateley-proam-to-fd-in-a-v8-bmw-e30",
+      "title": "Andy Hateley - ProAm to FD in a V8 BMW E30",
+      "publisher": "AMDRIFT",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

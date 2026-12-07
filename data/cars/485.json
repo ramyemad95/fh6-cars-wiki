@@ -1,0 +1,214 @@
+{
+  "id": 485,
+  "name": "Nissan Silvia Spec-R",
+  "year": 2002,
+  "make": "Nissan",
+  "model": "Silvia Spec-R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Spec-R turbo grade of the seventh-generation (S15) Silvia, the last Silvia. The in-game 2002 car is the final model-year of the S15; the spec below is Nissan's January 1999 launch specification for the spec-R 6-speed manual."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "SR20DET 2.0 L intercooled turbocharged DOHC inline-4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan press kit spec table: SR20DET, turbocharged DOHC, in-line 4, 1,998 cc."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol car, no electric component."
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Nissan's 250 PS (x0.9863); Wikipedia also gives 247 bhp. The game shows 250, i.e. the PS figure."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 184 kW; Nissan gives 250 PS only."
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "250 PS at 6,400 rpm"
+    },
+    "torque_nm": {
+      "value": 275,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan gives 28.0 kg-m at 4,800 rpm; 275 N-m is the converted/Wikipedia figure."
+    },
+    "torque_lbft": {
+      "value": 203,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 203 lbf-ft; Nissan 28.0 kg-m converts to about 202.5."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press kit spec table: 6-speed manual (spec-R 6MT). A 4-speed automatic was also offered (Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press kit calls it a rear-wheel-drive car."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": 1240,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb weight, spec-R 6MT (Nissan)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1999-2002",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: January 1999 to August 2002; Nissan release dated 19 Jan 1999."
+    },
+    "units_built": {
+      "value": 43097,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "All S15 Silvias (all trims), per Wikipedia."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The S15's SR20DET was uprated by 30 PS over the previous model (when paired with the new 6-speed manual), giving a power-to-weight ratio of less than 5 kg/PS.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "spec-R models got opposed 4-piston front calipers, a larger brake booster and a 52 mm boost gauge on the driver's-side pillar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was the last Silvia: 43,097 S15s were produced between January 1999 and August 2002.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on drivetrain, gears (6), layout and weight: in-game 2,734 lb equals Nissan's 1,240 kg curb weight exactly. In-game 250 hp matches Nissan's 250 PS (real mechanical hp is about 247). In-game 205 lb-ft is slightly above Nissan's 28.0 kg-m (about 203 lb-ft).",
+  "notes": "Specs are the 1999 launch spec-R 6MT from Nissan; no separate 2002 factory table was opened, and Wikipedia gives the same 250 PS for the S15 generally. No 0-100 or top speed figure found in sources opened.",
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/19990119-e_presskit",
+      "title": "Nissan Releases All-New Silvia (19 Jan 1999, incl. spec-R 6MT specification table)",
+      "publisher": "Nissan Global Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

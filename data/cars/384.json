@@ -1,0 +1,225 @@
+{
+  "id": 384,
+  "name": "Lotus Emira",
+  "year": 2023,
+  "make": "Lotus",
+  "model": "Emira",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Lotus's last internal-combustion sports car, replacing the Elise, Exige and Evora. It is offered with two engines: the Toyota-sourced supercharged 3.5 L V6 and a Mercedes-AMG 2.0 L turbo four. The game models the V6 (400 hp, 6-speed), so the V6 manual is specced here."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L supercharged DOHC 24-valve V6, Toyota-sourced (2GR-FE based)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3456,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: 3456 cm3 (211 in3)."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the opened pages."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification on the V6 Emira (none mentioned in sources)."
+    },
+    "power_hp": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D 400 hp @ 6800 rpm; paultan 400 hp. Wikipedia (not used as source here) quotes 406 PS for the same engine."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 420,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "paultan: 6-speed manual = 420 Nm; the automatic is 430 Nm."
+    },
+    "torque_lbft": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D 310 lb-ft @ 3500 rpm (manual car); equals paultan 420 Nm (converted). Automatic: 430 Nm."
+    },
+    "transmission": {
+      "value": "6-speed manual (Aisin); 6-speed automatic optional",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D tested the manual car."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: mid-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1487,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 3279 lb curb weight (C/D, V6 manual test car)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "paultan, manufacturer figure for the manual V6; automatic 4.2 s."
+    },
+    "zero_60_mph_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D test, V6 manual."
+    },
+    "top_speed_kmh": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed; paultan 290 km/h, C/D \"mfr claim\" 180 mph."
+    },
+    "production_years": {
+      "value": "2022-present",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in opened sources."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: 2-passenger, 2-door coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Emira's bonded-aluminum spaceframe is an update of the Evora's, and its Toyota V6 and Aisin six-speed manual are Evora carry-over parts.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Lotus plans to drop both the Toyota V6 and AMG four after 2030 in favour of a Horse W30 hybrid V6, according to Wikipedia (which cites Autocar).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The V6 manual makes 420 Nm while the automatic makes 430 Nm, so the automatic is slightly quicker to 100 km/h (4.2 s vs 4.3 s).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game: V6, supercharged, 400 hp, 310 lb-ft, 6-speed, mid, RWD matches the real V6 manual (400 hp, 310 lb-ft). Game weight 3,097 lb is lighter than C/D's measured 3,279 lb curb. Game top speed 178.5 mph is close to the claimed 180 mph; game 0-60 4.15 s is faster than C/D's 4.3 s.",
+  "notes": "The 360 hp (Wikipedia: 365 PS) AMG M139 2.0 L turbo four variant exists but is not what the game models. C/D tested a 2024 model-year car; US figures. Wikipedia (not independent) gives 406 PS for the V6.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a45779706/2024-lotus-emira-test/",
+      "title": "Tested: 2024 Lotus Emira Is Both a First and a Last",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://paultan.org/2021/09/21/lotus-emira-v6-specs-confirmed-400-hp-430-nm-0-100-km-h-in-4-2-seconds-rm435k-for-first-edition/",
+      "title": "Lotus Emira V6 specs confirmed - 400 hp, 430 Nm, 0-100 km/h in 4.2 seconds",
+      "publisher": "paultan.org",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Emira",
+      "title": "Lotus Emira",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

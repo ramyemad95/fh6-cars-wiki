@@ -1,0 +1,221 @@
+{
+  "id": 545,
+  "name": "Porsche Taycan Turbo S",
+  "year": 2020,
+  "make": "Porsche",
+  "model": "Taycan Turbo S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top version of Porsche's first all-electric production car, launched with the Turbo in 2019/2020. Specs are Porsche's: the US sheet opened is for the 2021 model year, the newsroom page is the European (WLTP) data."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2 permanently excited synchronous electric motors (one per axle), 600 A front inverter",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche newsroom."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric; not applicable."
+    },
+    "fuel_or_energy": {
+      "value": "battery electric",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "2 motors; lithium-ion pouch pack 723 V / 129 Ah / 93.4 kWh (Performance Battery Plus), 1,389 lb pack",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "US MY21 sheet; 93.4 kWh is the maximum (gross) figure."
+    },
+    "power_hp": {
+      "value": 750,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Porsche US: 616 hp (460 kW) normal, 750 hp (560 kW) with Launch Control overboost. Porsche Europe: 560 kW / 761 PS overboost (761 PS = 751 hp converted). Game 752 hp."
+    },
+    "power_kw": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Overboost with Launch Control; continuous maximum 460 kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 1049,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "converted from 774 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 774,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Total maximum torque, Porsche US."
+    },
+    "transmission": {
+      "value": "single-speed front, two-speed rear (dog-ring)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Motors on both axles; not a single engine position."
+    },
+    "weight_kg": {
+      "value": 2314,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "curb; converted from 5,101 lb (Porsche US MY21 sheet for the Turbo S sedan)."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche claim; can be repeated 10 times in succession."
+    },
+    "zero_60_mph_s": {
+      "value": 2.6,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Porsche US claim with Launch Control (MY21)."
+    },
+    "top_speed_kmh": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reveal at the 2019 Frankfurt Motor Show per Wikipedia; production run end not stated in the sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "4-door saloon (sedan)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche developed a two-speed transmission for the rear axle; Porsche says the Turbo S can repeat its 0-100 km/h sprint of 2.8 s ten times in a row without losing performance.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Overboost power with Launch Control is 560 kW (761 PS) in the Turbo S, against 500 kW (680 PS) for the Turbo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A modified Taycan Turbo S is the Formula E safety car.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close match. In-game 752 hp equals Porsche's launch-control overboost (750 hp US / 761 PS = 751 hp); continuous output is 616 hp. In-game 774 lb-ft matches exactly; AWD and two-speed gearbox match. In-game 5,121 lb is within 20 lb of Porsche US's 5,101 lb (MY21).",
+  "notes": "The US sheet is the 2021 model-year sheet (2020 US data not opened); the newsroom page is European. 0-60 and curb weight are US figures.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/products/taycan/powertrain-18555.html",
+      "title": "The powertrain: Pure performance",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:f0326d9f-b493-4d76-9a74-636daddc97a5/TaycanTechnicalSpecSheet20210304.pdf.PDF",
+      "title": "Taycan Technical Specifications (US, MY21)",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Taycan",
+      "title": "Porsche Taycan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

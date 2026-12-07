@@ -1,0 +1,212 @@
+{
+  "id": 140,
+  "name": "Datsun 2000 Roadster",
+  "year": 1969,
+  "make": "Datsun",
+  "model": "2000 Roadster",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Datsun 2000 Sports (Fairlady 2000, SR311/SRL311), the 2.0 L U20 roadster sold 1967-1970; US cars were left-hand drive (SRL311)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "U20 2.0 L SOHC inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1982,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "twin carburettors (SU) listed, no forced induction"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "carburettor engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 135,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia: 135 hp SAE gross (137 PS) 1968-70; Nissan table export spec: 125 PS (92 kW) at 6,000 rpm, its own history text says 145 PS"
+    },
+    "power_kw": {
+      "value": 92,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Nissan export spec 125 PS"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "for the 125 PS Nissan figure"
+    },
+    "torque_nm": {
+      "value": 167,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "17 kgm at 4,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 123,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 167 Nm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "weight_kg": {
+      "value": 950,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb; Nissan page lists no weight"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 205,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Nissan claim"
+    },
+    "production_years": {
+      "value": "1967-1970",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no total in sources opened (first half-year under 1,000)"
+    },
+    "body_style": {
+      "value": "2-seat roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nissan describes the SR311 as the first Japanese car to break 200 km/h (205 km/h).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Raced by John Morton and Bob Sharp, winning SCCA C and D Production classes.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 135 hp matches Wikipedia's SAE gross figure; torque 132 lb-ft is above Nissan's 123 lb-ft (167 Nm); 5-speed and 2135 lb (968 kg) vs 950 kg are close.",
+  "notes": "Nissan page models 1968 SRL311 (export); power sources disagree. Base year mismatch minor (game 1969).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_2000_roadster.html",
+      "title": "Datsun 2000 Sports (1968 SRL311)",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun_Sports",
+      "title": "Datsun Sports",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

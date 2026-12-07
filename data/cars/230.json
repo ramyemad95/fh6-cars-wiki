@@ -1,0 +1,233 @@
+{
+  "name": "Ford Mustang Shelby GT500",
+  "year": 2013,
+  "make": "Ford",
+  "model": "Mustang Shelby GT500 (S197 II, 2013)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation SVT-built Shelby GT500 (2010-2014 line) on the fifth-generation Mustang, 2013-2014 version with the 5.8 L supercharged V8. Not the 2020 GT500 (5.2 L, sixth generation), which is a separate entry."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.8 L supercharged and intercooled aluminium-block DOHC 4-valve V8 (Twin Vortices Series 2300 supercharger)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5812,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 5,812 cc (5.8 L); Ford states 5.8-liter and bore 93.5 mm."
+    },
+    "aspiration": {
+      "value": "supercharged (Twin Vortices 2300 roots-type, 14 psi)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford: boost increased from 9 to 14 psi."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the sources opened (Ford quotes mpg figures only)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid; no electric component."
+    },
+    "power_hp": {
+      "value": 662,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford release: 662 hp (SAE-certified); Wikipedia 662 bhp / 671 PS at 6,500 rpm."
+    },
+    "power_kw": {
+      "value": 494,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 494 kW"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 855,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 855 N·m; Ford gives 631 lb-ft only"
+    },
+    "torque_lbft": {
+      "value": 631,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: at 4,000 rpm."
+    },
+    "transmission": {
+      "value": "Tremec TR-6060 6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: beefed-up Tremec TR-6060 six-speed manual; Ford release mentions 'updated gearing' and final drive 3.31:1."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford release: carbon-fibre driveshaft, Torsen limited-slip differential and reinforced axle (power sent to the rear axle); no explicit 'rear-wheel drive' wording found."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not explicitly stated in the sources opened for this generation."
+    },
+    "weight_kg": {
+      "value": 1747,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "unspecified (Ford: 'the 3,852-pound vehicle'; converted). Wikipedia: 3,850 lb / 1,746 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor Trend May 2012 road test per Wikipedia; quarter mile 11.6 s @ 125.7 mph."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 202 mph (Wikipedia: manufacturer claim; Ford says 'top track speed of more than 200 mph'). Wikipedia also notes Car and Driver measured 189 mph (304 km/h)."
+    },
+    "production_years": {
+      "value": "2013-2014",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia heading '2013-2014 Ford Shelby GT500'; available from May 2012."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production total for the 2013-14 car in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupe (convertible also offered)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: convertible announced Feb 2012 for the 2013 car; Ford release refers to 'the coupe with the Track Package'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ford called its 662 hp / 631 lb-ft engine the highest-horsepower engine ever produced in North America at launch (May 2012).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Boost went from 9 to 14 psi, bore from 90.5 to 93.5 mm, and the redline holds at 6,250 rpm with an over-rev to 7,000 rpm for eight seconds.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A single-piece carbon-fibre driveshaft replaced the previous two-piece steel unit.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built at Ford's AutoAlliance International plant in Flat Rock, Michigan.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 662 hp / 631 lb-ft equal Ford's figures; RWD and 6-speed also consistent (drivetrain inferred). In-game 3,898 lb is about 46 lb above Ford's 3,852 lb. In-game 5.8 L supercharged V8 matches. In-game 0-60 3.51 s matches Motor Trend's 3.5 s.",
+  "notes": "The Ford press release was read from a Ford News Center copy hosted at SDSU (ophelia.sdsu.edu), because Ford's own pages for it no longer resolve. Top speed is flagged 'conflicting' because the claim (202/200+ mph) and Car and Driver's measurement (189 mph) differ. Car in-game year 2013 corresponds to the first model year of the 5.8 L engine.",
+  "sources": [
+    {
+      "url": "https://ophelia.sdsu.edu:8443/ford/09-03-2012/news-center/press-releases-detail/pr-2013-ford-shelby-gt500-debuts-as-35567.html",
+      "title": "2013 Ford Shelby GT500 Debuts as Fastest, Most Powerful Mustang Ever with 662 Horsepower, Track Speed of 200 MPH (archived copy of Ford News Center, 15 May 2012)",
+      "publisher": "Ford Motor Company (copy hosted by SDSU)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shelby_Mustang",
+      "title": "Shelby Mustang",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation)",
+      "title": "Ford Mustang (fifth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 230,
+  "researched_on": "2026-12-07"
+}

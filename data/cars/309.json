@@ -1,0 +1,215 @@
+{
+  "id": 309,
+  "name": "Honda Civic CRX Mugen",
+  "year": 1984,
+  "make": "Honda",
+  "model": "Civic CRX Mugen",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "First-generation (1984) Honda CRX, a prototype built by Mugen to evaluate Mugen performance parts for the American market (Speedhunters). Seen at the 2015 Petersen Japanese Car Cruise-In. Not a production Mugen CRX; Wikipedia's first-generation CR-X also covers the standard US 'Civic CRX' (1984-87)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Mugen-prepared 1.5 L all-aluminum 4-cylinder with Mugen camshaft, valves, springs and 4-2-1 header",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Speedhunters and Turn 14 agree on 1,488 cc and the Mugen cam/valves/springs."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "displacement_cc": {
+      "value": 1488,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives hp for this prototype (Speedhunters, Turn 14, Jalopnik say nothing). The Forza text's 'nearly 120 hp' is not a source."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia CR-X infobox layout: front-engine, front-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Prototype shown at SEMA 1984 per Jalopnik headline; first-generation CR-X: 1983-1987 (Wikipedia). No build date for this specific car stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "body_style": {
+      "value": "3-door hatchback/liftback",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Speedhunters: 'the little hatch'; Wikipedia: 3-door liftback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A prototype used to evaluate Mugen parts for the American market, not a tribute or a period-tuned CRX.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Fitted with Mugen's twin-tip exhaust, wide-body 'aero-line' kit, Showa suspension, roll bar, rear pan-hard rod and a clutch-type limited-slip differential.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Rides on 13x5.5-inch Mugen CF-48 wheels; has a battery cut-off and fire-system handle through the hood.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Turn 14 calls it an early prototype built by Honda's factory tuner Mugen to showcase parts for grassroots racing.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot compare power: no real hp or torque figure was found for the prototype. In-game 120 hp / 92 lb-ft, 1.5 L naturally aspirated and FWD: displacement (1.5 L / 1,488 cc) and FWD match the sources; the rest is unsourced.",
+  "notes": "Mugen version: the 1984 US-market prototype built on the first-generation CR-X (not the later Mugen CR-X or the JDM Mugen kit cars). Wikipedia notes a Mugen kit on the twin-engine CRX but no other Mugen CRX details. A King Motorsports blog (two prototypes for American Honda) appeared in search results but could not be opened, so it is not used. In-game 'concept' type is Forza's.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250709211727/https://www.speedhunters.com/2015/08/1984-honda-crx-mugen-prototype/",
+      "title": "Mugen Like It's 1984 (Mugen's CRX Prototype)",
+      "publisher": "Speedhunters",
+      "type": "press"
+    },
+    {
+      "url": "https://news.turn14.com/2019/10/11/for-the-love-of-old-school-cars-the-15th-annual-japanese-classic-car-show/",
+      "title": "For The Love Of Old School Cars: The 15th Annual Japanese Classic Car Show",
+      "publisher": "Turn 14 Distribution news",
+      "type": "press"
+    },
+    {
+      "url": "https://jalopnik.com/best-mugen-product-at-sema-from-1984-5398045",
+      "title": "Best Mugen Product At SEMA From 1984",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_CR-X",
+      "title": "Honda CR-X",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

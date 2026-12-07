@@ -1,0 +1,243 @@
+{
+  "id": 10,
+  "name": "Alfa Romeo Giulia Quadrifoglio",
+  "year": 2017,
+  "make": "Alfa Romeo",
+  "model": "Giulia Quadrifoglio",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top performance version of the Giulia (952) sedan, with a Ferrari-derived 2.9 L twin-turbo V6; production started 19 April 2016 per Wikipedia. In-game hp (506) matches the North American rating."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9 L 90-degree twin-turbo 24-valve V6 (690T)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari-derived per Jalopnik and Motorweek"
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2891,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 2,891 cc"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a conventional 2.9 L twin-turbo V6 (Wikipedia) with no electrification described."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable; no hybrid/electric system in sources"
+    },
+    "power_hp": {
+      "value": 505,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "North American rating, 6,500 rpm (Wikipedia, Motorweek). EU: 510 PS (503 hp; Wikipedia). Motor1 and Jalopnik quote 510 hp and 503 hp respectively."
+    },
+    "power_kw": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "EU figure 510 PS = 375 kW (Wikipedia); NA 377 kW"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "EU/Wikipedia 600 N-m; Motor1 also 600 Nm"
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "transmission": {
+      "value": "8-speed ZF automatic (6-speed manual optional in some European markets)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Motor1: torque sent to the rear wheels"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "weight_kg": {
+      "value": 1734,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1,734 kg (3,822 lb) kerb weight; factory wet weight listed 1,620 kg (automatic). Game weight 3,749 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Alfa claim"
+    },
+    "zero_60_mph_s": {
+      "value": 3.7,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Motor1 article states 3.7 s; Jalopnik and Motorweek say about 3.8 s; Wikipedia: C/D recorded 3.6 s to 97 km/h"
+    },
+    "top_speed_kmh": {
+      "value": 307,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "claimed; 191 mph"
+    },
+    "production_years": {
+      "value": "production started 19 April 2016",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "start date only"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "body_style": {
+      "value": "4-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Set a 7:32 Nurburgring Nordschleife lap, beating the Porsche Panamera Turbo's 7:38 production-sedan record; driven by Alfa test driver Fabio Francia (spelled 'France' in Motor1).",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Its 2.9 L twin-turbo V6 is described as Ferrari-derived: Jalopnik calls it essentially Ferrari's turbo V8 with two fewer cylinders.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "US pricing for the Quadrifoglio started at $72,000 (Jalopnik review).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 506 hp matches the North American 505 hp rating (EU 510 PS); 442 lb-ft matches real 443 lb-ft; RWD matches. In-game 6 gears vs real 8-speed ZF automatic (6-speed manual only optional in Europe): mismatch. In-game weight 3,749 lb (1,700 kg) is below Wikipedia's 1,734 kg kerb figure.",
+  "notes": "Jalopnik starting price $72,000; Motorweek $73,595. Engine position not stated on opened pages (left null). Wikipedia is sole source for displacement, weight, kW, production start.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)",
+      "title": "Alfa Romeo Giulia (952)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/2017-alfa-romeo-giulia-quadrifoglio-the-jalopnik-revie-1793422969",
+      "title": "2017 Alfa Romeo Giulia Quadrifoglio: The Jalopnik Review",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/alfa-romeo-giulia",
+      "title": "2017 Alfa Romeo Giulia Quadrifoglio",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/97954/alfa-giulia-nurburgring-lap-record/",
+      "title": "Alfa Romeo Giulia Quadrifoglio sets Nurburgring record of 7:32",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

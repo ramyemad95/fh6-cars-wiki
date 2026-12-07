@@ -1,0 +1,255 @@
+{
+  "id": 24,
+  "name": "Apollo Intensa Emozione",
+  "year": 2019,
+  "make": "Apollo",
+  "model": "Intensa Emozione",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real German hypercar from Apollo Automobil (successor of Gumpert); 10 cars built, assembled by HWA AG in Affalterbach per Wikipedia and Apollo."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.3 L naturally aspirated V12, Ferrari F12-engine derived, developed with Autotecnica Motori",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Apollo: 6.3 L NA V12 with Autotecnica Motori; R&T: 'a variety of the Ferrari F12's engine'; MotorTrend only speculates Ferrari origin."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "V12"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '6.3 liter'; no cc figure found."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Apollo: 'No turbos. No hybrid systems.'"
+    },
+    "fuel_or_energy": {
+      "value": "internal combustion, no hybrid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Apollo: 'ICE unit', no hybridisation. Fuel type not stated in the opened pages."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Apollo: no hybrid systems."
+    },
+    "power_hp": {
+      "value": 780,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Apollo: 'in excess of 780hp'; R&T: 780 hp at 8,500 rpm; MotorTrend 780 hp. Wikipedia quotes 780 PS (not opened source for hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 760,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Apollo: 760 Nm."
+    },
+    "torque_lbft": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "R&T: 560 lb-ft at 6,000 rpm; MotorTrend 560 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed Hewland sequential, electro-pneumatic paddle shift",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "MotorTrend: power to the rear wheels alone; Wikipedia: rear mid-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: rear mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 1250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb. Apollo: Curb Weight 1250 kg; R&T: 2755 lb curb, 45/55 front/rear."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found."
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "claimed, 'capable of accelerating to 60 in 2.7 seconds' (R&T)."
+    },
+    "top_speed_kmh": {
+      "value": 335,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "claimed; R&T: 208 mph, converted. Wikipedia calls it projected."
+    },
+    "production_years": {
+      "value": "2019",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Production started April 2019 (Apollo press release), first deliveries Q3 2019 per Wikipedia."
+    },
+    "units_built": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Apollo: one sole batch of 10 units; Wikipedia: 10 produced plus 2 prototypes."
+    },
+    "body_style": {
+      "value": "2-door coupe, gullwing doors",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Apollo built only one batch of 10 cars, each customised to its owner's request.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The production car uses an all-new carbon-fibre monocoque built by Capricorn Group (maker of the Porsche 919 LMP1 monocoque), engineered to meet and partly exceed FIA LMP2 safety requirements, assembled by HWA AG.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Apollo claims over 1,350 kg of net downforce at 300 km/h, with an aerodynamic efficiency above 3.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Conceived as a tribute to the 1990s GT1 era and the Mercedes CLK-GTR; HWA, the CLK-GTR's developer, co-developed and built it.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 780 hp, 560 lb-ft, RWD, mid engine, 6 gears, 2756 lb and 45% front weight all match the real figures (780 hp, 760 Nm = 560 lb-ft, 1250 kg = 2755 lb, 45/55). No mismatch found.",
+  "notes": "Weight distribution 45/55 front/rear (Apollo, R&T). Apollo cites 'in excess of' 780 hp. Apollo also quotes 'Curb Weight 1250 kg' on the 2019 archive page. The fetched Apollo URL from the Forza wiki now 404s; the archived copy was used. Price: R&T $2.7 million.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2019/http://apollo-automobil.com/apollo-ie/",
+      "title": "Apollo IE (archived 2019 page)",
+      "publisher": "Apollo Automobil",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2019/http://apollo-automobil.com/press-releases/apollo-ie-production/",
+      "title": "Apollo IE Production Officially Begins (16 April 2019)",
+      "publisher": "Apollo Automobil",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.roadandtrack.com/new-cars/future-cars/a13088486/the-apollo-ie-is-a-wild-v12-wonder-weapon/",
+      "title": "The Apollo IE Is a Wild V12 Wonder Weapon",
+      "publisher": "Road & Track",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/news/apollo-automobili-unveils-intensa-emozione/",
+      "title": "Apollo Automobili Reveals Intensa Emozione in Italy",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Apollo_Intensa_Emozione",
+      "title": "Apollo Intensa Emozione",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

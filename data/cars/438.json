@@ -1,0 +1,215 @@
+{
+  "id": 438,
+  "name": "Mercedes-AMG GT R",
+  "year": 2017,
+  "make": "Mercedes-AMG",
+  "model": "GT R",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused C190 AMG GT R, revealed 24 June 2016 and developed at the Nürburgring Nordschleife ('Green Hell' paint)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L V8 biturbo (M178), dry sump, handcrafted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 577,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "577 hp at 6,250 rpm; Wikipedia 585 PS."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 1,900-5,500 rpm (press release); Wikipedia 700 Nm."
+    },
+    "transmission": {
+      "value": "AMG SPEEDSHIFT DCT 7-speed dual-clutch (transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front-mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press: front-mid-engine with transaxle."
+    },
+    "weight_kg": {
+      "value": 1555,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "unspecified type, Euro spec; converted from 3,428 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "press estimate (est.)"
+    },
+    "top_speed_kmh": {
+      "value": 319,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 319 km/h (198 mph); press release 198 mph."
+    },
+    "production_years": {
+      "value": "2017-2021",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Heading '(2017-2021)'."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: AMG GT is a series of 2-door sports cars."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Set a 7:10.92 Nürburgring Nordschleife lap in a Sport Auto test, the fastest rear-wheel-drive road-legal production car at the time per Wikipedia.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "First Mercedes-AMG model with active rear-wheel steering.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Used as the Formula 1 safety car from 2018 to 2021.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: 577 hp / 516 lb-ft / RWD / 7-speed DCT / front engine. In-game 3,428 lb equals the press Euro-spec weight.",
+  "notes": "Press 0-60 3.5 s is an estimate. Weight is Euro spec per press release.",
+  "sources": [
+    {
+      "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/AboutUs/PressReleases/Release-AMG-GT-R.pdf",
+      "title": "The new Mercedes-AMG GT R - Press Information",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

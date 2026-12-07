@@ -1,0 +1,252 @@
+{
+  "id": 150,
+  "name": "Dodge Challenger SRT Super Stock",
+  "year": 2022,
+  "make": "Dodge",
+  "model": "Challenger SRT Super Stock",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Halo drag-strip Challenger on the standard widebody, introduced as a 2021 model (pricing release called it 2020); Dodge says it continued into 2022. Sold as a package on the Hellcat Redeye-based car, not a numbered edition."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged HEMI high-output V-8 (Hellcat Redeye engine, recalibrated)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'V-8'"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "nominal, from '6.2-litre'"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (807 hp on pump gas)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "electric": {
+      "value": "none (not applicable)",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Petrol-only supercharged V8; no hybrid system mentioned in the cited source"
+    },
+    "power_hp": {
+      "value": 807,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "matches in-game 807 hp; 10 hp over the Hellcat Redeye; shift point raised 6,300 to 6,400 rpm"
+    },
+    "power_kw": {
+      "value": 602,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: 807 hp (602 kW; 818 PS)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "peak-power rpm not found in the sources opened (shift point 6,400 rpm)"
+    },
+    "torque_nm": {
+      "value": 959,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 707 lb-ft (x1.3558)"
+    },
+    "torque_lbft": {
+      "value": 707,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "matches in-game 707 lb-ft"
+    },
+    "transmission": {
+      "value": "TorqueFlite 8HP90 8-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "evo states rear-wheel drive"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "curb weight not stated in the sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 3.25,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "manufacturer claim ('on track to be'); evo prints 3.2 s. Quarter mile 10.5 s at 131 mph (210 km/h), claimed."
+    },
+    "top_speed_kmh": {
+      "value": 270,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Dodge: 270 km/h (168 mph) tire-limited; claimed. In-game is 205 mph."
+    },
+    "production_years": {
+      "value": "2021 model year (announced July 2020); Dodge 2020 pricing release called it 2020; built at Brampton",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "model-year naming differs between Dodge releases; continued as 2022 per the game"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count stated in the sources opened"
+    },
+    "body_style": {
+      "value": "2-door widebody coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "standard widebody adds 3.5 in of width (Dodge)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Widebody comes standard, adding 3.5 inches of width, to fit 315/40R18 Nitto NT05R drag radials on 18x11 in wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Dodge's Tim Kuniskis said 'I swore that we'd never build another Demon, and we won't' when introducing it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Uses the Hellcat Redeye engine with revised calibration for 807 hp; Dodge claims 10.5 s quarter mile, making it the quickest and most powerful muscle car at launch.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Starting MSRP US$79,595 (excluding destination) including the $3,000 Super Stock package.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 807 hp / 707 lb-ft / RWD / 8-speed match Dodge. In-game 205 mph top speed is a game value vs Dodge's 168 mph tire-limited claim; in-game 0-60 3.5 s vs 3.25 s claim. In-game year 2022 vs Dodge's 2021 introduction year.",
+  "notes": "Releases read from archive.org copies (captcha on live site). Wikipedia lists the car under model year 2020 with 807 hp. No weight or torque source for weight found.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2022/https://www.media.stellantisnorthamerica.com/text.do?id=21832",
+      "title": "2021 Challenger SRT Super Stock is the Newest Dodge Drag Racing Machine (2 Jul 2020)",
+      "publisher": "FCA US/Stellantis media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://www.media.stellantisnorthamerica.com/text.do?id=22102",
+      "title": "2021 Dodge Challenger / Challenger SRT Fact Sheet (31 Aug 2020)",
+      "publisher": "Stellantis media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://www.media.stellantisnorthamerica.com/text.do?id=21999",
+      "title": "Drag Strip Ready: Dodge Announces New 2020 Challenger SRT Super Stock Package Pricing",
+      "publisher": "Stellantis media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/dodge/challenger/202845/2021-dodge-challenger-srt-super-stock-revealed",
+      "title": "2021 Dodge Challenger SRT Super Stock revealed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(2008)",
+      "title": "Dodge Challenger (2008)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

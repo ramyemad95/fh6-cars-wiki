@@ -1,0 +1,217 @@
+{
+  "name": "Nissan Patrol",
+  "year": 1972,
+  "make": "Nissan",
+  "model": "Patrol (60 series)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation Patrol (60 series, 1960-1980) full-size off-roader; in-game car is the short-body soft-top style with the 3,956 cc P-series petrol six."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "P 3,956 cc OHV inline-6 petrol",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3956,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia describes a petrol OHV P engine with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Petrol 4.0 L P I6"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 128,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 130 PS (Nissan: 96 kW (130 ps) at 3,600 rpm; gross/net not stated). Game 129 hp."
+    },
+    "power_kw": {
+      "value": 96,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "3600",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 294,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 294 Nm (30.0 kgm) at 1,600 rpm"
+    },
+    "torque_lbft": {
+      "value": 217,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 294 Nm"
+    },
+    "transmission": {
+      "value": "manual, 3-speed (later 4-speed)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: manual gearbox with three and later four speeds, two-speed transfer case; year of the change not stated."
+    },
+    "drivetrain": {
+      "value": "4WD (part-time; 2WD/4WD by lever)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, four-wheel-drive layout"
+    },
+    "weight_kg": {
+      "value": 1580,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, Nissan's soft-top short-body car"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "production_years": {
+      "value": "1960-1980",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "3-door soft-top SUV (short wheelbase)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: soft top, short body, wheelbase 2,200 mm"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 60 series was a long-selling product from 1960 to 1980; 2WD and 4WD could be switched by a lever.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Used as a fire engine because of its powerful engine and mobility.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Nissan Australia claimed the 60 series was the first vehicle to drive across the Simpson Desert.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 129 hp (Nissan: 130 PS = 128 hp), 217 lb-ft (294 Nm), 4.0 L I6, 3,483 lb (1,580 kg) and 4WD match Nissan's table. In-game 3-speed gearbox consistent with the early manual.",
+  "notes": "Nissan page lists the 1972 soft-top short body; ratings are Japanese ps (gross vs net not stated).",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/nissan_patrol.html",
+      "title": "Nissan Patrol (1972: 60) SUV",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Patrol",
+      "title": "Nissan Patrol (second generation 60 series)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 517,
+  "researched_on": "2026-12-07"
+}

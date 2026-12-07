@@ -1,0 +1,217 @@
+{
+  "id": 449,
+  "name": "Mercedes-Benz 190E 2.5-16 Evolution II",
+  "year": 1990,
+  "make": "Mercedes-Benz",
+  "model": "190E 2.5-16 Evolution II Forza Edition",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The Forza Edition is a Forza Horizon 6 creation: a pre-tuned two-tone red/black variant (A 700) with upgrades resembling the DTM 190E and a Clean Skills boost, per the Forza Wiki. The real base car is the 1990 190 E 2.5-16 Evolution II, a 502-unit homologation special for DTM. The in-game build and its 304 hp do not exist in reality."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M 102 2.5 L (2,463 cc) 16-valve inline-four, 235 PS",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: short-stroke 2,463 cc inline-four; Auto Bild: 235 PS 2.5 L four-cylinder with 16 valves. Engine code M 102 not confirmed by a page I opened."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2463,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 2,463 cc (2.5 L)"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the pages opened; not inferred"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the pages opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no hybrid/electric system"
+    },
+    "power_hp": {
+      "value": 232,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 235 PS (173 kW; 232 hp) at 7,200 rpm; Auto Bild also 235 PS. Converted/quoted from 235 PS (metric)."
+    },
+    "power_kw": {
+      "value": 173,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "7200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 245,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 5,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 181,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, 245 N·m (181 lb·ft)"
+    },
+    "transmission": {
+      "value": "5-speed manual (Getrag)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Getrag 5-speed manual unique to the 16-valve W201; Auto Bild mentions the standard sports gearbox. Evo II-specific gearbox not separately stated."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: W201 is front-engine, rear-wheel drive"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Evo II kerb weight not given in pages opened (Wikipedia gives W201 range 1,110-1,300 kg only)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any source opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any source opened"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto Bild: 250 km/h; Wikipedia: 249 km/h (155 mph)"
+    },
+    "production_years": {
+      "value": "1990",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia model table: 05.1990-07.1990 for chassis 201.036; running text says production started 1990 and ended 1991 - slight inconsistency"
+    },
+    "units_built": {
+      "value": 502,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "body_style": {
+      "value": "4-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Homologation special: only 502 Evolution II cars were built.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Has a large adjustable rear wing, rear window spoiler and 17-inch alloy wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Auto Bild reports the 1990 list price as 115,259 Deutsche Mark.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game Forza Edition 304 hp / 192 lb-ft is a Forza tune and does not match the real Evo II (235 PS = 232 hp, 181 lb-ft); drivetrain (RWD, front engine) matches. Real values here are for the standard production car.",
+  "notes": "Real specs are for the standard Evolution II road car; the Forza Edition is not a real build.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W201",
+      "title": "Mercedes-Benz W201",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autobild.de/klassik/artikel/mercedes-190-e-2.5-16-evolution-ii-1990-fahrbericht-5674218.html",
+      "title": "Mercedes 190 E 2.5-16 Evolution II (1990) Fahrbericht",
+      "publisher": "Auto Bild",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

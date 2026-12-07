@@ -1,0 +1,192 @@
+{
+  "id": 657,
+  "name": "TVR Griffith",
+  "year": 2018,
+  "make": "TVR",
+  "model": "Griffith",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "The 2017 revival Griffith (revealed 8 Sept 2017 at the Goodwood Revival, design work by Gordon Murray) never entered series production: Wikipedia says it 'never entered production' and, as of the sources opened, only the 2017 show/prototype car was believed to exist (road-registered for testing and events). Planned: 500 Launch Edition cars at GBP 89,995. The in-game 2018 car is therefore a depiction of a prototype/pre-production design, not a car customers received."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L Cosworth-developed Ford Coyote V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: '5.0 L Cosworth Coyote V8'; Carscoops: Ford 'Coyote' 5.0 L with Cosworth-developed dry-sump system and TVR tuning"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed/target; Carscoops describes customer cars as '500 HP sports cars'. No unit stated; car never in production"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "never entered production; revealed 2017, production was repeatedly delayed"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "never entered production; only the 2017 show car believed built (Carscoops, Wikipedia). 500 Launch Edition cars were planned"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Revealed at the 2017 Goodwood Revival to mark TVR's 70th anniversary, with design work by Gordon Murray.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Planned initial run of 500 Launch Edition cars at GBP 89,995; as of Nov 2021 it had not entered production and EVO (July 2024) questioned whether it ever would.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Carscoops reported the 2017 show car as the only one built, road-registered by TVR for testing and events, while the Ebbw Vale plant lagged behind schedule.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 480 hp V8 RWD: the real car's V8 is correct, but output is not comparable - the only figure found is a claimed ~500 hp for a car that never reached production. Torque, weight, transmission not stated in sources opened.",
+  "notes": "Classified prototype because production never started (Wikipedia). Wikipedia's Griffith article gave no power/torque/weight figures; aspiration, torque, weight, transmission, performance left null. Wikipedia calls this the second-generation Griffith.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith",
+      "title": "TVR Griffith",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2020/01/tvr-griffith-launch-date-uncertain-as-wales-plant-construction-stagnates/",
+      "title": "TVR Griffith Launch Date Uncertain As Wales Plant Construction Stagnates",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

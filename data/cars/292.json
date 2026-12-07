@@ -1,0 +1,238 @@
+{
+  "id": 292,
+  "name": "Honda Civic Type R",
+  "year": 2007,
+  "make": "Honda",
+  "model": "Civic Type R (FN2)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "European/international Civic Type R (FN2), a 3-door hatchback built in Swindon, UK; it shares the eighth-generation Civic base with the Japanese FD2 sedan (the 2008 entry in the game) but has a different chassis and torsion-beam rear axle."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L naturally aspirated DOHC i-VTEC inline-four",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: water-cooled inline 4-cylinder, transverse; evo: 4-cyl."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda: 1,998 cm3; evo: 1998cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo calls it the last naturally aspirated Type R."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda spec sheet: unleaded premium gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not an electrified car; no electric component stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 198,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Honda's 201 PS (x0.9863); evo quotes 198 bhp, i.e. the PS figure."
+    },
+    "power_kw": {
+      "value": 148,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "7800",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 193,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "19.7 kgf-m at 5,600 rpm."
+    },
+    "torque_lbft": {
+      "value": 142,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: 142 lb-ft @ 5600; Honda 193 N-m = 142 lb-ft."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda: FF, 6-speed manual only."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: Type R series is front-engine, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1320,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda Japan (Civic Type R EURO, Japan-import kerb weight): 1,320 kg; evo spec table: 1,267 kg; Wikipedia (Car magazine): 1,320 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 6.8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo spec table (0-60 mph)."
+    },
+    "top_speed_kmh": {
+      "value": 235,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from evo's 146 mph."
+    },
+    "production_years": {
+      "value": "2007-2011",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo title: FN2, 2007-2011."
+    },
+    "units_built": {
+      "value": 29039,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 29,039 Type R FN2 built at Swindon (13,514 UK, 8,378 LHD Europe, 3,510 Japan, 2,285 Australia, rest Africa/Asia)."
+    },
+    "body_style": {
+      "value": "3-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "evo calls it the last naturally aspirated Civic Type R; the next one, the FK2, was turbocharged.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Honda retuned the K20 to drop the VTEC cam change point from 6,000 to 5,400 rpm versus the EP3, trading frenzy for driveability (evo).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia reports 29,039 FN2 Type Rs built at Swindon, 13,514 of them right-hand drive for the UK.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Honda Japan imported it as the 'Civic Type R EURO' from November 2009 (about 2,010 units), alongside the FD2 sedan.",
+      "sources": [
+        2,
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 198 hp / 142 lb-ft equal Honda's 201 PS (198 hp) / 193 N-m (142 lb-ft); FWD matches. Real kerb weight 1,320 kg (Honda Japan) = 2,910 lb, or 1,267 kg (evo) = 2,793 lb, vs in-game 2,965 lb.",
+  "notes": "Game car is identified as the European FN2 hatch (K20Z4, 198 hp) from baseline/wiki. Engine code: Honda Japan's EURO spec sheet says K20A while Wikipedia says K20Z4, so no code is stated in the engine field. Honda Japan's 201 PS / 193 N-m are the Japanese-type-approval net figures for the imported FN2. Honda's Japanese page was read from web.archive.org.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20091108122305/http://www.honda.co.jp/CIVICTYPE-R/EURO/spec/",
+      "title": "Civic Type R EURO - Specification (archived, Japanese)",
+      "publisher": "Honda Japan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic-type-r/15879/used-honda-civic-type-r-fn2-2007-2011-review-and-specs",
+      "title": "Honda Civic Type R (FN2, 2007-2011) review and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R (FD2/FN2 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

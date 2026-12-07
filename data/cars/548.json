@@ -1,0 +1,228 @@
+{
+  "id": 548,
+  "name": "Porsche 911 Carrera S",
+  "year": 2019,
+  "make": "Porsche",
+  "model": "911 Carrera S",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production 992-generation (992.1) 911 Carrera S, the debut 992 model (shown November 2018; 2020 model year in the US). The game labels it 2019. It is not the 991.2 Carrera S, and not the 2025 992.2 Carrera S (480 PS)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L twin-turbo flat-six, direct injection, aluminium crankcase and heads",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "F6 (flat-six / boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche US spec sheet gives 3.0 l and bore/stroke 91.0 x 76.4 mm only; no cc figure on the pages opened for this generation."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from the sourced \"gasoline particulate filter\" (source 0) and the US sheet's \"Premium\" fuel (source 1)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not electrified."
+    },
+    "power_hp": {
+      "value": 443,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US spec sheet: 443 hp at 6,500 rpm. Porsche EU figure 450 PS (source 0) = 444 hp (converted; Wikipedia also gives 444 hp for the 4S)."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 530,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "530 N.m from 2,300 to 5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 390,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US sheet 390 lb-ft at 2,300-5,000 rpm; Wikipedia gives 391 lb-ft (converted)."
+    },
+    "transmission": {
+      "value": "8-speed PDK dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1534,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Curb weight 3,382 lb per Porsche US (coupe); converted to kg here."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche EU figure not read on any page I opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Porsche claim with PDK; 3.3 s with launch control."
+    },
+    "top_speed_kmh": {
+      "value": 308,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Equals 191 mph (US sheet, source 1)."
+    },
+    "production_years": {
+      "value": "992.1 launched November 2018 with the Carrera S/4S; US model year 2020",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "End of the 992.1 run not stated on pages opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Series production; no unit count found."
+    },
+    "body_style": {
+      "value": "coupe (a cabriolet followed in January 2019)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Carrera S and Carrera 4S were the first 992 models, shown at the Los Angeles show in November 2018, and launched exclusively with Porsche's new 8-speed PDK.",
+      "sources": [
+        2,
+        0
+      ]
+    },
+    {
+      "fact": "Power rose 22 kW (30 PS) and torque 30 N.m over the previous Carrera S thanks to larger symmetric turbos, redesigned charge-air cooling and piezo injectors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 992 body is wider than the 991: rear-wheel-drive models now share the wide rear body of the all-wheel-drive cars, and the front is 45 mm wider.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 444 hp / 391 lb-ft / RWD / 8 gears match the real 992.1 Carrera S (443 hp US or 450 PS = 444 hp; 390-391 lb-ft; RWD; 8-speed PDK). In-game weight 3,340 lb is about 42 lb lighter than Porsche US's 3,382 lb curb weight.",
+  "notes": "Variant: 992.1 Carrera S coupe. US figures: 443 hp, 390 lb-ft, 3,382 lb, 0-60 3.5 s; EU: 450 PS, 530 N.m, 308 km/h. Wikipedia says 444 hp. Forza Wiki cites MotorTrend; its page could not be read for figures.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-new-eigth-generation-992-timeless-machine-design-icon-world-premiere-los-angeles-2018-16522.html",
+      "title": "The new Porsche 911: design icon and high-tech sports car (world premiere)",
+      "publisher": "Porsche Newsroom (Porsche AG)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:d5712d5c-b376-41d9-8201-09731162e143/2020_911_Carrera_S_and_911_Carrera_4S_US_specifications.pdf.PDF",
+      "title": "2020 911 Carrera S and 911 Carrera 4S US specifications",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

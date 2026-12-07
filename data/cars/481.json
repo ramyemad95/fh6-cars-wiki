@@ -1,0 +1,218 @@
+{
+  "id": 481,
+  "name": "Nissan GT-R Black Edition (R35)",
+  "year": 2012,
+  "make": "Nissan",
+  "model": "GT-R Black Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The in-game 'Forza Edition' is a pre-tuned Forza creation (in-game RWD, 5-speed, 2,790 hp); the name and build do not exist in reality. Researched here is the real 2012 GT-R Black Edition, a Premium-based trim with Recaro seats, red/black interior and black RAYS wheels."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VR38DETT 3.8 L twin-turbo DOHC V6, hand-assembled",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 'twin-turbo VR38DETT 3.8-liter V6', hand-assembled in Yokohama."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan spec table: 'Cylinders / configuration V6'."
+    },
+    "displacement_cc": {
+      "value": 3799,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 3,799 cc. Nissan states only '3.8 liters'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 'Recommended fuel Premium unleaded' / 93 octane gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 530,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "US spec 530 hp @ 6,400 rpm (Nissan). Conflict: Wikipedia lists 550 PS / 542 hp for 2012-2016 (JDM/global rating); game uses 542."
+    },
+    "power_kw": {
+      "value": 395,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 530 hp (x0.7457); Wikipedia gives 405 kW (550 PS)"
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan US spec table."
+    },
+    "torque_nm": {
+      "value": 607,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "converted from 448 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 448,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "448 lb-ft @ 5,200 rpm in the spec table; the overview says 448 lb-ft from 3,200 to 6,000 rpm. Wikipedia: 463 lb-ft (628 N·m) for 2012-2016."
+    },
+    "transmission": {
+      "value": "6-speed dual-clutch sequential, rear-mounted transaxle (paddle shifters)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: ATTESA E-TS all-wheel drive."
+    },
+    "engine_position": {
+      "value": "front-mid (mid-mounted front engine, rear transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan spec table: 'Mid-mounted front engine / rear transaxle'."
+    },
+    "weight_kg": {
+      "value": 1737,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from 3,829 lb, Nissan US spec table (one weight column covers both Premium and Black Edition; weight distribution 53/47)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan's press kit gives no 0-60 time; no independent test opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "2012 model year (US)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan US 2012 press kit: on sale early 2011 as the 2012 model."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in the sources opened (Wikipedia gives only ~48,000 total for the whole R35 run)."
+    },
+    "body_style": {
+      "value": "2-door 2+2 coupe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: '2-door 2+2 seater coupé'. Nissan press kits say only 'four-passenger cabin'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 2012 the VR38DETT gained 45 hp, to 530 hp from 485 hp.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The Black Edition added Recaro leather seats in red and black, a dark headliner and lightweight black 6-spoke RAYS wheels; US launch price $95,100 vs $89,950 for the Premium.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Large mismatch by design. In-game Forza Edition: 2,790 hp, 2,287 lb-ft, RWD, 5 speeds, 3,979 lb; real 2012 Black Edition: 530 hp (US), 448 lb-ft, AWD, 6-speed dual-clutch, 3,829 lb curb. Only the engine layout (front V6 twin-turbo) matches. The build is a Forza creation.",
+  "notes": "US-market spec chosen: Nissan US rates 530 hp for 2012. Wikipedia's 2012-2016 row gives 405 kW (550 PS; 542 hp), a different (JDM/global) rating, and the game's 542 hp matches that; Wikipedia also gives 463 lb-ft vs Nissan US 448 lb-ft (game 466). Wikipedia dates the Black Edition trim inconsistently (2013-2015 in a table vs 'began in 2012' in text).",
+  "sources": [
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/us-2012-nissan-gt-r-press-kit",
+      "title": "2012 Nissan GT-R press kit",
+      "publisher": "Nissan North America (usa.nissannews.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/release-64e0518310384ed0968ca638a92d22cf-2012-nissan-gt-r-features-more-horsepower-new-black-edition-revised-fascias-and-carbon-fiber-interior-trim",
+      "title": "2012 Nissan GT-R features more horsepower, new Black Edition",
+      "publisher": "Nissan North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "title": "Nissan GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

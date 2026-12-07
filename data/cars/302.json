@@ -1,0 +1,207 @@
+{
+  "id": 302,
+  "name": "Honda Acty",
+  "year": 1994,
+  "make": "Honda",
+  "model": "Acty",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (HA/HH series, 1988-1999) Honda Acty kei microvan/truck, JDM only. Per the Forza Wiki (not a real-world source) the in-game car is the kei truck, not the van; Wikipedia says the second-generation truck is coded HA3 (2WD) / HA4 (4WD) after the March 1990 update, the van/Street HH3/HH4. Jan 1994 brought the squarer headlamp facelift, matching the 1994 model year."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "656 cc E07A SOHC inline-3, carburetted",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Carburetted E07A (fuel injection only added in 1996) is the engine from the March 1990 update until 1996."
+    },
+    "engine_layout": {
+      "value": "I3",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 656,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: carburetted E07A with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: carburetted engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable (no electrification)."
+    },
+    "power_hp": {
+      "value": 37.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 38 PS (x0.9863); Wikipedia gives 38 PS (28 kW) at 5,300 rpm for the carburetted E07A. Fuel-injected 44 PS was only on the Street (Oct 1993) and SDX-Hi (1996)."
+    },
+    "power_kw": {
+      "value": 28,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as stated by Wikipedia for 38 PS"
+    },
+    "power_rpm": {
+      "value": "5300",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 54,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "5.5 kgf-m as stated, 54 N-m given by Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 40,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as stated by Wikipedia"
+    },
+    "transmission": {
+      "value": "4/5-speed manual or 3-speed automatic (automatic not offered on 4WD models after 1990)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [
+        0
+      ],
+      "note": "Both RWD (HA3/HH3) and 4WD (HA4/HH4) were offered; no source says which the game models (game: AWD). Mid-engine, rear-wheel drive / four-wheel drive layout; trucks HA3 (2WD) / HA4 (4WD). Which one the in-game car models is not stated by any real source."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Mid-engine design per Wikipedia."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only a generation-wide range of 670-870 kg; no figure for the in-game variant."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 115 km/h (2WD Street) and 105 km/h (4WD), but for the Street, not specifically the truck; left null."
+    },
+    "production_years": {
+      "value": "May 1988 - May 1999 (generation)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Second generation Acty; E07A introduced March 1990."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Second-gen Acty came as truck, van and commercial van; no real-world source opened says which one the game models (the Forza Wiki, a fan wiki, says truck)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Second-generation Acty kept the mid-engine, rear-or-four-wheel-drive layout, which made it one of the few mid-engine AWD vehicles not built as a supercar.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The HA5 Acty Crawler, with treads on tandem axles replacing the rear wheels, was released in January 1994 and stayed in special-order production until 1999.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1990 update to new kei regulations swapped the 547 cc E05A (34 PS) for the 656 cc E07A (38 PS).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Roughly matches: in-game 37 hp equals the converted 38 PS (37.5 hp) and in-game 40 lb-ft equals Wikipedia's 40 lb-ft. In-game AWD matches the optional 4WD (HA4); the 2WD HA3 was rear-wheel drive. Mid engine matches.",
+  "notes": "Only one source (Wikipedia) was usable: the JDM Exports guide cited by Wikipedia returned only a stub page to curl, so confidence is single_source. Truck vs van is not settled by any real-world source; Forza Wiki says kei truck.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Acty",
+      "title": "Honda Acty (Second generation section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,227 @@
+{
+  "id": 71,
+  "name": "BMW M5 CS",
+  "year": 2022,
+  "make": "BMW",
+  "model": "M5 CS (F90)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "F90-generation M5 CS, a limited-run special edition above the M5 Competition; BMW calls it the most powerful and quickest production BMW. US 2022 model year only; market launch spring 2021. BMW gives no unit count."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4-litre twin-turbo V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Two turbochargers per BMW US; engine code not stated on the BMW pages opened."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 4395,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "4,395 cm3 per BMW US"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in the BMW CS pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid system mentioned in sources."
+    },
+    "power_hp": {
+      "value": 627,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "SAE-style US rating: BMW US states 627 hp at 6,000 rpm, 10 hp more than the M5 Competition. BMW global states 467 kW/635 hp (metric hp = PS); not converted because BMW US gives a separate US rating."
+    },
+    "power_kw": {
+      "value": 467,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW global: 467 kW/635 hp"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 750,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 553 lb-ft (BMW US gives lb-ft only)"
+    },
+    "torque_lbft": {
+      "value": 553,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "1,800-5,950 rpm"
+    },
+    "transmission": {
+      "value": "8-speed M Steptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "M xDrive, rear-biased, with 2WD mode (global)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: front-engine, all-wheel-drive layout (F90 M5)"
+    },
+    "weight_kg": {
+      "value": 1866,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb; converted from BMW US 4,114 lb; Wikipedia gives 1,866 kg. BMW US: 230 lb lighter than M5 Competition (global: some 70 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim"
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim (BMW US)"
+    },
+    "top_speed_kmh": {
+      "value": 305,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim: electronically governed 305 km/h (189 mph) global; BMW US says 190 mph with M Driver's Package"
+    },
+    "production_years": {
+      "value": "2021-2022",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "US 2022 model year only; Wikipedia: entered production March 2021"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "BMW describes it as limited-run but gives no unit count in the pages opened."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "BMW US calls it the quickest and most powerful BMW production vehicle ever.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Headrests are imprinted with a map of the Nurburgring Nordschleife, part of the car's development; Gold Bronze grille surround, badging and 20-inch forged wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Carbon ceramic brakes (with red calipers, a first for BMW) are standard and save 51 lb versus the standard M Compound brakes; US price $142,000 plus $995 destination.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 626 hp is within 1 hp of BMW US's 627 hp (BMW global: 635 PS/467 kW, so the game follows the US rating). In-game 553 lb-ft, AWD, 8 gears and front engine match. In-game 4,023 lb is 91 lb below BMW US's 4,114 lb curb weight.",
+  "notes": "Market matched: US (hp, lb-ft, curb weight). Europe 635 PS/750 Nm not tested against game. Wheel hp not recorded. BMW global 0-200 km/h 10.3 s. Weight for global: 70 kg lighter than M5 Competition (not an absolute figure).",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-m5-cs",
+      "title": "The new BMW M5 CS (US/Americas newsroom)",
+      "publisher": "BMW Group Newsroom Americas",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/the-new-bmw-m5-cs",
+      "title": "The new BMW M5 CS (global newsroom)",
+      "publisher": "BMW Group PressClub Global",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5 (Wikipedia, wikitext via API, sections E39/E60/F10/F90)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

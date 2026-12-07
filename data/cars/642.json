@@ -1,0 +1,233 @@
+{
+  "id": 642,
+  "name": "Toyota Celica GT-Four ST205",
+  "year": 1994,
+  "make": "Toyota",
+  "model": "Celica GT-Four ST205",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real sixth-generation (T200) Celica GT-Four built as a WRC Group A homologation special (about 2,500 road cars). In-game 255 hp equals the Japan-market 255 PS figure, so Japan spec is used here."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3S-GTE 2.0 L turbocharged DOHC inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "road-car pages open give only '2.0 L'; an exact cc figure was not found for this model"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric drive)"
+    },
+    "power_hp": {
+      "value": 252,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Japan-market ST205: 255 PS (188 kW; 252 hp) per Wikipedia GT-Four; Celica article 187 kW (251 hp); evo 251 bhp. Converted from PS. Export spec: 242 PS (178 kW; 239 hp)"
+    },
+    "power_kw": {
+      "value": 188,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Japan-market; Celica article says 187 kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": 224,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo spec box '224lb ft @ 4000rpm' (not explicitly labelled by market; sits with the 239 bhp European-spec figure)"
+    },
+    "transmission": {
+      "value": "5-speed manual (E154F)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (Front-engine, four-wheel drive, All-Trac GT-Four)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'Front-engine, four-wheel-drive layout'; downgraded from verified: sources are wiki/database only"
+    },
+    "weight_kg": {
+      "value": 1390,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb; evo spec box 1390 kg not explicitly tied to market"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "February 1994 - June 1999",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Japan launch Feb 1994; Europe from May 1994 per Celica article"
+    },
+    "units_built": {
+      "value": 2500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "homologation run of about 2,500 cars; ~2,100 stayed in Japan, ~300 Europe, 77 Australia, 5 New Zealand (Wikipedia)"
+    },
+    "body_style": {
+      "value": "liftback",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The ST205 was the most powerful Celica produced to date: 255 PS in Japan, 242 PS export.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Only about 2,500 were built to homologate the car for Group A rallying; only about 300 came to Europe.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Toyota was banned from the WRC for a year after the 1995 turbo-restrictor cheating scandal on this car.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 255 hp matches the Japan-market 255 PS figure (real mechanical hp is ~252). Game 224 lb-ft matches the evo spec-box torque. Game weight 3,175 lb (~1,440 kg) is ~50 kg above the 1,390 kg curb figure. AWD and 5-speed match.",
+  "notes": "Wikipedia and evo give the ST205 curb weight/torque without market labels. Toyota UK media pages opened covered the rally car or 1994 Celica generally, not the GT-Four road spec. Hook messages suggesting insane-search were ignored.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Celica_GT-Four",
+      "title": "Toyota Celica GT-Four",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Celica",
+      "title": "Toyota Celica",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://evo.co.uk/toyota/207643/toyota-celica-gt-four-1988-1999-review-the-forgotten-group-a-rally-icon",
+      "title": "Toyota Celica GT-Four (1988-1999) review: the forgotten Group A rally icon",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/toyota/1970-2006-toyota-celica-history-ar16094.html",
+      "title": "Toyota Celica history",
+      "publisher": "TopSpeed",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

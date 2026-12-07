@@ -1,0 +1,230 @@
+{
+  "id": 224,
+  "name": "Ford #25 'Brocky' Ultra4 Bronco RTR",
+  "year": 2017,
+  "make": "Ford",
+  "model": "#25 'Brocky' Ultra4 Bronco RTR",
+  "classification": {
+    "kind": "one_off",
+    "is_real": true,
+    "real_world_note": "'Brocky' is a one-of-a-kind Ultra4 4500-class IFS tube-chassis race buggy built by Jimmy's 4x4 (Cortez, Colorado) for Formula Drift champion Vaughn Gittin Jr., with a first-generation Ford Bronco-style body and a Ford Performance Z427 crate engine. It is not a production Bronco. Built late 2016 for the Feb 2017 King of the Hammers."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ford Performance Z427 427 cu in naturally aspirated small-block V8 crate engine",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Speedhunters: 'Z427 crate motor straight out of the Ford Performance catalog'; DrivingLine: '600 horsepower Ford Performance 427 engine' / '427ci Ford Performance'."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters: 'naturally aspirated 427 cubic inch V8'."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 6997,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 427 cubic inches (both sources give cubic inches only)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters: 'naturally aspirated 427 cubic inch V8'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Speedhunters: 'approximately 600 horsepower'; DrivingLine: '600 horsepower'. Engine output as quoted for the crate engine/build, not dyno-measured."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 814,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 600 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 600,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters: 'approximately ... 600 pound feet of torque'."
+    },
+    "transmission": {
+      "value": "ATI Performance Products heavy-duty TH400 (Turbo 400) automatic, with Advance Adapters Atlas transfer case",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Speedhunters: 'heavy-duty TH400 transmission from ATI'; DrivingLine quick specs: 'ATI Turbo400', transfer case 'Advance Adapters Atlas'."
+    },
+    "drivetrain": {
+      "value": "4WD",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from the DrivingLine spec list: a transfer case plus Spidertrax housings with GearWorks 3rd members (and Speedhunters: differentials at both ends)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters: 'packing Blue Oval power under its hood' (Bronco-style bodywork)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight published in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "Built late 2016; raced from the 2017 King of the Hammers",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Speedhunters article dated Dec 2016 for the upcoming Feb 2017 KOH; DrivingLine Jan 2017."
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "DrivingLine: 'one-of-a-kind buggy dubbed Brocky'."
+    },
+    "body_style": {
+      "value": "Ultra4 4500-class IFS tube-chassis race buggy with first-generation Bronco-style body",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jimmy's 4x4 IFS 4500 chassis; body styled like an Early Bronco."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by Jimmy's 4x4 in Cortez, Colorado, on one of its hand-built IFS-4500 chassis, with the body styled on the legendary first-generation Ford Bronco.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Built for Vaughn Gittin Jr.'s entry in the Ultra4 4500 class at the Feb 2017 King of the Hammers, after he finished a 4800 Legends class race in just under seven hours the previous year.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Class rules require mechanical steering, 2.0-2.5 in shocks and 37-inch tires; Brocky runs 37x12.50R-17 Nitto Trail Grappler tires on 17-inch Ansen bead-lock wheels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Gittin took a podium finish with it at the 2017 Ultra4 Nationals before showing it at SEMA, muddy, in the Center Line Wheels booth.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on engine and power: 600 hp, 7.0 L (427 ci) naturally aspirated V8, front engine, 4WD (in-game AWD). Torque is a mismatch: in-game 558 lb-ft vs about 600 lb-ft quoted by Speedhunters. Weight (4,500 lb in-game) and 0-60 not sourced.",
+  "notes": "The Forza fan wiki says Brocky was built for the Ultra4 '4800' class; Speedhunters and DrivingLine both say the 4500 class (4800 was the class of his 2016 Legends buggy per DrivingLine). Later Brocky was reportedly run in a different class with a larger engine (a search-result snippet, not opened); those figures are not used. Speedhunters archive copy used because the original site is archived.",
+  "sources": [
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2016/12/meet-brocky-vaughn-gittin-jr-s-latest-toy/",
+      "title": "Meet Brocky, Vaughn Gittin Jr.'s Latest Toy",
+      "publisher": "Speedhunters (archive copy)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.drivingline.com/articles/vaughn-gittin-jr-and-brocky-the-bronco-take-on-koh-2017/",
+      "title": "Vaughn Gittin Jr. and Brocky the Bronco Take on KOH 2017",
+      "publisher": "DrivingLine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.drivingline.com/articles/the-baddest-bronco-at-the-sema-show",
+      "title": "The Baddest Bronco at the SEMA Show",
+      "publisher": "DrivingLine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

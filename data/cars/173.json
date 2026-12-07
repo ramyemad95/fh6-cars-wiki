@@ -1,0 +1,270 @@
+{
+  "id": 173,
+  "name": "Ferrari F8 Tributo",
+  "year": 2019,
+  "make": "Ferrari",
+  "model": "F8 Tributo",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Regular production successor to the 488 GTB (coupe, not the F8 Spider). Uses the 488 Pista's engine output; not the 488 Pista (id 172)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.9 L twin-turbo 90-degree V8 (F154 CG)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Code F154 CG from Wikipedia; Wards: twin-turbocharged 90-degree V8; C/D: same 3.9-liter twin-turbo V8 as the 488 GTB."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened give '3.9 liters' only (C/D, Wards); no cc figure stated."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wards: 'gasoline' V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: petrol engine, no electric drive"
+    },
+    "power_hp": {
+      "value": 710,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 720 CV (x0.9863 = 710.2); Ferrari page: 'V8 Turbo Engine 720 cv'; C/D, Wards and Wikipedia give 710 hp directly."
+    },
+    "power_kw": {
+      "value": 530,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 720 PS (530 kW; 710 hp)."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 770,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wards 770 Nm; Wikipedia 770 N·m at 3250 rpm."
+    },
+    "torque_lbft": {
+      "value": 568,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "at 3250 rpm (C/D, Wards, Wikipedia)."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wards: 7-speed dual-clutch; Wikipedia: Magna 7DCL750. C/D: 'expect a seven-speed' (pre-launch)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "C/D: 'of course, rear-wheel drive'; Wards RWD; Wikipedia rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid (rear-mid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Ferrari: 'mid-rear-engined' berlinetta."
+    },
+    "weight_kg": {
+      "value": 1331,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "dry, claimed, only with Ferrari's lightweight options (2,932 lb = 1,331 kg per Wards). Wikipedia lists 1,435 kg curb (3,164 lb). No tested kerb weight opened."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "claimed (Wards; Wikipedia 2.9 s). 0-200 km/h: Wards 7.8 s vs Wikipedia 7.6 s for the Tributo."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened; 0-100 km/h given instead."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "claimed; Wards gives 211 mph, Wikipedia 340 km/h (211 mph)."
+    },
+    "production_years": {
+      "value": "2019-2023",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Wikipedia infobox 2019-2023; Ultimatecarpage lists the F8 Tributo as 2019-2023 (database, not independent of Wikipedia for this rule)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (two-seater)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Ferrari: 'two-seater berlinetta'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari presents it as a homage to 'the most powerful V8 in Ferrari history', the 720 CV engine also used in the 488 Pista.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Output rose 49 hp over the 488 GTB (661 to 710 hp); same engine as the 488 Pista that capped the 488 run.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The S-Duct borrowed from the 488 Pista alone raises downforce 15% over the 488 GTB; the Lexan rear window is louvered like the F40's.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Public debut at the Geneva show in March 2019; it replaced the 488 GTB and was followed by the Ferrari 296 (Wikipedia).",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match (in-game 711 hp / 567 lb-ft vs real 710 hp / 568 lb-ft); mid engine, RWD, 7-speed DCT match. Weight mismatch: in-game 3,232 lb (1,466 kg) matches none of the opened figures (dry 1,331 kg claimed, 1,435 kg Wikipedia curb). In-game top speed 230.7 mph is far above Ferrari's 340 km/h (211 mph).",
+  "notes": "F8 Tributo coupe only. Ferrari page read from its web.archive.org copy (the Technical Details tab did not load, only '720 cv' shown); C/D via curl; Wikipedia and Wards via WebFetch (Wards article has a garbled 'Nm' top speed unit). Wheel hp not used.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://www.ferrari.com/en-US/auto/f8-tributo",
+      "title": "Ferrari F8 Tributo - A Celebration of Excellence (archived ferrari.com model page)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a26571313/ferrari-f8-tributo-photos-info/",
+      "title": "The 2020 Ferrari F8 Tributo Takes the Mid-Engined Sports Car Back to Its Roots",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.wardsauto.com/news/archive-wards-ferrari-introduces-710-hp-f8-tributo/793052/",
+      "title": "Ferrari Introduces 710-hp F8 Tributo",
+      "publisher": "WardsAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F8_Tributo",
+      "title": "Ferrari F8 Tributo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/6118/Ferrari-488-GTB.html",
+      "title": "2015 Ferrari 488 GTB Specifications (lists the F8 Tributo as successor, years 2019-2023)",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

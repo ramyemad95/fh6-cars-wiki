@@ -1,0 +1,242 @@
+{
+  "id": 218,
+  "name": "Ford #2069 Ford Performance Bronco R",
+  "year": 2020,
+  "make": "Ford",
+  "model": "#2069 Ford Performance Bronco R",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "One-off race prototype built by Ford Performance with Geiser Bros Design and Baja champion Cameron Steele, as a testbed for the then-upcoming production Bronco (T6 architecture). It was unveiled in November 2019 as a tribute to Rod Hall's 1969 Baja 1000 overall win and raced the 2019 (did not finish) and 2020 (Class 2, finished) Baja 1000. The '#2069' number is the game's name for the truck."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Ford 2.7 L twin-turbo EcoBoost V6, described by Ford as 'fully stock'",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "note": "Ford release (via conceptcarz): 'fully stock Ford 2.7-liter EcoBoost'; Ford quote (MotorWeek, Top Gear): 'twin turbos of the EcoBoost engine'. The 'V6' layout is stated only by evo (Nov 2019, when it was not yet sure of the displacement), hence single_source."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "evo (Nov 2019): 'twin-turbocharged EcoBoost V6 petrol engine'; Jalopnik also says it looked like an EcoBoost V6 (not opened as a cited source here)."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "From evo's 'EcoBoost V6'."
+    },
+    "displacement_cc": {
+      "value": 2700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Nominal, converted from '2.7-liter' (Ford release, The Drive, SlashGear); exact cc not given."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Ford quote reprinted by MotorWeek and Top Gear: 'the twin turbos of the EcoBoost engine'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "evo: 'twin-turbocharged EcoBoost V6 petrol engine'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No horsepower figure for the race prototype in any source opened; Ford only says the engine is a 'fully stock' 2.7 L EcoBoost."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "transmission": {
+      "value": "Ford 10-speed SelectShift automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Ford release (via conceptcarz); SlashGear says the same."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (the sources describe the transmission but not the driven wheels)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight published in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "Built 2019; raced 2019 and 2020 Baja 1000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford announced it Nov 2019 for that year's race; finished the 2020 race."
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Top Gear calls it 'the Bronco R one-off'. Not stated by Ford in the sources opened."
+    },
+    "body_style": {
+      "value": "Open-cockpit race prototype with exposed roll cage and lightweight composite body",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Top Gear: 'lightweight composite body and cut-roof design'; MotorWeek (Ford quote): 'roll cage on a production-style frame, and a five-piece lightweight body'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built as a tribute to Rod Hall and Larry Minor's overall win at the 1969 Baja 1000, a victory MotorWeek (quoting Ford) says no other 4x4 has replicated.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Top Gear reports it was conceived, sketched and built in just six months by Ford Performance, Geiser Bros Design and Baja champion Cameron Steele, with long-travel Fox suspension and Recaro shell seats.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "In 2019 it did not finish the Baja 1000 after a mechanical failure about 580 miles in (The Drive).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "In 2020 it finished the 53rd SCORE Baja 1000 in Class 2 in just over 32 hours, driven by Cameron Steele, Shelby Hall and co-drivers; Ford says it ran a fully stock 2.7 L EcoBoost and 10-speed automatic and served as a test bed for the production Bronco's 'Baja Mode'.",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "No real horsepower or torque is published for the Bronco R, so the in-game 325 hp / 400 lb-ft cannot be checked. Matches: 2.7 L twin-turbo V6 (V6 per evo) and a 10-speed automatic. Not verifiable: AWD drivetrain, 6,500 lb weight and 49% front weight (no source found).",
+  "notes": "Class 2 at SCORE is for unlimited open-wheel vehicles with turbo engines up to 3.6 L (Jalopnik, not cited). The Ford release was read via conceptcarz.com, which reprints Ford's 23 Nov 2020 news release; the MotorWeek page reprints Ford's Nov 2019 quote. WebFetch/autoblog/cars.com were blocked and not used. A Forza fan-wiki line claims the Bronco R is 'based on the Ranger T6 Rally Raid'; no real source opened says so (Top Gear says only that it shares the T6 architecture with the Ranger).",
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/a39696/ford-bronco-r-prototype-finishes-2020-baja-1000.aspx",
+      "title": "Ford Bronco R Prototype Finishes 2020 Baja 1000 (Ford news release, 23 Nov 2020)",
+      "publisher": "Ford Motor Company (release reposted on conceptcarz.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://motorweek.org/this_just_in/ford-debuts-bronco-r-race-prototype",
+      "title": "Ford Debuts Bronco R Race Prototype",
+      "publisher": "MotorWeek (reprinting Ford's Nov 2019 announcement)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/37748/the-ford-bronco-r-is-back-trying-to-win-the-baja-1000-right-now",
+      "title": "The Ford Bronco R Is Back Trying to Win the Baja 1000 Right Now",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/ford-bronco-r-conquers-the-2020-baja-1000-23648473",
+      "title": "Ford Bronco R Conquers The 2020 Baja 1000",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/motorsport/behold-ford-bronco-r-race-prototype",
+      "title": "Behold, the Ford Bronco R race prototype",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/201926/ford-bronco-r-prototype-to-enter-the-baja-1000",
+      "title": "Ford Bronco R prototype to enter the Baja 1000",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,206 @@
+{
+  "id": 653,
+  "name": "Toyota Corolla SR5",
+  "year": 1974,
+  "make": "Toyota",
+  "model": "Corolla SR5",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real US-market SR-5 coupe (TE27 chassis) of the second-generation Corolla; the Japanese-market equivalent is the Corolla Levin."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L (1,588 cc) inline-4, 8-valve OHV, carburetted",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists the 2T-C as the US 1.6 L engine but does not explicitly tie it to the SR-5 in the text read"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1588,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from '8-valve OHV, carb' with no forced induction"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "follows from carburettor"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 88,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "SAE net at 6,000 rpm (gross 102 hp)"
+    },
+    "power_kw": {
+      "value": 66,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "net"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "S-5 and SR-5 five-speed coupes introduced in 1972"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The SR-5 and S-5 five-speed coupes were introduced for the US in 1972.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1974 an SR-5 was entered by Car and Driver magazine's team in SCCA competition.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 88 hp matches the 88 hp SAE net figure on Wikipedia. Torque (91 lb-ft in-game), weight and drivetrain could not be checked against a source.",
+  "notes": "Only Wikipedia gave the engine/power figures (single source); a second source for the SR-5 specifically was not found. Torque, weight and 0-60 left null. curbsideclassic.com and Hagerty returned 403. The Toyota global page covers the Japanese Corolla coupe (T 1.4 L / K 1.2 L), not the 1.6 L.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_(E20)",
+      "title": "Toyota Corolla (E20)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003288/index.html",
+      "title": "Corolla Coupe, 2nd generation (vehicle lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Toyota_Corolla_SR5",
+      "title": "Toyota Corolla SR5",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,245 @@
+{
+  "id": 49,
+  "name": "Audi RS 7 Sportback",
+  "year": 2013,
+  "make": "Audi",
+  "model": "RS 7 Sportback",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (C7, 4G8) RS 7 Sportback, 2013 model; not the later C8 or the RS 7 performance."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 TFSI twin-turbo V8 (two twin-scroll turbochargers) with cylinder on demand",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3993,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes the 4.0 TFSI as a gasoline-direct-injection (TFSI) V8"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric component (2013 car, not a mild hybrid)"
+    },
+    "power_hp": {
+      "value": 552,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 560 PS (412 kW); Audi's English release writes '560 hp' for the PS figure. Car and Driver (US) quotes 553 hp."
+    },
+    "power_kw": {
+      "value": 412,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5700-6700",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "C&D: 553 hp at 5700 rpm"
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi 516.29 lb-ft, 1750-5500 rpm"
+    },
+    "transmission": {
+      "value": "8-speed tiptronic (ZF torque-converter automatic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "quattro, 60/40 rear/front standard split"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D: front-engine"
+    },
+    "weight_kg": {
+      "value": 2041,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from C/D estimated curb weight 4,500 lb ('4500-ish')"
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D estimate, not a test result; Audi claimed 'just under four seconds'"
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "governed; 280 km/h with Dynamic package, 305 km/h with Dynamic plus"
+    },
+    "production_years": {
+      "value": "2013-2019",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia heading for the first-generation RS 7 (includes 2015 RS 7 performance and facelift)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "body_style": {
+      "value": "5-door liftback (Sportback)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D lists '5-door wagon'; Audi calls it a five-door coupé"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Debuted at the 2013 North American International Auto Show in Detroit.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Cylinder on demand shuts down cylinders 2, 3, 5 and 8 at low to medium load, running as a four-cylinder; Audi says it cuts NEDC fuel use roughly 5 percent.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Optional Dynamic plus package lifts the top speed limiter to 305 km/h; Car and Driver notes the engine is shared with the S7 (420 hp) and the not-for-US RS 6 Avant.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Engineered by quattro GmbH in Neckarsulm, Germany.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 552 hp matches the 560 PS (= 552 hp) figure; AWD, front V8 match. In-game 553 lb-ft does NOT match: real torque is 516 lb-ft / 700 Nm (553 is Car and Driver's US hp figure, likely swapped). In-game weight 4,310 lb (1,955 kg) is lighter than C&D's ~4,500 lb estimate.",
+  "notes": "Audi press release read via a web.archive.org copy. Audi's English text uses 'hp' for PS values.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20130331014708/https://www.audi-mediaservices.com/publish/ms/content/en/public/pressemitteilungen/2013/01/14/dynamics_at_their.standard.gid-oeffentlichkeit.html",
+      "title": "Dynamics at their most beautiful - the Audi RS 7 Sportback (14 Jan 2013), archived copy",
+      "publisher": "Audi MediaServices",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://www.caranddriver.com/reviews/2014-audi-rs7-sportback-first-drive-review",
+      "title": "2014 Audi RS7 Sportback First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A7",
+      "title": "Audi A7 (wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

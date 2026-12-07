@@ -1,0 +1,242 @@
+{
+  "id": 326,
+  "name": "Jaguar Sport XJR-15",
+  "year": 1991,
+  "make": "Jaguar",
+  "model": "Sport XJR-15",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Road-going version of the XJR-9 Group C car, built by JaguarSport (Jaguar/TWR joint venture) at Bloxham in 1990-92; sold as racers for the 1991 Jaguar Intercontinental Challenge and also registrable for the road in the UK."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L naturally aspirated 60-degree V12 (24-valve)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V12"
+    },
+    "displacement_cc": {
+      "value": 5993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 5,993 cc (6.0 L)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not named in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric assistance; not applicable"
+    },
+    "power_hp": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia also gives 456 PS (336 kW); RM calls it 450 bhp"
+    },
+    "power_kw": {
+      "value": 336,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6250",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 569,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 420,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "TWR manual transaxle: 6-speed unsynchronised standard, 5-speed synchromesh optional",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: unsynchronised 6-speed standard, 5-speed optional; RM mo22 says road car had 5-speed; RM lf22 says 6-speed straight-cut"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM mo22: power goes to the rear wheels"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources (Wikipedia says only that the engine is a stressed member of the rear frame)"
+    },
+    "weight_kg": {
+      "value": 1050,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "unspecified weight; Wikipedia 1,050 kg (2,315 lb) and RM mo22 2,315 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia text says 3.9 s but its spec table says 3.2 s; RM lf22 says 'under four seconds'"
+    },
+    "top_speed_kmh": {
+      "value": 307,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 191 mph, 'gearing limited' (Wikipedia); RM lots claim 215 mph (about 346 km/h)"
+    },
+    "production_years": {
+      "value": "1990-1992",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "units_built": {
+      "value": 53,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 50 planned, 53 chassis made; RM: 50 production examples, only 27 in road-going specification"
+    },
+    "body_style": {
+      "value": "2-seat carbon-fibre/Kevlar sports coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: two-seater; carbon fibre and Kevlar composite chassis/body"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia calls it the first road car built entirely from carbon fibre and Kevlar composites, before the McLaren F1 used similar methods in 1992; its body was styled by Peter Stevens, later co-designer of the McLaren F1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Sixteen cars raced in each of three 1991 Jaguar Intercontinental Challenge rounds (Monaco, Silverstone, Spa); Armin Hahne won the Spa finale and a US$1 million prize.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan's R390 GT1 used the middle section of the XJR-15's tub (cockpit and greenhouse); four R390s finished in the top 10 at Le Mans in 1998.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its chassis was mechanically based on the Le Mans-winning XJR-9 designed by Tony Southgate.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 450 hp and 420 lb-ft match Wikipedia; 6.0 L NA V12 and RWD match; 2,315 lb weight matches. Game says 5 gears (matches the optional/road 5-speed per RM; Wikipedia says 6-speed standard). In-game 0-60 3.75 s is between Wikipedia's 3.2 s and 3.9 s; in-game 207.7 mph is above Wikipedia's 191 mph gear-limited figure, but below RM's 215 mph.",
+  "notes": "XJR-15 LM (Wikipedia): later 7.0 L V12 variant with 700 hp+, at least five built for a Japanese customer; not the car in the game. Source conflicts are listed per field.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJR-15",
+      "title": "Jaguar XJR-15",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo22/lots/r0126-1991-jaguar-xjr15/",
+      "title": "1991 Jaguar XJR-15 (Monterey 2022, chassis 018)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0030-1991-jaguar-xjr15/",
+      "title": "1991 Jaguar XJR-15 (London 2022, chassis 035)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

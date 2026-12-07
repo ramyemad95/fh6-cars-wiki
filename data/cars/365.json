@@ -1,0 +1,249 @@
+{
+  "id": 365,
+  "name": "Lamborghini Murciélago LP 670-4 SV",
+  "year": 2010,
+  "make": "Lamborghini",
+  "model": "Murciélago LP 670-4 SuperVeloce",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The final, most track-oriented Murciélago, unveiled at the 2009 Geneva Motor Show; the SV name had been used before on the Miura SV and Diablo SV (Wikipedia). Production ended in November 2010 with the Murciélago line (Wikipedia). Build count is disputed (see units_built)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L (6,496 cc) V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 6496,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states aspiration for the SV (Wikipedia calls only the first-generation 6.2 L engine 'naturally aspirated')."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states fuel type explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid; no electrification mentioned in any source."
+    },
+    "power_hp": {
+      "value": 661,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "evo: 661 bhp @ 8,000 rpm; Wikipedia: 670 PS (493 kW; 661 hp). 670 PS x 0.9863 = 661 hp, so bhp here equals converted PS. Lamborghini's own page says only '30 CV more powerful'."
+    },
+    "power_kw": {
+      "value": 493,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 670 PS (493 kW)."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 660,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 660 N·m at 6,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 487,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "@ 6,500 rpm (evo, Wikipedia)."
+    },
+    "transmission": {
+      "value": "6-speed e-gear automated manual (standard); 6-speed manual optional",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (rear-biased split)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "evo: four-wheel drive with rear-biased torque split; SC Nostalgia: permanent AWD via viscous traction."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'all-wheel drive, mid-engine sports car'."
+    },
+    "weight_kg": {
+      "value": 1565,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "evo labels it kerb weight (and 429 bhp/tonne); SC Nostalgia gives 1565 kg without saying dry or kerb. Lamborghini says 100 kg lighter than the LP 640."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: 0-100 km/h in 3.2 s (claimed); evo: 0-62 mph 3.2 s claimed."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: Road & Track measured 3.1 s (Car and Driver estimated 3.0 s); Wikipedia page not backed by an opened primary copy of the R&T test."
+    },
+    "top_speed_kmh": {
+      "value": 342,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Lamborghini: 342 km/h (with optional smaller spoiler); evo/SC Nostalgia: 212 mph ducktail, 209 mph (337 km/h) with the larger AeroPack wing."
+    },
+    "production_years": {
+      "value": "2009-2010",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree: evo 'fewer than 300 thought to exist'; SC Nostalgia 186 built (350 planned); Wikipedia: 350 planned, 268 found by an owner registry as of 2025. No manufacturer count found."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; the Murciélago SV was sold only as a coupé per sources opened (no SV roadster mentioned)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the last Murciélago variant, powered by the largest and final evolution of Lamborghini's original V12; the Murciélago line ended on 5 November 2010 after 4,099 cars, to be replaced by the Aventador.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Lamborghini cut 100 kg from the car with carbon fibre inside and out, and gave the V12 30 CV more than the LP 640.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Planned for 350 cars, but the run was cut short because the factory needed the room for the Aventador line (Wikipedia, citing an owner registry that has found 268 cars).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The Murciélago LP 670 R-SV race car was developed by Reiter Engineering for the FIA GT1 World Championship and unveiled at the 2010 24 Hours of Spa weekend.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 661 hp and 487 lb-ft match the real figures (670 PS / 661 hp, 487 lb-ft) exactly; 6.5 L V12, mid engine, AWD and 6 gears also match. In-game weight 3,794 lb (about 1,721 kg) is heavier than the real 1,565 kg (about 3,450 lb). In-game top speed 212.8 mph matches the claimed 212 mph.",
+  "notes": "Lamborghini's own page gives 0-100 km/h 3.2 s, top speed 342 km/h, -100 kg and +30 CV but no total power or torque; those come from evo and Wikipedia. A 10-unit China Limited Edition exists (Wikipedia) and is not what the game models.",
+  "sources": [
+    {
+      "url": "https://lamborghini.com/en-en/history/murcielago-lp-670-superveloce",
+      "title": "Murciélago LP 670-4 SuperVeloce",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/lamborghini/murcielago/6726/lamborghini-murcielago-sv-2009-2010-review-lambos-original-v12-went-out",
+      "title": "Lamborghini Murciélago SV (2009-2010) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Murci%C3%A9lago",
+      "title": "Lamborghini Murciélago",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lamborghini-murcielago-lp670-4-sv",
+      "title": "Lamborghini Murcielago LP670-4 SV",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

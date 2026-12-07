@@ -1,0 +1,215 @@
+{
+  "id": 602,
+  "name": "Subaru WRX STI ARX Supercar",
+  "year": 2018,
+  "make": "Subaru",
+  "model": "WRX STI ARX Supercar",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Subaru Rally Team USA rallycross Supercar (DirtFish designation VT18x) for the 2018 Americas Rallycross Championship, built on the WRX STI. The 2018 car is specced here; later seasons used different rules."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Horizontally opposed turbocharged and intercooled 4-cylinder; Garrett Motorsport turbo with ARX-mandated 45 mm restrictor; Cosworth Pectel ECU",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_layout": {
+      "value": "boxer (horizontally opposed) 4-cylinder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DirtFish: \"Horizontally Opposed 4-cylinder\"; The Drive: boxer four-cylinder"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Displacement not stated on DirtFish or The Drive pages."
+    },
+    "aspiration": {
+      "value": "turbocharged (Garrett, 45 mm ARX restrictor)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DirtFish: \"Approx. 600 bhp\"; The Drive: \"600 horsepower\". bhp taken as equal to hp. Approximate and restrictor-dependent."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "torque_nm": {
+      "value": 922,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 680 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 680,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "DirtFish: \"Approx. ... 680 lb-ft torque\""
+    },
+    "transmission": {
+      "value": "SADEV 6-speed sequential dog-engagement gearbox",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Drive: all-wheel drive; DirtFish lists SADEV front and rear differentials plus driveshafts and a propshaft"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "DirtFish gives only the regulated minimum of 1,325 kg with driver (not a measured car weight); left null."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "production_years": {
+      "value": "2018 season (Americas Rallycross Championship inaugural season)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Team race car; three cars were to be fielded per The Drive but build count not stated."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by Subaru Rally Team USA for the inaugural 2018 Americas Rallycross Championship; drivers named were Chris Atkinson, Patrik Sandell and David Higgins.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Power is held by an ARX-mandated 45 mm turbo restrictor; DirtFish lists a regulated minimum weight of 1,325 kg with driver.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Americas Rallycross Championship began in 2018, replacing Global RallyCross; Subaru Motorsports USA won the ARX Teams Championship in 2019, its first rallycross championship.",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power roughly matches: in-game 600 hp vs about 600 hp (restrictor-dependent). Torque mismatch: in-game 479 lb-ft vs 680 lb-ft per DirtFish. Weight: in-game 2,820 lb (1,279 kg) vs regulated minimum 1,325 kg with driver (not comparable). In-game 2.0 L matches the 2-liter in the Forza description but no real source opened states displacement. Drivetrain: real car AWD; fan-wiki conversions list RWD swap but that is not a real-world source, so check the in-game drivetrain separately.",
+  "notes": "Spec sheet comes from DirtFish, a rally media site; no Subaru primary spec sheet was found. A later Subaru motorsports page lists the 2021 VT21x at 320 bhp/380 lb-ft under different rules; these figures were not used for the 2018 car.",
+  "sources": [
+    {
+      "url": "https://dirtfish.com/tech/2018-subaru-wrx-sti-arx-supercar-vt18x-specs/",
+      "title": "2018 Subaru WRX STI ARX Supercar (VT18x) Specs",
+      "publisher": "DirtFish",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/accelerator/21078/subaru-enters-600-horsepower-wrx-sti-in-americas-rallycross-championship",
+      "title": "Subaru Enters 600 Horsepower WRX STi in Americas Rallycross Championship",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Motorsports_USA",
+      "title": "Subaru Motorsports USA",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2018_Americas_Rallycross_Championship",
+      "title": "2018 Americas Rallycross Championship",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

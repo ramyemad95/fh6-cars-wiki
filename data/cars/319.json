@@ -1,0 +1,233 @@
+{
+  "id": 319,
+  "name": "Hyundai i20 N",
+  "year": 2021,
+  "make": "Hyundai",
+  "model": "i20 N",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: Hyundai N's hot-hatch version of the third-generation i20 (BC3), revealed in October 2020 for Europe."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L turbocharged GDi (Smartstream G1.6 T-GDi) I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "I4"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give '1.6 L' only; no exact cc opened."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from 'GDi' gasoline direct-injection turbo engine in Wikipedia; not stated as 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 201,
+      "confidence": "verified",
+      "sources": [
+        2,
+        0,
+        1
+      ],
+      "note": "converted from 204 PS (Hyundai); Wikipedia: 201 hp (204 PS; 150 kW)."
+    },
+    "power_kw": {
+      "value": 150,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; Hyundai gives PS only."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "torque_nm": {
+      "value": 275,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Overboost in N mode raises it to 304 Nm for 2,000-4,000 rpm (Hyundai)."
+    },
+    "torque_lbft": {
+      "value": 203,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Automatic rev matching (Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Hyundai describes power transfer to the front wheels; 'FWD' not written verbatim."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": 1190,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Hyundai: '1,190 kg of weight'; Wikipedia: kerb weight 1,190 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.2,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        1
+      ],
+      "note": "6.2 s in Hyundai Europe press kit and Wikipedia; Hyundai's Oct 2020 unveil release said 6.7 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "top_speed_kmh": {
+      "value": 230,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 143 mph."
+    },
+    "production_years": {
+      "value": "2020-2024 (Europe)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Revealed October 2020; European production ceased February 2024 (still sold in Australia)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its 1,190 kg weight is the same as the i20 Coupe WRC and matches the FIA WRC minimum weight (Hyundai).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Hyundai won the WRC manufacturers' title in 2019 and 2020, and the i20 N Rally2 customer car uses the i20 N as its base.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Optional N Corner Carving Differential is a mechanical limited-slip differential.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 201 hp matches 204 PS (converted). In-game torque 224 lb-ft is lower than the real 275 Nm (203 lb-ft); a mismatch. Weight 2,624 lb (about 1,190 kg) matches. 1.6 L turbo I4, FWD and 6 gears match. Game 153 mph top speed is higher than the real 143 mph (230 km/h).",
+  "notes": "0-100 km/h has two Hyundai figures: 6.7 s in the Oct 2020 unveil release (source 1) and 6.2 s in the later Europe press kit (source 0) and Wikipedia; 6.2 s is used.",
+  "sources": [
+    {
+      "url": "https://www.hyundai.news/eu/models/performance/i20-n/press-kit/the-all-new-i20-n-inspired-by-hyundais-rally-success.html",
+      "title": "The all-new i20 N inspired by Hyundai's rally success",
+      "publisher": "Hyundai Motor Europe",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.hyundai-n.com/en/brand/press/hyundai-motor-unveils-the-all-new-i20-n",
+      "title": "Hyundai Motor unveils the all-new i20 N (Oct 2020)",
+      "publisher": "Hyundai N",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_i20",
+      "title": "Hyundai i20",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

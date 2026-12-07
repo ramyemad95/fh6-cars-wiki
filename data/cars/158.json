@@ -1,0 +1,234 @@
+{
+  "id": 158,
+  "name": "Dodge Viper GTS ACR",
+  "year": 1999,
+  "make": "Dodge",
+  "model": "Viper GTS ACR Forza Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "'Forza Edition' is a Forza creation: the pre-tuned off-road variant (lift kit, off-road tires, 516 hp, A 700 preset) does not exist in reality and its in-game upgrades are not real. The real_specs below are those of the real 1999 Dodge Viper GTS ACR the car is based on (a real second-generation Viper GTS package)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "8.0 L V10 (Viper GTS engine with K&N air filter element and smooth intake hoses)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Autoweek: 8.0-liter V10; rest of engine stock."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '8.0 L' stated in the opened sources; no cc figure."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Autoweek says the extra power comes from smooth intake hoses and a less-restrictive air filter; no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Autoweek: the V10 is considered for offshore powerboat racing and compared to the Chevy 454 petrol staple; fuel not stated explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric motor: not applicable (petrol only)"
+    },
+    "power_hp": {
+      "value": 460,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Standard GTS 450 hp (FCA) / 'ten extra horses' (Autoweek)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": 678,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 500 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia SR II article; no torque figure in Autoweek/FCA text."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Autoweek: six-speed gearbox otherwise stock; manual not stated in words."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front mid-engine, rear-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1522,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb; converted from 3,356 lb (Autoweek, with audio, A/C and fog lights deleted). With them re-added the car is 13 lb lighter than a stock GTS. FCA says >50 lb lighter."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "production_years": {
+      "value": "1999-2002",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia SR II power list: ACR (1999-2002). FCA: original ACR produced for the 1999 model year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Autoweek only says Chrysler expected to build 100 to 200 ACRs starting Q1 1999; no actual total found."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Autoweek: the ACR is a version of the Viper GTS; FCA: based on the second-generation coupe."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The factory-built ACR was a homage to the Viper GTS-R FIA GT2 world-champion race car and a follow-up to the 1998 GT2 commemorative edition.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A K&N air filter element and smooth intake hoses raised output from 450 to 460 hp; the rest of the engine and gearbox were stock.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Deleting audio, A/C and fog lights saved 60 lb (Autoweek: 3,356 lb curb); brake-cooling ducts replaced the fog lamps.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Autoweek expected only 100 to 200 to be built initially, with colors limited to black, silver or red.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 516 hp / 561 lb-ft is a Forza upgrade preset, not real; the real 1999 GTS ACR made 460 hp / 500 lb-ft (the 8.0 L V10 and RWD match). In-game 3,060 lb vs real 3,356 lb curb; lift kit and off-road tires are fictional.",
+  "notes": "Spec data are the base car's; see id 159. No Nurburgring or lap records stated by sources for the 1999 car, so none recorded. Kind set to modified_build as the closest allowed value; the car itself is a game creation based on a real car.",
+  "sources": [
+    {
+      "url": "http://autoweek.com/article/car-news/1999-dodge-viper-acr-cure-common-gold",
+      "title": "1999 Dodge Viper ACR: Cure for the common gold",
+      "publisher": "Autoweek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/2016-dodge-viper-acr-is-undisputed-track-record-king-300171797.html",
+      "title": "2016 Dodge Viper ACR Is Undisputed Track Record King (ACR history section)",
+      "publisher": "FCA US LLC (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper_(SR_II)",
+      "title": "Dodge Viper (SR II)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper",
+      "title": "Dodge Viper",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,224 @@
+{
+  "id": 577,
+  "name": "Renault Megane RS 250",
+  "year": 2010,
+  "make": "Renault",
+  "model": "Megane RS 250",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation (X32) Mégane Renault Sport 250 hot hatch (coupé body), launched at the end of 2009 as a model-year 2010 car; successor to the Mégane 225 / R26 / R26.R generation."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged inline-4 (F4Rt)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo quotes 247bhp; Wikipedia 250 PS (247 hp; 184 kW); Top Gear says 250bhp, which equals the PS figure. Converted from 250 PS."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 340,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 340 N·m @ 3000 rpm."
+    },
+    "torque_lbft": {
+      "value": 251,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: 251lb ft @ 3000rpm; matches 340 N·m."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Top Gear: \"front-wheel-drive car packing 250bhp\"."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1387,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "kerb, per evo (65 per cent on the front wheels). Cup trim; in-game 3,058 lb = 1,387 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.1,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "0-62mph/0-100 km/h claimed."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 250 km/h (155 mph); evo 156mph claimed."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "coupé hatchback (hot hatch)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "evo refers to the \"ordinary Mégane coupe\"; Top Gear: hot hatch."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Uses the PerfoHub front suspension, separating steering axis from damper travel to minimise torque steer, plus a front subframe with a threefold increase in stiffness.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "evo found the Mégane 250 less exhilarating than the Ford Focus RS but \"far better to live with every day\".",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Close match: in-game 250 hp vs 247 hp (250 PS; the game uses the PS figure as hp); 251 lb-ft matches; FWD matches; weight 1,387 kg matches evo kerb weight. Transmission (game 6 gears) not verified.",
+  "notes": "Transmission, production years, units and engine position were not stated on pages opened, so left null. Top Gear spec page returned 404; its review text (road-test) was used. Cup chassis (LSD) vs Sport chassis affects weight; evo figure from the launch drive.",
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/renault/megane/6788/renaultsport-m-gane-250-cup-2010-2014-review-a-good-start-but-there-is-more-to",
+      "title": "Renaultsport Mégane 250 Cup (2010-2014) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
+      "title": "Renault Mégane",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topgear.com/car-reviews/renault/20-t-16v-renaultsport-250-3dr/road-test",
+      "title": "Renault Megane 2.0 T 16V Renaultsport 250 3dr first drive",
+      "publisher": "Top Gear",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

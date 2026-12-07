@@ -1,0 +1,251 @@
+{
+  "id": 135,
+  "name": "Citroën 2CV",
+  "year": 1970,
+  "make": "Citroën",
+  "model": "2CV",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real 1970 2CV; 602 cc 2CV6 (AZKA) chosen to match the game's 0.6 L / 33 hp. In 1970 the 435 cc 2CV4 also existed."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "602 cc air-cooled flat-twin, carburettor, OHV",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "HO2 type per source labels not opened; layout from Wikipedia"
+    },
+    "engine_layout": {
+      "value": "flat-twin",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 602,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "carburettor listed, no forced induction mentioned"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 32,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0,
+        1
+      ],
+      "note": "converted from 24.0 kW at 7000 rpm (carsales). Others: Wikipedia 28 hp (20.6 kW) at 7000 rpm, M28 version 33 hp (24.3 kW) in 1970; Goodwood 26 PS (19 kW) at 5500 rpm; Autocar 1975 28.5 bhp DIN at 6750 rpm"
+    },
+    "power_kw": {
+      "value": 24.0,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0,
+        1
+      ],
+      "note": "see power_hp"
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Goodwood: 5500 rpm"
+    },
+    "torque_nm": {
+      "value": 42,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "carsales 42 Nm at 3500 rpm; Goodwood 39 Nm; Autocar 1975 30.5 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 31,
+      "confidence": "conflicting",
+      "sources": [
+        2
+      ],
+      "note": "converted from 42 Nm"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 560,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Goodwood and carsales kerb 560 kg; Wikipedia 600 kg; Autocar 1975 601 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only 1975 Autocar 32.7 s found (different year/model)"
+    },
+    "top_speed_kmh": {
+      "value": 109,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 68 mph (Goodwood); Wikipedia 100 km/h in 1970, Autocar 1975 69 mph"
+    },
+    "production_years": {
+      "value": "1948-1990 (French production ended 1988)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": "over 3.8 million 2CV saloons",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "about 9.25 million for the A-series family"
+    },
+    "body_style": {
+      "value": "4-door saloon",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production ran 1948-1990; French production ended in 1988 at Levallois-Perret and the last car was built at Mangualde, Portugal, on 27 July 1990.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Peak production was 163,143 cars in 1974.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unveiled at the 1948 Paris Motor Show; original engine was 375 cc, 9 PS.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 33 hp matches only the highest figure (Wikipedia M28 33 hp / carsales 24.0 kW); other sources give 26-28.5 hp, so real power conflicts. Game 31 lb-ft vs 22-31 lb-ft real. Weight 1,504 lb (682 kg) vs 560-600 kg real. FWD, front engine, 4 gears match.",
+  "notes": "Sources disagree on 1970 602 cc output (gross vs DIN ratings, M28 version). 435/425 cc variants not used. Wikipedia Engines section truncated by fetch tool.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV",
+      "title": "Citroën 2CV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://insurance.goodwood.com/buyers-guide/citroen-2cv/",
+      "title": "Citroën 2CV buyer's guide",
+      "publisher": "Goodwood Insurance",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/citroen/2cv/1970/6/",
+      "title": "Citroen 2CV 1970 6 overview",
+      "publisher": "carsales",
+      "type": "database"
+    },
+    {
+      "url": "https://citroenet.org.uk/passenger-cars/michelin/2cv/1975-autocar.html",
+      "title": "Autocar road test 2CV6 1975",
+      "publisher": "citroenet",
+      "type": "archive"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

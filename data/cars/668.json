@@ -1,0 +1,227 @@
+{
+  "id": 668,
+  "name": "Volkswagen Golf R",
+  "year": 2010,
+  "make": "Volkswagen",
+  "model": "Golf R (Mk6)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Sixth-generation (Mk6) Golf R, 270 PS EU-market model, 3-door manual in game. Debuted 2009 and replaced the Mk5 Golf R32."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EA113 2.0 L TSI turbocharged 4-cylinder, 1,984 cc, 16-valve, direct injection",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press kit: 2.0-litre TSI, 1,984 cc, EA113 derived from the Mk V Golf GTI; 1.2 bar boost"
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Press kit says four-cylinder; Wikipedia says inline-four"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "uprated turbocharger, 1.2 bar"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated in words in the pages opened (engine called TSI)"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 266,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 270 PS (x0.9863). EU-market figure, matches the in-game EU car. Wikipedia notes detuned versions (about 188 kW) for Australia, Japan, China, USA, South Africa; US cars sold from 2012 were rated 256 hp per Wikipedia."
+    },
+    "power_kw": {
+      "value": 198.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 198.5 kW for the 270 PS car (converted by Wikipedia)"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "VW UK press kit gives 258 lbs ft at 2,500 rpm (= 350 N·m, converted); Wikipedia gives 350 N·m at 2,500-5,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press kit body text and comparison table; the summary bullet in the same kit says 236 lbs ft (internal inconsistency; 236 is the R32's figure in the table)"
+    },
+    "transmission": {
+      "value": "6-speed manual or 6-speed DSG",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "7-speed DSG not offered per press kit; game car is the 6-speed manual"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "new four-wheel drive system, up to 100% of torque can go to the rear axle"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia Mk6 infobox: front-engine, all-wheel-drive (4Motion)"
+    },
+    "weight_kg": {
+      "value": 1446,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "kerb weight from the press-kit comparison table; gearbox/body variant not specified"
+    },
+    "zero_100_kmh_s": {
+      "value": 5.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manual; 5.5 s with DSG. VW UK states 0-62 mph (about 100 km/h); Wikipedia states 0-100 km/h 5.7 s manual"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "VW states 0-62 mph, not 0-60 mph"
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 155 mph, electronically limited. Wikipedia's engine table lists 274 km/h, which contradicts the limiter; manufacturer figure used"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production start/end for the Golf R itself in sources opened (shown at the 2009 Frankfurt Motor Show)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "3- and 5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "game models the 3-door manual car"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Replaced the 3.2 L V6 Golf R32 with a turbocharged 2.0 L four: 270 PS vs 253 PS for the Mk V R32, and 1,446 kg vs 1,510 kg kerb weight (VW UK comparison table).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Debuted at the 2009 Frankfurt Motor Show; VW called it the most powerful and fastest-accelerating Golf produced to that time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "New four-wheel-drive system could send up to 100 per cent of available torque to the rear axle; ride lowered 25 mm and 345 mm front discs fitted.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: game 267 hp vs 270 PS = 266 hp converted (rounding-level difference); torque 254.49 lb-ft is about 345 N·m, close to the real 350 N·m (258 lb-ft); AWD and 6-speed match; 3188 lb = 1,446 kg matches VW's kerb weight.",
+  "notes": "Match is the EU 270 PS car. VW press-kit pages (media.vw.com, vwpress.co.uk live) returned JS shells to curl, so the VW UK press kit was read from the web.archive.org snapshot of 12 Jan 2020. The Forza Wiki cites a media.vw.com 2012 US Golf R press kit, which could not be opened; the US car was detuned (256 hp per Wikipedia) and is not what the game models.",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20200112055551/https://vwpress.co.uk/press-kits/86",
+      "title": "Golf Mk VI R press kit (archived)",
+      "publisher": "Volkswagen UK press site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6",
+      "title": "Volkswagen Golf Mk6 - Golf R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Golf_R_(2010)",
+      "title": "Volkswagen Golf R (2010)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

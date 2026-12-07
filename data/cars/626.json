@@ -1,0 +1,227 @@
+{
+  "id": 626,
+  "name": "Toyota 4Runner TRD Pro",
+  "year": 2019,
+  "make": "Toyota",
+  "model": "4Runner TRD Pro",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fifth-generation (N280) 4Runner TRD Pro, model year 2019, with the 4.0 L V6. Not the sixth-generation 2025 hybrid (car id 617)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L V6 (1GR-FE family; Dual VVT-i)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Toyota's 2019 release says '4.0-liter V6' only; code 1GR-FE and VVT-i are from Wikipedia (which cites the 2014 figures)"
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '4.0 L' stated in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Toyota 2019 release: 270 hp; Wikipedia: 270 bhp (201 kW)"
+    },
+    "power_kw": {
+      "value": 201,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, for the 2014 spec"
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 377,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, 2014 spec; Toyota gives 278 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 278,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "peak at 4400 rpm per Autotrader.ca"
+    },
+    "transmission": {
+      "value": "5-speed automatic (ECT-i) with sequential shift mode",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "part-time 4WD with 2-speed transfer case, A-TRAC, electronic locking rear differential",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2009-2024 for the fifth generation (model years 2010-2024); TRD Pro grade from model year 2015",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "body-on-frame SUV (TRD Pro deletes third-row seat)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Toyota: body-on-frame; Autotrader.ca: third row deleted"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The TRD Pro grade was introduced for the 2015 model year as an off-road package on the fifth-generation 4Runner.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "2019 TRD Pro used 2.5-in Fox internal-bypass shocks with remote reservoirs at the rear, TRD-tuned front springs for about 1 in of lift, and a 1/4-in aluminium skid plate.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Fifth-generation 4Runner stayed in production from August 2009 to August 2024 on the same 4.0 L V6.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Autotrader.ca's test car listed at C$46,155 base plus a C$10,425 TRD Pro package.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match: in-game 270 hp / 278 lb-ft equals Toyota's 270 hp / 278 lb-ft. V6, 5-speed automatic and 4WD match (game says AWD; the real car is part-time 4WD with a locking rear differential). Weight (in-game 4,750 lb) cannot be checked: no real curb weight found.",
+  "notes": "Conflict: Autotrader.ca says Bilstein shocks while Toyota's 2019 release says Fox; Toyota's figure is used (Wikipedia mentions Bilstein for the earlier TRD Pro equipment). Autotrader.ca: 0-100 km/h 'just under eight seconds', not a measured figure so zero_100 is null. 1GR-FE and Dual VVT-i come from Wikipedia's generation section; the 2019 Toyota release does not name the engine code. Curb weight, aspiration, fuel, units built and top speed not found (KBB, Edmunds, Car and Driver blocked or lacked them).",
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/2019-toyota-4runner-strengthens-legacy-35-year/",
+      "title": "2019 Toyota 4Runner Strengthens Legacy in 35th Year",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_4Runner",
+      "title": "Toyota 4Runner (fifth generation N280)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autotrader.ca/editorial/expert-reviews/toyota/4-runner/2019-toyota-4runner-trd-pro-review/",
+      "title": "2019 Toyota 4Runner TRD Pro Review",
+      "publisher": "AutoTrader.ca",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

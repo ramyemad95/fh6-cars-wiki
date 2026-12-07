@@ -1,0 +1,206 @@
+{
+  "id": 444,
+  "name": "Mercedes-Benz A 45 AMG",
+  "year": 2013,
+  "make": "Mercedes-Benz",
+  "model": "A 45 AMG",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "W176 A 45 AMG, 2013-2015 pre-facelift version (360 PS), not the 381 PS facelift."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M133 1,991 cc twin-scroll turbo inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1991,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged (twin-scroll)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 355,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 360 PS (265 kW; 355 hp) at 6,000; Digital Trends says 265 kW (360 hp), i.e. PS"
+    },
+    "power_kw": {
+      "value": 265,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 450,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2,250-5,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 332,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (AMG Speedshift DCT)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD (4MATIC)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A 45 weight not stated; W176 range 1,295-1,555 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 2013 figure on Wikipedia"
+    },
+    "zero_60_mph_s": {
+      "value": 4.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "approx., press report of Mercedes claim"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found for 2013 car"
+    },
+    "production_years": {
+      "value": "2013-2015",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "pre-facelift engine variant"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mercedes billed the 2.0 L turbo four as the most powerful series-production four-cylinder turbo engine in the world, on output per litre.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 355 hp / 326 lb-ft / AWD I4 turbo match hp and drivetrain; real torque is 332 lb-ft (450 Nm), in-game 326 differs slightly. In-game 3263 lb weight not verified.",
+  "notes": "evo reports the 2015 facelift as 375 bhp, 0-62 in 4.2 s - not the 2013 car.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W176)",
+      "title": "Mercedes-Benz A-Class (W176)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cars/2013-geneva-mercedes-rolls-out-360-horsepower-a45-amg/",
+      "title": "Mercedes rolls out 360 horsepower A45 AMG",
+      "publisher": "Digital Trends",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

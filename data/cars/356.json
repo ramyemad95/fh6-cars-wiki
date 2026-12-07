@@ -1,0 +1,235 @@
+{
+  "id": 356,
+  "name": "Lamborghini Huracán EVO",
+  "year": 2020,
+  "make": "Lamborghini",
+  "model": "Huracán EVO",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The all-wheel-drive Huracán EVO (LP 640-4), the 2019 mid-cycle update with the Performante's engine, all-wheel steering and the LDVI predictive vehicle-dynamics system. A separate rear-wheel-drive Huracán EVO RWD (LP 610-2, 602 hp) was added in 2020; it is not the car recorded here. The game's AWD drivetrain and 630 hp match the AWD LP 640-4."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated V10, 90 degrees, MPI + DSI injection, dry sump",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini: 'naturally-aspirated Lamborghini V10 engine'"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Petrol; Wikipedia's Huracán article describes the V10 as using 'direct and indirect gasoline injections' (written for the LP 610-4; the same 5.2 L V10 family is used here). Lamborghini's own page does not use the word petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric motor; the powertrain is a V10 petrol engine only (not a hybrid)."
+    },
+    "power_hp": {
+      "value": 631,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 640 CV/PS (x 0.9863). Lamborghini's model page writes '640 CV (470 kW)'; the press release writes '640 hp (470 kW)'."
+    },
+    "power_kw": {
+      "value": 470,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 6,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lamborghini's model page quotes 443 lb.-ft. at 6,500 rpm"
+    },
+    "transmission": {
+      "value": "7-speed LDF dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically controlled all-wheel drive (Haldex gen. V) with rear mechanical self-locking differential; Lamborghini all-wheel steering"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: Huracán is a mid-engine two-seater; Lamborghini quotes 43/57 front/rear weight distribution."
+    },
+    "weight_kg": {
+      "value": 1422,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry weight (3,134 lb), manufacturer. Not a kerb weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "manufacturer-claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lamborghini quotes only 0-100 km/h (2.9 s) and 0-200 km/h (9.0 s)."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini says 'more than 325 km/h' (>202 mph); 325 is the stated lower bound."
+    },
+    "production_years": {
+      "value": "2019-2024",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia dates for the LP 640-4 Evo; Lamborghini presented it on 7 January 2019 with first deliveries in spring 2019."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-seat coupé",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia lists a separate Huracán LP 640-4 Evo (coupé) and Evo Spyder."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lamborghini calls it the first Lamborghini with predictive logic in its vehicle dynamics control (the LDVI system), combined with all-wheel drive and all-wheel steering.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It takes its engine from the Huracán Performante, rated 640 hp and 600 Nm, and reaches 0-200 km/h in 9.0 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Launch prices excluding taxes were EUR 184,034 in Europe, GBP 165,256 in the UK and USD 261,274 in the USA, with first deliveries in spring 2019.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia lists a later rear-wheel-drive Huracán EVO RWD with a detuned 610 PS engine and 0-100 km/h in 3.3 s; the game car is the AWD version.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game values match the AWD LP 640-4: 630 hp vs 631 hp (converted from 640 CV), 442 lb-ft vs 443 lb-ft, AWD, 7 gears and mid engine all agree. In-game weight 3,422 lb (about 1,552 kg) is well above Lamborghini's 1,422 kg (3,134 lb) dry figure, so the game uses a kerb-style weight. In-game front weight 42% vs Lamborghini's 43% front. In-game top speed 203.5 mph agrees with Lamborghini's 'more than 325 km/h (>202 mph)'.",
+  "notes": "Kept distinct from the STO (RWD, 565 Nm, 1,339 kg dry) and LP 610-4 (610 hp, 560 Nm). The Wikipedia hp rating for this car is 631 hp (640 PS), the same as the conversion above.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://media.lamborghini.com/english/latest-news/new-lamborghini-hurac-n-evo--elevation-of-technologies-for-amplified-driving-pleasure/s/5ca21ba9-e549-4a91-8dcf-074869293e17",
+      "title": "New Lamborghini Huracán EVO: elevation of technologies for amplified driving pleasure (7 Jan 2019 press release; archived copy)",
+      "publisher": "Automobili Lamborghini Media Center",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://www.lamborghini.com/en-en/models/huracan/huracan-evo",
+      "title": "Huracán EVO technical specifications (archived model page)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracán",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

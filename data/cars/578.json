@@ -1,0 +1,246 @@
+{
+  "id": 578,
+  "name": "Renault Mégane R26.R",
+  "year": 2008,
+  "make": "Renault",
+  "model": "Mégane R26.R",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Hardcore, stripped-out second-generation (Mégane II) Renaultsport special, limited to 450 examples, developed from the Mégane Renaultsport 230 F1 Team R26 with the same engine and 123 kg less weight. Not the Mk3 RS 250 nor the Mk4 R.S."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged 16-valve inline-4, front-mounted (same as Mégane Renaultsport 230 F1 Team R26)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car magazine spec: 1998cc 16v turbocharged 4-cyl."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 227,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "converted from 230 PS: Renault says \"230 bhp\" / \"230hp\" (= PS); Car magazine quotes 227bhp @ 5500rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Renault: 310 Nm at 3,000 rpm; 90% of torque from 2000 to 6000 rpm."
+    },
+    "torque_lbft": {
+      "value": 228,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Car magazine 228lb ft @ 3000rpm; matches 310 Nm."
+    },
+    "transmission": {
+      "value": "6-speed manual (short-shift linkage), limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Renault: \"front layout\"."
+    },
+    "weight_kg": {
+      "value": 1232,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Renault Sport spec table (kind not stated); 123 kg lighter than the F1 Team R26 (also Top Gear, Jalopnik reproducing the Renault release)."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Renault: 0-62 mph in 6 seconds."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 235,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "production_years": {
+      "value": "on sale from October 2008",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Revealed 22 July 2008 (British International Motor Show per Renault release)."
+    },
+    "units_built": {
+      "value": 450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Renault: limited to 450 examples worldwide, 230 for the UK."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "On 23 June 2008 it lapped the Nürburgring Nordschleife in 8m17.54s, a record for a front-wheel-drive production car, driven by Vincent Bayle and over 19 seconds faster than the previous record (Opel Astra GTC OPC).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Same engine as the F1 Team R26 with no power increase; 123 kg was removed (carbon bonnet saving 7.5 kg, polycarbonate tailgate and rear windows, carbon-shell Sabelt seats, no rear seat).",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "First road car homologated with six-point racing harnesses (Renault release); the 8:17 lap and circuit outline are etched into the rear side windows.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 227 hp / 228 lb-ft equals Renault 230 PS (converted) / 310 Nm; FWD, front engine, 6-speed manual match. In-game 2,712 lb = 1,230 kg matches Renault 1,232 kg.",
+  "notes": "Renault Sport pages opened through web.archive.org (2019 captures). The Jalopnik page reproduces Renault UK press release text; treated as press. Body style not stated in sources opened.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2019/https://www.renaultsport.com/Legendary-models-The-Megane-R26-R.html",
+      "title": "Legendary models: The Mégane R26.R",
+      "publisher": "Renault Sport (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2019/https://www.renaultsport.com/the-iconic-megane-r-s-r26-r-10-years-after.html",
+      "title": "The iconic Mégane R.S. R26.R: 10 years after",
+      "publisher": "Renault Sport (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://jalopnik.com/renault-megane-r26-r-returns-27-mpg-sets-fwd-ring-reco-399061",
+      "title": "Renault Megane R26.R Returns 27 MPG, Sets FWD 'Ring Record",
+      "publisher": "Jalopnik (reproducing Renault press release)",
+      "type": "press"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/renault/renaultsport-megane-r26r-2008-car-review-and-video",
+      "title": "Renaultsport Megane R26R (2008) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

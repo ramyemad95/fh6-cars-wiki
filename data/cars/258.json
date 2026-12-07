@@ -1,0 +1,206 @@
+{
+  "id": 258,
+  "name": "Formula Drift #64 Forsberg Racing Nissan Z",
+  "year": 2023,
+  "make": "Nissan",
+  "model": "Z (Forsberg Racing #64 Formula Drift car)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Purpose-built Formula Drift competition car: a 2023 Nissan Z (Z34 chassis) modified by Forsberg Racing with Nissan/NISMO for three-time champion Chris Forsberg. Built in about six weeks in spring 2022 and raced from the first 2022 Formula Drift round. Not a production car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Heavily modified VR38DETT 3.8 L twin-turbo V6 (the GT-R engine), BoostLogic-built with Sunny Bryant billet crank, Manley rods, 9:1 compression, two Garrett G30-770 turbos, twin Turbosmart Hypergate 45 wastegates, MoTec ECU with anti-lag, nitrous system",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 'extensively modified VR38DETT twin-turbocharged V6'. MotorTrend gives the parts list and '3.8 liter' crankshaft."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V6 stated by both sources."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": "twin-turbo (plus nitrous for extra power)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 1300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Claimed builder figure (Forsberg Racing), stated identically by Nissan and MotorTrend; not an independent dyno result. Output is a team claim for the 2022 season build."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 1300,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Claimed; MotorTrend: 'making 1,300 hp and 1,300 lb-ft of torque'."
+    },
+    "transmission": {
+      "value": "GSR four-speed dog-box, OS Giken prototype clutch, OS Giken limited-slip rear differential",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MotorTrend: transmission power goes to the rear gear housing with an OS Giken LSD; competition drift car."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from MotorTrend: engine sits 'under the Z's carbon fiber hood' (Nissan: exhausts exit through the hood)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2022 (built spring 2022; debut Streets of Long Beach, April 2022)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the first competition Nissan Z in the world, running at Formula Drift Long Beach two weeks before Nissan's Super GT factory effort, after only six weeks of build time.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Exhaust wastegates dump straight out through the hood, and an anti-lag system keeps the turbos spooled with flames and bangs off throttle.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Nissan showed it at its 2022 SEMA Show booth; Forsberg was 6th in the 2022 Formula Drift standings at the time.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 1,300 hp / 1,300 lb-ft equals the builder's claimed figures (Nissan, MotorTrend). In-game 3.8 L twin-turbo V6, front engine and RWD agree with the real build. In-game 6-speed vs. the real car's four-speed dog-box is a mismatch. In-game weight 3,100 lb: no real weight found.",
+  "notes": "Classified race (competition drift car). Power is a team claim, not independently measured; marked verified because manufacturer (Nissan) and MotorTrend state the same figure. Fuel, weight, units built and body style left null (not stated in the sources opened). MotorTrend page opened with curl (WebFetch blocked). MotorTrend article (April 2022) calls it '2023 Nissan Z' for the 2022 season. Base-car specs not researched.",
+  "sources": [
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/in-detail-forsberg-racing-nissan-z-drift-car",
+      "title": "In Detail: Forsberg Racing Nissan Z drift car",
+      "publisher": "Nissan USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motortrend.com/features/2023-nissan-z-z34-chris-forsberg-1300-hp-formula-drift-car/",
+      "title": "Z Car Superstar: Chris Forsberg Debuts 1,300 HP 2023 Nissan Z Competition Drift Car",
+      "publisher": "MotorTrend",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

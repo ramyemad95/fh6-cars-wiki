@@ -1,0 +1,181 @@
+{
+  "id": 136,
+  "name": "Datsun #269 Attacking the Clock Racing 240Z 'All Carbon Hill Climb Beast'",
+  "year": 1972,
+  "make": "Datsun",
+  "model": "#269 Attacking the Clock Racing 240Z 'All Carbon Hill Climb Beast'",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real custom build: a 1972 Datsun 240Z rebuilt on a custom tube-frame chassis with a full carbon wide body, built for Shawn Bassett and promoted through Attacking the Clock Racing. The in-game name/number is the builder's livery."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Built Texas Speed 427 LS motor, Garrett G42 turbocharger, Dailey dry sump",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "page gives only '427 LS motor'; no displacement or cylinder count stated"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on page"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on page"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only '427' in the engine name; unit not stated"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Garrett G42 turbocharger listed"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 800,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "photo caption: Shawn's 800HP 'Big Booty Judy'; builder claim, not dyno sheet"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "BMW M3 DCT with Domiworks adapter plate",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on build page"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated on build page"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not listed on build page"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "custom full-carbon wide-body 240Z, tube-frame chassis with FIA/Pikes Peak-spec cage",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Body is a full custom carbon-fibre wide-body with shark fin, front splitter, flat bottom, rear diffuser and canards over a custom tube-frame chassis.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Shown at PRI 2022; gearbox is a BMW M3 DCT adapted with a Domiworks plate, with a paddle shifter integrated in the ATC button box.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 5.3 L V8 turbo, 850 hp, 811 lb-ft, 2600 lb, RWD does not match the real build page (427 LS, 800 hp claimed, BMW DCT vs game 7-speed). Real torque/weight/drivetrain unpublished.",
+  "notes": "Source is a promotional build page; no torque, weight or displacement given. Real car is a 427-named LS engine, not the 5.3 L (L33) shown in the game.",
+  "sources": [
+    {
+      "url": "https://www.attackingtheclockracing.com/blogs/builds/1972-datsun-240z",
+      "title": "1972 Datsun 240Z build",
+      "publisher": "Attacking the Clock Racing",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

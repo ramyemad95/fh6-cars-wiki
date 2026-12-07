@@ -1,0 +1,233 @@
+{
+  "id": 516,
+  "name": "Nissan Skyline 2000GT-R",
+  "year": 1971,
+  "make": "Nissan",
+  "model": "Skyline 2000GT-R (KPGC10)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 'Hakosuka' two-door hardtop KPGC10 Skyline 2000GT-R (1970-1972), the coupe version of the first GT-R badge. The 4-door PGC10 sedan (1969) is a different body."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "S20 2.0 L inline-6, 4-valve DOHC, triple side-draft Mikuni-Solex carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Nissan: S20 (6-cyl. in line 4-valve DOHC) 1,989cc; carburettors per RM Sotheby's."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1989,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from RM Sotheby's: triple side-draft Mikuni-Solex carburetors; no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from carburettors (RM Sotheby's lot text)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 158,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 160 PS (Nissan: 118kW (160ps)/7,000rpm). RM Sotheby's lists '160 hp' (same figure). Game shows 160 (PS figure)."
+    },
+    "power_kw": {
+      "value": 118,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 176,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 176 Nm (18.0 kgfm) @ 5,600 rpm (the 1969 sedan page says 177 Nm)"
+    },
+    "torque_lbft": {
+      "value": 130,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 176 Nm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia GT-R article: front-engine, rear-wheel-drive layout"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1100,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (Nissan)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1970-1972 (coupe)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: KPGC10 coupe introduced October 1970; RM: produced between 1970 and 1972"
+    },
+    "units_built": {
+      "value": 1197,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: 1,197 KPGC10; RM Sotheby's: 'believed that only 1,115 GT-R Coupes were produced'. 1,197 used; the two are not independent of a single production-list."
+    },
+    "body_style": {
+      "value": "2-door hardtop coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nissan: the 2000GT-R reached 50 victories in domestic touring-car racing by March 1972 and 52 by the time the works team stopped in October 1972.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The hardtop weighed over 20 kg less than the sedan, with a 70 mm shorter wheelbase; it had a 100 L fuel tank and spartan bucket-seat interior (Nissan).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The S20 engine applies technology from the Nissan R380 prototype racing car (Nissan).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match. In-game 160 hp is Nissan's 160 PS figure shown as hp (real ~158 hp); 133 lb-ft vs Nissan 176 Nm = 130 lb-ft (3 lb-ft off); 2,425 lb = 1,100 kg curb (Wikipedia/Nissan); I6 NA 2.0 L, RWD, front engine match.",
+  "notes": "Nissan page used: Skyline Hardtop 2000GT-R No.401 (1972 KPGC10). The in-game year is 1971; Nissan and Wikipedia describe the 1970-72 run as one model.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/skyline_hardtop_2000gt-r.html",
+      "title": "Nissan Heritage Collection: No.401 Skyline Hardtop 2000GT-R (1972: KPGC10)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo14/lots/r205-1972-nissan-skyline-ht-2000gtr-hakosuka",
+      "title": "1972 Nissan Skyline H/T 2000GT-R 'Hakosuka' (Monterey 2014, Lot 201)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

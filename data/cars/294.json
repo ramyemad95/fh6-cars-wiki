@@ -1,0 +1,241 @@
+{
+  "id": 294,
+  "name": "Honda NSX-R",
+  "year": 2005,
+  "make": "Honda",
+  "model": "NSX-R (NA2)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Second-generation NSX-R (NA2 facelift era, unveiled 2002), Japan only. Not the 1992 NA1 NSX-R, which is a separate car in the game."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.2 L naturally aspirated DOHC VTEC V6 (C32B), hand-assembled and balanced",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3179,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the 3.2 L C32B."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 290,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda maintains 290 hp (Wikipedia); press suspects true output is higher."
+    },
+    "power_kw": {
+      "value": 220,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7300",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 224 lb-ft (304 N·m) for 3.2 L models."
+    },
+    "torque_lbft": {
+      "value": 224,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "224 lb-ft at 5,300 rpm (supercars.net)."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; Wikipedia 1,270 kg (2,800 lb) NSX-R vs 1,430 kg standard NSX."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2002-2005",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists NSX-R 2002-2005; supercars.net says model year 2002 only."
+    },
+    "units_built": {
+      "value": 140,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Approximate (\"about 140\" / 140 built, auction-house claim); not a manufacturer figure."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Weight cut by almost 100 kg to 1,270 kg using carbon-fibre panels including the largest one-piece carbon bonnet on a production road car (as Wikipedia puts it, \"said to be\").",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Each engine was hand-assembled with rotating parts weighed and matched, balanced to a tolerance ten times tighter than a normal NSX engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Motoharu Kurosawa lapped the Nürburgring in 7:56 in a 2002 NSX-R.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 2022 Honda built one last NSX-R (VIN R0000) from spare parts and an unused JGTC/Super GT spare chassis for collector Shinji Kawai.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 290 hp / 225 lb-ft vs 290 hp / 224 lb-ft; RWD, mid engine, 6-speed, 2,800 lb all match.",
+  "notes": "Kept strictly separate from the 1992 NA1 NSX-R (id 304) and NSX-R GT (id 293). Game year is 2005; the NA2 NSX-R was unveiled 2002, Wikipedia lists 2002-2005.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_NSX_(first_generation)",
+      "title": "Honda NSX (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2002-honda-nsx-r-guide-history-specifications-performance",
+      "title": "Honda NSX-R Guide",
+      "publisher": "Supercars.net",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorious.com/articles/handpicked/ultra-rare-2003-honda-nsx-r-heads-to-auction",
+      "title": "Ultra-Rare 2003 Honda NSX-R Heads to Auction at Villa d'Este",
+      "publisher": "Motorious",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,273 @@
+{
+  "id": 148,
+  "name": "De Tomaso Pantera GT5",
+  "year": 1984,
+  "make": "De Tomaso",
+  "model": "Pantera GT5",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The GT5 was the wide-body Pantera introduced in 1980 (named after the FIA Group 5 class); from November 1984 it was joined by the near-identical GT5-S with steel flared fenders. The game's GT5 uses bolt-on fiberglass arches, i.e. not the GT5-S."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.8 L (5,763 cc) Ford 351 Cleveland V8, OHV, Holley 4-barrel carburettor",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "Later cars switched to Ford Windsor 351 engines (Wikipedia, Supercar Nostalgia)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 5763,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "5,763 cc / 351.7 cu in."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Inferred from a Holley four-barrel carburettor Cleveland V8 with no forced induction (Supercar Nostalgia)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Inferred from a carburettor-fed V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable - not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "350 bhp at 6,000 rpm (Ultimatecarpage, Supercar Nostalgia; Motor Sport 1985 quotes 350 bhp claimed for a GT5-S test car). Likely the European-spec DIN output; Supercar Nostalgia says US-spec cars were slightly lower. In-game is 310 hp."
+    },
+    "power_kw": {
+      "value": 261,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage: 261 kW at 6,000 rpm."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    "torque_nm": {
+      "value": 452,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage: 452 N-m at 3,800 rpm."
+    },
+    "torque_lbft": {
+      "value": 333,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "at 3,800 rpm. In-game is 330 lb-ft."
+    },
+    "transmission": {
+      "value": "5-speed ZF manual transaxle",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-drive layout."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1475,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage: 1,475 kg / 3,252 lb; De Tomaso quoted 1,417 kg per Supercar Nostalgia (unspecified type). In-game 3,268 lb = 1,482 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.3,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Supercar Nostalgia gives 0-62 mph in 5.3 s (treated as approx 0-100 km/h)."
+    },
+    "zero_60_mph_s": {
+      "value": 5.5,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Ultimatecarpage 5.5 s; Motor Sport (Nov 1985) accepted the claimed 5.5 s untimed; Supercar Nostalgia gives 5.3 s to 62 mph."
+    },
+    "top_speed_kmh": {
+      "value": 254,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "Converted from 158 mph (Supercar Nostalgia); Motor Sport measured 156 mph two-run mean on a wet track (160 mph best); Ultimatecarpage lists 220 km/h (137 mph)."
+    },
+    "production_years": {
+      "value": "1980-1985",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "GT5 from May 1980 (Wikipedia), replaced by GT5-S in 1985 per Wikipedia; Supercar Nostalgia says last GT5 left the factory in 1988."
+    },
+    "units_built": {
+      "value": 242,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Ultimatecarpage: 242; Supercar Nostalgia: maximum 179; Wikipedia: fewer than 197 GT5 (POCA VIN analysis); RM Sotheby's: 'less than 300' (one source says 262)."
+    },
+    "body_style": {
+      "value": "2-door mid-engine coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The GT5 name comes from the FIA Group 5 racing class, which allowed widened production-based bodywork; the car has bolt-on fiberglass wheel-arch flares, a full front spoiler with an oil-cooler intake and optional rear wing.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The GT5 was launched at the Turin Motor Show in November 1980; the GT5-S followed at Turin in November 1984 with smoothed steel fenders.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Motor Sport's 1985 road test of a GT5-S reached 160 mph best one-way at Bruntingthorpe despite a wet surface and crosswind.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Production counts are unrecorded by the factory; independent VIN analyses suggest well under 300 GT5s (figures range from 179 to 242).",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 310 hp / 330 lb-ft vs real 350 bhp / 333 lb-ft (the game's 310 hp is lower, possibly a US-spec figure; the forza.net description says 310 bhp). Engine (5.8 L Ford V8), 5-speed, mid engine and RWD match; weight 3,268 lb vs 3,252 lb (Ultimatecarpage) is close.",
+  "notes": "Variant: GT5 (not GT5-S), Europe-spec output assumed for 350 bhp; no US-spec GT5 power figure found in opened sources. Wikipedia, Ultimatecarpage and Supercar Nostalgia were all fetched. Barrett-Jackson and SBX Cars pages were blocked or had no specs.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Pantera",
+      "title": "De Tomaso Pantera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/641/DeTomaso-Pantera-GT5.html",
+      "title": "De Tomaso Pantera GT5 specifications",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/de-tomaso-pantera-gt5",
+      "title": "Homage to Group 5 - a Historical & Technical Appraisal of the De Tomaso Pantera GT5",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl17/lots/r0045-1984-de-tomaso-pantera-gt5/",
+      "title": "1984 De Tomaso Pantera GT5 (Fort Lauderdale 2017, Lot 606)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-1985/66/road-test/",
+      "title": "Road test: Pantera GT5-S (Nov 1985)",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

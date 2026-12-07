@@ -1,0 +1,227 @@
+{
+  "id": 459,
+  "name": "MINI X-Raid All4 Racing Countryman",
+  "year": 2013,
+  "make": "MINI",
+  "model": "X-raid ALL4 Racing Countryman",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Purpose-built Dakar rally car by X-raid, Countryman-styled; won Dakar 2012 and 2013 (Peterhansel), 2014 (Roma), 2015 (Al-Attiyah) per Wikipedia. Spec shown is for the 2013 car, revised for new 2013 regulations; output depends on regulations."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2,993 cc twin-turbo diesel based on a BMW production engine",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 3.0 L turbodiesel I6"
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "from I6"
+    },
+    "displacement_cc": {
+      "value": 2993,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "motorsport.com (2013): 'over 300 hp' at 3,250 rpm; X-raid undated page: 320 hp"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": "3250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "2013 article: almost 700 Nm (516 lb-ft) at 2,100 rpm; X-raid undated page: approx. 800 Nm"
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "stated by motorsport.com; X-raid ~800 Nm would be ~590 lb-ft"
+    },
+    "transmission": {
+      "value": "Sadev 6-speed sequential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia says 6-speed dual-clutch (disagrees)"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia F4 layout"
+    },
+    "weight_kg": {
+      "value": 1900,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "empty; motorsport.com 1,900 kg vs X-raid 1,953 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 178,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "110 mph, 2013 article"
+    },
+    "production_years": {
+      "value": "2011-2016",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia (also 'built 2011-2015')"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3-door SUV (Countryman-styled)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Stephane Peterhansel won the Dakar in 2012 and 2013 with the MINI ALL4 Racing; Nani Roma won in 2014 and Nasser Al-Attiyah in 2015.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "For 2013 four cars were entered (Peterhansel, Roma, Novitskiy, Holowczyc) with upgrades to comply with new regulations.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 307 hp / 516 lb-ft / AWD / I6 matches the 2013 article's torque (516 lb-ft) and roughly its 'over 300 hp'; game 4,299 lb (~1,950 kg) matches the X-raid 1,953 kg figure.",
+  "notes": "Output and weight vary by source and season and depend on regulations.",
+  "sources": [
+    {
+      "url": "https://www.motorsport.com/dakar/news/mini-all4-racing-engage-in-ultimate-challenge-on-2013-dakar-rally/430422/",
+      "title": "MINI ALL4 Racing engage in ultimate challenge on 2013 Dakar Rally",
+      "publisher": "Motorsport.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.x-raid.de/partner/mini/",
+      "title": "MINI ALL4 Racing",
+      "publisher": "X-raid",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini_All4_Racing",
+      "title": "Mini All4 Racing",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

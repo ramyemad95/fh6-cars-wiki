@@ -1,0 +1,240 @@
+{
+  "id": 629,
+  "name": "Toyota Land Cruiser Arctic Trucks AT37",
+  "year": 2016,
+  "make": "Toyota",
+  "model": "Land Cruiser Arctic Trucks AT37",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real Arctic Trucks (Icelandic converter) AT37 package fitted to the J150 Land Cruiser Prado. Specs below are the base J150 3.0 diesel as the game models it, with the AT37 changes listed in unique_facts; 'pre-tuned' in the game is a Forza label. No 2016-specific AT37 spec sheet was found."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1KD-FTV 3.0 L turbodiesel inline-4 (base J150 Prado)",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: J150 lists 3.0 L 1KD-FTV but says the diesel was replaced by the smaller 1GD-FTV in June 2015, so a true 2016 build may differ; AT37 package itself does not change the engine in the archived page"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "displacement_cc": {
+      "value": 2982,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data.net, 2009-2013 5-door Prado"
+    },
+    "aspiration": {
+      "value": "turbocharged with intercooler",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "turbodiesel D-4D; downgraded from verified: sources are wiki/database only"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 170,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: 170 hp (127 kW, 173 PS) for the 1KD-FTV; auto-data lists 173 PS; base Prado, not AT37-specific; downgraded from verified: sources are wiki/database only"
+    },
+    "power_kw": {
+      "value": 127,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "3400",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 410,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "base 1KD-FTV; auto-data 1600-2800 rpm; downgraded from verified: sources are wiki/database only"
+    },
+    "torque_lbft": {
+      "value": 302,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia"
+    },
+    "transmission": {
+      "value": "6-speed automatic (Aisin AC60F, from June 2015)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data lists a 5-speed automatic for 2009-2013 cars"
+    },
+    "drivetrain": {
+      "value": "permanent 4WD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "Base J150 Prado 2009-2023; AT37 package page archived Jan 2014",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "no AT37 build year found"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "SUV (J150 Land Cruiser Prado with Arctic Trucks fender flares and 60 mm body lift)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The AT37 package fits 37x12.5R17 tires on 17x10-in alloys, raises the suspension 40 mm front and rear and body-lifts the car 60 mm, with modified steering, brakes and transfer system.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Arctic Trucks says the AT37 conversion adds painted fender flares, fender trimming, running boards, a speedometer calibrator and an alignment.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Arctic Trucks vehicles set the record for the fastest journey to the South Pole in 2010, in 108 hours.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Arctic Trucks takes new vehicles from several manufacturers and modifies them to its own specification.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power is lower in game than the base diesel: in-game 161 hp / 253 lb-ft versus the Prado 1KD-FTV's 170 hp / 302 lb-ft (173 PS / 410 N·m). Engine (3.0 L turbodiesel I4), 6-speed automatic and 4WD match the base car. Weight (in-game 4,993 lb, about 2,265 kg) is not verified: auto-data gives 2,165 kg for the unmodified 2009-2013 5-door Prado, and the AT37 weight is not stated.",
+  "notes": "Weight null: the only figure found (2,165 kg, auto-data, base Prado) is not for the converted vehicle. 2016 AT37 model-year-specific details not found; Wikipedia's Arctic Trucks page has no AT37 spec. Source 0 is a Jan 2014 archive copy.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20140118053606/http://www.arctic-trucks.co.uk/Frontpage-uk/Modifications/Toyota/Land-Cruiser/AT37",
+      "title": "AT37 conversion package for Toyota Land Cruiser (archived)",
+      "publisher": "Arctic Trucks",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado",
+      "title": "Toyota Land Cruiser Prado (J120/J150 sections)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/toyota-land-cruiser-prado-j150-5-door-3.0-d-4d-173hp-4wd-automatic-3679",
+      "title": "Toyota Land Cruiser Prado (J150) 5-door 3.0 D-4D 173 Hp 4WD Automatic",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arctic_Trucks",
+      "title": "Arctic Trucks",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

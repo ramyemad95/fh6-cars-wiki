@@ -1,0 +1,230 @@
+{
+  "id": 666,
+  "name": "Volkswagen Golf R",
+  "year": 2014,
+  "make": "Volkswagen",
+  "model": "Golf R (Mk7)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Seventh-generation Golf R as launched in 2014 with 300 PS (EU-market). The 2016 facelift (310 PS) and US 2019 car (288 hp) are different cars; see 664."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EA888 2.0 L TSI turbocharged 4-cylinder petrol, 1,984 cc, 16-valve",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press kit: turbocharged EA888 TSI petrol engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 296,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 300 PS (x0.9863); EU-market launch figure, matches the in-game car. Wikipedia: 280 PS in hot-climate markets incl. the US; 310 PS from 2016 facelift."
+    },
+    "power_kw": {
+      "value": 221,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: output of the early Golf R given as 221 kW (300 PS); later 228 kW"
+    },
+    "power_rpm": {
+      "value": "5500-6200",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 1,800-5,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "press kit states 380 N·m (280 lbs ft)"
+    },
+    "transmission": {
+      "value": "6-speed manual (6-speed DSG optional)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia engine table; VW UK press kit confirms optional DSG"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "fifth-generation Haldex 4MOTION four-wheel drive; almost 100% of power can go to the rear axle"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia Mk7 infobox: front-engine layouts"
+    },
+    "weight_kg": {
+      "value": 1476,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "kerb weight, manual (1,495 kg with DSG)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "VW gives 0-62 mph only"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "VW gives 0-62 mph: 5.1 s manual, 4.9 s DSG (not 0-60)"
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 155 mph, electronically limited"
+    },
+    "production_years": {
+      "value": "2014-2016 (300 PS version)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia engine table; VW UK press kit: launched in UK March 2014"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "3- and 5-door hatchback (also estate)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "game models the 3-door manual EU car"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "VW called it the most powerful and fastest production Golf it had built to that point; 0-62 mph in 5.1 s (manual) vs 5.7 s for the previous Golf R.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Uses a fifth-generation Haldex 4MOTION coupling that decouples the rear axle under low load and can send almost 100 per cent of power rearward.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Kerb weight fell to 1,476 kg, 45 kg lighter than the Mk VI R, and CO2 emissions were quoted as 165 g/km (up to 18 per cent more efficient).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 296 hp = 300 PS converted; 280 lb-ft = 380 N·m; 3254 lb = 1,476 kg matches the VW kerb weight (manual); AWD and 6-speed manual match.",
+  "notes": "Match is the EU 300 PS 2014 launch spec (Forza Wiki says it is the European 2-door manual). The 0-62 mph time of 5.1 s is manual; 4.9 s with DSG.",
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20191117073403/https://vwpress.co.uk/press-kits/100",
+      "title": "Golf R Mk VII press kit (archived)",
+      "publisher": "Volkswagen UK press site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "title": "Volkswagen Golf Mk7 - Golf R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Golf_R_(2014)",
+      "title": "Volkswagen Golf R (2014)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

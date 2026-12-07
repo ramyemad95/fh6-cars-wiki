@@ -1,0 +1,244 @@
+{
+  "id": 98,
+  "name": "Cadillac CT5-V Blackwing",
+  "year": 2022,
+  "make": "Cadillac",
+  "model": "CT5-V Blackwing",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2022 model-year Cadillac CT5-V Blackwing, the V8 super sedan on the CT5 (Alpha 2) platform; the larger sibling of the CT4-V Blackwing and spiritual successor to the CTS-V. Not the 360 hp CT5-V."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged and intercooled pushrod V8, aluminum block and heads, direct injection; hand-assembled",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Cadillac: upgraded, hand-assembled 6.2L supercharged V-8; C/D: pushrod, aluminum block and heads, direct injection."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6162,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D: 376 in3 / 6162 cm3."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: last gasoline-powered V model; C/D lists EPA mpg for a gasoline V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric/hybrid system."
+    },
+    "power_hp": {
+      "value": 668,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE rating."
+    },
+    "power_kw": {
+      "value": 498,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Cadillac."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 893,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Cadillac."
+    },
+    "torque_lbft": {
+      "value": 659,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "C/D: @ 3600 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (standard) or 10-speed automatic (optional)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D: front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1856,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb, measured: 4,092 lb (C/D, manual test car; converted). Automatic test car: 4,130 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C/D test, manual (1-ft rollout omitted); automatic 3.5 s. Cadillac claims 3.6 s manual / 3.4 s automatic."
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed: 'more than 200 mph' on track (converted; Cadillac gives 322+ km/h). C/D estimates 205 mph; Wikipedia quotes a 209 mph claim."
+    },
+    "production_years": {
+      "value": "2022 model year onward",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Announced early 2021 for MY2022; on sale August 2021 (Cadillac)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total production figure found; the first 250 Collector Series builds sold out in minutes (Cadillac)."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Cadillac calls it the most powerful and fastest Cadillac production model in history, with a track top speed above 200 mph.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The first 250 CT5-V Blackwings were Collector Series cars with signed sill plates and a signed engine plaque from the master builder.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 3.6 s to 60 mph and an 11.6 s quarter mile at 125 mph in the manual.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Cadillac announced it as one of the last gasoline-powered V models; it offers the first Cadillac carbon-ceramic brake option.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 668 hp / 658 lb-ft (listed 659 in the official description) equals Cadillac's 668 hp / 659 lb-ft; V8, supercharged, RWD, front engine, 6 gears (manual) match. In-game 4,123 lb is within 35 lb of C/D's measured 4,092 (manual) and 4,130 lb (automatic).",
+  "notes": "Cadillac newsroom, C/D and Wikipedia opened with curl / Wikipedia API (WebFetch is blocked for C/D). The in-game 6 gears points to the manual.",
+  "sources": [
+    {
+      "url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2021/aug/0810-blackwing.html",
+      "title": "The V-Series Blackwings Have Landed",
+      "publisher": "Cadillac Newsroom (US)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/cadillac/ct5-v-blackwing",
+      "title": "2022 Cadillac CT5-V Blackwing review, pricing and specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_CT5",
+      "title": "Cadillac CT5 (CT5-V Blackwing section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

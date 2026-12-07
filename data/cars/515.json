@@ -1,0 +1,242 @@
+{
+  "id": 515,
+  "name": "Nissan Skyline H/T 2000GT-R",
+  "year": 1973,
+  "make": "Nissan",
+  "model": "Skyline H/T 2000GT-R (KPGC110)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The 'Kenmeri' KPGC110 Skyline 2000GT-R, built January-April 1973 only; 197 produced (Wikipedia, RM Sotheby's) / 'less than 200' (Nissan). It never raced."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "S20 2.0 L inline-6, 4-valve DOHC, triple side-draft Mikuni-Solex carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Nissan: S20 (6-cyl. in line 4-valve DOHC) 1,989cc; carburettors per RM Sotheby's."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1989,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from RM Sotheby's: 'triple side-draft Mikuni-Solex carburetors' and no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from carburettors (RM Sotheby's lot text)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 158,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 160 PS (Nissan: 118kW (160ps)/7,000rpm). RM Sotheby's lists '160 hp' (the same figure)."
+    },
+    "power_kw": {
+      "value": 118,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 177,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 177 Nm (18.0 kgfm) @ 5,600 rpm"
+    },
+    "torque_lbft": {
+      "value": 130,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 177 Nm"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive layout (GT-R article)"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1145,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb (Nissan)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "January-April 1973",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 197,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Nissan says 'less than 200'"
+    },
+    "body_style": {
+      "value": "2-door hardtop coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built for only four months (January-April 1973) because of stricter emissions rules; Nissan calls it the 'Phantom GT-R'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nicknamed 'Kenmeri' after the Ken and Mary advertising campaign for the fourth-generation Skyline.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Despite being developed as a race car it never took part in a major race (Wikipedia); Nissan says it did not participate in touring-car races.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Rarest production Skyline GT-R; only 197 examples sold (RM Sotheby's, 1973 car sold for US$176,000 at Monterey 2015).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 158 hp equals the conversion of Nissan's 160 PS; 130 lb-ft = 177 Nm; 2,524 lb = Nissan's 1,145 kg curb; I6 NA 2.0 L, RWD, front engine all agree. Game's 5 gears match the 5-speed manual.",
+  "notes": "Nissan Heritage page 069 and 068 (same car, 1973 KPGC110) opened with curl; the old /HERITAGE/ URL redirects to 069. Wikipedia article read via curl.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/069_skyline_2000gtr.html",
+      "title": "Nissan Heritage Collection: No.069 Skyline 2000GT-R (1973: KPGC110)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r155-1973-nissan-skyline-ht-2000gtr-kenmeri",
+      "title": "1973 Nissan Skyline H/T 2000GT-R 'Kenmeri' (Monterey 2015, Lot 303)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

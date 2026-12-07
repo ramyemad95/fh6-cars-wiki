@@ -1,0 +1,227 @@
+{
+  "id": 331,
+  "name": "Jaguar D-Type",
+  "year": 1956,
+  "make": "Jaguar",
+  "model": "D-Type",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Jaguar's Le Mans sports-racing car, 1954-1957. Spec is the 3.4 L 1956 customer-style car; output varies with tune and engine size."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.4 L Jaguar XK DOHC inline-six, dry sump, three Weber carburettors",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "3,442 cc; 3.8 L (3,781 cc) from 1957."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 3442,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from Simeone: three Weber carburettors, no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from carburettor fuelling (Simeone)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Simeone: 250 hp at 5,750 rpm for its 1956 3.4 L car. RM Sotheby's gives about 300 bhp (estimated) for a 3.8 L car; Motor Sport: 306 bhp at 5,500 rpm in 1957 works Sebring tune (3.8 L, Lucas injection)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Motor Sport: new four-speed all-synchromesh; RM: four-speed manual."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight stated in opened pages."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1956 figure; the 1954 Le Mans car reached 172.8 mph (278.1 km/h) on the Mulsanne (Wikipedia)."
+    },
+    "production_years": {
+      "value": "1954-1957",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 71,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor Sport: 71 true D-types plus 16 XKSS; Wikipedia: thought by some to be 71, Jaguar claims 75."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body type not stated; Wikipedia: monocoque aluminium tub, Malcolm Sayer design."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won Le Mans in 1955, 1956 (Ecurie Ecosse) and 1957; in 1957 D-types finished 1st, 2nd, 3rd, 4th and 6th.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "First Jaguar built with an aluminium monocoque; designed by Malcolm Sayer with a headrest fin for stability.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "A 1955 D-Type sold at auction in 2016 for $21,780,000, the most expensive Jaguar auctioned.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 12 February 1957 factory fire destroyed nine of 25 cars in progress.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 245 hp / 242 lb-ft, 3.4 L I6 NA, 4 gears. Real 1956 3.4 L car: about 250 hp (Simeone), so 245 hp is close; torque, weight and drivetrain not found in real sources. Game top speed 156 mph is below the 1954 Le Mans car's 172.8 mph.",
+  "notes": "Layout (front engine, RWD) is not stated in opened pages.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_D-Type",
+      "title": "Jaguar D-Type",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/august-1975/83/the-jaguar-d-type/",
+      "title": "The Jaguar D-Type",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://simeonemuseum.org/?p=10038721",
+      "title": "1956 Jaguar D-Type (XKD 538)",
+      "publisher": "Simeone Foundation Automotive Museum",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am15/lots/r205-1955-jaguar-dtype/",
+      "title": "1955 Jaguar D-Type",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

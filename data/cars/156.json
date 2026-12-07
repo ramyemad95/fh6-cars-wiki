@@ -1,0 +1,254 @@
+{
+  "id": 156,
+  "name": "Dodge Viper SRT-10 ACR",
+  "year": 2008,
+  "make": "Dodge",
+  "model": "Viper SRT-10 ACR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused American Club Racer version of the fourth-generation (ZB II) Viper SRT-10, built for model years 2008-2010 and street legal."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "8.4 L V10 (Viper SRT10 engine)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "R&T: 8.4-liter V-10 with Tremec 6-speed manual; same engine as standard Viper SRT10."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 8382,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 8,382 cc; other sources give only 8.4 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "R&T describes a plain 600-bhp 8.4-liter V-10 with no forced induction mentioned; stated NA not found in an opened source other than FCA release for the 2016 car."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia gives EPA mpg for the Viper V10; fuel type not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric motor: not applicable (petrol only)"
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "note": "FCA: the 2008/2009 ACR kept the standard Viper's 600 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW in sources opened (Wikipedia: 447 kW)."
+    },
+    "power_rpm": {
+      "value": "6100",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 759,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 560 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 560,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "FCA: 560 lb-ft (2008/2009 ACR)."
+    },
+    "transmission": {
+      "value": "Tremec 6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia Viper article: rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia: front mid-engine, rear-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1546,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "curb; Wikipedia ZB II infobox 3,408 lb (1,546 kg) for the ACR (standard SRT-10 3,460 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree/unclear for the ACR itself: R&T gives 3.4 s for the standard SRT10; Wikipedia's performance table figure (3.79 s) could not be tied to the ACR."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No ACR top speed in sources opened."
+    },
+    "production_years": {
+      "value": "2008-2010 model years",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No ACR-only production total in sources opened (Wikipedia: 2,481 ZB II Vipers in total)."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the ACR in the opened sources."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "In August 2008, with driver Tom Coronel, it set a production-car lap record at the 12.9-mile Nurburgring Nordschleife of 7:22.1.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "On 14 Sept 2011 a 2010 ACR (driver Dominik Farnbacher) reclaimed the production-car lap record there with 7:12.13, after a shorter fifth gear (0.74 to 0.80) and a revised wing for 2010.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Goal of 1,000 lb of downforce at 150 mph, reached through CFD and wind-tunnel work; R&T quotes about 1200 lb at 150 mph and says ACR generates 10 times the downforce of a standard Viper.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "New wheels, tires and two-piece brake rotors saved about 40 lb versus a base Viper; the Hard Core Package took out another 40 lb (80 lb total).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match: in-game 600 hp / 560 lb-ft = FCA's figures; V10 8.4 L, 6-speed, RWD match. In-game weight 3,408 lb = Wikipedia curb figure (single source). In-game 0-60 3.385 s is a Forza figure; no verified real ACR figure. In-game top speed 197.6 mph cannot be checked.",
+  "notes": "Wikipedia is the only source for displacement in cc, rpm and weight. The Popular Mechanics page cited by Wikipedia did not open to the right content. The Nurburgring times are the 2008 and 2011 record laps.",
+  "sources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/2016-dodge-viper-acr-is-undisputed-track-record-king-300171797.html",
+      "title": "2016 Dodge Viper ACR Is Undisputed Track Record King (ACR history section)",
+      "publisher": "FCA US LLC (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://www.prnewswire.com/news-releases/dodge-viper-srt10-acr-reclaims-production-car-lap-record-at-nurburgring-with-71213-130633168.html",
+      "title": "Dodge Viper SRT10 ACR Reclaims Production Car Lap Record at Nurburgring With 7:12.13",
+      "publisher": "Chrysler Group LLC (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.roadandtrack.com/new-cars/car-comparison-tests/reviews/a20265/evil-twins-dodge-viper-srt10-vs-srt10-acr/",
+      "title": "Evil Twins: Dodge Viper SRT10 vs. SRT10 ACR",
+      "publisher": "Road & Track",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper_(ZB_II)",
+      "title": "Dodge Viper (ZB II)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/dodge/2008-dodge-viper-srt10-acr/",
+      "title": "2008 - 2010 Dodge Viper SRT10 ACR",
+      "publisher": "TopSpeed",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Viper",
+      "title": "Dodge Viper",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

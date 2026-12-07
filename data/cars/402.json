@@ -1,0 +1,258 @@
+{
+  "id": 402,
+  "name": "Mazda Mazdaspeed 3",
+  "year": 2010,
+  "make": "Mazda",
+  "model": "Mazdaspeed3",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 2010 Mazdaspeed3, second generation (BL) based on the Mazda3 5-door, with the same 2.3 L DISI turbo as the first generation."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.3 L MZR DISI turbo inline-4 (direct injection, intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Mazda: 'MZR 2.3L DISI Turbo'; C&D: turbocharged and intercooled DOHC 16-valve inline-4, direct fuel injection."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2260,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver spec table: 138 cu in, 2260 cc. Mazda gives only '2.3L'; Wikipedia gives 2261 cc for the engine (first-generation text)."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: runs on 91 octane gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric motor)"
+    },
+    "power_hp": {
+      "value": 263,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "SAE net, at 5,500 rpm."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "None of the opened sources gives a kW figure."
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 280 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "At 3,000 rpm (SAE net)."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Mazda: updated gear ratios; torque-sensing conical limited-slip front differential standard."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "C&D: front-engine, front-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1490,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 3,284 lb curb weight (Car and Driver long-term test car)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in opened sources (C&D gives 0-100 mph 15.2 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 6.2,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver measured 6.2 s (6.1 s at 40,000 miles); MotorWeek measured 5.2 s."
+    },
+    "top_speed_kmh": {
+      "value": 238,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 148 mph, Car and Driver measured, drag limited (146 mph at 40,000 miles). Mazda's press release claims 155 mph."
+    },
+    "production_years": {
+      "value": "2010-2013 model years (second generation, BL; production 2009-2013)",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia: 2013 was the final year of this generation."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in opened sources."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ],
+      "note": "Mazda: built on the MAZDA3 5-Door. C&D lists it as a '5-door wagon'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mazda said its 263 hp / 280 lb-ft engine made the original Mazdaspeed3 the most powerful front-drive performance car under $25,000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "For 2010 the car gained a hood-mounted intercooler scoop, an LED turbo boost gauge, electro-hydraulic power steering and electronic brake assist, while the engine output stayed unchanged.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A torque-sensing conical limited-slip differential and Mazda's torque management system (reduces torque steer) were standard; the car was not offered with a moonroof to save weight.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The Mazdaspeed3 won Car and Driver's 10Best list for 2007, 2008 and 2010.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game hp (263) and torque (280 lb-ft) match Mazda's figures exactly, as do FWD, the 6-speed manual and the turbocharged I4. In-game weight 3,221 lb is about 63 lb lighter than Car and Driver's 3,284 lb curb weight. Game 0-60 5.934 s sits between C&D's 6.2 s and MotorWeek's 5.2 s. Game top speed 168.6 mph is well above Mazda's claimed 155 mph and C&D's 148 mph measured. Game displacement 2.3 L matches Mazda's '2.3L'. In-game 62% front weight has no real-world source found.",
+  "notes": "Specs are the US market 2010 model year. Other markets (Mazda3 MPS in Europe/Australia) differ, e.g. Australia 190 kW per Wikipedia (not used). C&D's long-term car was tested in 2010-2011; MotorWeek's 0-60 of 5.2 s is much quicker than C&D's, source disagreement left unresolved.",
+  "sources": [
+    {
+      "url": "https://news.mazdausa.com/download/2010-MAZDASPEED3-Release_FINAL.pdf",
+      "title": "The 2010 MAZDASPEED3: Taking Sibling Rivalry to the Extreme (press release, 8 April 2009)",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.mazdausa.com/download/2010-MAZDASPEED3-one-sheet_FINAL.pdf",
+      "title": "2010 MAZDASPEED3 one sheet",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a15123635/2010-mazdaspeed-3-long-term-road-test/",
+      "title": "2010 Mazdaspeed 3 Long-Term Road Test",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorweek.org/reviews/road_tests/2010_mazdaspeed3",
+      "title": "2010 MazdaSpeed3 road test",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazdaspeed3",
+      "title": "Mazdaspeed3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

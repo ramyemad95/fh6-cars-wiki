@@ -1,0 +1,225 @@
+{
+  "id": 376,
+  "name": "Land Rover Range Rover Sport SVR",
+  "year": 2015,
+  "make": "Land Rover",
+  "model": "Range Rover Sport SVR",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First Land Rover to wear the SVR badge (L494 generation), revealed at Pebble Beach in August 2014. Figures below are the US-market release (550 hp); the global release quotes 550 PS."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L supercharged V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4999.7,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "spec table: 4999.7 cc"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US release: 550 hp. Global release: 550 PS (=542 hp)."
+    },
+    "power_kw": {
+      "value": 410,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "torque_nm": {
+      "value": 680,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "global release; equals 502 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 502,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "ZF 8HP70 8-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (permanent 4WD, locking centre differential)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: front-engine, four-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 2335,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "spec table '5148 (2335)' lb (kg); type (kerb/dry) not labelled"
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim"
+    },
+    "zero_60_mph_s": {
+      "value": 4.5,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "manufacturer claim"
+    },
+    "top_speed_kmh": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "electronically limited; US release says 162 mph"
+    },
+    "production_years": {
+      "value": "2015-2018 (pre-facelift SVR)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found."
+    },
+    "body_style": {
+      "value": "5-door SUV",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "JLR said the SVR lapped the Nurburgring Nordschleife in 8 min 14 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was the first Land Rover to wear the SVR (Special Vehicle Racing) badge, revealed at Pebble Beach on 11 August 2014.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The 5.0 L supercharged V8 is shared with the Jaguar F-Type.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game values match the US release: 550 hp, 502 lb-ft, 5148 lb, 8 gears, AWD, 5.0 L supercharged V8. In-game top speed 178.3 mph exceeds the limited 162 mph; in-game 0-60 4.228 s is faster than the 4.5 s claim.",
+  "notes": "Wikipedia gives 550 hp = 410 kW; 550 PS would be 404 kW, so 410 kW belongs with the US figure.",
+  "sources": [
+    {
+      "url": "https://media.jlr.com/corporate/news/2014/08/jaguar-land-rover-makes-global-auto-show-debut-range-rover-sport-svr-and-showcases-0",
+      "title": "JLR makes global auto show debut: Range Rover Sport SVR (Aug 2014)",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.jlr.com/en-us/news/2014/08/2015-range-rover-sport-svr",
+      "title": "2015 Range Rover Sport SVR (US release, 10 Aug 2014)",
+      "publisher": "Land Rover USA / JLR",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Range_Rover_Sport",
+      "title": "Range Rover Sport",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

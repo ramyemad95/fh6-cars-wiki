@@ -1,0 +1,222 @@
+{
+  "id": 336,
+  "name": "Jimco #179 Hammerhead Class 1",
+  "year": 2020,
+  "make": "Jimco",
+  "model": "#179 Hammerhead Class 1",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "A real customer Jimco Hammerhead Class 1 car, completed 2 April 2020 and named 'La Buchoncita', built for off-road racer Mario Fuentes (Jalopnik) and raced as #179 in SCORE Class 1 (SCORE entry page). Jimco's own page for this car does not mention the race number; the link rests on Jalopnik and SCORE."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Dougan's Racing Engines 477 ci (7.8 L) small-block V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jimco and Jalopnik: 477 ci; SCORE lists engine as Chevy, built by Dougans."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Not stated in words; Jimco lists a 477 ci 'small block' (SB) and SCORE lists the engine as Chevy."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "displacement_cc": {
+      "value": 7817,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 477 ci (1 ci = 16.387 cc)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Not stated in words; no forced induction listed in the Jimco spec sheet."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 850,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jimco spec sheet: 850 hp; Jalopnik: claimed 850 hp. Builder claim, not measured."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in opened sources."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in opened sources."
+    },
+    "transmission": {
+      "value": "Fortin 5-speed sequential with torque converter",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jimco and Jalopnik do not state the driven axles in words; in-game RWD unverified."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Jalopnik: mid-engine design; Jimco chassis listed as 'Hammerhead Class 1 Mid-Engine'."
+    },
+    "weight_kg": {
+      "value": 2223,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jimco: 4,900 lb (2,223 kg); Jalopnik: 4,900 lb. Not stated whether dry; the generic Hammerhead page says 3,500 lb dry."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "production_years": {
+      "value": "2020 (this car completed 2 April 2020)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jalopnik: this is the fourth Jimco vehicle to use the Hammerhead design; no total production count."
+    },
+    "body_style": {
+      "value": "open-wheel Class 1 desert racer, custom composite body",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jimco: Jimco 2018 Class 1 composite body."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was completed on 2 April 2020 and is a customer build from Jimco Racing for Mario Fuentes, who named it La Buchoncita.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Jimco quotes 24 in of wheel travel front and rear on 40 in BFG KR3 tires.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Mario Fuentes's #179 Hammerhead finished 3rd in Class 1 at the 2020 SCORE Baja 1000 (#26 overall).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 850 hp, 7.8 L V8, 5 speeds and mid-engine layout match the Jimco spec sheet for this car. In-game weight 3,968 lb is about 930 lb below Jimco's 4,900 lb for this car (and above the generic 3,500 lb dry figure). In-game 800 lb-ft torque has no real-world source. In-game RWD is plausible but unverified.",
+  "notes": "Jimco's generic Hammerhead page (3,500 lb dry, 125 in wheelbase, 22 in travel, Fox or King, Albins or Fortin) gives options rather than this car's spec; the La Buchoncita page gives 4,900 lb, 24 in travel. No engine torque, 0-60 or top speed published. Real race car; engine power is the builder's claim.",
+  "sources": [
+    {
+      "url": "https://www.jimcoracing.com/pages/la-buchoncita-class-1-hammerhead",
+      "title": "JIMCO Hammerhead Class 1 Car 'La Buchoncita'",
+      "publisher": "Jimco Racing",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.jimcoracing.com/pages/class-1-hammerhead",
+      "title": "Class 1 Hammerhead",
+      "publisher": "Jimco Racing",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://jalopnik.com/take-a-close-look-at-an-incredible-iridescent-jimco-ham-1844003799",
+      "title": "Take A Close Look At An Incredible Iridescent Jimco Hammerhead",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://SCORE-International.com/race-teams/racers/1078-Mario-Fuentes-SCORE.html",
+      "title": "Mario Fuentes - Class 1 #179",
+      "publisher": "SCORE International",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

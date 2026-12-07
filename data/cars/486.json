@@ -1,0 +1,216 @@
+{
+  "id": 486,
+  "name": "Nissan #36 Dream Project S15 Silvia WTAC",
+  "year": 2000,
+  "make": "Nissan",
+  "model": "#36 Dream Project S15 Silvia WTAC",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "The Dream Project S15, a purpose-built time-attack Silvia owned and built by Charles Warland (Queensland, Australia) and driven by Rob Nguyen at the World Time Attack Challenge (WTAC), Open Class. The in-game car is a Forza adaptation; the '#36' race number was not confirmed by any source opened. The specs below are from the 2019-2022 era coverage; the car has been developed since, so the 2024/2025 spec may differ."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.2 L stroked SR20VE (Nissan P12 Primera head, billet block, CP-Carrillo pistons, Nitto 2.2 L stroker kit), BorgWarner EFR 9174 turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "HPA calls it a '2.2L SR20VE power plant'; Speedhunters calls it a 'billet SR20DET' - sources differ on the SR20 variant name."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "SR20 family is inline-4 (Nissan press kit for the stock SR20DET); this is a heavily modified build."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "As above."
+    },
+    "displacement_cc": {
+      "value": 2200,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Nominal 2.2 L as stated by HPA; exact cc not given."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "34 psi boost from a BorgWarner EFR 9174."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol car, no electric component."
+    },
+    "power_hp": {
+      "value": 900,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Builder-claimed 900 HP (HPA); Speedhunters writes 'I'm told can pump out 900hp'. Crank vs wheel not stated. Claimed figure, from the 2019-2022 spec."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "Hollinger RD6 sequential",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speed count not stated by HPA."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Both describe it as a rear-wheel-drive car."
+    },
+    "engine_position": {
+      "value": "front (set back 51 mm)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "HPA: engine sits 51 mm back from its original location per Open Class rules."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "HPA says 'just under 1100KG' (an upper bound, not a figure) with 1000 kg of downforce at 180 km/h; stored in notes."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "Competed since at least 2019",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Speedhunters: Rob Nguyen took third in Open Class in 2019 in this car."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One purpose-built competition car per HPA/Speedhunters (owner-built); no count stated, so left null."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Rob 'Mighty Mouse' Nguyen drove it to 3rd in the WTAC Open Class with a 1:29.174 lap (HPA report).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The rear suspension was changed from the S15's multi-link to double wishbone, and it runs a Hollinger RD6 sequential gearbox and a MoTeC M150 ECU.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Aero started as hand-drawn designs from ex-McLaren F1 engineer Barry Lock, and the body plugs and moulds were made in owner Charles Warland's home garage.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "At WTAC 2022 at Sydney Motorsport Park the car's best lap was 1:31.0010, hampered by chassis and mechanical issues.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch. In-game 1,051 hp / 750 lb-ft / 2,323 lb (1,054 kg) vs real builder claim of about 900 hp and 'just under 1100 kg' (the 2,323 lb in-game figure is lighter than the claim). The game's 2.2 L, RWD, 6-speed sequential and front engine match; game 'AWD conversion' is a game option, not the real car. Real torque not found.",
+  "notes": "Specs are from HPA (event coverage, date not shown on page, 2019-era) and Speedhunters 2022. The Forza Wiki's claims of 2024 and 2025 WTAC wins were not verifiable: the WTAC results page could not be read (JS-only). Downforce quoted by HPA: 1000 kg at 180 km/h. Speedhunters gives lap 1:31.0010 in 2022 and 3rd place in 2019. Power is a builder claim, not a dyno figure.",
+  "sources": [
+    {
+      "url": "https://www.hpacademy.com/blog/flawless-900hp-2-2l-nissan-sr20-s15-time-attack-dreamboat-tech-tour/",
+      "title": "FLAWLESS 900HP 2.2L Nissan SR20 S15 | Time Attack Dreamboat [TECH TOUR]",
+      "publisher": "High Performance Academy",
+      "type": "press"
+    },
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2022/04/two-wtac-standouts/",
+      "title": "Two WTAC Standouts: The Dream Project S15 & GotItRex GC8 (Speedhunters, 12 Apr 2022; archive copy)",
+      "publisher": "Speedhunters (archive)",
+      "type": "press"
+    },
+    {
+      "url": "https://global.nissannews.com/en/releases/19990119-e_presskit",
+      "title": "Nissan Releases All-New Silvia (press kit)",
+      "publisher": "Nissan Global Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

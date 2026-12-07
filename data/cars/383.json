@@ -1,0 +1,254 @@
+{
+  "id": 383,
+  "name": "Lincoln Continental",
+  "year": 1962,
+  "make": "Lincoln",
+  "model": "Continental",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1962 model of the fourth-generation Lincoln Continental (1961-1969), styled by Elwood Engel. In-game it is the 4-door sedan."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "430 cu in (7.0 L) MEL V8, single dual-throat carburetor, dual exhaust",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Wikipedia: 'the only engine available was the 430'; Conceptcarz 1962: 430 V8 single dual-throat carburetor."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "displacement_cc": {
+      "value": 7044,
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia MEL engine article: 430 cu in = 7,044 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Conceptcarz: single dual-throat carburetor, no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the carburetor in the Conceptcarz description."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no electric system."
+    },
+    "power_hp": {
+      "value": 300,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        3,
+        2
+      ],
+      "note": "Gross hp, 1962. Conceptcarz (1962) and TopSpeed (1961 car) say 300 hp; Carnut lists 315 hp @ 4100 for 1962; motor-car.net gives 320 hp @ 4600 for 1963 and Wikipedia MEL gives 325 (1961) / 345 (1963). Value shown is the figure stated for 1962 by Conceptcarz."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Carnut gives an rpm (4100) and that goes with its disputed 315 hp."
+    },
+    "torque_nm": {
+      "value": 630,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "converted from 465 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 465,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "Carnut 465 @ 2200 (1962); TopSpeed 465; motor-car.net 465 @ 2600 (1963). Gross rating."
+    },
+    "transmission": {
+      "value": "3-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: all versions had a 3-speed automatic until the C6 in 1966."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words by sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words by sources opened."
+    },
+    "weight_kg": {
+      "value": 2236,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 4,929 lb, Carnut 1962 four-door sedan (min/max both 4,929); convertible 5,213 lb. TopSpeed gives 4,927 lb curb for the 1961 sedan. Unspecified whether curb or dry."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": "1962 model year (fourth generation 1961-1969)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 31061,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "1962 model-year sales/production total, sedan plus convertible; Wikipedia, Conceptcarz and motor-car.net agree but none is press/manufacturer. Conceptcarz says convertibles were just over 10% of the 1962 total."
+    },
+    "body_style": {
+      "value": "4-door sedan (also 4-door convertible), rear-hinged rear doors",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: only sedan and convertible; rear doors rear-hinged. Carnut lists 4dr and Conv."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Rear-hinged rear doors ('suicide doors') returned on a Lincoln for the first time since 1951; 1969 was the last year with them.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "Sold 31,061 in 1962, up over 20% from 1961's 25,160.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "The 1961 Continental won Car Life's Engineering Excellence Award; the presidential SS-100-X limousine was a modified 1961 Continental.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1962 Continental cost about $6,070-$6,721 according to Conceptcarz.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 7.0 L V8, 3-speed auto, RWD, front engine all match. Game 300 hp matches Conceptcarz/TopSpeed but conflicts with Carnut's 315 hp; 465 lb-ft matches; weight 4,929 lb matches Carnut's sedan figure (a single database). Game 0-60 11.2 s and 141.6 mph top speed have no real source found.",
+  "notes": "Gross (SAE pre-1972) ratings. Power sources disagree; weight source is a single database.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Continental",
+      "title": "Lincoln Continental (fourth-generation section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/vehicle/z13478/view/eras.aspx?c=181",
+      "title": "1962 Lincoln Continental",
+      "publisher": "Conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://carnut.com/specs/gen/linc60.html",
+      "title": "Lincoln specifications 1960s",
+      "publisher": "Carnut.com",
+      "type": "database"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/lincoln/1961-lincoln-continental-ar15800.html",
+      "title": "The fourth generation Continental was pure class (1961 Continental)",
+      "publisher": "TopSpeed",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor-car.net/american-makes/lincoln/item/13465-continental-4th-gen-1961-69",
+      "title": "Lincoln Continental 4th gen 1961-69",
+      "publisher": "motor-car.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MEL_engine",
+      "title": "Ford MEL engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

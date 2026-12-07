@@ -1,0 +1,235 @@
+{
+  "id": 314,
+  "name": "Honda N600",
+  "year": 1970,
+  "make": "Honda",
+  "model": "N600",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Export-oriented larger-engined variant of the N360 kei car. The 1970 model year corresponds to the US-market '600 Sedan'; a short-lived Japanese N600E (about 1,500 sold) also existed. US version chosen."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Air-cooled all-alloy 2-cylinder four-stroke, 598 cc (N600E)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda: 2-cylinder, four-stroke, all-alloy, air-cooled; Wikipedia: 598 cc N600E air-cooled I2."
+    },
+    "engine_layout": {
+      "value": "I2",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: air-cooled I2; Honda says 2-cylinder."
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 598,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: 598 cc. RM Sotheby's lists 589 cc (probably a transposition, not verified)."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_hp": {
+      "value": 45,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Honda's 1970 US release: peak output 45 hp. RM Sotheby's (1970 car, factory display piece): 36 hp. Wikipedia: 36-45 hp, with a lower-powered, milder-cam engine arriving in 1972. Gross/net basis not stated by any. Value is Honda's, not matched to the game."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "transmission": {
+      "value": "4-speed manual (Hondamatic automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia also: 3-speed automatic."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: FF layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: FF (front-engine, front-drive) layout."
+    },
+    "weight_kg": {
+      "value": 612,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from RM Sotheby's ~1,350 lb. Honda: about 1,220 lb (553 kg); Wikipedia: around 550 kg / 1,100 lb. Weight type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states this."
+    },
+    "top_speed_kmh": {
+      "value": 121,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from Honda's 'about 75 mph'. RM: capable of 80 mph; Wikipedia: 81 mph (130 km/h). Motor magazine 1968 test of a UK-market car: 77.1 mph."
+    },
+    "production_years": {
+      "value": "US sales 1970-1972",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda: sold 1970 to 1972; Wikipedia: introduced in US 1969 as a 1970 model, US sales stopped 1972. Also built 1968-72 for other markets (N600E briefly in Japan from July 1968)."
+    },
+    "units_built": {
+      "value": 34000,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "US only. Honda: 'just more than 34,000' from 1970 to 1972; Wikipedia: about 25,000 N600 sold in the US. RM: 276,884 for all N models."
+    },
+    "body_style": {
+      "value": "2-door sedan (a 3-door wagon existed for other markets)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda: '600 Sedan'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The first Honda automobile officially exported to the United States (as the 600 Sedan, 1969 for model year 1970), initially sold in Hawaii.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "1970 US MSRP was $1,395, and Honda sold just over 34,000 N600s in the US from 1970 to 1972 via 58 dealers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "All-alloy air-cooled twin that could reach 9,000 rpm.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Britain's Motor magazine tested one in November 1968: 77.1 mph top speed and 0-60 mph in 19 seconds.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mixed. In-game 36 hp matches RM Sotheby's and the low end of Wikipedia's 36-45 hp but not Honda's own 45 hp. FWD, front engine, 4 gears match. In-game weight 1,356 lb (615 kg) is near RM's ~1,350 lb but heavier than Honda's ~1,220 lb. In-game torque 32 lb-ft: no source gave torque. In-game top speed 73.7 mph is slightly under Honda's ~75 mph.",
+  "notes": "Honda's newsroom page returned 403 to curl; its text was read from the web.archive.org copy. automobile-catalog (blocked by Cloudflare) was not opened. 0-60: Motor's 19 s is for a 1968 UK-market car, not necessarily this spec. Aspiration and fuel left null (no opened source states them; no carburettor/injection mention). No torque or rpm figure found.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://hondanews.com/en-US/releases/release-cc39196e84787a20ec3cb086fb079961-1970-honda-n600",
+      "title": "1970 Honda N600",
+      "publisher": "American Honda (Honda News, archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/bw13/lots/r216-1970-honda-n600/",
+      "title": "1970 Honda N600 - The Bruce Weiner Microcar Museum",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_N360",
+      "title": "Honda N360 (N600 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,238 @@
+{
+  "id": 75,
+  "name": "BMW M8 Competition Coupé",
+  "year": 2020,
+  "make": "BMW",
+  "model": "M8 Competition Coupé (F92)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production high-performance coupé version of the G15 8 Series, chassis code F92, revealed June 2019 and built from July 2019; the Competition is the 617 hp (US) variant. Not to be confused with the E31-era M8 prototype."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4 L S63 M TwinPower Turbo V8 (S63 twin-turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW USA: 4.4 liter S63 M TwinPower Turbo V8; evo: 4.4-litre twin-turbocharged V8"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V8'"
+    },
+    "displacement_cc": {
+      "value": 4395,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW USA: 4,395 cm3"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo and Wikipedia both say twin-turbocharged"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox 'Petrol'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no hybrid/electric system mentioned in the BMW USA or evo sources"
+    },
+    "power_hp": {
+      "value": 617,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "US-market SAE figure, 617 hp @ 6,000 rpm for the M8 Competition. evo quotes 616 bhp (the EU 460 kW / 625 PS rating converted); non-Competition M8 is 600 hp"
+    },
+    "power_kw": {
+      "value": 460,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 460 kW at 6,000 rpm for the Competition"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 750,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 750 Nm (same on M8 and M8 Competition); BMW USA states 553 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 553,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW USA 553 lb-ft at 1,800-5,860 rpm (Competition). evo quotes 531 lb ft in its article, a different figure"
+    },
+    "transmission": {
+      "value": "8-speed M Steptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (M xDrive, rear-biased; front axle can be decoupled for pure RWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any opened source"
+    },
+    "weight_kg": {
+      "value": 1948,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, converted from 4,295 lb (BMW USA, M8 and M8 Competition Coupe). evo says BMW had not released a weight and estimated ~1950 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "manufacturer claim as reported by evo, stated there as 0-62 mph (= 100 km/h)"
+    },
+    "zero_60_mph_s": {
+      "value": 3.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim (BMW USA), M8 Competition Coupe"
+    },
+    "top_speed_kmh": {
+      "value": 249,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed; converted from 155 mph, electronically limited; 189 mph (~304 km/h) with optional M Driver's Package"
+    },
+    "production_years": {
+      "value": "2019-2025 (M8 range; production start July 2019 for the Competition models)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: July 2019 - October 2025 for the whole M8 line; BMW USA gives July 2019 start"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production count found in opened sources"
+    },
+    "body_style": {
+      "value": "2-door coupé (F92)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "evo reported BMW describes the S63 in the M8 Competition as the most powerful engine ever produced in Munich.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The M8 nameplate was previewed by the M8 GTE race car (shown 2017), which BMW introduced before the road car; the M8 Competition was revealed on 4 June 2019.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The xDrive system can decouple the front axle to make the car purely rear-wheel drive, a feature first introduced on the M5.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Per evo, the M8 name revives an early-1990s V12 concept that never reached production.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 617 hp / 553 lb-ft match BMW USA's US-market figures for the M8 Competition (EU 625 PS = 616 bhp). In-game AWD, 8 gears, front V8 twin-turbo match. In-game weight 4,354 lb vs BMW USA curb weight 4,295 lb (slight difference). In-game 0-60 3.217 s is slower than BMW's 3.0 s claim.",
+  "notes": "Game's 617 hp matches the US spec, so US-market figures were used. Power-to-in-game comparison made on the Competition (non-Competition M8 is 600 hp). Wikipedia lists 1,885-2,032 kg for the whole M8 range.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible",
+      "title": "The new 2020 BMW M8 Coupe and Convertible",
+      "publisher": "BMW Group Newsroom (BMW of North America)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/bmw/22735/new-2019-bmw-m8-competition-revealed-the-8-series-we-ve-been-waiting-for",
+      "title": "New 2019 BMW M8 Competition revealed - the 8-series we've been waiting for",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M8",
+      "title": "BMW M8 (F91/F92/F93)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

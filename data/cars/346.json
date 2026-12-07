@@ -1,0 +1,250 @@
+{
+  "id": 346,
+  "name": "Lamborghini Revuelto",
+  "year": 2024,
+  "make": "Lamborghini",
+  "model": "Revuelto",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Lamborghini's first plug-in hybrid (HPEV) and the successor to the Aventador, built at Sant'Agata Bolognese. Production started 2023 (Wikipedia); the game's 2024 matches the first model year."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L naturally aspirated V12 + 3 electric motors (plug-in hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini: 'V12 NA 6.5 l', three electric motors. Auto Express: two motors on the front axle, one at the rear. Wikipedia: internal code L545."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini states 6498.5 cm3 (396.6 cu in); stored rounded down to a whole number."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini lists fuel types Petrol and Electric; Auto Express quotes a 7 kW maximum charge rate and a 3.8 kWh battery."
+    },
+    "electric": {
+      "value": "3 electric motors; 3.8 kWh lithium-ion battery",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini confirms three motors and a lithium-ion pouch-cell battery; 3.8 kWh from Auto Express and Wikipedia. Wikipedia: electric part adds 190 PS."
+    },
+    "power_hp": {
+      "value": 1001,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 1,015 CV / 747 kW (combined ICE + electric, Lamborghini). Auto Express and Wikipedia also quote 1,001 hp/bhp. V12 alone: 814 hp (Auto Express, Wikipedia: 825 PS)."
+    },
+    "power_kw": {
+      "value": 747,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini, combined ICE + electric."
+    },
+    "power_rpm": {
+      "value": "9250 (V12 only)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: V12 825 PS at 9,250 rpm. The combined output has no single rpm."
+    },
+    "torque_nm": {
+      "value": 725,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini: 725 Nm @ 6,750 rpm, V12 ONLY. No manufacturer combined figure was found; Wikipedia's page is internally inconsistent (807 N.m in the spec table, 1,062 N.m in the infobox), so no combined value is recorded."
+    },
+    "torque_lbft": {
+      "value": 535,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, V12 only (725 N.m)."
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch (transverse e-gearbox)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini: 'transversal dual clutch e-gearbox'; 8 speeds from Auto Express and Wikipedia."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: mid-engine layout."
+    },
+    "weight_kg": {
+      "value": 1772,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DRY weight (Lamborghini). Wikipedia lists 1,880 kg kerb."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini claim; Auto Express gives 2.5 s 0-62 mph."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini: >350 km/h (Auto Express: over 217 mph)."
+    },
+    "production_years": {
+      "value": "2023-present",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: production 2023-present, model years 2024-present."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production cap in sources; Wikipedia lists annual sales only (e.g. 1,914 in 2024)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lamborghini describes it as the first HPEV (High Performance Electrified Vehicle) hybrid super sports car, with 1,015 CV total.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The carbon-fibre 'monofuselage' shell is about 10% lighter than the Aventador's.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Weight distribution is 44% front / 56% rear.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,001 hp matches the combined output (converted from 1,015 CV). The game's 739 lb-ft has no matching manufacturer figure (Lamborghini quotes 725 Nm = 535 lb-ft for the V12 alone). AWD, mid engine, 8 gears and 6.5 L V12 hybrid all match. In-game 4,047 lb (1,836 kg) is neither Lamborghini's dry 1,772 kg nor Wikipedia's 1,880 kg kerb.",
+  "notes": "Weight is dry (Lamborghini). The Lamborghini page was read from its embedded structured data. A Revuelto SV exists (2026) but is not this car.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/revuelto",
+      "title": "Lamborghini.com model page (technical data)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Revuelto",
+      "title": "Lamborghini Revuelto",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/lamborghini/355586/new-lamborghini-lb744-latest-1001bhp-flagship",
+      "title": "New 2023 Lamborghini Revuelto: power, specs and technology",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

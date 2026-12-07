@@ -1,0 +1,244 @@
+{
+  "id": 448,
+  "name": "Mercedes-Benz AMG CLK GTR",
+  "year": 1998,
+  "make": "Mercedes-Benz",
+  "model": "AMG CLK GTR",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "In-game car models the road-going Strassenversion, not the FIA GT1 race car: 6.9 L NA V12 at 622 hp / 539 lb-ft / 3175 lb matches the road car's Wikipedia/RM figures, while the race car had a ~6.0 L (5,987 cc) V12 at 600 PS. Built to homologate the GT1 racer."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.9 L (6,898 cc) M297 E69 V12 (road car)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 6898,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM: almost 6.9 liters; Wikipedia/Supercars.net 6,898 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Stated for the race car's V12; the road car's M297 E69 is listed with no forced induction."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid/electric system."
+    },
+    "power_hp": {
+      "value": 622,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia coupe: 631 PS (464 kW; 622 hp); RM: 622 horsepower. Supercars.net gives 612 bhp (Wikipedia gives 612 PS for the Roadster)."
+    },
+    "power_kw": {
+      "value": 464,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Supercars.net: 612 bhp @ 6800 rpm (its power figure differs)."
+    },
+    "torque_nm": {
+      "value": 731,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia coupe; Roadster 775 N-m."
+    },
+    "torque_lbft": {
+      "value": 539,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "transmission": {
+      "value": "6-speed sequential manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia and Supercars.net (database) agree."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1440,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia coupé kerb 1,440 kg (3,175 lb); Supercars.net 1,545 kg. In-game 3175 lb matches Wikipedia."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 3.8 s; Supercars.net ~3.4 s 0-60 mph."
+    },
+    "zero_60_mph_s": {
+      "value": 3.4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Supercars.net spec table (~)."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: claimed over 320 km/h (199 mph); Supercars.net ~307 km/h."
+    },
+    "production_years": {
+      "value": "1998-1999",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": 28,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 28 (2 prototypes, 20 coupes, 6 roadsters); RM: two prototypes plus 20 more; Supercars.net: limited to 25; homologation minimum was 25 (RM)."
+    },
+    "body_style": {
+      "value": "2-door coupé (also 2-door roadster)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The GT1 class required a minimum homologation of 25 examples (RM Sotheby's); race car won the 1997 FIA GT Drivers' and Constructors' championships.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Guinness named it the most expensive production car, retailing for US$1,547,620.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The race version used a 5,987 cc V12 making 600 PS at 7,000 rpm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Race car record: 13 races, 8 wins, 8 poles.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 622 hp / 539 lb-ft / 3175 lb / mid V12 NA / RWD match Wikipedia and RM figures for the road car; no mismatch.",
+  "notes": "Road car classified limited_production (not race). Source disagreement on units (25/28), top speed and weight noted per field.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK_GTR",
+      "title": "Mercedes-Benz CLK GTR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.rmsothebys.com/auctions/lv23/lots/r0027-2002-mercedesbenz-clk-gtr-roadster/",
+      "title": "2002 Mercedes-Benz CLK GTR Roadster",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1998-mercedes-benz-clk-gtr-strasenversion/",
+      "title": "1998 Mercedes-Benz CLK GTR Strassenversion",
+      "publisher": "Supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,267 @@
+{
+  "id": 186,
+  "name": "Ferrari 599XX Evolution",
+  "year": 2012,
+  "make": "Ferrari",
+  "model": "599XX Evolution",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Evolution (Evoluzione) upgrade package for the track-only 599XX of Ferrari's XX Programme, unveiled at the Bologna Motor Show in December 2011. XX cars are never road-homologated and are run by Corse Clienti at non-competitive track events, so it is a limited, customer-only series rather than a race car in a championship (limited_production). It is an upgrade over the 2009 599XX: Evo changes per evo/AUSmotive/RM are side-exit exhaust, active DRS-style rear wing, modified front splitter, larger rear diffuser, shorter final drive, new Pirelli tyres, recalibrated electronics, 35 kg less weight and about +20 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,999 cc) naturally aspirated 65-degree V12, Tipo F140C-based",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        5
+      ],
+      "note": "UCP: 65 deg V12, 5,999 cc, NA; RM: modified Tipo F140C V-12."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 5999,
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "UCP: 5,999 cc; RM: 5,999 cc (Villa Erba 599XX lot, page 4 says 6.0-liter)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from a naturally aspirated V12 racing engine described by UCP; fuel type is not stated in words in any opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electric: not applicable (petrol only)."
+    },
+    "power_hp": {
+      "value": 740,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "note": "evo, UCP and RM state 740 hp/bhp @ 9,000 rpm. AUSmotive's press-release figure is 551 kW (750 CV) which converts to 739.7 hp, consistent. Wikipedia's text instead gives 730 hp (740 PS) - a disagreement. Which unit RM/evo mean is not stated."
+    },
+    "power_kw": {
+      "value": 551,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "AUSmotive (Ferrari press release): 551 kW (750 CV). Wikipedia gives 540 kW."
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "note": "700 Nm per AUSmotive and UCP."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "note": "UCP: @ 6,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed paddle-operated automated gearbox",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "UCP lists rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        5
+      ],
+      "note": "RM calls the 599XX the front-engine follow-up to the Enzo-based FXX."
+    },
+    "weight_kg": {
+      "value": 1310,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "UCP, type of weight not stated (UCP power/weight 0.56 bhp/kg). evo and AUSmotive: 35 kg lighter than the regular 599XX. Supercars.net lists 1,486 kg for the Evoluzione (conflicts)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Evo-specific 0-100 km/h figure opened (RM gives 2.9 s for the base 599XX)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM gives 2.9 s 0-100 km/h for the base 599XX; Supercars.net 2.9 s 0-60 mph for the Evo; not a clean figure for the Evo, so left null."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "UCP lists 303 km/h for the Evo while Wikipedia gives 315 km/h for the base 599XX and Supercars.net 196 mph (315 km/h) for the Evo; conflicting and not manufacturer-stated, so left null."
+    },
+    "production_years": {
+      "value": "Evo package introduced Dec 2011 (Bologna Motor Show); UCP lists production 2012",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        2
+      ],
+      "note": "AUSmotive: Bologna 2011 reveal. RM Lot 137 car was built in 2012."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Evo-package count unknown. RM: 'fewer than 50 599XX examples constructed, fewer still believed to have received the Evo package'; RM Lot 137: approximately 45 599XX."
+    },
+    "body_style": {
+      "value": "2-door coupe (track-only)",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "RM: never road-homologated, front-engine track car."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Introduced a DRS-like active rear wing ('opening gap' concept) with two flaps that shift downforce between axles: 330 kg with flaps open vs 440 kg closed at 200 km/h.",
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "fact": "Ferrari quoted a 1:15 lap of its Fiorano test track, 2 s quicker than the standard 599XX and 9 s quicker than the 599 GTO.",
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "fact": "RM Sotheby's says the base 599XX never had a road homologation and was run at Corse Clienti events where owners competed only against the clock; the Evo was sold as an upgrade for existing owners.",
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "ingame_vs_real": "Real 740 hp / 516 lb-ft matches the game's 740 hp / 516 lb-ft. Weight: game 3,010 lb (1,365 kg) vs UCP 1,310 kg (basis unstated) - about 55 kg heavier in game. RWD, front V12, 6.0 L NA all match.",
+  "notes": "Distinguishing from id 187 (2010 599XX): the Evo package adds +10 hp at the crank (730 -> 740 hp per RM), 516 vs 506 lb-ft, 35 kg less weight, active rear wing, side exhaust and a Fiorano lap of 1:15 vs 1:17. Ferrari corse-clienti pages could not be rendered (JavaScript), and web.archive.org / Top Gear / Car and Driver / Drive were blocked. Power note: a 740 'hp' and a 750 CV figure coexist; they match after CV x 0.9863, but Wikipedia says 740 PS.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_599XX",
+      "title": "Ferrari 599XX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ferrari/599/12103/ferrari-599xx-evolution",
+      "title": "Ferrari 599XX Evolution",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ausmotive.com/2011/12/01/bologna-2011-ferrari-599xx-evolution-package.html",
+      "title": "Bologna 2011: Ferrari 599XX Evolution package",
+      "publisher": "AUSmotive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/5024/Ferrari-599XX-Evoluzione.html",
+      "title": "2012 Ferrari 599XX Evoluzione Specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0158-2010-ferrari-599xx-evo/",
+      "title": "2010 Ferrari 599XX Evo (chassis ZFF69PXX000175808)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/id25/lots/r0038-2012-ferrari-599xx-evo/",
+      "title": "2012 Ferrari 599XX Evo (Lot 137, chassis ZFF69PXX000187956)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/ferrari-599xx/",
+      "title": "Ferrari 599XX",
+      "publisher": "Supercars.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

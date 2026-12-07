@@ -1,0 +1,215 @@
+{
+  "id": 608,
+  "name": "Subaru LEGACY B4 2.0 GT",
+  "year": 2005,
+  "make": "Subaru",
+  "model": "Legacy B4 2.0GT (BL5)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "JDM fourth-generation Legacy B4 sedan (chassis BL5, 2.0GT grade, 2003-2009 generation). Specs below are the Japan-market 2.0GT 5-speed manual from the May 2004-May 2005 catalogue period."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ20 2.0 L DOHC 16-valve turbocharged flat-4 (twin-scroll turbo, AVCS)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "221616: 'horizontally-opposed 4-cyl DOHC 16-valve turbo', EJ20; Wikipedia: twin-scroll turbo and AVCS replaced the earlier twin-turbo set-up."
+    },
+    "engine_layout": {
+      "value": "F4 (flat-4 / boxer)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1994,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "TCV lists 1994 cc for the 2005 B4 2.0GT spec.B; 221616 rounds to 2000 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged (single twin-scroll turbo)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium unleaded)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "221616 lists premium unleaded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, no electrification"
+    },
+    "power_hp": {
+      "value": 276.2,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 280 PS (206 kW) x 0.9863. 5MT 2.0GT, May 2004-May 2005. Wikipedia also states 280 PS for the 2.0GT/GT spec.B. Note: TCV lists the 5AT 2.0GT spec.B at 260 PS, so the automatic is rated lower."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as listed by 221616 for 280 PS"
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 343,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "343.0 N-m as listed (35 kgf-m); TCV gives the same 35.0 kgf-m for the 5AT spec.B"
+    },
+    "torque_lbft": {
+      "value": 253,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 343 N-m"
+    },
+    "transmission": {
+      "value": "5-speed manual (a 5-speed automatic was also offered)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "221616 drive type 'FULL 4WD'"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Reviewer: nulled — no opened page states the engine position (the earlier 'inferred' rested on general knowledge, not a sourced fact)."
+    },
+    "weight_kg": {
+      "value": 1410,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb weight (車両重量), 5MT 2.0GT May 2004-May 2005; TCV lists 1460 kg for the 5AT spec.B"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "production_years": {
+      "value": "2003-2009",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Japan-market B4 debuted May 2003; catalogue range June 2003-May 2009 for the whole generation. The 2.0GT grade page covers May 2004-May 2005."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found on any page opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The fourth-generation Legacy B4 sedan and Touring Wagon were voted 2003-2004 Japan Car of the Year, Subaru's first win of the award.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The JDM 2.0GT's turbo EJ20 changed from the earlier twin-turbo set-up to a single twin-scroll turbo with AVCS; Wikipedia says it was due to turbo technology advances and tightening emission rules.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 276 hp / 253 lb-ft / AWD / 5-speed matches the 5MT JDM spec (280 PS = 276 hp, 35 kgf-m = 253 lb-ft). In-game weight 3153 lb (1430 kg) is about 20 kg above the catalogue's 1410 kg curb weight for the 5MT.",
+  "notes": "All figures come from a used-car catalogue database, TCV and Wikipedia; no manufacturer or press source was reachable (Subaru's archived 2000s pages are Flash-only and the Internet Archive index was offline), so nothing is marked verified. 2.0GT 5MT is used because the game's 276 hp matches 280 PS; the 5AT is rated 260 PS (TCV spec.B AT).",
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/legacyb4/200306_200905/10020946/",
+      "title": "Legacy B4 BL5 2.0GT (May 2004 - May 2005) grade spec",
+      "publisher": "221616.com (Gulliver used-car catalogue)",
+      "type": "database"
+    },
+    {
+      "url": "https://www.tc-v.com/specifications/Subaru/Legacy%20B4/2.0GT_SPEC.B_4WD_AT_2.0/28987/",
+      "title": "Subaru Legacy B4 2.0GT SPEC.B 4WD AT 2.0 (2005)",
+      "publisher": "TCV Japanese Vehicle Specifications",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Legacy_(fourth_generation)",
+      "title": "Subaru Legacy (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

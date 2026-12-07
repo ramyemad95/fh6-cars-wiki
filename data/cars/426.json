@@ -1,0 +1,251 @@
+{
+  "name": "McLaren P1",
+  "year": 2013,
+  "make": "McLaren",
+  "model": "P1",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Standard road-going P1, limited to 375 units; customer deliveries began October 2013 (McLaren). Not the P1 GTR or P1 LM."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.8 L twin-turbocharged V8 (M838TQ) + 1 electric motor (IPAS hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Engine code from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3799,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Plug-in capable; EV-only range up to 20 km at 30 mph average (McLaren release)."
+    },
+    "electric": {
+      "value": "1 electric motor, 179 PS / 192 lb-ft; 4.7 kWh, 535 V lithium-ion battery",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia figures; McLaren release confirms an electric motor and an electric-only mode."
+    },
+    "power_hp": {
+      "value": 903,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Combined output, McLaren: 916 PS (903 bhp). Petrol engine alone 737 PS at 7,500 rpm (Wikipedia). Note the 2013 release says specs 'based on prototypes'; the later spec page and press release confirm the same figure."
+    },
+    "power_kw": {
+      "value": 673,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 903 bhp (x0.7457); McLaren does not quote kW"
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Petrol engine alone (737 PS)."
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Combined"
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Combined (900 Nm). Petrol engine alone 531 lb-ft at 4,000 rpm (Wikipedia)."
+    },
+    "transmission": {
+      "value": "7-speed Seamless Shift dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1490,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DIN kerb (3,285 lb). Dry weight (lightest) 1,395 kg / 3,075 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "McLaren: 0-100 km/h 2.8 s, 0-200 km/h 6.8 s, 0-300 km/h 16.5 s."
+    },
+    "zero_60_mph_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "McLaren's 0-62 mph figure, as reported by Autoblog."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electronically limited, 217 mph (the 2013 release says 218 mph)."
+    },
+    "production_years": {
+      "value": "2013-2015",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: October 2013 to December 2015; deliveries began October 2013 (McLaren)."
+    },
+    "units_built": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ]
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "McLaren states the P1 'became the first hybrid supercar in the world' when deliveries began in October 2013 (manufacturer claim).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "0-300 km/h in 16.5 s, 5.5 s quicker than the McLaren F1.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Each car took 82 technicians 17 days to build and ended in a 'monsoon test' with over 4,000 gallons of water.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "US base price announced as US$1,150,000; the 375-car run sold within months of orders opening.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 903 hp equals 903 bhp; 663 lb-ft vs McLaren's 664 lb-ft (1 off); drivetrain, V8 3.8 L, hybrid motor, mid engine match. In-game 3,296 lb vs McLaren DIN kerb 3,285 lb (11 lb difference).",
+  "notes": "McLaren spec page read via web.archive.org. The Autoblog page contains McLaren's full press release.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20210112062608/https://cars.mclaren.com/gb-en/legacy/mclaren-p1/specification",
+      "title": "McLaren P1 - Specification (archived)",
+      "publisher": "McLaren Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://prnewswire.com/news-releases/mclaren-automotive-announces-performance-figures-for-the-mclaren-p1-193258031.html",
+      "title": "McLaren Automotive announces performance figures for the McLaren P1 (26 Feb 2013)",
+      "publisher": "PR Newswire / McLaren Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/20131021134958/http://www.autoblog.com/2013/10/21/mclaren-p1-official-performance-figures/",
+      "title": "McLaren P1 hits 62 mph in 2.8 seconds, 186 in 16.5 (with McLaren press release)",
+      "publisher": "Autoblog",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "title": "McLaren P1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 426,
+  "researched_on": "2026-12-07"
+}

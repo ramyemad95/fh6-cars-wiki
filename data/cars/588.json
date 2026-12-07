@@ -1,0 +1,234 @@
+{
+  "id": 588,
+  "name": "Saleen S7 LM",
+  "year": 2017,
+  "make": "Saleen",
+  "model": "S7 LM",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Seven-unit relaunch of the S7, announced by Saleen in September 2016 (the Saleen post is dated 2017-09-17) and built by recommissioning S7 Twin Turbo cars. Power was announced at 1,000 hp; later claims were 1,300 hp, with 1,500 hp in 2019 per Wikipedia."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.0 L twin-turbocharged V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Carscoops/Bonhams: all-aluminium, twin ball-bearing turbochargers."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V8 per all three sources."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '7.0-litre'; no cc figure found."
+    },
+    "aspiration": {
+      "value": "twin-turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from the Carscoops/Bonhams statement of 91-octane and racing fuel."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 1000,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "Announced as 1,000 hp (GTspirit, RCN, Carscoops 2016 'projected'). Bonhams via Carscoops 2021: 1,000 hp on 91 octane, 1,300 hp on racing fuel. Wikipedia: 1,300 hp at launch, 1,500 hp after a 2019 update. Rated on pump fuel kept as the value."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque for the LM in the sources; Wikipedia's 2019 figure (1,398 lb-ft) conflicts with its own reference title (1,328)."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the LM."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the LM."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the LM; only the base S7 Twin Turbo (248 mph, maker estimate)."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Announced 2016/2017; car LM-003 completed 2018 (Carscoops/Bonhams); no range stated."
+    },
+    "units_built": {
+      "value": 7,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Seven examples; GTspirit, RCN, Carscoops/Bonhams all agree."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only seven were built, to mark seven consecutive years of S7R racing victories.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "The S7R program won at Daytona, Sebring and the Nürburgring plus a class win at Le Mans.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "One LM (LM-003, completed 2018) was offered by Bonhams in April 2021 with under 300 miles, estimate $1m-$1.3m.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Wind-tunnel work added a full-width rear spoiler, side skirts, underbody channels and forged wheels.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,000 hp matches Saleen's announced and pump-fuel rating, not the 1,300 hp racing-fuel/later claim. Torque (850 lb-ft), 6 gears, mid-engine RWD could not be checked: no source for the LM states them.",
+  "notes": "Weight, torque, drivetrain, transmission left null: none opened for the LM. Saleen's own page was blocked (429); Wikipedia lists no LM transmission or weight. RCN reports $1m expected price.",
+  "sources": [
+    {
+      "url": "https://gtspirit.com/2016/09/22/official-2017-saleen-s7-lm-limited-7-units/",
+      "title": "Official: 2017 Saleen S7 LM - Limited to 7 Units Only",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://www.rcnmag.com/news/2017-saleen-s7-lm",
+      "title": "2017 Saleen S7 LM",
+      "publisher": "RCN Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carscoops.com/2016/09/saleen-s7-lm-returns-in-limited-edition/",
+      "title": "Saleen S7 LM Returns In Limited Edition Packing 1,000 HP",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://carscoops.com/2021/04/one-of-seven-saleen-s7-lms-could-be-yours-for-over-1-million/amp",
+      "title": "One Of Seven Saleen S7 LMs Could Be Yours For Over $1 Million",
+      "publisher": "Carscoops (Bonhams sale)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saleen_S7",
+      "title": "Saleen S7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

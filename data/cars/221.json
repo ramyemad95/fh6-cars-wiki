@@ -1,0 +1,197 @@
+{
+  "id": 221,
+  "name": "Ford #14 Rahal Letterman Lanigan Racing GRC Fiesta",
+  "year": 2017,
+  "make": "Ford",
+  "model": "#14 Rahal Letterman Lanigan Racing GRC Fiesta",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Race car: the Ford Fiesta ST Supercar that Rahal Letterman Lanigan Racing (RLLR) entered for Austin Dyne in the 2017 Red Bull Global Rallycross (GRC) Supercar championship, the series' final season. The in-game car is a Forza model of this entry."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the engine of this specific 2017 RLLR car. (A 2013 Ford/Olsbergs MSE Fiesta ST GRC spec table, a different car, lists a 2030 cc Duratec HE-based four-cylinder; not recorded here.)"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure for this car in any source opened. Not filled from the 2013 Olsbergs MSE Fiesta ST GRC table (650 bhp, 820 Nm), which is a different car/season."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2017 (GRC season; RLLR announced the program on 8 March 2017)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's results table also lists RLLR in GRC Supercar for 2017 only."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "RLLR announced on 8 March 2017 that it would enter a Ford Fiesta ST for Austin Dyne in the 2017 Red Bull Global Rallycross Supercar championship, running the program from its Ohio race shop.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The #14 Fiesta ST finished 9th in the 2017 GRC Supercar standings with 562 points (best finish 5th, at Thompson, Ottawa and Indianapolis).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Global Rallycross ran seven seasons, 2011 to 2017, and folded after 2017, so this was the series' last season.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot be compared: no real hp, torque, weight or drivetrain figure for this specific car was found in a source. The game's 600 hp / 664 lb-ft / AWD / 2.0 L turbo I4 / 2,746 lb are unverified against reality.",
+  "notes": "Race car: GRC Supercar output depended on the series' rules and was not published for this entry in anything opened, so all engine/performance fields are null rather than borrowed from other teams' cars or other years. The RLLR press release names the entrant, driver and car (Fiesta ST) only; who built the car is not stated there. Fiesta ST = Ford's naming for GRC Fiesta entries (the 2013 Ford/Olsbergs spec table calls the car Fiesta ST GRC and notes the road-car parts in common are 'little more than the shell and lights', per that site's author). Wikipedia's 'finished 9th' is from the RLL article results table; best-finish detail read from the same table.",
+  "sources": [
+    {
+      "url": "https://au.motorsport.com/global-rx/news/rahal-letterman-lanigan-racing-to-enter-global-rallycross-series-881105/3017840/",
+      "title": "Rahal Letterman Lanigan Racing to enter Global Rallycross Series",
+      "publisher": "Motorsport.com (RLLR press release, 8 Mar 2017)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rahal_Letterman_Lanigan_Racing",
+      "title": "Rahal Letterman Lanigan Racing",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Global_Rallycross_Championship",
+      "title": "Global Rallycross",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://fiestaturbo.com/news/fiesta-st-global-rallycross",
+      "title": "Olsbergs Fiesta ST GRC",
+      "publisher": "fiestaturbo.com (fan site, republishing Ford Media photos/spec)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

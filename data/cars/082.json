@@ -1,0 +1,239 @@
+{
+  "id": 82,
+  "name": "BMW X5 M",
+  "year": 2011,
+  "make": "BMW",
+  "model": "X5 M",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "E70-generation X5 M (S63 twin-turbo V8), the first xDrive all-wheel-drive car from BMW M, launched together with the X6 M; 2011 is its second model year."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.4 L twin-turbo V8 (M TwinPower Turbo)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4395,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "ultimatespecs lists twin-turbo; Wikipedia: twin-turbocharged 4.4 L V8."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 547,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 555 PS (408 kW): ultimatespecs lists 555 PS / 547 HP / 408 kW and Wikipedia gives 547 bhp; Topspeed quotes BMW's '408 kW/555 hp' (the PS figure labelled hp; 555 x 0.9863 = 547). No BMW page with the 547 figure was opened."
+    },
+    "power_kw": {
+      "value": 408,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Topspeed quoting the BMW press release; ultimatespecs."
+    },
+    "power_rpm": {
+      "value": "5750",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "torque_nm": {
+      "value": 680,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 501,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Topspeed gives 500 lb-ft in one place and 501 lb-ft (680 Nm) elsewhere on the page; peak from 1,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed automatic (M Sports Automatic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "xDrive; Wikipedia: first xDrive all-wheel-drive M car."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the pages opened."
+    },
+    "weight_kg": {
+      "value": 2380,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "curb per ultimatespecs (5,247 lb); a 5,368 lb figure (in-game value) was seen only in search results, not on an opened page."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; manufacturer figure as quoted by Topspeed and ultimatespecs; Wikipedia also gives 4.7 s 0-62 mph."
+    },
+    "zero_60_mph_s": {
+      "value": 4.5,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Topspeed (BMW claim) 4.5 s; Wikipedia cites a Car and Driver test of 4.0 s (that page was not opened)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "electronically limited; 275 km/h (171 mph) with M Driver's Package (Topspeed)."
+    },
+    "production_years": {
+      "value": "2010-2013 model years",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia heading 2010-2013; dealer arrival from September 2009 per Wikipedia. 2011 is the facelift (LCI) year for the X5 range."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": "performance SUV",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Biggest brakes BMW had fitted to a production car: 15.55-inch (395 mm) front rotors (Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "First xDrive all-wheel-drive vehicle from BMW M, alongside the X6 M (Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "US price at launch was $86,225 including $825 destination (Topspeed).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver recorded a 12.5 s quarter mile at 112 mph, per Wikipedia (Car and Driver page not opened).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 547 hp and 501 lb-ft match the real US-style figures (547 hp = 555 PS converted), V8 twin-turbo 4.4 L, 6 gears and AWD match. In-game 0-60 of 3.953 s is a little quicker than BMW's 4.5 s but close to Car and Driver's 4.0 s per Wikipedia. In-game weight 5,368 lb differs from the 5,247 lb listed by ultimatespecs. In-game top speed 175.8 mph exceeds the 155 mph limiter (171 mph with the Driver's Package).",
+  "notes": "No BMW page with specs for this model was readable (old BMW press URLs redirect to the newsroom home; the Greek newsroom page only linked a PDF). Values rest on Topspeed, ultimatespecs and Wikipedia.",
+  "sources": [
+    {
+      "url": "https://www.topspeed.com/cars/bmw/2010-bmw-x5-m-ar72742.html",
+      "title": "2010 BMW X5 M",
+      "publisher": "Topspeed",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/car-specs/BMW/59459/BMW-E70-X5-M.html",
+      "title": "BMW E70 X5 M Specs",
+      "publisher": "Ultimate Specs",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_X5_(E70)",
+      "title": "BMW X5 (E70)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

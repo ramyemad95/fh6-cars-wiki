@@ -1,0 +1,232 @@
+{
+  "id": 141,
+  "name": "Datsun Baby",
+  "year": 1964,
+  "make": "Datsun",
+  "model": "Baby",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "A real, small but fully functional children's car. Nissan designed it for the Kodomo no Kuni children's park (Yokohama) and hand-built 100 units, donated in 1964-65. Not a road car. It was derived from the Aichi Machine Industry Cony Guppy 200 cc utility truck."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "AE82N 199 cc two-stroke single-cylinder, forced-air-cooled, gasoline, mid-mounted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan Heritage: AE82N, 2-cycle single cylinder, forced air cooling, 199 cc; 'gasoline engine at midship'. Newsroom: 'a 200cc' base vehicle."
+    },
+    "engine_layout": {
+      "value": "single-cylinder (I1)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Heritage: single cylinder"
+    },
+    "cylinders": {
+      "value": 1,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 199,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "petrol (gasoline)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Heritage: 'gasoline engine'"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 7.4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 7.5 PS (x0.9863); Nissan states 5.5 kW (7.5 ps) at 5,000 rpm"
+    },
+    "power_kw": {
+      "value": 5.5,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 12.7,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 12.7 N-m (1.3 kgm) at 3,200 rpm"
+    },
+    "torque_lbft": {
+      "value": 9.4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 12.7 N-m"
+    },
+    "transmission": {
+      "value": "automatic with torque converter (2-pedal)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Newsroom: torque converter by Okamura Corporation; Heritage: torque converter AT with 2 pedals. Number of gears not stated."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Heritage: 'gasoline engine at midship'"
+    },
+    "weight_kg": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb weight per Nissan Heritage (in-game 948 lb = 430 kg)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 30,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "speed limiter: Nissan says engine cut-off/limiter at 30 km/h"
+    },
+    "production_years": {
+      "value": "1964-1965",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Newsroom: donated 1964-65; Heritage lists the model as 1964 (AF8N); park opened 5 May 1965"
+    },
+    "units_built": {
+      "value": 100,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "body_style": {
+      "value": "miniature open children's car, 2,960 x 1,420 x 1,245 mm",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "dimensions per Nissan Heritage; seating not stated for the Baby (the Cony Guppy base is a two-passenger truck)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Nissan built 100 of them, mostly by hand, and donated them to the Kodomo no Kuni park to teach children about real traffic and road safety.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Despite being a children's car it had a mid-mounted gasoline engine, torque-converter automatic, and four-wheel independent suspension with double wishbones at the front.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "A speed limiter held it to 30 km/h.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Nissan restored Car No. 100 in 2014 for the park's 50th anniversary (1965 opening); it was shown at Nissan HQ in 2015.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 7 hp / 9 lb-ft, mid engine and 948 lb all agree with Nissan (7.5 PS = 7.4 hp, 12.7 N-m = 9.4 lb-ft, 430 kg = 948 lb). In-game 0.2 L single-cylinder matches 199 cc. Drivetrain (in-game RWD) and 2 gears not stated by Nissan; 0-60 and top speed blank in game (real limiter 30 km/h). Real car is not a road car.",
+  "notes": "Wikipedia/Forza wiki not used for values. Drivetrain and aspiration not stated in the Nissan pages, so left null (the car is a gasoline two-stroke, forced-air cooling refers to cooling only). Other Nissan dimensions: wheelbase 1,670 mm, tread 1,010/950 mm, drum brakes, tyres 4.00-8-4PR. Base vehicle: Aichi Machine Industry Cony Guppy (200 cc two-passenger utility truck per Nissan newsroom). Park-opening date: 1964 donation vs 5 May 1965 opening - Nissan's own pages say 1964-65.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_baby.html",
+      "title": "Nissan Heritage Collection: Datsun Baby (1964: AF8N)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-restores-datsun-baby-car-for-kids",
+      "title": "Nissan restores 'Datsun Baby' car for kids",
+      "publisher": "Nissan USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

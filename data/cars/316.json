@@ -1,0 +1,221 @@
+{
+  "id": 316,
+  "name": "HSV GEN-F GTS",
+  "year": 2014,
+  "make": "HSV",
+  "model": "GEN-F GTS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: the Gen-F-generation HSV GTS performance sedan (Holden Special Vehicles, Australia), launched 2013 and sold through 2017."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged LSA V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8 (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'6.2-litre'; no exact cc found."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the supercharged LSA V8; not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 577,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia '430 kW (577 bhp)'; converted from 430 kW (HSV Database). (Downgraded from verified: sources are wiki/database only.)"
+    },
+    "power_kw": {
+      "value": 430,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "(Downgraded from verified: sources are wiki/database only.)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "HSV Database gives a conflicting '400 kW @ 6000 rpm' in its performance block versus 430 kW in text; not used."
+    },
+    "torque_nm": {
+      "value": 740,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources for the GTS."
+    },
+    "transmission": {
+      "value": "6-speed manual or 6-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives a kerb weight (carsales/WhichCar/Drive blocked)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.3,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fan-site figure 'to be used as a guide only'; not a manufacturer claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "production_years": {
+      "value": "2013-2017",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia agrees the Gen-F GTS launched 2013 and the GTS name ended 2017."
+    },
+    "units_built": {
+      "value": 2504,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "HSV Database lists Gen-F GTS 2504 and Gen-F2 GTS 1155 separately; the 2014 car is Gen-F."
+    },
+    "body_style": {
+      "value": "sedan",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia calls it a sedan-range model; described as GTS sedan."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At launch it was the most powerful car ever produced in Australia, until the Gen-F GTS-R arrived.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The GTS is fitted with third-generation Magnetic Ride Control with Tour, Sport/Performance and Track modes.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its LSA engine is related to the LS9 and debuted in the 2009 Cadillac CTS-V; GM labelled it its most powerful engine ever offered by Cadillac.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 577 hp = real 430 kW (577 hp); 545 lb-ft matches 740 Nm (545.8 lb-ft converted); V8, supercharger, 6 gears and RWD (drivetrain not sourced in words) are consistent. In-game weight 4,147 lb (about 1,881 kg) is unverified: no real kerb weight sourced. Game 0-60 4.13 s is a game figure; the only real 0-100 found (4.3 s) is a fan-site guide.",
+  "notes": "Many sourced numbers are from an unofficial fan database plus Wikipedia, so most are single_source. Real weight left null. The HSV Database page also lists '400 kW @ 6000 rpm', contradicting its own 430 kW text.",
+  "sources": [
+    {
+      "url": "https://hsvdatabase.com.au/hsv-vf-gts/",
+      "title": "HSV Gen-F GTS",
+      "publisher": "HSV Database (unofficial fan site)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HSV_GTS",
+      "title": "HSV GTS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.hsv.com.au/live/story/hsv-introduces-limited-edition-gts-maloo/90f2dc6b-2edd-4f31-8a07-1e6ce6310628/",
+      "title": "HSV introduces Limited Edition GTS Maloo (same LSA 430 kW / 740 Nm)",
+      "publisher": "HSV",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

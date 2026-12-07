@@ -1,0 +1,220 @@
+{
+  "id": 652,
+  "name": "Toyota Celica GT",
+  "year": 1974,
+  "make": "Toyota",
+  "model": "Celica GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real first-generation (A20/A30) Celica GT as sold in North America from the 1974 model year. The in-game car is the US-market 2.0 L 18R-C car, not the Japanese 1600 GT (2T-G, 115 PS)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "18R-C 2.0 L inline-4, SOHC (North American)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ate Up With Motor: all 1972-1974 North American Celicas had the 18R-C; Wikipedia also lists the 18R-C as the 2.0 L engine"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "from the 'four-cylinder' 18R-C"
+    },
+    "displacement_cc": {
+      "value": 1968,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "1,968 cc (120 cu in)"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "follows from carburetted single-cam 18R-C with no forced induction mentioned; not stated outright"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 97,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE net; Wikipedia and Ate Up With Motor agree. SAE gross rating was 110 hp"
+    },
+    "power_kw": {
+      "value": 72,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE net"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 144,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE net"
+    },
+    "torque_lbft": {
+      "value": 106,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE net; gross 118 lb-ft"
+    },
+    "transmission": {
+      "value": "5-speed manual (W50)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "US GT got the five-speed"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1090,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "approx. curb weight for North American Celicas with 1973-74 bumpers (2,400 lb); not GT-specific"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1970-1977 (first generation); GT introduced in US for 1974",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Toyota lineage page lists 'Coupe, 2-door hardtop'"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "In the US the GT and LT trims were introduced for the 1974 model year; the GT's difference from lesser models was the five-speed gearbox, not more power.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Japan's first 'specialty car'; the Japanese-market DOHC 1600 GT (2T-G) made 115 PS, but North America only got the SOHC 2.0 L.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 97 hp / 106 lb-ft matches the US SAE net rating exactly. RWD, front engine, 5-speed plausible. In-game weight 2392 lb (~1085 kg) is close to the ~2,400 lb quoted. Engine is the 2.0 L US 18R-C, so the in-game car is the US-market GT, not the JDM 1600 GT.",
+  "notes": "Checked the in-game market: Forza Wiki lists engine (18R-C), 2.0 L, 97 hp, so US. Weight is a generic North American figure. Drivetrain/engine position not stated in sources opened so left null. Hagerty/Bonhams not reachable.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Celica",
+      "title": "Toyota Celica (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ateupwithmotor.com/model-histories/toyota-celica-first-gen/3/",
+      "title": "Celestial Pony: Toyota's First-Generation Celica",
+      "publisher": "Ate Up With Motor",
+      "type": "press"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60009901/index.html",
+      "title": "Celica, 1st generation (vehicle lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Toyota_Celica_GT",
+      "title": "Toyota Celica GT",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

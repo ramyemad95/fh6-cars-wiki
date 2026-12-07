@@ -1,0 +1,239 @@
+{
+  "id": 442,
+  "name": "Mercedes-Benz G 63 AMG 6x6",
+  "year": 2014,
+  "make": "Mercedes-Benz",
+  "model": "G 63 AMG 6x6",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Six-wheel-drive, portal-axle pickup version of the G-Class (W463), 2013-2015, just over 100 built."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.5 L M157 twin-turbo V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "displacement_cc": {
+      "value": 5461,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 536,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 543 PS (399 kW; 536 hp); auto-data lists 544 hp = PS figure; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "power_kw": {
+      "value": 399,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not given"
+    },
+    "torque_nm": {
+      "value": 761,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "auto-data 760 Nm; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "torque_lbft": {
+      "value": 561,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "transmission": {
+      "value": "7G-Tronic 7-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "6x6 (six-wheel drive), portal axles",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "front, longitudinal"
+    },
+    "weight_kg": {
+      "value": 4083,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 4,083 kg (9,001 lb); auto-data kerb 3,775 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not given; Wikipedia gives 0-60 mph only; G-Class article says 100 km/h in six seconds (rounded claim)"
+    },
+    "zero_60_mph_s": {
+      "value": 7.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "top_speed_kmh": {
+      "value": 161,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "limited, 100 mph; other sources 160 km/h; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "production_years": {
+      "value": "2013-2015",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    },
+    "units_built": {
+      "value": "slightly more than 100",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "last customer delivery May 2015; wiki/database sources only, no press or manufacturer page opened"
+    },
+    "body_style": {
+      "value": "4-door pickup",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "wiki/database sources only, no press or manufacturer page opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Derived from a model developed for the Australian Army in 2007.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Has portal axles like those on Unimog vehicles; Wikipedia gives 460 mm ground clearance and 1,000 mm fording depth.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Slightly more than 100 built, last customer delivery May 2015.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 536 hp / 560 lb-ft / AWD front V8 twin-turbo match real figures (drivetrain is real 6x6). In-game weight 9050 lb (4105 kg) is close to Wikipedia's 4083 kg.",
+  "notes": "Weight sources conflict (3775 vs 4083 kg).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_G_63_6x6",
+      "title": "Mercedes-AMG G 63 6x6",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/mercedes-benz-g-class-6x6-w463-amg-g-63-v8-544hp-6x6-7g-tronic-speedshift-plus-42523",
+      "title": "Mercedes-Benz G-class 6x6 (W463) AMG G 63 V8 (544 Hp)",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class",
+      "title": "Mercedes-Benz G-Class",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

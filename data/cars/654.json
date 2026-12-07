@@ -1,0 +1,247 @@
+{
+  "id": 654,
+  "name": "Toyota 2000GT",
+  "year": 1969,
+  "make": "Toyota",
+  "model": "2000GT",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real Toyota/Yamaha 2000GT (MF10). 'Barn find' is only how the car is obtained in FH6 (North Ito barn); it is a game mechanic."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3M 2.0 L DOHC inline-6, three Mikuni-Solex 40 PHH 2-barrel carburetors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1988,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota: 1,988 cm3"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "follows from carburettor-fed DOHC six, no forced induction"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "follows from carburettors"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 148,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives 148 bhp for 150 PS; Toyota states 150 PS at 6,600 rpm net. RM Sotheby's says '150 horsepower'"
+    },
+    "power_kw": {
+      "value": 110,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 175,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at 5,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 129,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "3-speed automatic optional on last cars"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 1120,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; RM Sotheby's quotes 2,400 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 217,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed 135 mph with 4.375 axle"
+    },
+    "production_years": {
+      "value": "1967-1970",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 351,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia infobox and RM Sotheby's: 351; Toyota's page: 337 units; Wikipedia text also says 337 regular production units"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Developed with Yamaha, which built it at Iwata, Shizuoka; interior wood trim came from Yamaha's piano division.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "In 1966 a 2000GT set 13 FIA world speed and endurance records in a 72-hour run at Yatabe.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Featured in the 1967 Bond film You Only Live Twice as two one-off open-top cars.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "RM Sotheby's sold a US-delivery 1967 car for 968,000 USD in 2013, calling it one of only 54 US-delivery cars.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 150 hp matches Toyota/RM Sotheby's 150 PS/hp (148 bhp per Wikipedia). 130 lb-ft in-game matches 129 lb-ft. Weight 2550 lb (~1157 kg) is a bit over the 1,120 kg curb weight. RWD, front-engine I6, 5-speed match.",
+  "notes": "Barn-find status is game only. Production count conflicts between sources. Drivetrain and engine position not explicitly stated in pages opened, left null.",
+  "sources": [
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60012817/index.html",
+      "title": "2000GT (vehicle lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_2000GT",
+      "title": "Toyota 2000GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ny13/lots/r116-1967-toyota-2000gt/",
+      "title": "1967 Toyota 2000GT (NY 2013, Lot 135)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Toyota_2000GT",
+      "title": "Toyota 2000GT",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

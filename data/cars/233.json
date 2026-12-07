@@ -1,0 +1,231 @@
+{
+  "id": 233,
+  "name": "Ford Crown Victoria Police Interceptor",
+  "year": 2010,
+  "make": "Ford",
+  "model": "Crown Victoria Police Interceptor",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The law-enforcement version of the Crown Victoria, sold to fleets (not directly to the public). The 2010 model year is the P7B (VIN code changed from P71 for 2010); the game's description confirms the in-game car is the P7B."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.6 L 2V SOHC Modular V8 (flex-fuel from 2008)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford Fleet (2009 model): '4.6L FFV OHC SEFI V8 (250HP)'. Wikipedia: 4.6 L 2V SOHC V8, flex fuel starting 2008."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8 per Ford Fleet and Wikipedia."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 4.6 L only; no cc figure stated."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Follows from the sourced engine description (4.6 L 2V SOHC V8, port fuel injection, no forced induction mentioned)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol / flex-fuel (E85 capable)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford Fleet: FFV engine; Wikipedia: flex fuel option from 2006, standard Flex Fuel from 2008."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable (no electrification)."
+    },
+    "power_hp": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford Fleet lists 250HP for the 2009 model; Wikipedia gives 250 hp for all 2004-2011 CVPIs (the 2010 car is stated as unchanged from 2009 except the VIN code)."
+    },
+    "power_kw": {
+      "value": 186,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: '186 kW' engine; consistent with 250 hp."
+    },
+    "power_rpm": {
+      "value": "4900",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 254 PS at 4,900 rpm (2004-2011)."
+    },
+    "torque_nm": {
+      "value": 403,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 297 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 297,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia horsepower/torque table, 2004-2011 (the Crown Victoria article agrees: police only)."
+    },
+    "transmission": {
+      "value": "4-speed automatic (4R75E)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: updated electronically controlled 4R75E introduced 2006."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened page states engine placement in words."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No curb weight found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph time found; Michigan State Police quarter-mile of 16.42 s (3.55 axle) / 16.74 s (3.27 axle) for 2010 is in notes."
+    },
+    "top_speed_kmh": {
+      "value": 208,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 129 mph; electronically limited (3.27:1 axle). 119 mph limiter with optional 3.55:1 axle."
+    },
+    "production_years": {
+      "value": "1992-2011",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found."
+    },
+    "body_style": {
+      "value": "4-door body-on-frame sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ford's 2010 model-year VIN code changed from P71 to P7B with no other changes; 2011 was the final year.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The final CVPI (August 2011) was sold to the Kansas Highway Patrol as part of a batch of 14 and is now a museum piece at the agency academy.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "2004-2011 CVPIs are electronically limited to 129 mph because of driveline speed limits.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "By May 2003 the CVPI made up about 85% of police cars in use in the US (Wikipedia, citing the Gainesville Sun).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 250 hp / 297 lb-ft equals the real 2004-2011 CVPI rating; RWD matches; V8 4.6 L matches; 4-speed automatic matches. In-game 4057 lb could not be checked (no real curb weight found).",
+  "notes": "Hp is verified with Ford Fleet's archived 2009 page (the 2010 car is unchanged per Wikipedia). Torque and transmission from Wikipedia only. 2010 Michigan State Police quarter-mile times listed in Wikipedia: 16.42 s (3.55 axle), 16.74 s (3.27 axle). Pages opened with curl.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20111001204839/https://www.fleet.ford.com/showroom/2009fleetshowroom/2009-CrVicPoliceInt.asp",
+      "title": "2009 Ford Crown Victoria Police Interceptor (Ford Fleet showroom, archived)",
+      "publisher": "Ford Motor Company (Ford Fleet)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Crown_Victoria_Police_Interceptor",
+      "title": "Ford Crown Victoria Police Interceptor",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Crown_Victoria",
+      "title": "Ford Crown Victoria",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

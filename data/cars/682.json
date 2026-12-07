@@ -1,0 +1,229 @@
+{
+  "id": 682,
+  "name": "GR GR GT (Prototype) (Initial Drive)",
+  "year": 2025,
+  "make": "Toyota",
+  "model": "GR GT (Prototype) (Initial Drive)",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "The real car is the Toyota Gazoo Racing GR GT (Prototype), an under-development hybrid V8 flagship shown publicly at the 5 Dec 2025 world premiere (and at Goodwood in July 2025, per Wikipedia); Toyota targets launch around 2027. All figures below are Toyota's prototype development targets, not production specs. 'Initial Drive' is a Forza creation: a pre-tuned, unobtainable variant used only in the FH6 Prologue."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo V8 with transaxle-integrated single electric motor (hybrid)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer prototype development target spec"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "prototype"
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "V8; prototype"
+    },
+    "displacement_cc": {
+      "value": 3998,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "prototype spec table"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "prototype"
+    },
+    "fuel_or_energy": {
+      "value": "hybrid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "prototype; fuel type not further specified"
+    },
+    "electric": {
+      "value": "single transaxle-integrated electric motor (motor-generator); battery capacity not stated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_hp": {
+      "value": 641,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 650 PS; Toyota's maximum system output TARGET is '650 PS or greater'"
+    },
+    "power_kw": {
+      "value": 478,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's conversion of the 650 PS target; Toyota states PS only"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "torque_nm": {
+      "value": 850,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "maximum system torque development TARGET: '850 Nm or greater'"
+    },
+    "torque_lbft": {
+      "value": 627,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 850 N·m (Wikipedia); target"
+    },
+    "transmission": {
+      "value": "newly developed 8-speed automatic (wet start clutch, no torque converter), rear transaxle",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "prototype"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "front engine, rear-wheel drive; prototype"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "prototype"
+    },
+    "weight_kg": {
+      "value": 1750,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "target '1,750 kg or lower', weight type unspecified; front/rear distribution 45:55"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no acceleration figure given"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no acceleration figure given"
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "target '320 km/h or greater'"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not in production; Toyota says launch around 2027"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "none built for sale; prototype"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "body style not stated in Toyota's release; occupancy 2"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Uses Toyota's first all-aluminium body frame, with aluminium and CFRP body panels.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Toyota positions it as a flagship in the footsteps of the Toyota 2000GT and Lexus LFA, conceived as a 'road-legal race car'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its 4.0 L twin-turbo V8 is the first of its kind Toyota has fitted to a production vehicle (per Toyota), with a 'hot V' turbo layout, dry-sump lubrication and a CFRP torque tube to a rear transaxle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A GR GT3 race car sharing the V8 was revealed alongside it and is built to FIA GT3 rules.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mismatch: game 700 hp / 645 lb-ft versus Toyota's targets of 650 PS (~641 hp) / 850 N·m (~627 lb-ft); the game's torque is lower and its power higher than the targets. Front-engine RWD, V8 4.0 L twin-turbo hybrid, 8 gears and 45% front weight match. Game weight 3,803 lb (~1,725 kg) is within Toyota's '1,750 kg or lower' target. Game 0-60 and top speed (215 mph) are game values; Toyota only claims 320 km/h or more.",
+  "notes": "All real-world values are Toyota development targets, subject to change per the release. Source 1 (Wikipedia) cited only for the 478 kW / 627 lb-ft conversions, the Goodwood debut and the 2027 production start. Forza Wiki (game info only) says the Initial Drive variant is only used in the Prologue of FH6 and was previously named 'GR GT Prototype (Initial Drive)'.",
+  "sources": [
+    {
+      "url": "https://global.toyota/en/newsroom/toyota/43622107.html",
+      "title": "TOYOTA GAZOO Racing World Premieres GR GT & GR GT3",
+      "publisher": "Toyota Motor Corporation (Global Newsroom)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_GR_GT",
+      "title": "Toyota GR GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/GR_GR_GT_(Prototype)_(Initial_Drive)",
+      "title": "GR GR GT (Prototype) (Initial Drive)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

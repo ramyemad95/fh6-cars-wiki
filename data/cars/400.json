@@ -1,0 +1,221 @@
+{
+  "id": 400,
+  "name": "Mazda MX-5",
+  "year": 2013,
+  "make": "Mazda",
+  "model": "MX-5",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Third-generation (NC) MX-5 Miata, 2013 model year, the facelifted NC3. The Club trim replaced Touring that year. Specs are US market."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "MZR 2.0 L DOHC 16-valve inline-four",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mazda release."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Inline-four per Mazda release."
+    },
+    "displacement_cc": {
+      "value": 1999,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's 2009 facelift section gives 1,999 cc; Mazda gives only 2.0 L."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source (no 'naturally aspirated' wording found)."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": 167,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US market, manual transmission: 167 hp at 7,000 rpm. Automatic: 158 hp at 6,700 rpm (Mazda)."
+    },
+    "power_kw": {
+      "value": 125,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: 125 kW (167 hp)."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Manual; automatic 6,700 rpm."
+    },
+    "torque_nm": {
+      "value": 190,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives 190 N·m; Mazda gives 140 lb-ft (190 N·m is the same figure, converted)."
+    },
+    "torque_lbft": {
+      "value": 140,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 5,000 rpm (Mazda)."
+    },
+    "transmission": {
+      "value": "5-speed manual (Sport), 6-speed manual, or 6-speed automatic with paddle shifters",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mazda release lists all three."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-ship)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mazda: engine mounted front mid-ship."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mazda curb weights: 2,447 lb (Sport) up to 2,619 lb (fully equipped PRHT); in-game 2,593 lb matches neither, and no source ties the game car to a trim."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Mazda."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Mazda."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Mazda."
+    },
+    "production_years": {
+      "value": "2005-2015 (NC generation); 2013 model year",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: generation built 2005-2015, 2013 is the 2012 update (NC3). Mazda page confirms 2013 model year."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure for the 2013 model year found."
+    },
+    "body_style": {
+      "value": "2-door roadster: soft top, or Power Retractable Hard Top (Club and Grand Touring)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Power Retractable Hard Top opens or closes in 12 seconds, and Mazda quotes a drag coefficient of 0.32 with the PRHT and 0.34 with the soft top.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 2013 model year introduced the Club trim in place of Touring.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The NC was the first MX-5 generation offered with a retractable hardtop.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Mazda's 2013 page says more than 900,000 MX-5s had sold, making it the best-selling two-seat roadster in the world.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 2.0 L I4, 167 hp, 140 lb-ft, RWD, front engine and 6 gears match Mazda's US figures (167 hp is the manual figure; the automatic is 158 hp). In-game 2,593 lb does not match Mazda's 2,447 lb (Sport) to 2,619 lb (PRHT) range, so the trim modelled is unknown.",
+  "notes": "Other markets: Wikipedia lists 158 bhp / 139 lb-ft for Europe and Australia, so the 167 hp figure is the US/UK-spec one. Mazda quotes weight distribution as nearly 50:50.",
+  "sources": [
+    {
+      "url": "https://news.mazdausa.com/2013-01-01-2013-Mazda-MX-5-Miata",
+      "title": "2013 Mazda MX-5 Miata",
+      "publisher": "Mazda North American Operations (news.mazdausa.com)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NC)",
+      "title": "Mazda MX-5 (NC)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

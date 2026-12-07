@@ -1,0 +1,264 @@
+{
+  "id": 285,
+  "name": "Honda Civic Type R",
+  "year": 2023,
+  "make": "Honda",
+  "model": "Civic Type R (FL5)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Sixth-generation Civic Type R (FL5), based on the eleventh-generation Civic and built in Yorii, Saitama, Japan. Record uses the US-market 315 hp specification."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged and intercooled DOHC 16-valve inline-four, aluminium block and head, direct fuel injection (K20C1)",
+      "confidence": "verified",
+      "sources": [
+        3,
+        1,
+        5
+      ],
+      "note": "Engine description from Car and Driver's spec box; code K20C1 from Jalopnik ('K20C1 2.0-liter turbocharged inline-four') and Wikipedia."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        3,
+        5
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        3,
+        5
+      ]
+    },
+    "displacement_cc": {
+      "value": 1996,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car and Driver: 1996 cm3 (122 in3)."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car and Driver lists 'Powertrain: Gas'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not an electrified car; no electric component stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "US-market figure. Wikipedia lists the Japan/Europe version at 330 PS and Brazil at 297 PS; not used."
+    },
+    "power_kw": {
+      "value": 235,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1 gives 235 kW."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Peak power at 6,500 rpm (Jalopnik; Car and Driver)."
+    },
+    "torque_nm": {
+      "value": 420,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motor1 gives 420 N-m."
+    },
+    "torque_lbft": {
+      "value": 310,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Peak torque 2,600-4,000 rpm (Jalopnik); C/D: 310 lb-ft at 2,600 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual with automatic rev-matching",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ]
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Honda calls it a front-wheel drive car; C/D lists front-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia: Type R series is front-engine, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1444,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "curb; converted from 3,183 lb in the Car and Driver spec box. That box sits on the model page headed '2027' (test car base price $43,990), so the exact model year of the test car is not stated; Wikipedia's infobox gives 1,430 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened (C/D 0-100 mph is 12.1 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.9,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Car and Driver test, 1-ft rollout omitted."
+    },
+    "top_speed_kmh": {
+      "value": 272,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 169 mph; Car and Driver lists it as 'mfr claim'."
+    },
+    "production_years": {
+      "value": "2022-present (model year 2023 on)",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia: production 2022-present. Honda's release says sales in Japan began in September 2022."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door hatchback (liftback)",
+      "confidence": "verified",
+      "sources": [
+        3,
+        5
+      ],
+      "note": "C/D: hatchback; Wikipedia: 5-door liftback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Set a front-wheel-drive production-car lap record of 7:44.881 on the Nurburgring Nordschleife; Honda says the record car was a lighter 'Type R S' version sold to European left-hand-drive markets only.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Honda called it the most powerful production vehicle it had ever sold in the US, at 315 hp.",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "Its K20C1 engine gained 9 hp and 15 lb-ft over the previous-generation Type R through a revised turbocharger, intake airflow work and more efficient exhaust, according to Motor1 and Jalopnik.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Rides on 265/30 R19 Michelin Pilot Sport 4S tyres; the 19-inch wheels are smaller than the previous car's 20-inch units.",
+      "sources": [
+        4,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 315 hp / 310 lb-ft equal the US-market figures (Jalopnik, Motor1, Car and Driver); drivetrain FWD matches. In-game 3,188 lb is within 5 lb of the 3,183 lb in Car and Driver's spec box.",
+  "notes": "US-spec (315 hp) chosen to match the in-game figures. Honda's own US press pages (hondanews.com) returned 403 to curl, except the web.archive.org copy of the Nurburgring release, which has no powertrain specs; hp/torque therefore rest on two press sources plus Car and Driver. Verified requires two sources so hp/torque are marked verified from three press sources.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://hondanews.com/en-US/honda-automobiles/releases/release-4ac7bfd74a6e89f215a567f03400bc8d-red-hot-2023-honda-civic-type-r-conquers-green-hell-nurburgring-with-new-front-wheel-drive-track-record",
+      "title": "Red Hot 2023 Honda Civic Type R Conquers 'Green Hell' Nurburgring with New Front-Wheel Drive Track Record (archived copy)",
+      "publisher": "American Honda (HondaNews)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://jalopnik.com/2023-honda-civic-type-r-horsepower-torque-specs-1849481671",
+      "title": "2023 Honda Civic Type R Makes 315 HP And 310 Lb-Ft Of Torque",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/607634/2023-honda-civic-typer-horsepower-torque/",
+      "title": "2023 Honda Civic Type R Has 315 Horsepower, 310 Pound-Feet Of Torque",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/honda/civic-type-r",
+      "title": "Honda Civic Type R review, pricing and specs (spec box and C/D test results)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a40656453/2023-honda-civic-type-r-revealed/",
+      "title": "2023 Honda Civic Type R Has Toned-Down Looks, Tuned-Up Bits",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R (FL5 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

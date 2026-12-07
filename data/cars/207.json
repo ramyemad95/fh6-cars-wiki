@@ -1,0 +1,279 @@
+{
+  "id": 207,
+  "name": "Ford Mustang Dark Horse",
+  "year": 2024,
+  "make": "Ford",
+  "model": "Mustang Dark Horse",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused S650 Mustang variant sold from model year 2024. US-market spec (500 hp) used; Europe gets 453 hp (Wikipedia) / 447 bhp (evo)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L Gen-4 Coyote naturally aspirated V8 (Ti-VCT), modified by Ford Performance with GT500 forged connecting rods and unique crankshaft",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5038,
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Wikipedia: 307.4 cu in; evo (UK car): 5038 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the naturally aspirated Ti-VCT V8 with EPA mpg ratings (MotorTrend)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electrification)"
+    },
+    "power_hp": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "note": "US-market, SAE net. Ford.com: 500 horsepower (MY2026 page); Jalopnik and CarPro relay Ford's SAE-certified 2024 figure. EU/UK cars: 447 bhp (evo; Wikipedia says 453 hp)."
+    },
+    "power_kw": {
+      "value": 373,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 500 hp (x0.7457)"
+    },
+    "power_rpm": {
+      "value": "7250",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 567,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 418 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 418,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "@ 4,900 rpm (The Drive, Wikipedia)"
+    },
+    "transmission": {
+      "value": "6-speed Tremec TR-3160 manual (10-speed automatic optional)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "The in-game car is the manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Front-engine, rear-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1791,
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "curb; converted from 3,949 lb (manual). The Drive: 3,993 lb with automatic; Wikipedia range 3,949-3,993 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 4.1,
+      "confidence": "verified",
+      "sources": [
+        2,
+        7
+      ],
+      "note": "manual, as tested by MotorTrend and Car and Driver; MotorTrend: 3.7 s with the automatic."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no US-market top speed found; evo lists 163 mph (262 km/h) for the UK 447 bhp car, which is a different tune."
+    },
+    "production_years": {
+      "value": "2024-",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: S650 Mustang production began 1 May 2023; Dark Horse listed from model year 2024."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no production total found"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in the sources opened for the Dark Horse specifically"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ford calls it the most powerful non-Shelby Mustang ever: Ford Performance fitted the 5.0 L with the GT500's forged piston connecting rods and a uniquely balanced crankshaft, and 500 hp comes from a naturally aspirated engine (100 hp per litre).",
+      "sources": [
+        0,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "fact": "The Dark Horse name is Ford's first new Mustang variant name since the 2001 Bullitt; earlier ones used classic names such as Mach 1 and Boss 302.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The Handling Package ($4,995 on the 2024 car) adds more aggressive camber, stiffer springs, a solid rear bar and Pirelli Trofeo RS tyres, which the game car models.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ford also built track-only Dark Horse S and Dark Horse R race cars; the R is made for the IMSA single-make Mustang Challenge series.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 500 hp / 418 lb-ft, RWD, V8 NA, 6-speed manual all match the US Dark Horse; in-game 3,949 lb equals the manual's curb weight.",
+  "notes": "The in-game wiki says the car has the Handling Package (not independently confirmed). The Ford page opened is the 2026 model-year Dark Horse page, but 2024 figures are the same per The Drive, MotorTrend and Jalopnik. Wikipedia GT500-based engine claims backed by MotorTrend.",
+  "sources": [
+    {
+      "url": "https://www.ford.com/cars/mustang/models/dark-horse/",
+      "title": "2026 Ford Mustang Dark Horse | Pricing, Photos, Specs & More",
+      "publisher": "Ford.com",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/car-reviews/2024-ford-mustang-dark-horse-first-drive-review-the-next-best-american-track-car",
+      "title": "2024 Ford Mustang Dark Horse First Drive Review",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/cars/ford/mustang/2024",
+      "title": "2024 Ford Mustang",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(seventh_generation)",
+      "title": "Ford Mustang (seventh generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/mustang/206043/ford-mustang-dark-horse-2024-review",
+      "title": "Ford Mustang Dark Horse 2024 review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.jalopnik.com/2024-ford-mustang-gt-ecoboost-manual-specs-photos-info-1849534613/",
+      "title": "2024 Ford Mustang GT Makes 486 HP, EcoBoost Gets 315 HP",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carpro.com/blog/official-heres-how-much-power-the-2024-ford-mustang-lineup-delivers",
+      "title": "Official: Here's How Much Power The 2024 Ford Mustang Lineup Delivers",
+      "publisher": "CarPro",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/ford/mustang",
+      "title": "Ford Mustang (review and tests)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

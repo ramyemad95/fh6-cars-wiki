@@ -1,0 +1,263 @@
+{
+  "id": 179,
+  "name": "Ferrari 812 Superfast",
+  "year": 2017,
+  "make": "Ferrari",
+  "model": "812 Superfast",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Standard production front-engined V12 berlinetta, successor to the F12berlinetta, launched at the 2017 Geneva Motor Show."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "F140 GA 6.5 L (6,496 cc) naturally aspirated V12, front mid-mounted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Engine code from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Carbodydesign: 12-cylinder engine."
+    },
+    "displacement_cc": {
+      "value": 6496,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'most powerful naturally aspirated production car engine' (Ferrari 2018 statement)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Naturally aspirated Ferrari V12 with no electric element in any source opened; petrol is not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric/hybrid system mentioned in the sources."
+    },
+    "power_hp": {
+      "value": 789,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 800 CV (800 x 0.9863). Wikipedia: 800 PS (588 kW; 789 hp); GTspirit 789 hp / 800 cv; Carbodydesign 800 CV."
+    },
+    "power_kw": {
+      "value": 588,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and GTspirit: 8,500 rpm; Openers says 8,000 rpm."
+    },
+    "torque_nm": {
+      "value": 718,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "at 7,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 530,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, converted/quoted as 530 lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front (front-mid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Described as front mid-engine / mid-front / front-midship."
+    },
+    "weight_kg": {
+      "value": 1525,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "DRY weight, with lightweight options (GTspirit). Wikipedia also gives 1,744 kg with fluids."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Ferrari claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; Wikipedia quotes 0-100 km/h only."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Ferrari claims 'over 340 km/h' (211 mph); value is the stated threshold."
+    },
+    "production_years": {
+      "value": "2017-2024",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No total for the base 812 Superfast in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia reports Ferrari saying in 2018 its engine was the most powerful naturally aspirated production car engine at the time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First Ferrari with electric power steering (GTspirit and Wikipedia), paired with Virtual Short Wheelbase 2.0 rear-axle steering.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The GTS version was described as the first front-engine V12 series production Ferrari convertible in 50 years.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Launch colour Rosso Settanta marked Ferrari's 70th anniversary; name revives the 1960s 'Superfast'.",
+      "sources": [
+        1,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Hp/torque match (788 vs 789 hp, 529 vs 530 lb-ft). Game 3594 lb (about 1630 kg) is a kerb-type weight; Ferrari's 1525 kg is dry (3362 lb), so game weight is heavier by design. RWD and front engine match. Wikipedia's 0-100 2.9 s claim vs game 3.117 s 0-60 are different measures.",
+  "notes": "Ferrari's own release and ferrari.com were not reachable (corporate.ferrari.com unresolvable, ferrari.com JS-only, archive blocked), so no manufacturer source opened; verified relies on agreeing press. GTspirit and Openers appear to relay Ferrari's release but do not state it. Openers' 8,000 rpm disagrees with others.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_812_Superfast",
+      "title": "Ferrari 812 Superfast",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://gtspirit.com/2017/02/16/official-2018-ferrari-812-superfast/",
+      "title": "Official: 2018 Ferrari 812 Superfast",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carbodydesign.com/2017/03/ferrari-812-superfast/",
+      "title": "Ferrari 812 Superfast",
+      "publisher": "Car Body Design",
+      "type": "press"
+    },
+    {
+      "url": "https://openers.jp/en/car/car_news/1533625",
+      "title": "Ferrari's 812 Superfast makes its global debut in Geneva",
+      "publisher": "Openers (Japan)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

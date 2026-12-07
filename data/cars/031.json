@@ -1,0 +1,234 @@
+{
+  "id": 31,
+  "name": "Aston Martin DBS Superleggera",
+  "year": 2019,
+  "make": "Aston Martin",
+  "model": "DBS Superleggera",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Flagship grand tourer that replaced the second-generation Vanquish; based on the DB11 V12 and built 2018-2024 at Gaydon. Game car is the standard coupe."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L twin-turbo (bi-turbo) 48-valve quad-cam V12 (AE31)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine code AE31 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from V12"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened give only '5.2-litre'; exact cc not stated."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Petrol not explicitly stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric drive; not applicable."
+    },
+    "power_hp": {
+      "value": 715,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: 715bhp/725PS @ 6500rpm. The bhp figure is stated (not converted)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Aston Martin page gives no kW figure."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 663,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin 663 lb ft; Wikipedia 664."
+    },
+    "transmission": {
+      "value": "8-speed ZF automatic (8HP95)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: ZF eight-speed automatic, rear-mounted; model 8HP95 from Wikipedia."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-mounted)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: front mid-mounted engine."
+    },
+    "weight_kg": {
+      "value": 1693,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "DRY weight per Aston Martin (1693 kg); Wikipedia lists 1,693 kg for the coupe citing CAR. Kerb weight not found."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: 0-62 mph (0-100 km/h) in 3.4 s (claimed)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Aston Martin gives 0-62 mph only."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from Aston Martin's 211 mph (claimed); 340 km/h is a conversion, not stated."
+    },
+    "production_years": {
+      "value": "2018-2024",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Total not stated in sources opened (Wikipedia: DBS 59 edition 24 units)."
+    },
+    "body_style": {
+      "value": "2-door 2+2 coupe (Volante convertible also built)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Top speed is 211 mph and 0-62 mph takes 3.4 s, per Aston Martin's launch release.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Superleggera name refers to Carrozzeria Touring Superleggera, which helped develop Aston's lightweight 1960s-70s grand tourers; the DBS name was used 1967-72 and 2007-12.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia reports the DBS Superleggera as producing 397 lb of downforce, the highest figure ever for a series-production Aston Martin (Aston Martin's own page states 180 kg at VMAX).",
+      "sources": [
+        1,
+        0
+      ]
+    },
+    {
+      "fact": "The DBS 59 limited edition marked Aston's 1-2 at the 1959 Le Mans 24 Hours, 24 units built.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 715 hp and 663 lb-ft match Aston Martin's 715 bhp / 663 lb ft; RWD, V12 twin-turbo and 8 gears also match. In-game weight 3,966 lb (about 1,799 kg) is higher than the 1,693 kg DRY weight (kerb weight not found), so no true mismatch can be asserted.",
+  "notes": "Aston Martin quotes 715bhp/725PS (the PS figure converted would be ~715 hp). Wikipedia uses 725 PS. Aston Martin rounded downforce: 180 kg.",
+  "sources": [
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2018/6/26/introducing-the-new-dbs-superleggera-two-illustrious-names-one-magnificent-super-gt",
+      "title": "Introducing the new DBS Superleggera (26 Jun 2018)",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DBS_Superleggera",
+      "title": "Aston Martin DBS Superleggera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

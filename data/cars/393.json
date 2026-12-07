@@ -1,0 +1,249 @@
+{
+  "id": 393,
+  "name": "Maserati MC20",
+  "year": 2022,
+  "make": "Maserati",
+  "model": "MC20",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Maserati's 2020 mid-engined supercar, the first road car from the brand's MC (Maserati Corse) revival. The in-game 2022 car matches the standard coupé; the Cielo convertible, GT2 Stradale and track-only MCXtrema are separate variants."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Nettuno 3.0 L 90-degree twin-turbo V6, dry sump, passive pre-chamber twin-spark ignition, direct plus port injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2992,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver and Wikipedia give 2,992 cc; Maserati's page rounds to 3000 cc / 3.0 l (bore 88 x stroke 82 mm)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Maserati: twin side turbochargers with electronically actuated wastegates."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from Maserati's spark-ignition description (twin spark plugs, 350 bar direct injection plus port injection); no page says 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component."
+    },
+    "power_hp": {
+      "value": 621,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 630 CV (Maserati quotes 630CV @ 7500 rpm; its model page labels the same 630 'HP'). Car and Driver and Wikipedia give 621 hp."
+    },
+    "power_kw": {
+      "value": 463,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 463 kW (630 PS; 621 hp). Not stated by Maserati in kW."
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 730,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Maserati: 730 Nm @ 3000-5500 rpm."
+    },
+    "torque_lbft": {
+      "value": 538,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver: 538 lb-ft @ 3000 rpm; equals 730 Nm (Maserati)."
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch automatic",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Maserati spec table: Traction RWD."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Car and Driver: mid-engine; Wikipedia: rear-mid-engine."
+    },
+    "weight_kg": {
+      "value": 1704,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Curb weight, converted from 3,757 lb (Car and Driver). Maserati claims a total car weight below 1,500 kg (manufacturer target, probably dry; basis not stated)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Maserati claims 0-100 km/h in under 2.9 s (an upper bound, not a figure); Car and Driver measured 3.2 s to 60 mph instead."
+    },
+    "zero_60_mph_s": {
+      "value": 3.2,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver test (excludes 1-ft rollout of 0.2 s); 0-100 mph 6.5 s, quarter mile 11.0 s @ 131 mph."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Claimed: Maserati says top speed over 325 km/h; Car and Driver lists the manufacturer's claim as 202 mph (about 325 km/h). Not tested."
+    },
+    "production_years": {
+      "value": "unveiled September 2020; sold as MC20 until rebranded MCPura from 2025",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia. Car and Driver reviews it as a 2022 model."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production total found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé (2-seater, butterfly doors)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its Nettuno V6 is the first Maserati road-car engine to use a Formula 1-derived pre-chamber combustion system with twin spark plugs; Maserati built it in Modena.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Maserati calls the MC20 its first car with a carbon-fibre monocoque (about 100 kg); Wikipedia says the tub was engineered with Dallara.",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "fact": "The 3.0 L engine makes 210 CV per litre (630 CV from 3.0 L).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 0-60 mph in 3.2 s and the quarter mile in 11.0 s at 131 mph.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 621 hp, 538 lb-ft, 3.0 L twin-turbo V6, mid engine, RWD, 8 speeds and 3,757 lb curb weight all match Car and Driver / Maserati (630 CV = 621 hp; 730 Nm = 538 lb-ft). In-game 0-60 of 3.158 s is close to C/D's measured 3.2 s. In-game top speed of 215.2 mph is higher than Maserati's claimed 325+ km/h (about 202 mph).",
+  "notes": "Maserati quotes CV (630 CV), converted to hp as 630 x 0.9863. The Maserati news page was fetched from web.archive.org because maserati.com returns 403 to direct fetches.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.maserati.com/global/en/news/nettuno-engine-MC20-reveal-9-september-modena",
+      "title": "Nettuno engine press release (1 July 2020), archived copy",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.maserati.com/global/en/models/mc20",
+      "title": "MC20 model page and full specifications, archived copy",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.caranddriver.com/maserati/mc20-2022",
+      "title": "2022 Maserati MC20 review, pricing and specs, archived copy",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC20",
+      "title": "Maserati MC20",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

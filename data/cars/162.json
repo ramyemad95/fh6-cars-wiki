@@ -1,0 +1,221 @@
+{
+  "id": 162,
+  "name": "Dodge Charger Daytona HEMI",
+  "year": 1969,
+  "make": "Dodge",
+  "model": "Charger Daytona HEMI",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Aero homologation special built so Chrysler could race the winged Daytona in NASCAR; the Hemi (426 cu in) was an option fitted to only 70 of the road cars. Total production is quoted as 503 (Wikipedia), 505 (RM Sotheby's) or 543 (Street Muscle)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in (7.0 L) Hemi V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 426 cu in Hemi V8 optional, fitted to 70 cars; the standard engine was the 440 cu in Magnum V8."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6974,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 426 cu in (Wikipedia: 7.0 L)"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives '390 hp and 425 hp' with 490 lb-ft for the Charger Daytona without saying which engine each belongs to; no opened source states the Hemi car's own figure, so left null (range 390-425 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 490 lb-ft without tying it to an engine; left null."
+    },
+    "transmission": {
+      "value": "4-speed manual (A833) or 3-speed TorqueFlite (727) automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Street Muscle: A833 four-speed with Hurst shifter standard, 727 TorqueFlite optional."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from Wikipedia's FR (front-engine, rear-drive) layout for the Charger."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from Wikipedia's FR layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "1969 (model year)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Street Muscle: built only for the 1969 model year; Wikipedia infobox lists 1969-1970."
+    },
+    "units_built": {
+      "value": 503,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "All variants combined. Wikipedia 503; RM Sotheby's 505; Street Muscle 543 (40 to Canada). Only 70 had the 426 Hemi (Wikipedia, Street Muscle)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 70 of the road-going Daytonas were fitted with the 426 Hemi.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Buddy Baker, in the No. 88 Chrysler Engineering Charger Daytona, became the first NASCAR driver to break 200 mph on 24 March 1970 at Talladega.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Bobby Isaac set a closed-course speed record of 201.104 mph in a Daytona in 1970; RM Sotheby's says it stood for thirteen years.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The NASCAR version had a drag coefficient of 0.28 (Street Muscle).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial. In-game 425 hp / 490 lb-ft equals the upper figure Wikipedia lists for the Daytona (390/425 hp, 490 lb-ft) but no opened source ties it to the Hemi car; RWD and front-engine layout match; weight and 0-60 could not be checked.",
+  "notes": "Weight, 0-60, top speed, aspiration and fuel left null: no opened source gave them for the Hemi car (Mecum and Hagerty pages returned 403). In-game Daytona is the Hemi version.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_Daytona",
+      "title": "Dodge Charger Daytona",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0521/lots/r0040-1969-dodge-charger-daytona/",
+      "title": "1969 Dodge Charger Daytona (440, lot essay)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.streetmusclemag.com/features/rare-rides-the-1969-dodge-charger-daytona-426-hemi/",
+      "title": "Rare Rides: The 1969 Dodge Charger Daytona 426 Hemi",
+      "publisher": "Street Muscle",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

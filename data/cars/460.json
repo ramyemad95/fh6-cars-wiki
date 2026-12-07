@@ -1,0 +1,249 @@
+{
+  "id": 460,
+  "name": "MINI John Cooper Works GP",
+  "year": 2012,
+  "make": "MINI",
+  "model": "John Cooper Works GP (R56)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Limited run of 2,000 units of the second-generation (R56) MINI John Cooper Works GP, built 2012-2014. Not the 2006 first-generation GP Kit car nor the 2020 F56 GP."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L twin-scroll turbo inline-4, direct injection, DOHC 4 valves/cyl",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Twin-scroll from designboom/Top Gear; direct injection, DOHC from supercars.net."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1598,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net spec table: 1598 cc."
+    },
+    "aspiration": {
+      "value": "turbo",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: larger turbo; designboom: twin-scroll turbocharged."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": 215,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 218 PS (215 bhp; 160 kW) at 6000 rpm. designboom quotes 218 hp (metric, same figure as PS). Stored 215 = the stated bhp. An Auto Bild preview (pre-launch) said the 1.6 turbo had 211 PS; not used."
+    },
+    "power_kw": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "280 N·m at 2000-5100 rpm"
+    },
+    "torque_lbft": {
+      "value": 207,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net; Wikipedia says all JCW models use a Getrag 6-speed manual."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Mini hatch line: front-engine, front-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "front (transverse)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1189,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "curb; supercars.net lists 1189 kg / 2622 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 6.5,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "approximate (~6.5 s) per supercars.net, not a measured test"
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "approximate (~225 km/h / 139.8 mph) per supercars.net"
+    },
+    "production_years": {
+      "value": "2012-2014",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia section heading 'Mini John Cooper Works GP (2012-2014)'"
+    },
+    "units_built": {
+      "value": 2000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "limited to 2,000"
+    },
+    "body_style": {
+      "value": "hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Top Gear files it under hot hatch; Wikipedia covers it in the Mini Hatch article."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lapped the Nurburgring Nordschleife in 8 min 23 s, nearly 19 seconds quicker than the 2006 GP predecessor.",
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "fact": "Limited to 2,000 cars worldwide.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Track-focused changes: rear seats removed for Recaro sports seats, 6-pot Brembo front brakes, Bilstein/MINI coilovers, semi-slick Kumho tyres developed for the GP, and a 'GP Mode' traction control.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 215 hp / 206 lb-ft / FWD / front engine / 1.6 L I4 turbo matches the real 215 bhp (218 PS) / 207 lb-ft. In-game weight 2557 lb is lighter than the 2622 lb (1189 kg) curb figure from supercars.net.",
+  "notes": "Power conversions: 218 PS = 215 bhp as printed by Wikipedia. 0-60 and top speed are approximate figures from supercars.net only. No 0-100 km/h figure found in openable sources (BMW newsroom page redirected).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini_Hatch",
+      "title": "Mini Hatch (section: Mini John Cooper Works GP 2012-2014)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.designboom.com/?p=88510",
+      "title": "MINI john cooper works GP in Mallorca",
+      "publisher": "designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2012-mini-john-cooper-works-gp/",
+      "title": "2012 MINI John Cooper Works GP",
+      "publisher": "Supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/hot-hatch/fastest-road-going-mini-ever",
+      "title": "Fastest road-going Mini ever",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://autoguide.com/auto-news/2012/07/mini-cooper-jcw-gp-sets-official-nurburgring-time-in-video.html",
+      "title": "MINI Cooper JCW GP Sets Official Nurburgring Time in Video",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

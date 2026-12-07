@@ -1,0 +1,240 @@
+{
+  "id": 152,
+  "name": "Dodge Challenger SRT Demon",
+  "year": 2018,
+  "make": "Dodge",
+  "model": "Challenger SRT Demon",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Single-model-year (2018) drag-strip special; 3,000 for the US and 300 for Canada. Not a Forza creation."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged HEMI 'Demon' V-8, 2.7 L supercharger, 14.5 psi boost",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "'V-8'"
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "nominal, from '6.2-liter'"
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (91 octane, or 100+ octane for full output)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "electric": {
+      "value": "none (not applicable)",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Petrol-only supercharged V8; no hybrid system mentioned in the cited source"
+    },
+    "power_hp": {
+      "value": 840,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "MATCHES IN-GAME 840 hp. Rated 840 hp with 100+ octane fuel and the Direct Connection controller (Dodge); 808 hp / 717 lb-ft on 91 octane with the red key; 500 hp on the black key. SAE J1349."
+    },
+    "power_kw": {
+      "value": 626,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 840 hp (626 kW; 852 PS)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "rpm for peak power not found in opened sources (rev limit 6,500 rpm per Dodge)"
+    },
+    "torque_nm": {
+      "value": 1044,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia gives 1,044 N·m for 770 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 770,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at the 100+ octane / 840 hp rating; 717 lb-ft on 91 octane"
+    },
+    "transmission": {
+      "value": "TorqueFlite 8HP90 8-speed automatic with TransBrake",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Inferred from Motor1: power goes to the rear wheels via the prop shaft and rear differential; also 'front-wheel lift' launch in Dodge release"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: Air-Grabber hood scoop and driver-side headlamp inlet feed the engine airbox; front-wheel lift at launch"
+    },
+    "weight_kg": {
+      "value": 1922,
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "curb; Wikipedia gives 4,237 lb (1,922 kg) in one section and 1,930 kg (4,255 lb) in another. In-game is 4,248 lb. Dodge states only that equipment weighing 200+ lb was removed (Wikipedia is the sole source here)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Dodge/NHRA-certified claim; Wikipedia notes 2.0 s with rollout. Quarter mile 9.65 s @ 140 mph (NHRA-certified)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no top speed stated in the sources opened"
+    },
+    "production_years": {
+      "value": "2018 (model year); built summer 2017 to 31 May 2018",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "start per Dodge ('later this summer'), end date per Wikipedia"
+    },
+    "units_built": {
+      "value": 3300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "3,000 US + 300 Canada"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "body style not explicitly stated; Dodge and Wikipedia describe a muscle car/coupe-type Challenger but wording not captured"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "NHRA-certified 9.65 s at 140 mph quarter mile, the fastest production car there at launch, and the NHRA banned it from competition.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "First production car certified to lift its front wheels at launch (2.92 ft wheelie, Guinness World Records).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Front passenger seat and rear seat were deleted as standard (optional for $1 each); 200+ lb of equipment removed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ships with 3 power levels: 500 hp (black key), 808 hp (red key, 91 octane), 840 hp (100+ octane + Direct Connection controller).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 840 hp / 770 lb-ft match the 100+ octane rating (not the 91-octane 808 hp / 717 lb-ft). RWD and 8-speed match. In-game weight 4,248 lb is within the 4,237-4,255 lb range Wikipedia gives; in-game 0-60 (2.26 s) is a game value vs 2.3 s claimed.",
+  "notes": "Stellantis release read from archive.org copy (captcha blocks live site). 840 hp variant recorded to match the game; other ratings listed above. Wikipedia read via WebFetch.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2017/https://media.stellantisnorthamerica.com/newsrelease.do?id=18241",
+      "title": "2018 Dodge Challenger SRT Demon Pulls the Wheels (11 Apr 2017)",
+      "publisher": "FCA US media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(2008)",
+      "title": "Dodge Challenger (2008)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/141928/2018-dodge-challenger-demon-debut/",
+      "title": "2018 Dodge Challenger Demon debut",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

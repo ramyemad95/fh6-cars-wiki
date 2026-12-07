@@ -1,0 +1,256 @@
+{
+  "id": 600,
+  "name": "Subaru WRX",
+  "year": 2022,
+  "make": "Subaru",
+  "model": "WRX",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation stand-alone WRX (VB), 2022 model year, US specification with the 2.4 L FA24F turbo engine; fifth generation of the WRX nameplate. This is the current VB generation, not the earlier VA."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.4 L turbocharged horizontally opposed 4-cylinder (FA24F)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "note": "Engine code FA24F from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2387,
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia FA engine page (FA24 common parameters); Subaru and press state 2.4-liter only."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": 271,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "271 hp @ 5,600 rpm, US-market."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 350,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "converted from 258 lb-ft (x1.3558 = 349.8)"
+    },
+    "torque_lbft": {
+      "value": 258,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "258 lb-ft from 2,000-5,200 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual (standard); optional Subaru Performance Transmission (CVT) automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Subaru press calls it the new Subaru Performance Transmission (automatic); that it is a CVT is from Wikipedia and The Drive."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Symmetrical AWD with Active Torque Vectoring."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1495,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "curb, converted from 3,297 lb as listed in The Drive's spec box (test car: $30,100 base-price manual). Wikipedia lists the VB generation as 1510-1600 kg across trims (not used)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.5,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver test of a manual WRX Limited; it says any manual WRX should do 60 in 5.5 s (quarter mile 13.9 s at 101 mph)."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "2021-present (2022 model year onward)",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "sports sedan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Subaru's release calls it a 'sports sedan'; doors count not stated on the page opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 2022 WRX is the fifth-generation WRX and the second generation of the stand-alone (non-Impreza) WRX, moved to the Subaru Global Platform.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "Car and Driver noted the new car needs an extra shift to reach 60 mph because of taller gearing and a 6100-rpm redline, 600 rpm lower than before.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Subaru said in March 2022 it would not build the expected second-generation WRX STI with an internal-combustion engine (reported by Road & Track, via Wikipedia).",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 271 hp, 258 lb-ft, AWD, flat-four turbo and 3,297 lb all match the real US figures. The in-game displacement is listed as 2.5 L but the real engine is 2.4 L (2,387 cc): a mismatch in the game data.",
+  "notes": "US-market (SAE hp). Top speed not found in sources opened. Wikipedia quotes tuners at about 265 whp on a Dynojet: wheel figure, not crank power, not used.",
+  "sources": [
+    {
+      "url": "https://media.subaru.com/pressrelease/1790/173/subaru-debuts-all-new-2022-wrx",
+      "title": "Subaru debuts all-new 2022 WRX",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.subaru.com/pressrelease/1869/173/subaru-announces-pricing-all-new-2022-wrx",
+      "title": "Subaru announces pricing on all-new 2022 WRX",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.yahoo.com/tested-2022-subaru-wrx-limited-110000024.html",
+      "title": "Tested: 2022 Subaru WRX Limited Is True to Form (Car and Driver, syndicated)",
+      "publisher": "Car and Driver via Yahoo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/new-cars/44129/2022-subaru-wrx-review-grown-up-but-still-down-to-clown.md",
+      "title": "2022 Subaru WRX Review: Grown Up But Still Down to Clown",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+      "title": "Subaru WRX (Second generation VB section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_FA_engine",
+      "title": "Subaru FA engine (FA24 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

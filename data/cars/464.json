@@ -1,0 +1,218 @@
+{
+  "id": 464,
+  "name": "Mitsubishi #1 Sierra Sierra Enterprises Lancer Evolution Time Attack",
+  "year": 2005,
+  "make": "Mitsubishi",
+  "model": "Lancer Evolution VIII time attack (Sierra Sierra Enterprises #1)",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real time-attack Evo VIII built and run by Sierra-Sierra Enterprises (Minden, Nevada). Press describes it as a 2004 Evolution VIII; the game lists 2005. Specs changed between seasons."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.2 L (2,235 cc) 4G63-based Cosworth long block, big turbo (stroked)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "stroked 4-cylinder 4G63"
+    },
+    "displacement_cc": {
+      "value": 2235,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbo",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "27.6 psi peak boost"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "petrol not stated; pasmag mentions E85 fuel for the later 825 whp state of tune"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no electric drive"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No crank hp found. Wheel figures only: 629 whp at 7,750 rpm on a Mustang 4WD dyno at 27.6 psi (D Sport); 'over 825 horsepower at the wheels on E85' (PASMAG). Forza Wiki's 716 hp not used."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "7,750 rpm is the wheel-hp peak (D Sport), not a crank rating."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only lb-ft at wheels given"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only wheel torque found: 515 lb-ft at 7,000 rpm (D Sport dyno)."
+    },
+    "transmission": {
+      "value": "5-speed manual with Quaife gears",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "D Sport: Quaife gear set (Group N rally gearing); Pasmag: stock Mitsubishi 5-speed with Quaife internals."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Mustang 4WD dyno (D Sport); Cosworth Pectel EDC balances power front/rear (Pasmag)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from Wikipedia: Evolution line layout is front-engine, four-wheel-drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "D Sport spec sheet lists weight as 'Classified'."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "one-off build; competed from 2009"
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "single team car"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At the 2010 Redline Time Attack opener at Buttonwillow it lapped 1:43.20, beating the North American time-attack record of 1:43.523 set by the HKS CT230R in 2007.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Built by Sierra-Sierra Enterprises of Minden, Nevada, led by team manager Richard Raeder; chassis stripped and caged with carbon fenders, doors and trunk lid.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Runs a 2.2 L Cosworth-built 4G63 long block revving to 8,600 rpm.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 949 hp / 703 lb-ft / AWD does not match: sourced figures are wheel-only: 629 whp (D Sport) and over 825 whp on E85 (PASMAG), so no crank comparison with 949 is possible; weight in-game 2770 lb vs 'classified' in sources. AWD matches. Year: game 2005 vs sources 2004 Evo VIII.",
+  "notes": "Power/torque not stored as crank figures. Wheel figures: 629 whp / 515 lb-ft at the wheels (D Sport, Mustang 4WD dyno, 27.6 psi); over 825 whp on E85 (PASMAG). Figures are at the wheels, not crank. Super Lap Battle results/716 hp quoted by Forza Wiki not verified. Engine layout mentions 4G63 base per D Sport spec sheet (2,235 cc). Fuel per Pasmag E85 for later state.",
+  "sources": [
+    {
+      "url": "https://dsportmag.com/the-cars/sierra-sierras-evo-viii-brings-pro-racing-to-time-attack/3/",
+      "title": "Sierra-Sierra's EVO VIII Brings Pro Racing To Time Attack (spec sheet)",
+      "publisher": "D Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://motoiq.com/the-best-of-2010-the-sierra-sierra-time-attack-evo",
+      "title": "The Best of 2010: The Sierra Sierra Time Attack EVO",
+      "publisher": "MotoIQ",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pasmag.com/features/vehicle-features/time-machine-sierra-sierra-mitsubishi-evo-viii",
+      "title": "Time Machine: Sierra Sierra Mitsubishi Evo VIII",
+      "publisher": "Performance Auto & Sound",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution",
+      "title": "Mitsubishi Lancer Evolution",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

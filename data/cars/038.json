@@ -1,0 +1,244 @@
+{
+  "id": 38,
+  "name": "Audi R8 Coupé V10 GT RWD",
+  "year": 2023,
+  "make": "Audi",
+  "model": "R8 Coupé V10 GT RWD",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Second-edition R8 GT, a rear-wheel-drive special edition of the facelifted second-generation (Type 4S) R8, limited to 333 units worldwide (150 for the US per Car and Driver); announced 4 Oct 2022 for sale from 2023 as a farewell to the V10."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L naturally aspirated FSI V10 (Audi R8 Coupé V10 GT RWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Audi: 5.2 liter naturally aspirated V10; Car and Driver: DOHC 40-valve V-10, port and direct injection."
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V-10"
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car and Driver 5204 cm3; Wikipedia 5,204 cc; Audi states 5.2 liters."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia describes the engine as a gasoline direct injection (FSI) V10; Car and Driver gives EPA fuel economy."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: conventional petrol engine, no hybrid or electric component stated in the sources."
+    },
+    "power_hp": {
+      "value": 611,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from Audi's 620 PS (456 kW), EU rating (620 x 0.9863). Car and Driver (US spec) lists 602 hp @ 8000 rpm, a different rating convention for the same engine; the in-game 611 hp corresponds to the PS conversion."
+    },
+    "power_kw": {
+      "value": 456,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver for its 602 hp US rating; Audi quotes only the 8,700 rpm maximum engine speed."
+    },
+    "torque_nm": {
+      "value": 565,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "565 Nm available from 6,400 to 7,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 417,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Converted from Audi's 565 Nm (416.7). Car and Driver (US spec) lists 413 lb-ft @ 6400 rpm."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (S tronic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: new 7-speed dual-clutch transmission with faster shifts."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car and Driver: mid-engine, rear-wheel-drive."
+    },
+    "weight_kg": {
+      "value": 1570,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: around 20 kg lighter than the R8 V10 performance RWD, total 1570 kg (3,461 lb) without driver (EU). Car and Driver estimates US curb weight 3550 lb, noting US cars are slightly heavier than Euro cars."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: 0-200 km/h in 10.1 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver estimate (not a measured test)."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: up to 320 km/h (199 mph); Car and Driver estimate 199 mph."
+    },
+    "production_years": {
+      "value": "2023",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Audi press release (4 Oct 2022): available at dealerships from 2023; C/D: the R8 GT arrives early 2023 and the whole R8 line departs by end of 2023. Exact build dates not stated."
+    },
+    "units_built": {
+      "value": 333,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Worldwide limit; 150 for the US per Car and Driver."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Limited to 333 units worldwide with sequential build numbering; Car and Driver reports 150 of them for the US (50 each in red, gray and black).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Audi calls its 620 PS V10 the most powerful rear-wheel-drive unit in the brand's history.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Debuts a seven-stage 'Torque Rear' mode that lets the driver choose how much rear-axle slip traction control allows, for controlled oversteer.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Second R8 GT edition, launched twelve years after the first-generation R8 GT, with styling cues paying homage to it.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 611 hp / 416 lb-ft / RWD match Audi's EU figures (620 PS = 611 hp; 565 Nm = 417 lb-ft). Car and Driver's US-spec figures are 602 hp / 413 lb-ft. In-game weight 3516 lb (about 1595 kg) is higher than Audi's 1570 kg (3,461 lb) unladen.",
+  "notes": "Variant matched: 2023 R8 Coupé V10 GT RWD, EU figures. Metric 'hp' of Audi (PS) converted to mechanical hp. Audi page was read via a web.archive.org copy because the live URL returned 404.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://audi-mediacenter.com/en/press-releases/high-performance-in-its-purest-formthe-new-audi-r8-coupe-v10-gt-rwd-14941",
+      "title": "High Performance in Its Purest Form: The new Audi R8 Coupé V10 GT RWD (4 Oct 2022)",
+      "publisher": "Audi MediaCenter",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a42026520/2023-audi-r8-gt-drive/",
+      "title": "2023 Audi R8 GT first drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_4S)",
+      "title": "Audi R8 (Type 4S)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

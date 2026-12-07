@@ -1,0 +1,258 @@
+{
+  "id": 333,
+  "name": "Jeep Grand Cherokee Trackhawk",
+  "year": 2018,
+  "make": "Jeep",
+  "model": "Grand Cherokee Trackhawk",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top performance version of the WK2-generation Grand Cherokee (SRT Trackhawk), 2018 model year."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged Hellcat HEMI V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 6166,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "376 CID (Wikipedia)."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: requires 91-octane unleaded."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 707,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia also gives 527 kW / 717 PS."
+    },
+    "power_kw": {
+      "value": 527,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "redline 6,200 rpm"
+    },
+    "torque_nm": {
+      "value": 875,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 645 lb-ft (875 N·m) at 4,800 rpm."
+    },
+    "torque_lbft": {
+      "value": 645,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "at 4,800 rpm (Wikipedia, The Drive)."
+    },
+    "transmission": {
+      "value": "8-speed automatic (ZF 8HP95)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: all-wheel drive; Digital Trends: 40/60 front/rear torque split in Auto, 30/70 in Track."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in an opened source."
+    },
+    "weight_kg": {
+      "value": 2433,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb; Wikipedia: 5,363 lb (estimated); Digital Trends: 5,300 lb. Converted from 5,363 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure found."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Jeep claim, repeated by CBS and Digital Trends; The Drive attributes 3.5 s to Car and Driver testing."
+    },
+    "top_speed_kmh": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "claimed, 180 mph; converted. Not stated by Wikipedia."
+    },
+    "production_years": {
+      "value": "2018-2021 (model years)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists the 6.2 L engine for 2018-2021."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count found."
+    },
+    "body_style": {
+      "value": "SUV",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Jeep billed it as the most powerful and quickest SUV ever when it was introduced at the 2017 New York International Auto Show; Digital Trends notes Jeep does not count the Tesla Model X as an SUV.",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "It uses the supercharged 6.2 L Hellcat V8 from the Dodge Challenger and Charger SRT Hellcat.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "It has the largest front brakes ever fitted to a Jeep; Wikipedia lists Brembo 6-piston front and 4-piston rear calipers.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The Drive reports Car and Driver measured 12.0 s at 115 mph in the quarter mile (Digital Trends quotes 11.6 s).",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 707 hp, 645 lb-ft, 8 gears, AWD and V8 6.2 L supercharged match. Game weight 5,350 lb is between Digital Trends (5,300) and Wikipedia (5,363). Game top speed 183.6 mph vs claimed 180 mph; game 0-60 3.4 s vs claimed 3.5 s.",
+  "notes": "Wikipedia weight is labelled estimated.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK2)",
+      "title": "Jeep Grand Cherokee (WK2)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thedrive.com/new-cars/24360/2018-jeep-grand-cherokee-trackhawk-new-dad-review-family-hauler-and-drag-strip-monster-all-in-one",
+      "title": "2018 Jeep Grand Cherokee Trackhawk New Dad Review",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://digitaltrends.com/cars/2017-jeep-grand-cherokee-trackhawk-news-performance-specs-pics",
+      "title": "2017 Jeep Grand Cherokee Trackhawk: news, performance, specs, pics",
+      "publisher": "Digital Trends",
+      "type": "press"
+    },
+    {
+      "url": "https://www.cbsnews.com/amp/philadelphia/news/jeep-to-reveal-707-horsepower-suv/",
+      "title": "Jeep To Reveal 707-Horsepower SUV",
+      "publisher": "CBS Philadelphia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

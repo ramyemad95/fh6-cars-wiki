@@ -1,0 +1,236 @@
+{
+  "id": 295,
+  "name": "Honda #52 Evasive Motorsports S2000 WTAC",
+  "year": 2004,
+  "make": "Honda",
+  "model": "#52 Evasive Motorsports S2000 WTAC",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real car: Evasive Motorsports' S2000RS, a heavily modified 2004 S2000 built for time attack and Pikes Peak (unveiled 2023) and revised in 2024 (new ENEOS livery, new turbo, nitrous, bigger Brembos) for the World Time Attack Challenge in Australia. The \"#52 ... WTAC\" name is the Forza livery version. Per ENEOS it did not actually run WTAC 2024: customs held its shipping container. (Reviewer: classified as race — a car built for time-attack competition; was modified_build.)"
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Heavily reworked turbocharged 2.4 L stroked Honda F20 four-cylinder (HKS GT6290 turbo, 12.5:1 compression); 2024 revision: re-tuned F20C with new turbo setup and nitrous",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Base F20C is an inline-four (Wikipedia)."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2400,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "nominal, from \"2.4 liters\""
+    },
+    "aspiration": {
+      "value": "turbocharged (2024 revision also nitrous)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a wheel figure is published: 650 hp \"to the wheels\" (2023 spec, Turn 14 / ENEOS). Wheel horsepower is not engine power, so left null. The 2024 revision adds a bigger turbo and nitrous with no figure given."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "transmission": {
+      "value": "OS Giken OS-7 sequential with Hollinger pneumatic shifter, paddle shifters; IP 8.8 differential (2023 spec)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Base S2000 layout (Wikipedia); build's drivetrain not stated in words."
+    },
+    "engine_position": {
+      "value": "front-mid",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Base S2000 layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2023 (unveiled); revised 2024",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-seat roadster with Mugen carbon-fibre hardtop",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        4
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Previous S2000RS version holds the record for fastest S2000 at Buttonwillow (1:41.1) and fastest Honda at WeatherTech Laguna Seca (1:25.0).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The S2000RS had five Pikes Peak International Hill Climb campaigns in various configurations.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Built on a 2004 \"regular\" S2000, with Voltex Circuit Version 3 aero and a Mugen carbon hardtop.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "For WTAC 2024 the car never reached Sydney: customs held the container, so driver Dai Yoshihara attended as a guest only.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Not comparable on power. In-game 670 hp / 461 lb-ft turbo I4 2.4 L RWD: the displacement, turbo and RWD fit the build, but no engine power figure exists (only 650 whp, 2023 spec) and torque is unstated.",
+  "notes": "Wheel hp 650 (2023 spec) kept out of power_hp per rule. In-game engine \"F20C\" fits ENEOS 2024 wording; 2023 sources say \"F20\" stroked to 2.4. ENEOS/Turn 14 repeat Evasive material, so not independent. Evasive's own site was blocked (Cloudflare/403).",
+  "sources": [
+    {
+      "url": "https://news.turn14.com/2023/05/08/evasive-motorsports-teams-up-with-dai-yoshihara-to-set-a-new-jdm-benchmark-at-pikes-peak/",
+      "title": "Evasive Motorsports Teams Up with Dai Yoshihara to Set a New JDM Benchmark at Pikes Peak",
+      "publisher": "Turn 14 Distribution news",
+      "type": "press"
+    },
+    {
+      "url": "https://www.eneos.us/?p=43566",
+      "title": "Evasive Motorsports Introduces Its Honda S2000R and Pikes Peak S2000RS",
+      "publisher": "ENEOS USA (sponsor)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.eneos.us/blog/evasive-motorsports-debuts-2024-honda-s2000rs-for-world-time-attack-challenge-australia/",
+      "title": "Evasive Motorsports Debuts 2024 Honda S2000RS for World Time Attack Challenge Australia",
+      "publisher": "ENEOS USA (sponsor)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.eneos.us/blog/dai-yoshihara-goes-down-under-with-evasive-motorsports-for-2024-wtac/",
+      "title": "Dai Yoshihara Goes Down Under with Evasive Motorsports for 2024 WTAC",
+      "publisher": "ENEOS USA (sponsor)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "title": "Honda S2000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

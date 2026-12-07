@@ -1,0 +1,227 @@
+{
+  "id": 568,
+  "name": "Porsche #185 959 Prodrive Rally Raid",
+  "year": 1986,
+  "make": "Porsche",
+  "model": "959 Paris-Dakar",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "The 1986 Paris-Dakar 959 rally raid car (the factory car that won 1-2 in 1986). 'Prodrive' is a real but partial link: Goodwood says Prodrive provided initial know-how on the 959 programme and ran one of two 1985 Pharaohs Rally cars, but Porsche's own 1986 Dakar article credits only Porsche in Zuffenhausen and The Drive/Wikipedia never mention Prodrive for 1986. The '#185' number and the 'Prodrive Rally Raid' wording could not be confirmed for the 1986 winning car (Wikipedia gives no numbers); treat them as the game's livery name. Distinct from the 959 road car (566) and the 961 circuit racer (565)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "air-/water-cooled flat-six with compound (sequential two-stage) turbocharging",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: 'six-cylinder engine'."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche's article gives no displacement for the Dakar engine; The Drive gives 2.85 L for the 959 engine in general. Not stated for this car."
+    },
+    "aspiration": {
+      "value": "compound / sequential twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Inferred from The Drive: the cars were detuned to run on 86-octane fuel."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "power_hp": {
+      "value": 394.5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 400 PS (Porsche: output reduced to 294 kW / 400 PS because of poor fuel quality; The Drive: detuned to 400 hp). 1986 Dakar spec. Goodwood quotes ~600 bhp for the 959 rally engine and ~500 bhp for the 1985 Prodrive car."
+    },
+    "power_kw": {
+      "value": 294,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: electro-hydraulically controlled centre differential distributing power between axles; The Drive: active four-wheel drive with four driving modes."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "weight_kg": {
+      "value": 1260,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: 'comparatively low dry weight' of 1,260 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "production_years": {
+      "value": "1986 (Dakar car); 1984 and 1985 predecessors",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 959 finished 1-2 in the 1986 Paris-Dakar (Metge/Lemoyne first, Ickx/Brasseur second); a third 959 was 6th.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Output was cut to 400 PS (294 kW) from the engine's potential because of low-quality fuel on the route.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Goodwood: Prodrive 'would provide some initial know-how' for the 959 and ran one of two 1985 Pharaohs Rally entries (a Prodrive car for Saeed al Hajri); Ickx's factory car burned out after the Cairo start while al Hajri won.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The event ran 22 days over 8,700 miles off-road, after which Porsche considered its Dakar programme complete.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 394 hp matches Porsche's 400 PS (converted 394.5 hp) for the 1986 Dakar cars. In-game 2.8 L twin-turbo F6, AWD, rear engine and 6 gears are consistent with the 959 but are not stated for the rally car in the sources opened. In-game weight 3,322 lb (about 1,507 kg) is heavier than Porsche's 1,260 kg dry figure (dry vs with fluids/equipment). Torque 320 lb-ft has no source found.",
+  "notes": "Wikipedia's 1986 Dakar page lists Metge/Lemoine 1st and Ickx/Brasseur 2nd without car numbers; a forum post (not used) claims #185 was Ickx's car. Transmission, torque, top speed, 0-60 not given by any opened source.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2023/history/porsche-959-paris-dakar-recommissioning-restoration-fair-retro-classics-31125.html",
+      "title": "Porsche preserves the history of the 959 Paris-Dakar",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/news/38391/behold-the-porsche-959-family-that-dominated-the-dakar-rally",
+      "title": "Behold the Porsche 959 family that dominated the Dakar Rally",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/race/historic/2018/7/when-porsche-went-rallying-with-a-hypercar/",
+      "title": "When Porsche went rallying with a hypercar",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_Dakar_Rally",
+      "title": "1986 Dakar Rally",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

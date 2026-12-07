@@ -1,0 +1,218 @@
+{
+  "id": 534,
+  "name": "Polaris RZR Pro XP Ultimate",
+  "year": 2021,
+  "make": "Polaris",
+  "model": "RZR Pro XP Ultimate",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 2021 model-year Ultimate trim of Polaris's 2-seat RZR Pro XP side-by-side (UTV), a production off-road recreational vehicle. Not the Dakar race car (see id 535)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "925 cc 4-stroke DOHC twin-cylinder turbocharged, electronic fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Polaris page: 925cc, 4-Stroke DOHC Twin Cylinder Turbocharged, Electronic Fuel Injection; Wikipedia spec table agrees on 925 cc."
+    },
+    "engine_layout": {
+      "value": "twin-cylinder",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Polaris says 'Twin Cylinder'; inline/parallel arrangement not stated."
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 925,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 181,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Polaris page: 'Horsepower 181 HP'; Wikipedia table also 181. Basis (SAE/crank) not stated."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the Polaris page or manual opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure on any page opened (Polaris model page and manual omit it)."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure on any page opened; the in-game 120 lb-ft could not be traced to a real source."
+    },
+    "transmission": {
+      "value": "Automatic PVT (P/R/N/L/H)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Polaris lists 'Automatic PVT' (belt CVT-type) with P/R/N/L/H."
+    },
+    "drivetrain": {
+      "value": "AWD (Isolated Xtreme Performance True On-Demand AWD/2WD)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 814,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry, estimated; Polaris 'Estimated Dry Weight 1,795 lb (814 kg)'. The 2022 owner's manual lists the Ultimate at 1,811 lb (821 kg) dry, 2,659 lb (1,206 kg) gross vehicle weight (different model year)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2021 model year (RZR Pro XP debuted for 2020)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia table: RZR PRO XP model-year debut 2020."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-seat sport side-by-side (UTV)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Uses the DYNAMIX 2.0 active suspension with FOX 2.5 Podium Live Valve shocks (electronically controlled damping); the page lists 17 in front / 20 in rear wheel travel.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Polaris built its Dakar Rally race car from the stock Pro XP platform, reusing the Pro Star engine, intercooler, turbo, transmission, hubs and brake calipers.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Wikipedia's RZR spec table lists the Pro XP at 181 hp from 925 cc, up from 168 hp for the earlier RZR XP Turbo S (same 925 cc).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and drivetrain match: in-game 181 hp / AWD equals Polaris's 181 HP and on-demand AWD. In-game 120 lb-ft could not be verified (no real torque figure found). In-game weight 1,870 lb vs Polaris's estimated dry 1,795 lb (1,811 lb for the 2022 Ultimate) - the game figure is a little higher. In-game engine position 'mid' is not stated by the sources.",
+  "notes": "Weight figure is from the archived 2021 model page (copy captured 2025); the owner's manual opened is for model year 2022. Polaris's torque is deliberately left null: the only torque I saw was in a search snippet, not on an opened page. Polaris pages were reached via web.archive.org (the live site blocks scripted fetches).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20250912040429/https://www.polaris.com/en-us/off-road/rzr/2021/2-seat/rzr-pro-xp/rzr-pro-xp-ultimate-white-lightning-2021-rzr/",
+      "title": "2021 Polaris RZR Pro XP Ultimate White Lightning (model archive, via Wayback Machine)",
+      "publisher": "Polaris Off Road",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://publications.polaris.com/owner/owners-manuals/0000768792.xml/$/0000780535",
+      "title": "2022 RZR Pro XP and Pro XP 4 owner's manual (specifications)",
+      "publisher": "Polaris Online Publication Portal",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polaris_RZR",
+      "title": "Polaris RZR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2021/https://www.polaris.com/en-us/off-road/rzr-racing/news/press-releases/polaris-rzr-factory-racing-unveils-rzr-pro-xp-for-dakar/",
+      "title": "Polaris RZR Factory Racing Unveils RZR Pro XP Race Vehicle for Dakar (10 Nov 2020; Wayback copy)",
+      "publisher": "Polaris Off Road",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

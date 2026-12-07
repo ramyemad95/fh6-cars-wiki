@@ -1,0 +1,267 @@
+{
+  "id": 65,
+  "name": "Bentley Continental GT Convertible",
+  "year": 2021,
+  "make": "Bentley",
+  "model": "Continental GT Convertible",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The third-generation Continental GT Convertible (GTC) with the 6.0 L W12 (635 PS), not the V8 and not the later 659 PS GTC Speed. The game's 6.0 L W12 / 626 hp / 5322 lb matches this car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L twin-turbo W12 TSI",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "W12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Bentley calls it a 12-cylinder engine; auto-data lists 12 cylinders. Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 5950,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data (database) for the 635 PS W12 GTC; Bentley says 6.0-litre. Wikipedia's Bentayga table also gives 5950 cc for the same W12 family (source 5)."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data: fuel type petrol (gasoline)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conventional combustion engine; no hybrid system (48V system in the release is for active anti-roll)."
+    },
+    "power_hp": {
+      "value": 626,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Bentley: 635 PS (626 bhp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for this model in opened sources."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data: 635 hp at 6000 rpm."
+    },
+    "torque_nm": {
+      "value": 900,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 664,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Bentley: 900 Nm (664 lb.ft.). The game shows 663."
+    },
+    "transmission": {
+      "value": "8-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data: all wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data: Front, Longitudinal."
+    },
+    "weight_kg": {
+      "value": 2414,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Kerb, auto-data (5322 lb, identical to the game's 5322 lb). Wikipedia's 2244 kg is for the W12 coupe."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bentley claim (evo repeats it as 0-62 mph in 3.8 s)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.7,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim."
+    },
+    "top_speed_kmh": {
+      "value": 333,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bentley claim, 207 mph."
+    },
+    "production_years": {
+      "value": "2019-2021",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "auto-data: March 2019 to March 2021 for the 635 PS GTC; Bentley revealed the car 26 Nov 2018."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in opened sources."
+    },
+    "body_style": {
+      "value": "2-door convertible, 4 seats",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: sources are wiki/database/other only (stricter rule, 2026-12-07)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Z-fold fabric roof opens in 19 seconds and was offered with a tweed finish for the first time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The convertible body-in-white is 20 per cent lighter and five per cent stiffer than the previous generation's, per Bentley.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The W12 can shut down half its cylinders under defined conditions, running as a six-cylinder for efficiency.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The third-gen W12 Continental GT is the first production car with an entire body side made by Super Forming aluminium, per Bentley (coupe release).",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game W12, 626 hp, 663 lb-ft (real 664), AWD, 8 gears, front engine and 5322 lb all match the real figures. Game 0-60 3.620 s vs Bentley claim 3.7 s; game top speed 210.5 mph vs claimed 207 mph.",
+  "notes": "Variant: W12 Continental GT Convertible (635 PS), identified from the in-game specs (W12, 626 hp). A 2021 W12 'GTC Speed' with 659 PS also existed (Wikipedia, source 4) but does not match the game's hp. Source 0 is a third-party site (conceptcarz) reproducing Bentley's 26 Nov 2018 press release in full; the original bentleymedia.com page was not located. Source 3 is Bentley's coupe release. Kerb weight is from a spec database only.",
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/z29059/auction/data.aspx",
+      "title": "All-new Bentley Continental GT Convertible: the pinnacle open-top grand tourer (reproduction of Bentley press release, 26 Nov 2018)",
+      "publisher": "conceptcarz.com (Bentley Motors release text)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/bentley/continental-gt/21987/new-bentley-continental-gt-convertible-revealed-626bhp-207mph-drop-top",
+      "title": "New Bentley Continental GT Convertible - 626bhp, 207mph drop-top revealed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.auto-data.net/en/bentley-continental-gtc-iii-6.0-tsi-w12-635hp-awd-automatic-34904",
+      "title": "Bentley Continental GTC III 6.0 TSI W12 (635 Hp) AWD Automatic specs",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.bentleymedia.com/en/newsitem/784",
+      "title": "The all-new Bentley Continental GT - the definition of luxury grand touring (29 Aug 2017)",
+      "publisher": "Bentley Motors newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Continental_GT",
+      "title": "Bentley Continental GT (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Bentayga",
+      "title": "Bentley Bentayga (Wikipedia, wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

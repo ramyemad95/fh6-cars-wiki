@@ -1,0 +1,198 @@
+{
+  "id": 22,
+  "name": "Alumicraft Class 10 Race Car",
+  "year": 2015,
+  "make": "Alumicraft",
+  "model": "Class 10 Race Car",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Alumicraft (formerly Alumi Craft) Class 10 is a tube-chassis desert race buggy built for the SCORE Class 10 (small-engine open-wheel) class. Class 10 results are dominated by Alumicraft cars (e.g. 2024 SCORE Baja 400: 1st Bruce Yee #1014, Honda-powered). The game car is a generic model; no specific team or driver is tied to it."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for this car in any source opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft publishes no standard spec for this car and none was found; engines vary by team."
+    },
+    "body_style": {
+      "value": "Class 10 open-wheel desert race buggy (one or two seats)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "SCORE class description: Class 10 is open-wheel vehicles with one or two seats."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "SCORE Class 10 limits single-seat cars to 2,200 cc and two-seaters to 2,500 cc, with production engines of four cylinders or fewer.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Alumicraft cars took the win and four of the top five places in Class 10 at the 2024 SCORE Baja 400; winner Bruce Yee's #1014 buggy used a Honda engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Alumicraft's Class 10 buggy uses a smaller 2.3 L GM engine, per LSX Magazine's rundown of Alumicraft's five race models.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 2.4 L I4 / 195 hp / 190 lb-ft / RWD / rear engine / 2,200 lb cannot be confirmed from sources opened. The class cap (2,200 cc single-seat, 2,500 cc two-seat) and the common GM 2.4 L Ecotec (LSX: Class 10 buggy uses a smaller 2.3 L GM engine) are consistent with a ~2.4 L four, but a 2.4 L Honda/GM figure for this specific car is not published. Real race engines vary by team (Honda, GM, Ford seen).",
+  "notes": "No Alumicraft-published spec sheet found for the Class 10 car. Other data seen but not used as this car's values: a 2017 Alumi Craft 10 chassis in a Class 6200 build had a Ford 2.3 L turbo making 304 hp, 123 in wheelbase, 86 in width, 21/22 in travel (Vision X) - a different class build. Wikipedia Class 10 page notes the commonly used 2.4 L GM Ecotec and, from 2020, a 2.5 L version. The 2015 model year is the game's; Alumicraft's actual 2015 spec was not found. The Forza Horizon 3 car-description page cited by the Forza Wiki was not opened, so it is not used.",
+  "sources": [
+    {
+      "url": "https://offroadracer.com/news/alumicraft-dominates-class-10-with-victory-and-four-top-five-finishes-at-the-2024-score-baja-400/",
+      "title": "Alumicraft dominates Class 10 with victory and four top-five finishes at the 2024 SCORE Baja 400",
+      "publisher": "Offroadracer.com",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SCORE_Class_10",
+      "title": "SCORE Class 10",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SCORE_International",
+      "title": "SCORE International",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.lsxmag.com/?p=2173",
+      "title": "Play In The Dirt With LS-Powered Off-Roaders From AlumiCraft",
+      "publisher": "LSX Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

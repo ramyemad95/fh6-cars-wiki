@@ -1,0 +1,224 @@
+{
+  "id": 163,
+  "name": "Dodge Charger R/T",
+  "year": 1969,
+  "make": "Dodge",
+  "model": "Charger R/T",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1969 Charger R/T; standard engine 440 Magnum, with the 426 Hemi optional. In-game 425 hp / 490 lb-ft / 7.0 L matches the Hemi. The game's description names the car as the Dukes of Hazzard 'General Lee' model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "426 cu in 'Street Hemi' V8 (optional; standard R/T engine was the 440 Magnum)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Matches in-game 425 hp / 490 lb-ft"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from 'V-8'"
+    },
+    "displacement_cc": {
+      "value": 6974,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "database; 426 cu in"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "power_hp": {
+      "value": 425,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Hemi, gross. 440 Magnum: 375 hp (over-drive, RM Sotheby's)"
+    },
+    "power_kw": {
+      "value": 317,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 664,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia"
+    },
+    "torque_lbft": {
+      "value": 490,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4000 rpm per over-drive; 440 Magnum 480 lb-ft"
+    },
+    "transmission": {
+      "value": "TorqueFlite 3-speed automatic standard; 4-speed manual (Hurst) available with 440 and Hemi",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no opened source states the 1969 Charger's drive layout; Wikipedia's top-level infobox covers all generations"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for this model year in opened sources"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no source states the Hemi car's own weight; ultimatespecs gives a range of 1670-1720 kg (3,682-3,792 lb) across versions; Wikipedia 3,285-3,803 lb for all 1969 Chargers"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in any opened source"
+    },
+    "production_years": {
+      "value": "1969 (model year)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 1969 R/T or Hemi-R/T count in opened sources; Wikipedia gives ~89,199 for all 1969 Chargers"
+    },
+    "body_style": {
+      "value": "2-door hardtop",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1969 Charger, in orange with '01' on the doors and a 12-note 'Dixie' horn, was the 'General Lee' on The Dukes of Hazzard (1979-1985).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Around 89,199 Chargers were built for 1969.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The 426 Hemi option on the R/T cost $648 over the standard 440 Magnum car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1969 Charger Daytona: 503 US cars, 70 with the 426 Hemi.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 425 hp / 490 lb-ft / 7.0 L matches the 426 Hemi option, not the standard 440 Magnum (375 hp / 480 lb-ft). In-game weight 3,671 lb is just below the database range of 3,682-3,792 lb (not verified). Drivetrain not verified from an opened source.",
+  "notes": "Hemi was a rare option. The Daytona/500 facts are different models. Aspiration not recorded: no opened source states carburettor/induction type.",
+  "sources": [
+    {
+      "url": "https://over-drive-magazine.com/2024/05/31/1969-dodge-mid-size-cars-fact-sheet/",
+      "title": "1969 Dodge Facts, Figures, and Specifications",
+      "publisher": "Over Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(B-body)",
+      "title": "Dodge Charger (B-body)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl12/lots/r604-1969-dodge-charger-rtse-440",
+      "title": "1969 Dodge Charger R/T SE 440",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/car-specs/Dodge/M12853/Charger-R-T-(XS29)-1969",
+      "title": "Dodge Charger R/T (XS29) 1969",
+      "publisher": "Ultimate Specs",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

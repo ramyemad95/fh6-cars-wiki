@@ -1,0 +1,250 @@
+{
+  "id": 323,
+  "name": "Jaguar C-X75",
+  "year": 2010,
+  "make": "Jaguar",
+  "model": "C-X75",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "Shown in 2010 at the Paris Motor Show as a concept car with gas micro-turbines and four electric motors. Jaguar and Williams Advanced Engineering then planned a limited production run with a petrol-hybrid powertrain. Jaguar cancelled production in December 2012 and finished five development prototypes. The in-game car's powertrain (1.6 L twin-charged I4, two motors, 7-speed) matches those prototypes, not the 2010 turbine concept, so the figures below are Jaguar's claims for the prototypes. It never went on sale."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.6 L turbocharged and supercharged in-line 4 + 2 x 150 kW electric motors (plug-in parallel hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "All sources give '1.6-litre' only; no exact cc figure found."
+    },
+    "aspiration": {
+      "value": "turbocharged and supercharged (twin-charged)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "CAR: the supercharger is de-clutched at 5,500 rpm, after which only the turbo boosts."
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Jaguar: plug-in parallel hybrid (PHEV), 60 km pure-electric range. The 2010 concept was instead a series hybrid with diesel micro gas turbines (Wikipedia)."
+    },
+    "electric": {
+      "value": "2 x 150 kW motors (one per axle); 19 kWh lithium-ion battery",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Motor rating from Jaguar; 19 kWh battery from CAR (Wikipedia cites the same CAR article). CAR and evo describe the motors as about 190-195 bhp each."
+    },
+    "power_hp": {
+      "value": 850,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Jaguar: 'in excess of 850bhp' combined (petrol 502 bhp + electric 390 bhp). evo: 900 bhp combined. CAR: 'around 900bhp'. The 2010 turbine concept was rated at 778 bhp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jaguar gives combined power in bhp only; motors are 2 x 150 kW."
+    },
+    "power_rpm": {
+      "value": "10000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Petrol engine only: 502 bhp @ 10,000 rpm (Jaguar, evo). CAR gives an estimated 500 bhp @ 9,700 rpm."
+    },
+    "torque_nm": {
+      "value": 1000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar: 'in excess of 1000Nm' combined. evo's 738 lb ft is the same figure (738 lb ft = 1,000 Nm, converted). The 2010 concept claimed 1,600 Nm (Wikipedia)."
+    },
+    "torque_lbft": {
+      "value": 738,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo, combined petrol + electric."
+    },
+    "transmission": {
+      "value": "7-speed automated manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Jaguar: gearshifts in under 200 milliseconds."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Front axle driven by an electric motor; rear by the engine plus a second motor (CAR)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "CAR: the four-cylinder sits 'behind the driver', with battery packs on either side."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No confirmed prototype weight. CAR says the planned carbon-fibre production car was predicted to weigh just under 1,700 kg and that the prototypes are heavier; Wikipedia's 1,700 kg cites that same CAR article."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jaguar quotes only 0-100 mph in under 6.0 s; CAR lists 'sub-3.0sec 0-62mph' as a target/estimate. No exact figure."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No exact figure. Jaguar quotes 0-100 mph in under 6.0 s; CAR quotes Jaguar's estimate of about 6 s 0-60 mph in EV-only mode."
+    },
+    "top_speed_kmh": {
+      "value": 354,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "converted from 220 mph. Jaguar's 2013 release says 'theoretical maximum velocity of 220mph' and that the first prototype 'exceeded 200mph in testing', while its spec table says '>200' mph; CAR says 200mph+. The 2010 concept targeted 330 km/h (Wikipedia)."
+    },
+    "production_years": {
+      "value": "2010 (concept); 5 development prototypes completed 2013",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Jaguar: concept 2010, working prototype within two years, production cancelled in 2012. Wikipedia: five prototypes produced in 2013."
+    },
+    "units_built": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Five development prototypes plus the 2010 concept car. Separately, six or seven V8-powered stunt cars were built for the film Spectre (sources disagree; see notes)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its 1.6-litre four makes 502 bhp at 10,000 rpm, or 313 bhp per litre, which Jaguar called one of the world's highest specific outputs.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The 2010 concept used two Bladon Jets diesel micro gas turbines to charge its batteries instead of a piston engine.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Production was cancelled in December 2012 because of the global economic downturn; Jaguar's brand director said it seemed 'the wrong time' for an £800,000-£1 million supercar.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "C-X75s appear in the 2015 James Bond film Spectre, but the film cars are mechanically unrelated: they were built around a WRC-spec spaceframe with a V8 engine.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly matches the 2013 development prototypes, not the 2010 concept the game's year suggests. In-game 890 hp sits between Jaguar's '>850 bhp' and evo/CAR's ~900 bhp. In-game 738 lb-ft equals evo's combined torque (= Jaguar's >1,000 Nm). AWD, 7 gears, mid engine and the 1.6 L twin-charged I4 with two motors all match. In-game weight 3,750 lb (about 1,701 kg) is close to CAR's sub-1,700 kg prediction for the production car. In-game top speed 220.7 mph matches Jaguar's 220 mph theoretical figure.",
+  "notes": "classification.kind is 'prototype' because the specs (and the in-game car) are the 2013 prototypes; the name and year refer to the 2010 concept, whose specs differ completely: series hybrid, 4 YASA motors, 778 bhp, 1,600 Nm, direct drive (Wikipedia). Spectre stunt-car count: WAE says seven were produced; a Jaguar photo shows six; Kaaimans says four (all via Wikipedia, not opened directly).",
+  "sources": [
+    {
+      "url": "https://media.jaguarlandrover.com/news/2013/06/jaguar-c-x75-hybrid-supercar-prototype-showcases-technology-future",
+      "title": "Jaguar C-X75 Hybrid Supercar Prototype Showcases Technology of the Future (27 June 2013)",
+      "publisher": "JLR Media Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://evo.co.uk/jaguar/7259/2013-jaguar-c-x75-prototype-review",
+      "title": "2013 Jaguar C-X75 prototype review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carmagazine.co.uk/car-reviews/jaguar/jaguar-c-x75-2013-review/",
+      "title": "Jaguar C-X75 (2013) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_C-X75",
+      "title": "Jaguar C-X75",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "batch": 1,
+  "first_id": 1,
+  "last_id": 96,
+  "count": 96,
+  "makes": [
+   "Abarth",
+   "Acura",
+   "Alfa Romeo",
+   "Alumi Craft",
+   "AMG Transport Dynamics",
+   "Apollo",
+   "Ariel",
+   "Aston Martin",
+   "Audi",
+   "Austin-Healey",
+   "Autozam",
+   "BAC",
+   "Bentley",
+   "BMW"
+  ]
+ },
+ {
+  "batch": 2,
+  "first_id": 97,
+  "last_id": 204,
+  "count": 108,
+  "makes": [
+   "Buick",
+   "Cadillac",
+   "Can-Am",
+   "Casey Currie",
+   "Chevrolet",
+   "Citroen",
+   "Datsun",
+   "DeBerti",
+   "DeLorean",
+   "De Tomaso",
+   "Dodge",
+   "Eunos",
+   "Exomotive",
+   "Ferrari"
+  ]
+ },
+ {
+  "batch": 3,
+  "first_id": 205,
+  "last_id": 314,
+  "count": 110,
+  "makes": [
+   "Fiat",
+   "Ford",
+   "Formula Drift",
+   "Funco Motorsports",
+   "Ginetta",
+   "GMC",
+   "Gordon Murray Automotive",
+   "GR",
+   "Hennessey",
+   "Hillman",
+   "Holden",
+   "Honda"
+  ]
+ },
+ {
+  "batch": 4,
+  "first_id": 315,
+  "last_id": 416,
+  "count": 102,
+  "makes": [
+   "HSV",
+   "Hyundai",
+   "Jaguar",
+   "Jeep",
+   "Jimco",
+   "Koenigsegg",
+   "KTM",
+   "Lamborghini",
+   "Lancia",
+   "Land Rover",
+   "Lexus",
+   "Lincoln",
+   "Lotus",
+   "Lucid",
+   "Maserati",
+   "Mazda"
+  ]
+ },
+ {
+  "batch": 5,
+  "first_id": 417,
+  "last_id": 518,
+  "count": 102,
+  "makes": [
+   "McLaren",
+   "Mercedes-AMG",
+   "Mercedes-Benz",
+   "Meyers",
+   "MG",
+   "Mini",
+   "Mitsubishi",
+   "Nissan"
+  ]
+ },
+ {
+  "batch": 6,
+  "first_id": 519,
+  "last_id": 616,
+  "count": 98,
+  "makes": [
+   "Noble",
+   "Opel",
+   "Pagani",
+   "Peel",
+   "Penhall",
+   "Peugeot",
+   "Plymouth",
+   "Polaris",
+   "Pontiac",
+   "Porsche",
+   "Radical",
+   "RAM",
+   "Reliant",
+   "Renault",
+   "Rimac",
+   "Rivian",
+   "RJ Anderson",
+   "Saleen",
+   "Schuppan",
+   "Shelby",
+   "Sierra Cars",
+   "SRT",
+   "Subaru"
+  ]
+ },
+ {
+  "batch": 7,
+  "first_id": 617,
+  "last_id": 689,
+  "count": 73,
+  "makes": [
+   "Toyota",
+   "TVR",
+   "Ultima",
+   "Vauxhall",
+   "Volkswagen",
+   "Volvo",
+   "Wuling",
+   "Zenvo",
+   "Unobtainable"
+  ]
+ }
+]

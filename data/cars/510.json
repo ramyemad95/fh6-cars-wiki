@@ -1,0 +1,235 @@
+{
+  "name": "Nissan Be-1",
+  "year": 1987,
+  "make": "Nissan",
+  "model": "Be-1",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Retro-styled 'Pike Car' built on the first-generation March (Micra) platform, sold only in Japan with a production limit of 10,000; buyers were chosen by lottery."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "MA10S 1.0 L (987 cc) carbureted SOHC inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 'MA10 (4-cyl. in line, OHC), 987cc'. Wikipedia adds the MA10S code and 'carbureted'."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 987,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia describes a carbureted MA10S with no forced induction mentioned; follows from 'carbureted' engine with no turbo/supercharger listed."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: fuel tank 'unleaded regular'; carbureted engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable, petrol car"
+    },
+    "power_hp": {
+      "value": 51,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 52 PS (Nissan, net, at 6,000 rpm); Wikipedia also gives 52 PS / 38 kW / 51 hp."
+    },
+    "power_kw": {
+      "value": 38,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 38 kW (52 PS) net"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 75,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: 75 Nm (7.6 kgm) net at 3,600 rpm"
+    },
+    "torque_lbft": {
+      "value": 55,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 55 lb-ft; Nissan states 75 Nm (= 55 lb-ft converted)"
+    },
+    "transmission": {
+      "value": "3-speed automatic or 5-speed manual (both offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan's listed car is the 3-speed AT; Wikipedia lists 3AT and 5MT."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: FF layout"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine, front-wheel-drive layout"
+    },
+    "weight_kg": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb, standard-roof 3AT car (Nissan). Wikipedia: 670-710 kg depending on gearbox/roof."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No acceleration figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top-speed figure in the sources opened."
+    },
+    "production_years": {
+      "value": "1987-1988",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan says it was rolled out in January 1987"
+    },
+    "units_built": {
+      "value": 10000,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Nissan: production limit of 10,000 (more than 10,000 orders); Wikipedia: 10,000 built."
+    },
+    "body_style": {
+      "value": "2-door notchback sedan (fixed rear window, small bootlid)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Nissan has sometimes called it a coupe (Wikipedia)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Exhibited as a reference model at the 26th Tokyo Motor Show in 1985 with the concept 'Coziness-oriented Car'; the name comes from 'Plan B-1'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Production was limited to 10,000 and orders exceeded that, so buyers were chosen by lottery.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Started Nissan's 'Pike Car' series (later the Pao and Figaro), all based on March underpinnings.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Sold without any Nissan badging, by reservation only and only in Japan; styling chosen from a proposal by industrial designer Naoki Sakai.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 51 hp / 55 lb-ft / 1,543 lb (700 kg) / FWD / 3-speed / 1.0 L I4 equal Nissan's 52 PS (51 hp), 75 Nm (55 lb-ft) and 700 kg curb figures for the 3-speed automatic.",
+  "notes": "Be-1 is a Japan-only car. Nissan Heritage page lists the standard-roof 3AT car; Wikipedia ranges 670-710 kg across gearbox/roof variants.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/Be_1_standardroof.html",
+      "title": "Be-1 (1987: BK10) Compact",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Be-1",
+      "title": "Nissan Be-1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "id": 510,
+  "researched_on": "2026-12-07"
+}

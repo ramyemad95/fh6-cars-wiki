@@ -1,0 +1,213 @@
+{
+  "id": 128,
+  "name": "Chevrolet Corvette Stingray 427",
+  "year": 1967,
+  "make": "Chevrolet",
+  "model": "Corvette Stingray 427",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1967 C2 Sting Ray with the 427 big-block, last model year of the second generation. The 435 hp 427 with three two-barrel carburettors was RPO L71 (L89 = L71 with aluminium heads, 16 built); the game's wiki labels it L89 at 435 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "427 cu in (7.0 L) big-block V8, three Rochester two-barrel carburettors (Tri-Power), RPO L71 (L89 with aluminium heads)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "[Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "427 big-block V8."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 427 cu in only; cc not stated."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from three two-barrel carburettors (Tri-Power) with no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from carburettors."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric drive; conventional engine"
+    },
+    "power_hp": {
+      "value": 435,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "gross, at 5,800 rpm (L71; vettefacts says L89 uses the L71 rating) [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5800",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 624,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 460 lb-ft [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "torque_lbft": {
+      "value": 460,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 4,000 rpm [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1967-specific weight in the sources opened (Wikipedia infobox 3,362 lb is generation-wide)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1963-1967 (C2); 1967 was the final year",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 22940,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "All 1967 Corvettes (8,504 coupes, 14,436 convertibles). L71: 3,754; L89: 16 (vettefacts). [Downgraded from verified: the sources are wikis/databases/enthusiast sites only, no manufacturer or press source.]"
+    },
+    "body_style": {
+      "value": "2-door coupe (or convertible)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "1967: 8,504 coupes, 14,436 convertibles; in-game body not specified."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The L89 was the L71 427 with aluminium heads and only 16 were built (vettefacts); 3,754 had the L71.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The L88 race-oriented 427 was rated at 430 hp but reputedly made about 560 hp; only 20 were built in 1967.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "1967 was the last C2 year; the 1966 big-block hood bulge became a scoop.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 435 hp / 460 lb-ft equals the L71/L89 gross ratings; 4-speed not checked. In-game 3,384 lb, RWD, front weight not checked against sources opened. Real figures are gross hp.",
+  "notes": "Wikipedia C2 and vettefacts.com opened. No manufacturer source was reachable; transmission not found for the specific engine so left null.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C2)",
+      "title": "Chevrolet Corvette (C2)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://www.vettefacts.com/C2/1967.aspx",
+      "title": "1967 Corvette Facts",
+      "publisher": "VetteFacts",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

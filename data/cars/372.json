@@ -1,0 +1,228 @@
+{
+  "id": 372,
+  "name": "Lancia Delta S4",
+  "year": 1986,
+  "make": "Lancia",
+  "model": "Delta S4 Stradale",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Specced as the road-going Delta S4 Stradale built to homologate the Group B rally car. The game's 247 hp / 214 lb-ft / 2,646 lb match the Stradale (250 PS road tune, 1,200 kg), not the 430-510 hp rally car, so the Stradale is the car modelled. The fetch did not state the Stradale's door count."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Four-cylinder, longitudinal, inclined 20 degrees, combined mechanical supercharger and turbocharger (1.8 L / 1,759 cc per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Heritage Hub describes the supercharged-and-turbocharged four; the 1,759 cc size is Wikipedia's only."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Heritage: four-cylinder; Wikipedia: inline-four."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 1759,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 1.8 L (1,759 cc) in both road and rally versions (the game says 1.7 L)."
+    },
+    "aspiration": {
+      "value": "twin-charged (supercharger + turbocharger)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a road-going supercharged/turbo four with ignition and injection; no source opened says 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 250 PS (Wikipedia: road tune 250 PS (184 kW; 247 hp) at 6,750 rpm). Heritage Hub: 'to contain power to about 250 hp' for the Stradale. Group B race cars: 430-510 hp (Heritage), 490 PS/483 hp (Wikipedia)."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "6750",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 291,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, road car, at 4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 215,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, road car."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: fully synchronised, built by CIMA."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Three differentials; Wikipedia: centre diff sends 30% of torque to the front on the road car."
+    },
+    "engine_position": {
+      "value": "mid (longitudinal)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1200,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "kerb, road car (Wikipedia). Rally car 890-1,050 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.0,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed by Lancia, per Wikipedia"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a 0-100 km/h claim found."
+    },
+    "top_speed_kmh": {
+      "value": 225,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed by Lancia (140 mph), per Wikipedia"
+    },
+    "production_years": {
+      "value": "1985-1986",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Road car; Heritage: type-approved 1 November 1985."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources disagree: Heritage says a minimum of 200 was required for Group B approval (count not stated); Wikipedia says 200 were planned but fewer than 100 were more likely built."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated clearly in the pages opened; Wikipedia says only that it resembles the Delta hatchback."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Group B rules required at least 200 road cars for type approval; the Stradale was a detuned road version of the rally car, with the engine tamed to about 250 hp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia says 28 complete S4 rally chassis were made and the S4 won the 1985 RAC Rally with Henri Toivonen.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Toivonen and his co-driver died in an S4 at the 1986 Tour de Corse; Wikipedia says the crash led directly to the abolition of Group B.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The S4's engine was a 20-degree inclined longitudinal four with both supercharger and turbocharger, and the drivetrain used three differentials.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 247 hp, 214 lb-ft (real 215) and 2,646 lb (1,200 kg) match the Stradale road car, not the rally car. In-game 1.7 L differs from Wikipedia's 1.8 L (1,759 cc); the in-game top speed 140.5 mph matches the claimed 225 km/h (140 mph). AWD, mid engine and twin-charging match.",
+  "notes": "Heritage Hub (heritagehubitaly.com, the Stellantis Heritage site) is treated as manufacturer. Wikipedia's text said the Lombard RAC win was 1985.",
+  "sources": [
+    {
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-delta-s4-e-s4-stradale",
+      "title": "Lancia Delta S4 and S4 Stradale",
+      "publisher": "Stellantis Heritage",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_Delta_S4",
+      "title": "Lancia Delta S4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

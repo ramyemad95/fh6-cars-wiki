@@ -1,0 +1,240 @@
+{
+  "id": 558,
+  "name": "Porsche 911 GT1 Strassenversion",
+  "year": 1997,
+  "make": "Porsche",
+  "model": "911 GT1 Strassenversion",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Road-homologation version of the 911 GT1 Evolution race car (996-style headlights), built in a run of roughly 20-25 cars. The in-game 'Strassenversion' is this road car, not the race car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.2 L (3,164 cc) water-cooled twin-turbo DOHC 4-valve flat-6 (M96/80)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "F6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3164,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia 3,164 cc; RM Sotheby's 3,163 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated on the pages opened (Bosch Motronic fuel injection only)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; no electric components."
+    },
+    "power_hp": {
+      "value": 536,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 544 PS (x0.9863). Wikipedia: 400 kW = 544 PS; RM Sotheby's prints '544 bhp', equal to the PS figure. Detuned for European emissions law."
+    },
+    "power_kw": {
+      "value": 400,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 600 Nm at 4,250 rpm."
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Converted from 600 Nm (Wikipedia lists 600 Nm = 443 lb-ft)."
+    },
+    "transmission": {
+      "value": "6-speed manual (rear transaxle)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: tubular frame designed for mid/rear engine placement (race car); Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1150,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox, type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's catalogue: 'capable of' 3.6 s; not a measured test."
+    },
+    "top_speed_kmh": {
+      "value": 308,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia 308 km/h; RM Sotheby's says 194 mph (312 km/h, converted)."
+    },
+    "production_years": {
+      "value": "1997-1998",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: build began October 1997, deliveries early 1998 (the sold car was assembled January 1998). Wikipedia infobox says 1996-1999, text says built in 1997."
+    },
+    "units_built": {
+      "value": 25,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: roughly 25; Wikipedia infobox 25, but its text says about 20 (plus one 1998 homologation car)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The road car exists to homologate the GT1 racer: category rules required 25 cars built for road use.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Chassis 001-003 have round 993-style headlights; 004-022 got the 996-style headlights.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Retailed for $912,000 when delivered in early 1998; Porsche built it from October 1997 in a run originally meant not to exceed 30.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1998 street car sold for $1,175,000 at RM Sotheby's Monterey 2012.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power and torque match the real road car: in-game 536 hp = 544 PS converted, 442 lb-ft = 600 Nm. Flat-6 twin-turbo, mid RWD, 6-speed match. In-game weight 2,646 lb (1,200 kg) is 50 kg above Wikipedia's 1,150 kg; in-game 3.2 L matches 3,164 cc.",
+  "notes": "Game year is 1997 (Forza Wiki infobox says 1998); sources vary between a 1997 build start and 1998 delivery. The RM Sotheby's page is for chassis delivered May 1998. No manufacturer source reachable (porsche.com returned 403); Gooding's page timed out.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo12/lots/r135-1998-porsche-911-gt1-strassenversion-street-version",
+      "title": "1998 Porsche 911 GT1 'Strassenversion' (Street Version), Monterey 2012",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT1",
+      "title": "Porsche 911 GT1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,232 @@
+{
+  "id": 361,
+  "name": "Lamborghini Veneno",
+  "year": 2013,
+  "make": "Lamborghini",
+  "model": "Veneno",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Coupé built for Lamborghini's 50th anniversary: three sold plus the company's No. 0 test car. The game car is the coupé (the nine-car Veneno Roadster is a different model)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L V12 (Aventador-derived, power raised)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources say '6.5 liters' only."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 740,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 750 PS (Lamborghini 'hp', 552 kW); Autocar: 740 bhp."
+    },
+    "power_kw": {
+      "value": 552,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "torque_nm": {
+      "value": 690,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia (@ 5,500 rpm); unchanged from Aventador."
+    },
+    "torque_lbft": {
+      "value": 509,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "transmission": {
+      "value": "7-speed ISR automated manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (permanent)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "weight_kg": {
+      "value": 1450,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry; Lamborghini says 125 kg lighter than the Aventador. Wikipedia: roadster 1,490 kg dry."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "top_speed_kmh": {
+      "value": 355,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed 355 km/h (221 mph)."
+    },
+    "production_years": {
+      "value": "2013",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Unveiled at Geneva, March 2013; three customer cars built during 2013."
+    },
+    "units_built": {
+      "value": "3 customer cars + 1 company test car (No. 0)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia agrees (four). Roadster: nine built (Car and Driver)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "All three customer cars were sold before the Geneva reveal, each with one colour of the Italian flag as an accent; the Geneva car was Lamborghini's No. 0 test vehicle.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Dry weight of 1,450 kg gives 1.93 kg/hp.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Priced at 3 million euros plus tax at launch.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The later Veneno Roadster had a nine-car run at $4.5 million and no roof.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 740 hp (converted from 750 PS), 508 lb-ft vs Wikipedia's 509, AWD, 7 gears, mid engine, V12. In-game weight 3,629 lb (about 1,646 kg) is well above the 1,450 kg dry figure. No in-game speed or time to compare.",
+  "notes": "Torque is not in the Lamborghini or Autocar pages opened; it comes from Wikipedia only. Lamborghini page is a 2016 archive copy of the 2013 release. Displacement and aspiration left null (sources do not state them).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20160505003509/http://www.lamborghini.com/en/company/news/details/1/1/1/a-unique-triple-pack-the-new-lamborghini-veneno/?cHash=3bcbb85cf6cab891e054a5ea8b856472",
+      "title": "A unique triple-pack: the new Lamborghini Veneno (5 March 2013)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.autocar.co.uk/car-news/geneva-motor-show-2013/geneva-motor-show-lamborghini-veneno",
+      "title": "Geneva motor show 2013: Lamborghini Veneno",
+      "publisher": "Autocar",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a15112638/lamborghini-veneno-roadster-photos-and-info-news/",
+      "title": "Lamborghini Veneno Roadster: $4.5 Mil, 221 mph, No Roof",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "title": "Lamborghini Veneno",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

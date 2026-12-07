@@ -1,0 +1,246 @@
+{
+  "id": 30,
+  "name": "Aston Martin Valhalla Concept Car",
+  "year": 2019,
+  "make": "Aston Martin",
+  "model": "Valhalla Concept Car",
+  "classification": {
+    "kind": "concept",
+    "is_real": true,
+    "real_world_note": "The in-game car matches the 2019 AM-RB 003 / Valhalla concept: a turbocharged V6 hybrid (the game lists 3.0 L V6, AWD, 8-speed). The production Valhalla (announced 2021, on sale 2025) uses a 4.0 L twin-turbo Mercedes-AMG V8 plus three motors, 1,079 PS, 1,100 Nm, 1,655 kg dry and 999 units (Aston Martin, Dec 2024), so those figures do not describe the in-game car. The concept never drove; the early show car previewed a design and prototypes followed."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "in-house turbocharged V6 petrol engine with battery-electric hybrid system (concept/early prototype)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Aston Martin: 'turbocharged V6 petrol engine combined with a battery-electric hybrid system'."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From V6."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says 3.0 L (single source, citing Motor1/Road & Track, not opened); no exact cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": "battery-electric hybrid, Valkyrie-derived KERS-type system (details not published)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia says it would share the Valkyrie's KERS."
+    },
+    "power_hp": {
+      "value": 986,
+      "confidence": "single_source",
+      "sources": [
+        6
+      ],
+      "note": "converted from ~1,000 PS combined, an unofficial/expected figure: Wikipedia says combined output 'would be around 1000 PS'. Motor1 says Aston Martin did not reveal output (rumour ~1,000 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by Aston Martin"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by Aston Martin"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the 2019 concept"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened 2019 sources"
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "AM: 'mid-engined hypercar'; Automotive World: 'third in the mid-engined family'."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no weight claim for the 2019 concept in opened sources (production Valhalla: 1,655 kg dry)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "production_years": {
+      "value": "2019 (design concept shown at Geneva, March 2019)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed/planned: 'just 500 coupe examples' for the AM-RB 003 per Aston Martin; the production Valhalla was announced at 999 units in 2024 (AM)."
+    },
+    "body_style": {
+      "value": "2-door coupe, all-carbon-fibre",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: 'Coupe examples'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Shown as the AM-RB 003 design concept at Geneva in March 2019 and renamed Valhalla on 18 June 2019.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Aston Martin planned just 500 coupe examples at the time.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Oil changes with the Nexcel system take 90 seconds, and the centre console is 3D printed to save mass.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,042 hp / 995 lb-ft / AWD / 8-speed are the game's values; Aston Martin never published power or torque for the 2019 concept (unofficial ~1,000 PS). The V6 turbo hybrid and mid engine match. Production Valhalla (V8, 1,079 PS, 1,100 Nm) differs from the in-game car.",
+  "notes": "Classified as concept; 'is_real' true. Concept figures are all claims/unofficial. Production-car facts from Aston Martin 2024 release: 4.0 L twin-turbo V8 828 PS, 1,079 PS total, 1,100 Nm, 1,655 kg dry, 999 units, 0-100 in 2.5 s. Automotive World says development prototypes were being commissioned.",
+  "sources": [
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2019/06/18/the-aston-martin-valhalla-am-rb-003-continues-v-car-tradition",
+      "title": "The Aston Martin Valhalla (AM-RB 003) continues V-car tradition (18 June 2019)",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.automotiveworld.com/news/am-rb-003-the-third-in-the-mid-engined-family/",
+      "title": "AM-RB 003: the third in the mid-engined family (5 Mar 2019)",
+      "publisher": "Automotive World",
+      "type": "press"
+    },
+    {
+      "url": "https://goodwood.com/grr/road/news/2019/3/aston-martin-am-rb-003--astons-hybrid-hypercar",
+      "title": "Aston Martin AM-RB 003 - Aston's hybrid hypercar",
+      "publisher": "Goodwood",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/articles/road-cars/third-aston-martin-red-bull-hypercar-announced-called-valhalla/",
+      "title": "Third Aston Martin/Red Bull hypercar announced, called Valhalla",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/307919/aston-martin-am-rb-003-debut-geneva/",
+      "title": "Aston Martin AM-RB 003 Is Valkyrie Refined (5 Mar 2019)",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2024/12/11/valhalla-the-ultimate-drivers-supercar",
+      "title": "Valhalla: The ultimate drivers supercar (11 Dec 2024)",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valhalla",
+      "title": "Aston Martin Valhalla",
+      "publisher": "Wikipedia (English, wikitext via API)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

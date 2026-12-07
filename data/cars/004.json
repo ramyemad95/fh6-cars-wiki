@@ -1,0 +1,239 @@
+{
+  "id": 4,
+  "name": "Abarth 595 esseesse",
+  "year": 1968,
+  "make": "Abarth",
+  "model": "595 esseesse (Fiat-Abarth 595 SS)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The Fiat-Abarth 595 SS ('esse esse'), a hotter version of Abarth's 595 conversion of the Fiat Nuova 500. Abarth took incomplete cars from Fiat and fitted its own parts; owners could also buy Abarth conversion kits. A 1968 car would be the second series, on the Fiat 500 F body (1965-71)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "594 cc air-cooled OHV inline-twin, Solex carburettor",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Stellantis Heritage gives 593.7 cc for the 595 engine."
+    },
+    "engine_layout": {
+      "value": "I2",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto Bild: Reihenzweizylinder (inline twin)."
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 594,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Auto Bild and it.wikipedia: 594 cc; Stellantis Heritage: 593.7 cc (stated for the 595)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: Auto Bild lists a Solex carburettor and no forced induction. No source says 'naturally aspirated' outright."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated explicitly in the sources opened (Auto Bild gives 6.0 l/100 km consumption and a carburettor)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 34,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "RM Sotheby's: 34 bhp for the 595 SS. Auto Bild: 32 PS (24 kW) at 5,000 rpm, about 31.6 hp converted. For comparison, the base 595 was 27 hp (Stellantis Heritage, Auto Bild) or 30 hp (RM Sotheby's)."
+    },
+    "power_kw": {
+      "value": 24,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto Bild (32 PS)."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 44,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto Bild: 44 Nm at 3,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 32,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 44 Nm (32.5 lb-ft)"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Auto Bild: longitudinal, in the rear; it.wikipedia: engine at the back, with the lid propped open for cooling."
+    },
+    "weight_kg": {
+      "value": 470,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb (Auto Bild 'Leergewicht')"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auto Bild: 'keine Angabe' (no figure given)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": 130,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        1
+      ],
+      "note": "Auto Bild and it.wikipedia: 130 km/h. RM Sotheby's: 80 mph (about 129 km/h)."
+    },
+    "production_years": {
+      "value": "1964-1971",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "it.wikipedia: 595 SS presented February 1964, built 1964-1971. Auto Bild says Abarth followed the 595 with the SS in 1963 and lists a 1964 new price."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count for the 595 SS found. Many replicas exist (RM Sotheby's, Auto Bild)."
+    },
+    "body_style": {
+      "value": "Fiat Nuova 500 bodyshell (500 D for 1963-65 cars, 500 F for 1965-71)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Carlo Abarth unveiled the original 595 at the 1963 Turin Motor Show, built on the Fiat 500 D.",
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "fact": "Abarth sent conversion kits in wooden crates to selected dealers, who converted the cars, so both kit-built and factory-built cars count as genuine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The brakes stayed standard Fiat 500 items even though top speed was about 50% higher than the base 500, which drew bad press.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In 1964 the 595 SS cost 5,760 Deutschmarks in Germany, about 30% more than a normal Fiat 500.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial mismatch. In-game 28 hp is below the 595 SS figures (32 PS per Auto Bild, 34 bhp per RM Sotheby's) and closer to the base 595 (27 hp). In-game 34 lb-ft is slightly above Auto Bild's 44 Nm (about 32 lb-ft). In-game weight 1,257 lb (about 570 kg) is heavier than Auto Bild's 470 kg curb weight. In-game top speed 73.9 mph is below the claimed 130 km/h (about 81 mph). RWD, rear engine, I2, about 0.6 L and 4 gears match.",
+  "notes": "English Wikipedia has no section on the 595 SS (only the 695 SS), so it.wikipedia was used. RM Sotheby's 1968 '595 SS' lot (California 2015) is described as a tribute car, so it was not used. Honest John and Stellantis media pages returned 403.",
+  "sources": [
+    {
+      "url": "https://www.autobild.de/klassik/artikel/fiat-abarth-595-ss-1675618.html",
+      "title": "Heckmotor-Klassiker: Fiat Abarth 595 SS",
+      "publisher": "Auto Bild Klassik",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf16/lots/r133-1967-fiatabarth-595-ss/",
+      "title": "1967 Fiat-Abarth 595 SS (London 2016, Lot 154)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Fiat_Nuova_500_Abarth",
+      "title": "Fiat Nuova 500 Abarth",
+      "publisher": "Wikipedia (Italian)",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://stellantisheritage.com/en-uk/heritage/news/the-story-of-the-abarth-595",
+      "title": "The story of the Abarth 595 (60th anniversary, 29 September 2023)",
+      "publisher": "Stellantis Heritage",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

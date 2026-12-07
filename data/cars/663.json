@@ -1,0 +1,238 @@
+{
+  "id": 663,
+  "name": "Volkswagen Golf R",
+  "year": 2022,
+  "make": "Volkswagen",
+  "model": "Golf R (Mk8, US-spec)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "US-market 2022 Golf R (Mk8), 315 hp, 6-speed manual per the game's gear count. Distinct from id 664, which is the older US Mk7.5 car with 288 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged and intercooled DOHC 16-valve inline-4, direct injection (iron block, aluminium head)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1984,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in words in pages opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 315,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market SAE hp (Wikipedia lists 320 PS for the European/global Mk8 R); Road & Track and C/D agree on 315"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the US figure"
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D spec box for the 6-speed manual (5,900 rpm with the DSG)"
+    },
+    "torque_nm": {
+      "value": 379,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia engine table, manual, citing the VW US press kit (not opened)"
+    },
+    "torque_lbft": {
+      "value": 280,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "C/D: 280 lb-ft with the manual (295 with DSG); Wikipedia 379 N·m manual (= 280 lb-ft). Road & Track says 310 lb-ft, which disagrees with C/D and Wikipedia"
+    },
+    "transmission": {
+      "value": "6-speed manual (7-speed dual-clutch also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "manual offered in North America only per Wikipedia"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "4Motion with torque-vectoring rear differential; R&T: up to 50% of power to the rear axle"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia Mk8 infobox: front-engine layout"
+    },
+    "weight_kg": {
+      "value": 1533,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 3,380 lb curb weight of the C/D-tested manual car (3,465 lb for the DSG car)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "zero_60_mph_s": {
+      "value": 4.9,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D test, 6-speed manual (4.1 s with DSG)"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "C/D estimate of 155 mph appears in the DSG test block only; not taken for the manual"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mk8 Golf production is 2019-present, North American model years 2022-present (Wikipedia, whole range); R-specific span not stated"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "body_style": {
+      "value": "hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Mk8 R's all-wheel-drive system added a torque-vectoring rear differential and a Drift mode, and Car and Driver recorded 0-60 mph in 4.1 s with the DSG.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Road & Track: the North American R keeps a six-speed manual that European buyers could no longer get, and its Race mode includes a special Nordschleife setup.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Power rose from 288 hp to 315 hp over the previous US Golf R.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly matches: 315 hp and AWD match; 280 lb-ft matches C/D's manual figure (DSG is 295; R&T says 310); 6-speed matches the manual. Game weight 3417 lb is above C/D's 3,380 lb manual curb weight (3,465 lb DSG).",
+  "notes": "Match is the US-spec 315 hp car, not the 320 PS European/global car. The brief's alternative (EU 320 PS = 316 hp converted) differs by 1 hp only. media.vw.com press kit unavailable (JS shell); sources are C/D, R&T and Wikipedia. R&T torque of 310 lb-ft left as a stated disagreement.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/volkswagen/golf-r-2022",
+      "title": "2022 Volkswagen Golf R Review, Pricing, and Specs",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.roadandtrack.com/reviews/a38290971/vw-2022-golf-r-first-drive-review/",
+      "title": "The 2022 VW Golf R Is a Little Too Grown-Up",
+      "publisher": "Road & Track",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+      "title": "Volkswagen Golf Mk8 - Golf R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Volkswagen_Golf_R_(2022)",
+      "title": "Volkswagen Golf R (2022)",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

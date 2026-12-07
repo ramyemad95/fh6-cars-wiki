@@ -1,0 +1,203 @@
+{
+  "id": 166,
+  "name": "Exomotive Exocet Sport V8 XP-5",
+  "year": 2018,
+  "make": "Exomotive",
+  "model": "Exocet Sport V8 XP-5",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Exomotive is a US kit-car maker whose Exocet is an exoskeletal sports-car kit built on a donor Mazda Miata. The XP-5 is the company's first V8 build, constructed in late 2014 to test its GM LS V8 swap kit; the game lists it as 2018 and as a race car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "GM Performance LS376/525 crate V8 (marketed as a new 525 hp LS3)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Exomotive project page."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "V8 per the page title and engine description."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Page does not state displacement; 6.2 L is only the game's figure."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the page opened."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred from the page weighing the car with 'a full tank of gas'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable - not a hybrid or EV."
+    },
+    "power_hp": {
+      "value": 525,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Engine rating quoted by Exomotive (525 hp GM Performance crate engine), not a measured chassis figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the page."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on the page (in-game 486 lb-ft is the game's value)."
+    },
+    "transmission": {
+      "value": "6-speed manual (2002 F-body T-56) with Cadillac CTS-V 3.23 differential",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: page lists a driveshaft to a Cadillac CTS-V rear differential."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Inferred: V8 swap into a Miata-based chassis with a rear transmission mount and driveshaft to the rear diff."
+    },
+    "weight_kg": {
+      "value": 767,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Converted from 1,690 lb wet (with fluids and full tank), weighed at Roebling Road."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Exomotive."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Exomotive."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Exomotive."
+    },
+    "production_years": {
+      "value": "2014 (build)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Page says built in late 2014 to test the V8 swap kit."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Single prototype described; no production count given."
+    },
+    "body_style": {
+      "value": "exoskeletal open sports car (kit)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Exomotive home page: 'exoskeletal sports cars'; page lists an optional roll-bar diagonal."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The XP-5 was Exomotive's first V8 Exocet, built to test the V8Roadsters/Exomotive-designed GM LS swap kit on a 1990 Mazda Miata donor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It weighed 1,690 lb wet with fluids and a full tank at Roebling Road.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Exomotive says average Exocet build costs are under $10k (base kit, donor Miata 1990-2005 NA/NB).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Largely match. In-game 525 hp matches Exomotive's engine rating; in-game 1,696 lb is close to the real 1,690 lb wet; RWD and front engine consistent. In-game 6.2 L / 486 lb-ft are not stated on the Exomotive page. In-game year 2018 vs the real 2014 build; game lists it as a race car while it is a kit-car build.",
+  "notes": "Only Exomotive's own pages were usable (no independent press found), so all values are single_source. Wikipedia page for Exomotive returned 404.",
+  "sources": [
+    {
+      "url": "https://exomotive.com/project/9950/",
+      "title": "Exocet Sport V8 'XP-5' project",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://exomotive.com",
+      "title": "Exomotive home page",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

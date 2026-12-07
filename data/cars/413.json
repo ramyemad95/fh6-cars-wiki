@@ -1,0 +1,219 @@
+{
+  "id": 413,
+  "name": "Mazda #123 Mad Mike 808 Wagon 'FURSTY'",
+  "year": 1974,
+  "make": "Mazda",
+  "model": "#123 Mad Mike 808 Wagon 'FURSTY'",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Mike Whiddett's Mazda 808 (Grand Familia) wagon. Speedhunters (2024) says 1976 and Story Cars says 1974. The car made his name in New Zealand in 2004, was sold in 2005, bought back in 2023 and rebuilt by TCP Magic in Japan with a 26B four-rotor and Rocket Bunny widebody for the 2024 D1 Grand Prix. Specs below are for that 2024 build."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "TCP Magic 26B 4-rotor, EFI Hardware quad throttle bodies, Haltech Nexus R5 ECU",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Speedhunters and Drifted both say TCP Magic 26B four-rotor; the injection and ECU detail is from Speedhunters only."
+    },
+    "engine_layout": {
+      "value": "4-rotor rotary",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rotary engine; no cylinders."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the displacement of this 26B build."
+    },
+    "aspiration": {
+      "value": "naturally aspirated (nitrous available)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Speedhunters/Drifted mention nitrous on top of the NA engine."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel not stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only wheel power published: about 600 whp, about 700 whp with nitrous (Speedhunters, Drifted; a Drifted caption says 'up to 700 whp'). Not engine power, so left null."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the opened sources."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "transmission": {
+      "value": "HGT 6-speed sequential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not explicitly stated in opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not explicitly stated in opened sources."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure; Speedhunters says only 'the compact 808 is very light'."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure found."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Donor car year conflicts: 1976 (Speedhunters) vs 1974 (Story Cars). Build completed 2024."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-of-a-kind build; no count stated."
+    },
+    "body_style": {
+      "value": "station wagon (Mazda 808 / Grand Familia)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Mike Whiddett drove it to fame at Skidfest in New Zealand in 2004, sold it in 2005 to fund drifting, and bought it back in 2023.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The original 2004 engine was a naturally aspirated peripheral-port 13B built by Alec Bell with a Weber IDA carburettor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Rocket Bunny widebody adds about 180 mm per side and the body was dropped 150 mm; first-gen MX-5 IRS rear suspension.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Rebuilt by TCP Magic in Japan and entered in the 2024 D1 Grand Prix.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 706 hp, 448 lb-ft and 2,450 lb have no real crank figures to compare: the builder quotes only about 600-700 whp and no weight or torque. In-game 4-rotor naturally aspirated, 6-speed sequential-type gearbox and front engine are consistent with the build; the in-game drivetrain (RWD) is not stated by the opened sources.",
+  "notes": "Speedhunters 'The Return of Mad Mike's FURSTY' (29 May 2024) was read from a GitHub archive mirror because the original and web.archive.org were unreachable by WebFetch. Differential conflict: Speedhunters says Bulldog XR-420i, Story Cars says Winters quick-change. Wikipedia's Mike Whiddett page only calls it his first drift car. The WTAC page returned only a headline.",
+  "sources": [
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2024/05/the-return-of-mad-mikes-fursty/",
+      "title": "Coming Full Circle: The Return Of Mad Mike's FURSTY",
+      "publisher": "Speedhunters (archive mirror)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.drifted.com/mad-mike-hits-up-gunsai-touge-in-his-four-rotor-station-wagon",
+      "title": "Mad Mike Hits Up Gunsai Touge In His Four-Rotor Station Wagon",
+      "publisher": "Drifted",
+      "type": "press"
+    },
+    {
+      "url": "https://story-cars.com/2024-mad-mike-s-fursty-by-tcp-magic-1974-mazda-808-station-wagon",
+      "title": "2024 Mad Mike's FURSTY by TCP Magic - 1974 Mazda 808 Station Wagon",
+      "publisher": "Story Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mike_Whiddett",
+      "title": "Mike Whiddett",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

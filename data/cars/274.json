@@ -1,0 +1,238 @@
+{
+  "id": 274,
+  "name": "GMC Typhoon",
+  "year": 1992,
+  "make": "GMC",
+  "model": "Typhoon",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2-door performance SUV based on the S-15 Jimmy and sharing the Syclone's turbo V6; 1992-1993, built for GMC by PAS."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.3 L LB4 turbocharged and intercooled pushrod 12-valve V6, iron block and heads, port fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine code from Wikipedia; rest from C/D."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 4300,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "C/D: 262 in3, 4300 cm3."
+    },
+    "aspiration": {
+      "value": "turbocharged (intercooled)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D 280 hp @ 4400 rpm; Wikipedia 280 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": "4400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 475,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 475 N-m, which corresponds to 350 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 350,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D 350 lb-ft @ 3600 rpm; Wikipedia's Typhoon article says 360 lb-ft (matches in-game) but its Syclone article says 350."
+    },
+    "transmission": {
+      "value": "4-speed automatic (4L60)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Full-time 4WD, center differential with viscous coupling, 35/65 front/rear (C/D)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1734,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; 3,822 lb (C/D), Wikipedia 1,734 kg. In-game 3,800 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.3,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C/D test; 100 mph 16.2 s; quarter mile 14.1 s @ 95 mph."
+    },
+    "top_speed_kmh": {
+      "value": 200,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 124 mph (C/D test)."
+    },
+    "production_years": {
+      "value": "1992-1993",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 4697,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2,497 for 1992 and 2,200 for 1993, plus a handful of prototypes."
+    },
+    "body_style": {
+      "value": "2-door SUV (C/D: 4-passenger 2-door wagon)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "C&D's test: 0-60 mph in 5.3 s; the previous SUV acceleration benchmark, Jeep's 190 hp Cherokee, took 8.2 s.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 4,697 were built: 2,497 for 1992 and 2,200 for 1993.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Unlike the Syclone, the Typhoon had an air-operated self-leveling rear suspension.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The engine is a modified version of the Jimmy's, which made 190 hp; the Typhoon makes 280.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power match: in-game 280 hp = real 280 hp. Torque: in-game 360 lb-ft vs C/D 350 lb-ft (Wikipedia's Typhoon article says 360). AWD and 4-speed auto match; in-game 3,800 lb is close to 3,822 lb curb.",
+  "notes": "Torque conflict between sources noted. Pages opened via curl.",
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/reviews/a32501063/tested-1992-gmc-typhoon/",
+      "title": "Tested: 1992 GMC Typhoon Is the Original Performance SUV (Mar 1992 issue)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/GMC_Typhoon",
+      "title": "GMC Typhoon",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

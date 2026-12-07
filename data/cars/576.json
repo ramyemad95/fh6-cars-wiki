@@ -1,0 +1,237 @@
+{
+  "id": 576,
+  "name": "Renault Megane R.S.",
+  "year": 2018,
+  "make": "Renault",
+  "model": "Megane R.S.",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (BFB) Mégane R.S., 5-door hatchback, introduced September 2017 and on sale in 2018. The in-game car (275 hp / 287 lb-ft, EDC automatic) matches the 280 version, not the later 300 / Trophy (300 PS, 310 lb-ft)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L turbocharged inline-4 petrol (M5Pt, tCe), developed with Nissan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives the M5Pt code and the Nissan co-development; evo gives 1.8-litre turbo four."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1798,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "carsales.com.au spec table (Australian-market R.S. 280 EDC); other sources only say 1.8 L."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia lists the M5Pt tCe under the petrol engines."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 280 PS (Wikipedia: 280 PS (276 hp; 206 kW)); evo quotes 276bhp. This is the 280 version; the 300 Trophy is 20 bhp higher (evo)."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; carsales spec table says 205 kW @ 6000 rpm."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "evo: 276bhp at 6000rpm."
+    },
+    "torque_nm": {
+      "value": 390,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia 390 N·m; carsales 390 Nm @ 2400 rpm; evo 288 lb-ft."
+    },
+    "torque_lbft": {
+      "value": 288,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: 288lb ft plateau between 2400 and 4800rpm."
+    },
+    "transmission": {
+      "value": "6-speed EDC dual-clutch (6-speed manual also offered)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo and Wikipedia both say six-speed; the in-game car shows 7 gears."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: front-engine, front-wheel-drive; carsales: front wheel drive. evo adds 4Control rear-wheel steering."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: front-engine layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give differing figures for different measures (carsales AU: tare 1,397 kg, kerb 1,450 kg; evo: \"around 1400kg\"). None states a kerb weight for the in-game EDC car in a form that can be verified, so left null."
+    },
+    "zero_100_kmh_s": {
+      "value": 5.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "evo: 0-62mph in 5.8 s (claimed, 280 models); stored as 0-100 km/h. 300 models: 5.7 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 155 mph (evo: 155mph limiter on the 280)."
+    },
+    "production_years": {
+      "value": "on sale 2018 (introduced September 2017)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "End of production not stated in the sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo: \"only available as a five-door hatch\"."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Shares its 1.8 L turbo four with the Alpine A110, developed jointly with Nissan, with tweaks by Renault F1 engineers at Viry-Châtillon.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Fitted with 4Control all-wheel steering (rear wheels turn opposite to the fronts up to 37mph in most modes); only the Trophy-R omits it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Mégane R.S. Trophy-R, a limited edition based on the Trophy, debuted at Monaco on 24 May 2019, was built to be the fastest front-wheel-drive car at the Nürburgring and is 130 kg lighter than the regular car.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Largely matches the 280 version: in-game 275 hp vs 276 hp (280 PS); 287 vs 288 lb-ft; FWD, front engine and turbo I4 match. Mismatch: the game lists 7 gears while sources say a six-speed EDC. In-game weight (3,153 lb = 1,430 kg) not checked against a verified real value.",
+  "notes": "Brief asked to match the game (280 vs 300 Trophy): the game numbers (275 hp / 287 lb-ft) correspond to the 280 PS car, so figures here are the 280. The 300/Trophy figures (296bhp, 310 lb-ft, 5.7 s, 162 mph per evo) are not used. Official Renault press pack could not be reached (host did not resolve).",
+  "sources": [
+    {
+      "url": "https://evo.co.uk/renault/megane/rs/engine",
+      "title": "Renault Mégane RS (Mk4, 2018-2023) review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane_IV",
+      "title": "Renault Mégane IV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/renault/megane/2018/r-s-280/",
+      "title": "Renault Megane 2018 R.S. 280 overview",
+      "publisher": "carsales.com.au",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

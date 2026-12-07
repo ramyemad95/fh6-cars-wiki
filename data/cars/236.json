@@ -1,0 +1,254 @@
+{
+  "id": 236,
+  "name": "Ford Focus RS",
+  "year": 2003,
+  "make": "Ford",
+  "model": "Focus RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation (Mk1, C170) Focus RS, 2002-2003, a European-market limited run; never sold in the US. Not the 2009 Mk2 or the 2017 Mk3 Focus RS."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L turbocharged inline-4 Duratec with Garrett turbocharger and chargecooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 1,998 cc; evo spec text: 1,988 cc."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 212,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "215 PS (Wikipedia: 'a minimum of 215 PS at 5,500 rpm'; 212 hp); evo and Octane 212 bhp"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "power_rpm": {
+      "value": "5500",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 310,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 3,500 rpm (Wikipedia, citing carfolio)"
+    },
+    "torque_lbft": {
+      "value": 229,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "evo and Octane 229 lb ft at 3,500 rpm (evo); equals 310 Nm"
+    },
+    "transmission": {
+      "value": "5-speed Ford MTX-75 manual with Quaife torque-biasing LSD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-wheel drive Focus with turbo version of the Zeta 2.0 engine (hatchback layout)"
+    },
+    "weight_kg": {
+      "value": 1278,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo kerb weight; text 1,278 kg, spec table 1,275 kg"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 5.9,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "evo 5.9 s (recorded); Octane 6.4 s"
+    },
+    "top_speed_kmh": {
+      "value": 232,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 144 mph (evo text and Octane); evo spec table says 143 mph claimed"
+    },
+    "production_years": {
+      "value": "2 Oct 2002 - 11 Nov 2003",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 4501,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "2,147 for the UK; sold in 21 European countries"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ford's return to the RS badge after the Escort RS Cosworth; only 4,501 were built, 2,147 of them for the UK, before production ended on 11 November 2003.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Before launch Ford built 12 development prototypes and 26 pre-production cars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Upgraded or replaced about 70% of the standard Focus mechanicals: Quaife torque-biasing diff to tame FWD traction, 65 mm wider front track, Brembo brakes.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Every car was Imperial Blue; a 1.5 bar boost gauge replaced the coolant temperature gauge and a green starter button was fitted.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 212 hp equals 215 PS / 212 bhp; in-game 228 lb-ft vs real 229 lb-ft (310 Nm); FWD, I4 2.0 L turbo and 5-speed all match. In-game 2,822 lb (1,280 kg) vs evo's 1,275-1,278 kg.",
+  "notes": "European-market car (game lists country 'usa' but the Mk1 RS was Europe-only). Manufacturer press release (media.ford.com) could not be opened; web.archive.org was not fetchable, so no manufacturer source. 0-60 is conflicting (5.9 evo vs 6.4 Octane); displacement conflicts (1998 vs 1988 cc, evo's number is probably a typo but not assumed).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Focus_(first_generation)",
+      "title": "Ford Focus (first generation) - Focus RS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/17259/ford-focus-rs-mk1-review-history-prices-and-specs",
+      "title": "Ford Focus RS Mk1 review, history, prices and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.octane-magazine.com/articles/buying-guides/ford-focus-rs-mk1-buying-guide-history-and-model-review/",
+      "title": "Ford Focus RS Mk1 buying guide, history and model review",
+      "publisher": "Octane",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

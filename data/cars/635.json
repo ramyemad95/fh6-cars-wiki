@@ -1,0 +1,234 @@
+{
+  "id": 635,
+  "name": "Toyota Altezza RS200 Z EDITION",
+  "year": 1999,
+  "make": "Toyota",
+  "model": "Altezza RS200 Z EDITION",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "JDM first-generation Altezza (SXE10) RS200, the 3S-GE four-cylinder 6-speed manual sports sedan. 'Z EDITION' is a Japanese equipment grade I could not confirm from an opened source; specs are for the RS200 6-speed manual."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3S-GE 2.0 L water-cooled in-line 4-cylinder DOHC",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "no turbo/supercharger in the sourced engine description; inferred"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 207,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 210 PS at 7,600 rpm (Toyota); auto-data lists '210 Hp', likely the PS figure. 5-speed automatic is 200 PS"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "7600",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 216,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "database; at 6,400 rpm"
+    },
+    "torque_lbft": {
+      "value": 159,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 216 N·m"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-ship), longitudinal",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb, RS200 6-speed manual"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1998-2005",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "launched 30 Oct 1998 (Toyota); Wikipedia: Altezza name used 1998-2005"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won Japan's Car of the Year award for 1998-1999.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Built on a shortened midsize (Progres) platform, the 2.0 L displacement class and sub-1,700 mm tax limits were exploited, though the car was 20 mm wider than that standard.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Its rear light clusters were widely copied by aftermarket makers, popularising the 'Altezza taillight'.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 208 hp is near 207 hp (210 PS converted); 159 lb-ft matches 216 N·m converted. RWD, front engine, 6-speed, 2.0 L I4 NA match. Game weight 2998 lb (~1360 kg) is slightly above 1,340 kg curb.",
+  "notes": "Z EDITION details not verified (Forza's referenced Altezza pages were not opened); Z-edition-specific kit omitted. Goo-net page was rate-limited. Toyota's table does not give a torque.",
+  "sources": [
+    {
+      "url": "https://toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000174/index.html",
+      "title": "Altezza (Toyota 75 years vehicle lineage)",
+      "publisher": "Toyota Motor Corporation",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://auto-data.net/en/toyota-altezza-rs200-2.0-i-16v-210hp-46751",
+      "title": "Toyota Altezza RS200 2.0 i 16V (210 Hp)",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus_IS",
+      "title": "Lexus IS (first generation, Altezza)",
+      "publisher": "Wikipedia (via API extract)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,250 @@
+{
+  "id": 95,
+  "name": "BMW 2002 Turbo",
+  "year": 1973,
+  "make": "BMW",
+  "model": "2002 turbo (E20)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 2002 turbo (E20), shown at the 1973 Frankfurt Motor Show and built September 1973 to June 1975 (1,672 units). Not sold in the US."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M10 2.0 L turbocharged inline-four (KKK turbo), Kugelfischer mechanical fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1990,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia infobox: 1,990 cc. RM Sotheby's lot text: 1,998 cc. Motor1 says only 2.0 L."
+    },
+    "aspiration": {
+      "value": "turbocharged (single KKK turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel type in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable; not electrified."
+    },
+    "power_hp": {
+      "value": 167.7,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 170 PS (Wikipedia: 170 PS / 125 kW at 5,800 rpm). Motor1 says 168 bhp (125 kW); RM Sotheby's says 170 bhp, which is the PS figure."
+    },
+    "power_kw": {
+      "value": 125,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1."
+    },
+    "power_rpm": {
+      "value": "5800",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 240,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "At 4,000 rpm (Motor1)."
+    },
+    "torque_lbft": {
+      "value": 175,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's states 175 lb-ft; 240 Nm is about 177 lb-ft (converted)."
+    },
+    "transmission": {
+      "value": "4-speed manual (strengthened Getrag 232); 5-speed Getrag 235/5 optional",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia. The in-game car has 4 gears."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 02 Series infobox: front-engine, rear-wheel-drive layout (series-wide)."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 02 Series infobox (series-wide)."
+    },
+    "weight_kg": {
+      "value": 1080,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1; type not specified. Wikipedia only gives a 940-1080 kg range for the whole 02 Series."
+    },
+    "zero_100_kmh_s": {
+      "value": 7.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW's factory figure per Motor1 (claimed)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM Sotheby's says only 'under seven seconds'; no exact figure."
+    },
+    "top_speed_kmh": {
+      "value": 211,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1: 130 mph (211 km/h); Wikipedia also 211 km/h. Factory claim."
+    },
+    "production_years": {
+      "value": "1973-1975",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "September 1973 to June 1975 (Motor1)."
+    },
+    "units_built": {
+      "value": 1672,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 02 Series body style (series-wide)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It was the first German production car with turbocharging, ahead of the Porsche 911 Turbo (US models with turbos came earlier).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 'turbo' lettering on the front spoiler was mirror-reversed so drivers ahead could read it in their mirrors.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 1,672 were built; it launched into the 1973 oil crisis, and its price (18,720 DM) and timing hurt sales.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "It was not offered in the US.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 168 hp matches 170 PS converted (about 167.7 hp). In-game 181 lb-ft is close to the 240 Nm (about 177 lb-ft) / 175 lb-ft sourced figures. RWD front engine and 4 gears match. In-game weight 2,381 lb (1,080 kg) matches Motor1. In-game 0-60 6.7 s and 135.7 mph are close to BMW's 7.0 s 0-100 km/h and 130 mph claims.",
+  "notes": "Motor1 quotes an extra 40 bhp and 63.5 Nm over the 2002 tii from the turbo.",
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/695813/bmw-2002-turbo-50-years-history/",
+      "title": "50 years of the BMW 2002 turbo: Unlucky pioneer",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_02_Series",
+      "title": "BMW 02 Series",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az21/lots/r0058-1974-bmw-2002-turbo/",
+      "title": "1974 BMW 2002 Turbo",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

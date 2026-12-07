@@ -1,0 +1,208 @@
+{
+  "id": 116,
+  "name": "Chevrolet Corvette Z06",
+  "year": 2002,
+  "make": "Chevrolet",
+  "model": "Corvette Z06",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "C5-generation Z06 (fixed-roof coupe), 2002 model year: the first year of the 405 hp LS6 (385 hp in 2001)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.7 L LS6 V8 (high-output tuned version of the LS1)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: LS6, 5.7 L."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "From V8."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 5.7 L only."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric drive; conventional engine"
+    },
+    "power_hp": {
+      "value": 405,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 405 hp (411 PS; 302 kW) at 6,000 rpm from MY2002. NetCarShow text matches Wikipedia, so treated as one source."
+    },
+    "power_kw": {
+      "value": 302,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 542,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 400 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 400,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,800 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual (only transmission offered on the Z06)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1414,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "curb; 3,118 lb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM High-Tech Performance test (Oct 2004) per Wikipedia; quarter mile 11.9 s."
+    },
+    "top_speed_kmh": {
+      "value": 275,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 171 mph (recorded, per Wikipedia)"
+    },
+    "production_years": {
+      "value": "2001-2004 (Z06 run); 405 hp from MY2002",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 2002-specific count in the sources opened."
+    },
+    "body_style": {
+      "value": "fixed-roof coupe (hardtop, FRC)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "For 2002 the LS6 went from 385 to 405 hp via a larger air intake, stiffer valve springs, lighter sodium-filled valves, more aggressive cam lift/timing and a freer exhaust.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Z06 was sold only with a six-speed manual and as the fixed-roof coupe.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 405 hp / 400 lb-ft equals Wikipedia; 3,120 lb vs 3,118 lb curb (rounding). In-game RWD/front-engine/56% front not checked against sources opened.",
+  "notes": "Only Wikipedia (C5) and NetCarShow could be opened; other pages blocked or 402/403. NetCarShow appears to repeat Wikipedia text, so all values are single_source.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5)",
+      "title": "Chevrolet Corvette (C5)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.netcarshow.com/chevrolet/2002-corvette_z06/",
+      "title": "Chevrolet Corvette Z06 (2002)",
+      "publisher": "NetCarShow",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

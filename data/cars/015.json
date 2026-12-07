@@ -1,0 +1,224 @@
+{
+  "id": 15,
+  "name": "Alfa Romeo SE 048SP",
+  "year": 1990,
+  "make": "Alfa Romeo",
+  "model": "SE 048SP",
+  "classification": {
+    "kind": "prototype",
+    "is_real": true,
+    "real_world_note": "A real Group C sports prototype developed (chassis by Abarth, designed by Giuseppe Petrotta) to replace the Lancia LC2. At least one car was built, believed to date from 1990; it never raced and the project was dropped, with budget going to the 155 touring-car programme. The car is displayed at Alfa Romeo's Museo Storico. The in-game 'race' type is the game's; in reality it is an unraced development prototype."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L naturally aspirated V10 (Tipo 1035, from the 164 Procar) per official information; a 3.5 L Ferrari-sourced V12 is visible in photos and is what Wikipedia and Supercars.net describe as fitted later",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ultimatecarpage: official information says V10, but photos with engine cover off show a V12, most likely Ferrari-supplied. Wikipedia: Alfa never officially confirmed the V12; it appeared at Goodwood 2010. The game models the V12."
+    },
+    "engine_layout": {
+      "value": "V12 (V10 per official information)",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "10 or 12 depending on the engine; sources conflict."
+    },
+    "displacement_cc": {
+      "value": 3495,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 3,495 cc for the V10 Tipo 1035; 3,498 cc for the V12"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the opened sources."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 680,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "claimed, V12: 680 hp (507 kW; 689 PS) at 12,750 rpm per Wikipedia (citing Ultimatecarpage 2010); claimed V10: 620 hp (462 kW) at 13,300 rpm."
+    },
+    "power_kw": {
+      "value": 507,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "V12 claim; V10 claim 462 kW"
+    },
+    "power_rpm": {
+      "value": "12750 (V12 claim); 13300 (V10 claim)",
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in any opened source."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in any opened source."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the body text of the opened sources (mid-engined, longitudinal)."
+    },
+    "engine_position": {
+      "value": "mid (longitudinal)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No weight in any opened source."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "never raced / no figures"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "never raced / no figures"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figures"
+    },
+    "production_years": {
+      "value": "c. 1990 (believed)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage: believed 1990 because it lacks the more complex 1991 rear wings; build date not officially confirmed"
+    },
+    "units_built": {
+      "value": "at least 1",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "body_style": {
+      "value": "Group C sports prototype",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built to replace the Lancia LC2 after the 1990 Group C rule changes; Fiat chose Alfa Romeo because Lancia was committed to rallying and Ferrari to Formula 1.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Abarth developed the chassis and Giuseppe Petrotta designed it, but the car never raced; talks with Gianpiero Moretti of Momo to run it came to nothing.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Testing in the 'Abarth SE047', a re-engined Lancia LC2, reportedly showed the V10 to be fragile; the budget then went to the Alfa Romeo 155 touring-car programme.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The surviving car is on display at the Museo Storico Alfa Romeo and was scheduled to go to the 2010 Goodwood Festival of Speed for the marque's centenary.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 3.5 L NA V12, 680 hp and 6-speed match the claimed V12 figures, but real hp is a claim and the engine itself is disputed (official V10, 620 hp). In-game torque 320 lb-ft, weight 1,819 lb, RWD, 0-60 and top speed are game values with no real source found. The game lists it as a race car but it never raced.",
+  "notes": "Real-world identity: unraced Group C prototype. Most real specs left null since only claimed power figures are published.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_SE_048SP",
+      "title": "Alfa Romeo SE 048SP",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/4488/Alfa-Romeo-SE-048SP.html",
+      "title": "Alfa Romeo SE 048SP",
+      "publisher": "Ultimatecarpage.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.supercars.net/blog/car-of-the-day-alfa-romeo-se-048sp/",
+      "title": "Car Of The Day: Alfa Romeo SE 048SP",
+      "publisher": "Supercars.net",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

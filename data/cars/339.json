@@ -1,0 +1,233 @@
+{
+  "id": 339,
+  "name": "Koenigsegg Jesko",
+  "year": 2020,
+  "make": "Koenigsegg",
+  "model": "Jesko (Attack)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-focused Attack version of the Jesko; 125 Jesko Attack and Jesko Absolut will be produced (Koenigsegg). The game car is RWD with a 9-speed gearbox and big wing, so the Attack is specced; the low-drag Absolut differs (curb 1,390 kg per Wikipedia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L Koenigsegg twin-turbo aluminum V8, flat-plane crank, 4 valves/cyl, DOHC, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5065,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 5,065 cc. Koenigsegg gives '5.0 L', bore 92 mm, stroke 95.25 mm."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "1.7 bar boost on petrol, 2.2 bar on E85."
+    },
+    "fuel_or_energy": {
+      "value": "petrol; E85 flex-fuel optional",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid."
+    },
+    "power_hp": {
+      "value": 1280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "On standard gasoline, at 7,800 rpm (Koenigsegg). On E85: 1,600 hp (Koenigsegg). Metric 'hp' unit not specified."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Koenigsegg gives hp only."
+    },
+    "power_rpm": {
+      "value": "7800",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Petrol; redline 8,500 rpm."
+    },
+    "torque_nm": {
+      "value": 1500,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Max torque 1,500 Nm at 5,100 rpm; Koenigsegg's sheet lists it under 'Output' without naming the fuel (Wikipedia attributes it to E85). 1,000 Nm is available from 2,700 to 6,170 rpm."
+    },
+    "torque_lbft": {
+      "value": 1106,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 1,106 lb-ft for 1,500 Nm on E85."
+    },
+    "transmission": {
+      "value": "9-speed Light Speed Transmission (LST), 7 wet multi-plate clutches",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1420,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Curb (dry 1,320 kg), Attack."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 figure on Koenigsegg's pages or in the Wikipedia article."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "None found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No Attack top speed stated. (Absolut: Wikipedia lists a manufacturer estimate of 500 km/h, not a test.)"
+    },
+    "production_years": {
+      "value": "2020-2026",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox; first customer car delivered June 2023."
+    },
+    "units_built": {
+      "value": 125,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Attack and Absolut combined; plus 30 Sadair's Spear (Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat targa (detachable hardtop)",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Total downforce is 700 kg at 250 km/h and up to 1,400 kg maximum.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Its 9-speed LST has seven wet clutches and can shift between any two gears; Koenigsegg says it weighs just 90 kg.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Output is 1,280 hp on pump gasoline and 1,600 hp on E85.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The Jesko Attack lapped Laguna Seca in 1:24.86 and Gotland Ring in 2:56.97 per Wikipedia.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 1,602 hp matches Koenigsegg's E85 figure (1,600 hp), not the petrol 1,280 hp; game 1,105 lb-ft matches the 1,500 Nm (1,106 lb-ft) peak. RWD, V8, 9 gears match; game 3,131 lb (about 1,420 kg) matches Koenigsegg's curb weight exactly.",
+  "notes": "E85 vs petrol: petrol 1,280 hp / E85 1,600 hp. Game shows the E85 power figure. Koenigsegg's Absolut page was not used for the record.",
+  "sources": [
+    {
+      "url": "https://www.koenigsegg.com/model/jesko-attack",
+      "title": "Jesko",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.koenigsegg.com/technical-specifications-jesko-attack",
+      "title": "Technical specifications: Jesko Attack",
+      "publisher": "Koenigsegg Automotive AB",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko",
+      "title": "Koenigsegg Jesko",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

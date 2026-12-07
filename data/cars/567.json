@@ -1,0 +1,214 @@
+{
+  "id": 567,
+  "name": "Porsche 911 Carrera Coupe 'Luftauto 002'",
+  "year": 1987,
+  "make": "Porsche",
+  "model": "911 Carrera 3.2 'Luftauto 002'",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "A real custom Safari-style rally build on a 1987 911 Carrera 3.2 by LuftAuto / E-Motion Engineering (engine by Rothsport), sold at RM Sotheby's Arizona 2026. Build specs below are the builder's published modifications; base-car figures are in the field notes."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.2 L flat-six built by Rothsport: revised camshafts, higher-compression pistons, individual throttle bodies, MoTeC engine management",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3164,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Base-car value (Carrera 3.2: 3,164 cc, Stuttcars); the build is described only as '3.2-liter'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Neither RM Sotheby's nor Speedhunters gives power ('quite humble'). Base Carrera 3.2 for reference (Stuttcars): US 217 bhp at 5,900 rpm for 1987-89, rest of world 231 bhp; build output unknown."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Build torque not published. Base Carrera 3.2 (Stuttcars): US 195 ft-lbs, ROW 209 ft-lbs."
+    },
+    "transmission": {
+      "value": "G50 manual, modified by Bill Rader Motorsports with short gearing for 2nd-4th, limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No build weight stated (base Carrera 3.2: 2,866 lb for 1987-89 US per Stuttcars)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "production_years": {
+      "value": "Car built May 1987; rally conversion year not stated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM Sotheby's: one of three rally-prepared LuftAuto-related cars modified with input from Jeff Zwart, Joey Seely, Rod Emory and Patrick Long; exact build count not stated."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built by LuftAuto at the E-Motion Engineering facility on a standard 1987 Carrera 3.2, as a Safari-spec tribute to Porsche's rally cars; RM Sotheby's calls it LuftAuto 002.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The engine was built by Jeff Gamroth of Rothsport Racing.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "RM Sotheby's sold it at Arizona 2026 for $291,000, citing a build cost approaching $300,000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ground clearance is 10 inches with 9 inches of suspension travel, on 195/70R15 Pirelli gravel tires (Speedhunters).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 250 hp / 232 lb-ft and 3.2 L NA F6 with 5-speed RWD cannot be checked against the build, which has no published power or torque; for reference the stock 1987 Carrera 3.2 was 217 bhp (US) / 231 bhp (ROW). In-game weight 2,896 lb is within a few lb of the stock 1987-89 US curb weight of 2,866 lb (Stuttcars).",
+  "notes": "Colour conflict: RM Sotheby's says Grand Prix White over Marina Blue; Speedhunters (2018) says Signal Yellow, probably a repaint or a different car. 5-speed gearbox count, RWD and rear engine are not stated for the build in the opened sources.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/az26/lots/r0090-1987-porsche-911-safari-by-luftauto/",
+      "title": "1987 Porsche 911 'Safari' by LuftAuto",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2018/01/driving-with-e-motion-luftauto-002/",
+      "title": "Driving With E-Motion: LuftAuto #002",
+      "publisher": "Speedhunters (archive copy)",
+      "type": "press"
+    },
+    {
+      "url": "https://stuttcars.com/?p=447181",
+      "title": "1984-1989 Porsche 911 Carrera 3.2 Technical Specifications",
+      "publisher": "Stuttcars.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

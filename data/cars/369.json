@@ -1,0 +1,252 @@
+{
+  "id": 369,
+  "name": "Lamborghini Espada 400 GT",
+  "year": 1973,
+  "make": "Lamborghini",
+  "model": "Espada 400 GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 1973 car is the Espada Series III (1972-1978). The Espada was launched at the Geneva Show in 1968 as a four-seat Bertone-bodied grand tourer; it replaced the 400 GT 2+2. The '400 GT' tag in the game name does not appear as a Series III model name in the sources opened, so the game name is likely borrowed from the earlier 400 GT 2+2."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,929 cc Lamborghini DOHC V12, six Weber twin-choke carburettors",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's: '350 bhp, 3,929 cc DOHC V-12 engine, six Weber twin-choke carburetors' (Series III car)."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3929,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the sourced fact of six Weber carburettors and no mention of forced induction."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the sourced fact of Weber carburettors on a V12 road car."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable / not found"
+    },
+    "power_hp": {
+      "value": 345,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 350 PS (Wikipedia: 'stated 350 PS (257 kW; 345 hp) at 7,500 rpm'); RM Sotheby's states '350 bhp', the same figure as the PS number. Series II/III. Lamborghini's own history page gives only 'tuned to deliver 325 CV' (the Series I figure; no series is named there)."
+    },
+    "power_kw": {
+      "value": 257,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, for the 350 PS figure."
+    },
+    "power_rpm": {
+      "value": "7500",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia and Supercar Nostalgia (an enthusiast blog) both give 7,500 rpm; counted as single source because the blog is not a primary source."
+    },
+    "torque_nm": {
+      "value": 393,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 290 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Supercar Nostalgia, Series 3, at 5,500 rpm. Not stated by the manufacturer, RM Sotheby's or Wikipedia."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Optional 3-speed Chrysler TorqueFlite automatic from 1974 (55 built, Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's: 'longitudinal front engine and rear-wheel drive'."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "RM Sotheby's: longitudinal front engine; Lamborghini: front-mounted V12."
+    },
+    "weight_kg": {
+      "value": 1635,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "unspecified; 'quoted by Lamborghini' per Supercar Nostalgia, unchanged from Series 2; the blog's author thinks the real figure is nearer 1,700 kg with standard air conditioning. Wikipedia's infobox gives 1,630 kg (3,594 lb) for the Espada in general."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a 0-62 mph time (6.6 s, Supercar Nostalgia) was found; not recorded as 0-100 km/h."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 0-62 mph (6.6 s, a single blog source), not 0-60 mph."
+    },
+    "top_speed_kmh": {
+      "value": 246,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "converted from 153 mph (Supercar Nostalgia, Series 3; 155 mph for Series 2)."
+    },
+    "production_years": {
+      "value": "1972-1978",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Series III. Whole Espada run 1968-1978."
+    },
+    "units_built": {
+      "value": 456,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Series III. Lamborghini's history page and Supercar Nostalgia: 456. RM Sotheby's: 'one of only 483 Series III models'. Whole Espada: 1,217 (Lamborghini series figures summed; Wikipedia text agrees, its infobox says 1,227)."
+    },
+    "body_style": {
+      "value": "2-door, 4-seat grand touring coupé",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Espada was designed by Marcello Gandini of Carrozzeria Bertone and derived from the Marzal prototype shown in 1967.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Lamborghini built 186 Series I, 575 Series II and 456 Series III cars, plus 12 VIP versions, over the 1968-1978 run.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Series III made power steering and air conditioning standard, added a new aluminium-trimmed centre instrument panel and was launched at the 1972 Turin show.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Only 55 Series III Espadas were built with the Chrysler automatic, and the option cost acceleration and top speed.",
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 350 hp is the manufacturer's 350 PS (real 345 hp mechanical), so it is a close match. In-game 290 lb-ft matches Supercar Nostalgia's Series III figure. In-game 3,605 lb (about 1,635 kg) matches the factory-quoted 1,635 kg. In-game top speed 158.7 mph is a little above the 153 mph reported for the Series III. RWD, front engine and 5-speed match.",
+  "notes": "RM Sotheby's page also says Series III output 'had risen to 375 bhp' by 1978, which conflicts with the 350 figure given for Series III in other sources; not used. Wikipedia and lamborghini.com differ on series totals; see units_built.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/espada",
+      "title": "Lamborghini History - Espada",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az15/lots/r217-1973-lamborghini-espada-series-iii-by-bertone",
+      "title": "1973 Lamborghini Espada Series III by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Espada",
+      "title": "Lamborghini Espada",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lamborghini-espada-series-3",
+      "title": "Lamborghini Espada Series 3 guide (Ben Tyer, 2 Nov 2022)",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

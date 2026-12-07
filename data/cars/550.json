@@ -1,0 +1,199 @@
+{
+  "id": 550,
+  "name": "Porsche 718 Cayman GTS",
+  "year": 2018,
+  "make": "Porsche",
+  "model": "718 Cayman GTS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Type 982 718 Cayman GTS with the 2.5 L turbo flat-four, announced 18 October 2017 for model year 2018; replaced the naturally aspirated flat-six GTS."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5-litre turbocharged four-cylinder boxer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_layout": {
+      "value": "flat-4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '2.5-litre' is stated; exact cc not given."
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Optimised turbocharger."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 361,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: 269 kW (365 hp); 365 is the PS figure, converted: 269 kW = 361 hp (SAE). Game uses 361."
+    },
+    "power_kw": {
+      "value": 269,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": 430,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "1,900-5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 317,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 430 N.m"
+    },
+    "transmission": {
+      "value": "6-speed manual or optional PDK",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Game models the 7-speed PDK; ratio count for PDK not stated in this source."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the page opened."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "'mid-engine range'."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Kerb weight not stated in the page opened."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "With PDK and Sport Chrono; Porsche claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche claim."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Orders opened Oct 2017, dealers mid-Dec 2017; end not in source."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-seat mid-engine sports car",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: 'two-seater'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Power rose 15 hp over the 718 S and up to 35 hp over the naturally aspirated GTS it replaced, via a new intake duct and optimised turbo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Standard equipment included Sport Chrono, Torque Vectoring with mechanical rear diff lock and PASM, lowered 10 mm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "German launch price was EUR 76,137.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: in-game 361 hp = Porsche's 269 kW / 365 PS (converted). Torque matches: 317 lb-ft = 430 N.m. In-game 7-speed gearbox implies PDK. Weight, drivetrain not verifiable from this page.",
+  "notes": "Source article page opened with curl; presskit.porsche.de did not resolve. US MSRP etc. not used. Only one source, but manufacturer.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-gts-718-boxster-cayman-mid-engine-performance-exclusive-equipment-design-sportiness-14393.html",
+      "title": "Tailored for design and sportiness – the new Porsche 718 GTS models",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

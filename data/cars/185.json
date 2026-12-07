@@ -1,0 +1,248 @@
+{
+  "id": 185,
+  "name": "Ferrari 458 Speciale",
+  "year": 2013,
+  "make": "Ferrari",
+  "model": "458 Speciale",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Track-focused special series of the 458 Italia (fixed-roof coupe, not the 2014 Speciale A convertible limited to 499 per Wikipedia). Ferrari does not state a production limit in the page opened."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.5 L (4,497 cc) 90-degree naturally aspirated V8, 14:1 compression",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari spec table: V8 - 90, 4497 cm3, compression 14:1."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 4497,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 'most powerful naturally aspirated V8 ever built at Maranello'."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly in the sources opened (Ferrari lists fuel consumption but not fuel type)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: petrol engine, no electric drive"
+    },
+    "power_hp": {
+      "value": 597,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Ferrari US page says 597 hp at 9000 rpm; metric table 445 kW (605 cv) incl. 3.7 kW ram effect; 605 x 0.9863 = 596.7. CAR and Wikipedia also 597."
+    },
+    "power_kw": {
+      "value": 445,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari, includes 3.7 kW ram effect."
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 540,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "at 6000 rpm."
+    },
+    "torque_lbft": {
+      "value": 398,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "CAR: 398lb ft, identical to the Italia."
+    },
+    "transmission": {
+      "value": "7-speed F1 dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia infobox for the 458 range: rear mid-engine, rear-wheel-drive; Ferrari's page speaks of torque management 'to both rear wheels'."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the 458 range: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1395,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "kerb, 'with optional equipment tyres and wheels' (Ferrari); dry 1,290 kg. CAR: 90 kg lighter than the Italia."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.0,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "claimed; 0-200 km/h 9.1 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened; Ferrari gives 0-100 km/h."
+    },
+    "top_speed_kmh": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: 'maximum speed >325 km/h' (claimed minimum)."
+    },
+    "production_years": {
+      "value": "2013-2015",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; debuted at the 2013 Frankfurt show."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia says 1,309 but flags it citation needed; no other source opened."
+    },
+    "body_style": {
+      "value": "2-door berlinetta",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox for the 458 range lists '2-door berlinetta' and a convertible (the separate Speciale A)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "597 hp from 4.5 L is 133 hp per litre, which Ferrari calls a world record for a road-going naturally aspirated engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari calls it its most powerful naturally aspirated V8 and records lateral acceleration of 1.33 g, a Ferrari production-car record.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "About 90 kg lighter than the 458 Italia; CAR says it laps Fiorano faster than the Enzo (Ferrari's own time 1'23.5).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Debuted the Side Slip Control (SSC) system and patented active aero flaps front and rear.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 597 hp and 398 lb-ft equal Ferrari/CAR; in-game 3,075 lb = 1,395 kg, Ferrari's kerb weight; mid engine, RWD, 7-speed DCT match. In-game 213.5 mph is below Ferrari's '>325 km/h' (202 mph) claim, which is a minimum.",
+  "notes": "458 Speciale only, not the 458 Italia (id 188). Ferrari page via web.archive.org, CAR via curl, Wikipedia via WebFetch (only the first 100k characters read).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/http://auto.ferrari.com/en_US/sports-cars-models/past-models/458-speciale/",
+      "title": "Ferrari 458 Speciale (archived auto.ferrari.com past-models page, specifications)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/ferrari-458-speciale-2013-review",
+      "title": "Ferrari 458 Speciale (2013) review",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "title": "Ferrari 458",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,203 @@
+{
+  "id": 259,
+  "name": "Formula Drift #151 Toyota GR Supra",
+  "year": 2020,
+  "make": "Toyota",
+  "model": "GR Supra (Papadakis Racing #151 Formula Drift car)",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Purpose-built Formula Drift car: a 2020 Toyota GR Supra (A90) modified by Papadakis Racing for champion driver Fredric Aasbo (Rockstar Energy Drink Toyota GR Supra, Pro class, 2020 season)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Modified Toyota B58 3.0 L turbocharged inline-six: BorgWarner EFR 9280 turbo, dual 44 mm TiAL MV-R wastegates, JE 11:1 pistons, Supertech valvetrain, Portflow head work, Kelford exhaust cam, Full-Race turbo manifold, Mountune 3D-printed intake manifold",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Inline six-cylinder."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "aspiration": {
+      "value": "turbocharged (single BorgWarner EFR 9280)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "E85 (Ignite Red 114 ethanol)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Formula D engine specification list."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 1033,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Builder claim, stated identically by Toyota (Nov 2020) and the Formula D release (Nov 2019), which describes it as the result of an engine dyno run at Mountune USA. Stock B58: Toyota says 382 hp / 368 lb-ft, the Formula D release says 335 hp / 365 lb-ft (different model-year ratings)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 908,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Same sources; engine dyno figure."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2020 Formula Drift season",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Toyota: competed in the 2020 Formula Drift Pro class."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Papadakis Racing nearly tripled the B58's output: 1,033 hp / 908 lb-ft on the engine dyno versus 335 hp / 365 lb-ft stock (per the Formula D release).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Fredric Aasbo won the car's competition debut at the 2020 season opener.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The engine build was documented as a four-part YouTube series by Papadakis Racing / Red Team LA, with a live engine build streamed from Toyota's SEMA 2019 booth.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match on power and torque: in-game 1,033 hp / 908 lb-ft equals the builder's engine-dyno figures. In-game 3.0 L turbo I6 and front engine agree. In-game 4-speed gearbox, RWD, 3,156 lb: no real values found in the sources opened.",
+  "notes": "Classified race (competition drift car). The 1,033 hp is an engine-dyno figure, not at the wheels. Drivetrain, transmission, weight and displacement in cc not stated in the sources opened. Engine position left null (not stated in words). Another Aasbo Supra (2JZ-GTE, Europe) exists and is not this car.",
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/papadakis-formula-d-gr-supra-surges-toward-sema360-debut/",
+      "title": "Papadakis Formula D GR Supra Surges Toward SEMA360 Debut",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.formulad.com/?p=32339",
+      "title": "Papadakis Racing reveals dyno results for 2020 Toyota GR Supra engine project",
+      "publisher": "Formula Drift",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,211 @@
+{
+  "id": 593,
+  "name": "SIERRA Cars RX3",
+  "year": 2021,
+  "make": "SIERRA Cars",
+  "model": "RX3",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "SIERRA Cars is a small US builder (Murray, Utah in 2020; Provo, Utah in 2023), founded by racer Cole Powelson, who started it from his LYFE Motorsport race shop. The RX3 is a single-seat, tube-frame rallycross/hillclimb buggy (a 'UTV' by name but described by the founder as a race car). The company says its pre-Echo models were limited production; by April 2020 only 17 cars of all models had been built, by hand. A per-model count is not published in the sources opened."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Suzuki Hayabusa motorcycle engine (stock RX3)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Formacar: 'In its stock version, the RX3 uses the engine of the Suzuki Hayabusa motorbike.' The Pikes Peak example sold in 2023 instead had a 1.3 L four from Radical Performance Engines (~204 PS)."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states a power figure for the stock RX3. Only one-off examples: seller claims 'north of 200 hp' (Carscoops) and ~204 PS / 201 hp for the Radical-engined Pikes Peak build (Formacar) - not the stock car."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "transmission": {
+      "value": "6-speed sequential",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Stated for the Pikes Peak-spec example sold in 2023; not stated for stock cars."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Carscoops: 'Sierra claims a curb weight of under 1,000 pounds (453 kg) on most builds' - an upper-bound claim, not a figure; Formacar gives <500 kg (1,100 lb) for the Pikes Peak build."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; the 2021 year is the game's. Garrett's Sept 2020 piece already tags #SIERRARX3 and the 2018-2020 first cars were hand-built."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only an all-model figure exists: 'We built the first 17 cars in-house' (USMR, April 2020)."
+    },
+    "body_style": {
+      "value": "single-seat tube-chassis rallycross/hillclimb buggy (UTV-class)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "USMR: all models are single-seaters with a custom tube chassis; Carscoops: tubular steel frame, 'performance-focused UTA or Utility Task Vehicle'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "SIERRA Cars was founded in 2017 per US Manufacturing Report (2018 per its own 2023 press release) by racer Cole Powelson; the first 17 cars were built in-house, by hand, in Utah.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "An RX3 ran the Pikes Peak International Hill Climb in 2020 and 2021; with rookie driver John McInnes it took 11:38.155 on its first run.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "A SIERRA RX3 chassis (SC-003) originally built for the America's Rallycross series was later used as the blueprint for the cheaper 700R.",
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "ingame_vs_real": "The game shows 194 hp / 114 lb-ft, 925 lb, RWD, mid-engine. No source opened gives stock RX3 power, torque or drivetrain, so these cannot be confirmed or refuted. The weight is broadly in line with Sierra's 'under 1,000 lb' claim but that is a ceiling, not a figure. Real stock engine is a Hayabusa-based motorcycle engine; the game's 1.3 L I4 is consistent with that but displacement is not stated for the stock engine in the sources opened.",
+  "notes": "Company origin: the user suspected Ireland/UK; sources say Utah, USA (Murray 2020, Provo 2023; White Mountains TV says Salt Lake City). The sierra-cars.com domain no longer hosts the builder's site (it now carries unrelated content); company pages come from drivesierra.com. The Forza wiki says the RX3 is the company's 'first production model'; that is not stated in any source opened (USMR says three models existed by 2020: 700R, RX3, Alpha).",
+  "sources": [
+    {
+      "url": "https://usmanufacturingreport.com/article/sierra-cars/",
+      "title": "SIERRA Cars Profile (US Manufacturing Report, 23 Apr 2020)",
+      "publisher": "US Manufacturing Report",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carscoops.com/2023/11/you-can-own-this-former-pikes-peak-rallycross-hillclimb-car/",
+      "title": "You Can Own This Former Pikes Peak Rallycross Hillclimb Car",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://formacar.com/en/this-race-to-the-clouds-buggy-can-be-yours-for-30k--57966--article",
+      "title": "This Race to the Clouds buggy can be yours for $30k+",
+      "publisher": "Formacar",
+      "type": "press"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/sierra-cars-launches-echo-all-electric-consumer-race-vehicles-at-sema-show-2023-301968155.html",
+      "title": "SIERRA Cars Launches ECHO, All-Electric Consumer Race Vehicles, at SEMA Show 2023",
+      "publisher": "SIERRA Cars (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2025/https://drivesierra.com/products/sierra-700r",
+      "title": "USED 2018 SIERRA 700R (archived 12 Sep 2025)",
+      "publisher": "SIERRA Cars (drivesierra.com)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,262 @@
+{
+  "id": 352,
+  "name": "Lamborghini Countach LPI 800-4",
+  "year": 2021,
+  "make": "Lamborghini",
+  "model": "Countach LPI 800-4",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "2021 few-off tribute to the 1971 Countach, built on the Sián FKP 37's hybrid architecture and limited to 112 units."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L (6,498 cc) naturally aspirated V12 + 48 V electric motor in the gearbox (mild hybrid, supercapacitor)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated (with electric motor assist)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol mild hybrid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lamborghini: V12 plus a 34 CV electric motor with supercapacitor."
+    },
+    "electric": {
+      "value": "48 V electric motor, 34 CV (25 kW) in the gearbox; supercapacitor; system weighs 34 kg",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "power_hp": {
+      "value": 803,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "combined system, converted from 814 CV (PS) x 0.9863 = 802.8. Lamborghini: 814 CV (599 kW) combined; the V12 alone is 780 CV (574 kW) = 769 hp. Ultimatecarpage: 804 bhp combined."
+    },
+    "power_kw": {
+      "value": 599,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "combined; V12 alone 574 kW"
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini lists the combined 814 CV at 8,500 rpm."
+    },
+    "torque_nm": {
+      "value": 720,
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "V12 alone, at 6,750 rpm (ultimatecarpage, auto-data). Ultimatecarpage also lists 755 Nm combined. Lamborghini's page lists no torque."
+    },
+    "torque_lbft": {
+      "value": 531,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "V12 alone (ultimatecarpage); combined 557 lb-ft."
+    },
+    "transmission": {
+      "value": "7-speed automated manual (ISR)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Carscoops: 7-speed automated manual gearbox."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: mid-engine; Lamborghini: V12 in rear longitudinal position."
+    },
+    "weight_kg": {
+      "value": 1595,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "note": "dry (Wikipedia: 'dry weight is 1,595 kg', 43/57 front/rear). Ultimatecarpage lists 1,595 kg unlabeled; auto-data labels the same figure kerb. Lamborghini's page opened lists no weight."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "claimed"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure found; Lamborghini quotes 0-100 km/h (2.8 s) and, per Wikipedia, 0-200 km/h in 8.6 s."
+    },
+    "top_speed_kmh": {
+      "value": 355,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "claimed"
+    },
+    "production_years": {
+      "value": "2022-2023",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "auto-data. Wikipedia: unveiled 14 Aug 2021, deliveries from early 2022."
+    },
+    "units_built": {
+      "value": 112,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: number refers to the LP 112 project code of the original Countach; Carscoops: limited run of 112."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources opened say 'sports car'; no explicit body-style wording."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Limited to 112 units, a number taken from the LP 112 development code of the original Countach; all were sold less than a week after the 14 August 2021 unveiling.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Uses the Sián FKP 37's carbon-fibre monocoque and mild-hybrid layout, with energy stored in a supercapacitor rather than a lithium-ion battery.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The 34 CV electric motor sits inside the 7-speed gearbox; Lamborghini says the hybrid system weighs 34 kg.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 808 hp is close to the real 803 hp combined (814 CV converted); 556 lb-ft matches the combined torque (755 Nm = 557 lb-ft per ultimatecarpage), not the V12's 531. AWD and 7 gears match. Game weight 4,116 lb (about 1,867 kg) is about 270 kg above the 1,595 kg dry weight, so the game car is much heavier (dry weight excludes fluids, but not 270 kg of them).",
+  "notes": "Weight labelled dry (Wikipedia). Lamborghini's page did not state torque or weight. Carscoops gives the engine as 769 hp and combined as 803 hp, matching Wikipedia.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/few-off/countach-lpi-800-4",
+      "title": "Lamborghini Countach LPI 800-4",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach_LPI_800-4",
+      "title": "Lamborghini Countach LPI 800-4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2021/08/2022-lamborghini-countach-lpi-800-4-modern-official/",
+      "title": "2022 Lamborghini Countach LPI 800-4 (Carscoops)",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/8193/Lamborghini-Countach-LPI-800-4.html",
+      "title": "Lamborghini Countach LPI 800-4 (2022) specifications",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://www.auto-data.net/en/lamborghini-countach-lpi-800-4-6.5-v12-819hp-mhev-4wd-isr-44290",
+      "title": "Lamborghini Countach LPI 800-4 6.5 V12 (819 hp)",
+      "publisher": "auto-data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador",
+      "title": "Lamborghini Aventador",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

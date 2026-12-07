@@ -1,0 +1,212 @@
+{
+  "id": 439,
+  "name": "Mercedes-AMG C 63 S Coupé",
+  "year": 2016,
+  "make": "Mercedes-AMG",
+  "model": "C 63 S Coupé",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "C205 C 63 S Coupé, revealed at the 2015 Frankfurt show; US sales from summer 2016 as a 2017 model."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L V8 biturbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3982,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid/EV."
+    },
+    "power_hp": {
+      "value": 503,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 5,500-6,250 rpm; C 63 non-S 469 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": "5500-6250",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 1,750-4,500 rpm."
+    },
+    "transmission": {
+      "value": "AMG SPEEDSHIFT MCT 7-speed",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: drive to the rear wheels only."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1725,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb, European specification, 90% fuel, no driver; converted from 3,803 lb (press)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 3.8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "manufacturer claim"
+    },
+    "top_speed_kmh": {
+      "value": 290,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 290 km/h (180 mph) with raised limiter; press: 180 mph."
+    },
+    "production_years": {
+      "value": "2016-2022",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Heading: AMG C 63/C 63 S Coupe & Cabriolet (2016-2022)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Press called the C 63 Coupe the only vehicle in its segment with an 8-cylinder biturbo engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wider-track flared body with arches 64 mm wider at the front and 66 mm at the rear than the standard C-Class Coupe.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its V8 is closely related to the engine in the Mercedes-AMG GT, according to the press release.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: 503 hp / 516 lb-ft / RWD / 7-speed. In-game weight 3,968 lb is heavier than the press Euro-spec curb weight of 3,803 lb.",
+  "notes": "Engine position not stated in opened sources (null). Weight is European-spec curb weight.",
+  "sources": [
+    {
+      "url": "https://www.mbusa.com/vcm/MB/DigitalAssets/AboutUs/PressReleases/Mercedes-AMG_C63_Coupe.pdf",
+      "title": "The new 2017 Mercedes-AMG C63 Coupe - Press Information",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)",
+      "title": "Mercedes-Benz C-Class (W205)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,217 @@
+{
+  "id": 506,
+  "name": "Nissan Silvia K's",
+  "year": 1989,
+  "make": "Nissan",
+  "model": "Silvia K's",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "S13 Silvia K's with the 1.8 L CA18DET, the top grade ('K for King') before the SR20DET arrived in January 1991. This confirms the in-game 1.8 L spec."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "CA18DET 1.8 L DOHC turbocharged inline-4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage: CA18DET (4-cyl. in-line, DOHC turbo), 1,809 cc."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 1809,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol car, no electric component."
+    },
+    "power_hp": {
+      "value": 173,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Nissan's 175 PS (129 kW) at 6,400 rpm; Wikipedia: 173 hp."
+    },
+    "power_kw": {
+      "value": 129,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "6400",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 226,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "23.0 kgm at 4,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 167,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "converted from 226 N-m (game shows 166)."
+    },
+    "transmission": {
+      "value": "5-speed manual (4-speed automatic also offered on the S13)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia S13 infobox; the K's-specific gearbox was not stated."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Silvia is front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1120,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "curb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1988-1991 (CA18DET; S13 introduced 17 May 1988, engine changed to SR20 in January 1991)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan Heritage page."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan: 'compact specialty coupe'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won the 1988 Good Design Award from Japan's Ministry of International Trade and Industry (S13).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The S13's multilink rear suspension was a new idea later adopted for the Skyline.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Grade names come from court cards: King (K's), Queen (Q's), Jack (J's).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nissan's Heritage car notes the K's came with the S-pack: rear spoiler, projector headlights and 195/60R15 tires.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. Game's 1.8 L turbo (CA18DET), 173 hp and 166 lb-ft equal Nissan's 175 PS / 226 N-m converted; RWD and 5 gears match. Weight: in-game 2,513 lb (1,140 kg) vs Nissan's 1,120 kg curb weight, 20 kg off.",
+  "notes": "The 1.8 L CA18DET was the K's until January 1991, then the SR20DET; the 1989 car is thus CA18DET.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/silvia_ks.html",
+      "title": "Nissan Heritage Collection: Silvia K's (1989: S13)",
+      "publisher": "Nissan Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

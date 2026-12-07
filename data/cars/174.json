@@ -1,0 +1,234 @@
+{
+  "id": 174,
+  "name": "Ferrari Monza SP2",
+  "year": 2019,
+  "make": "Ferrari",
+  "model": "Monza SP2",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Two-seat 'Icona' series barchetta, first of Ferrari's limited-series Icona cars (with the single-seat SP1), built on the 812 Superfast and unveiled in 2018; 499 SP1 and SP2 combined per Wikipedia."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "65-degree V12, 6496 cc, naturally aspirated, derived from the 812 Superfast engine",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: 'most powerful naturally-aspirated V12 ever produced by Ferrari'; bore x stroke 94 x 78 mm, 13.6:1 compression."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "V12 - 65 degrees."
+    },
+    "displacement_cc": {
+      "value": 6496,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Figures quoted with 98 RON petrol."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric/hybrid system mentioned; petrol V12 only."
+    },
+    "power_hp": {
+      "value": 799,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 810 CV (810 x 0.9863). Ferrari: 596 kW (810 cv). Wikipedia lists 799 bhp / 810 PS. Quoted with 98 RON petrol."
+    },
+    "power_kw": {
+      "value": 596,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Max engine speed 8900 rpm."
+    },
+    "torque_nm": {
+      "value": 719,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "at 7000 rpm, with 98 RON petrol."
+    },
+    "torque_lbft": {
+      "value": 530,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; Ferrari quotes 719 Nm only."
+    },
+    "transmission": {
+      "value": "F1 seven-speed dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the Ferrari release or the Wikipedia text opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened (release says the engine derives from the 812 Superfast's)."
+    },
+    "weight_kg": {
+      "value": 1520,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "DRY weight, 'with optional lightweight content' (SP1: approx. 1500 kg). Wikipedia lists 1,520 kg as kerb, but Ferrari labels it dry."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claim (SP1 and SP2 alike)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari quotes 0-100 km/h; Wikipedia lists 2.9 s for 0-97 km/h but no separate 0-60 test."
+    },
+    "top_speed_kmh": {
+      "value": 300,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 'over 300 km/h' (claimed, a lower bound). Value is the stated threshold."
+    },
+    "production_years": {
+      "value": "2019-2022 (model years 2019-2023)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 499,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "SP1 and SP2 combined; Wikipedia gives no split. Ferrari release does not state a number."
+    },
+    "body_style": {
+      "value": "open two-seat barchetta (no windscreen)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SP1 is the single-seater; SP2 the two-seater (Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Named after the 750 Monza and 860 Monza barchettas of the 1950s; the first Ferrari ever called a barchetta was the 1948 166 MM, a name coined by Giovanni Agnelli.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Has no windscreen; a patented 'Virtual Wind Shield' deflects air ahead of the instrument panel instead.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ferrari called its 810 cv V12 the most powerful naturally-aspirated V12 it had ever produced.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Is an 'Icona' model: the first of a new segment of limited-series cars for clients and collectors.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. Game 799 hp equals Ferrari's 810 CV converted (799 bhp per Wikipedia); 530 lb-ft = 719 Nm. Game weight 3503 lb (1589 kg) is heavier than Ferrari's 1520 kg dry (with lightweight options), expected since dry vs. in-game curb. Game RWD and front engine not confirmed by the sources opened (plausible from the 812 base, not stated).",
+  "notes": "Ferrari press release PDF read via pdftotext of the file WebFetch saved. Ferrari's website pages were not reachable (JS/blocked; web.archive.org refused). Wikipedia article is titled 'Ferrari Monza SP1 and SP2' (page fetched at the Ferrari_Monza_SP1 URL).",
+  "sources": [
+    {
+      "url": "https://cdn.ferrari.com/cms/network/media/pdf/cs_ferrari_monza_sp1_sp2_gbr_0.pdf",
+      "title": "Ferrari Monza SP1 and SP2: the first in a new concept of limited series 'Icona' cars (press release, Paris 2 October 2018)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Monza_SP1",
+      "title": "Ferrari Monza SP1 and SP2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

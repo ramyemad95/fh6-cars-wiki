@@ -1,0 +1,209 @@
+{
+  "id": 297,
+  "name": "Honda S2000",
+  "year": 2003,
+  "make": "Honda",
+  "model": "S2000 (AP1)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "AP1 first-generation S2000 (1999-2003). In-game specs (247 hp, 161 lb-ft) are the Japanese-market F20C figures, not the US/EU 240 hp version."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L naturally aspirated DOHC VTEC inline-4 (F20C)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1997,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "JP market: 184 kW / 250 PS / 247 hp at 8,300 rpm. US & EU: 177 kW / 241 PS / 237 hp at 8,300 rpm."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "JP market"
+    },
+    "power_rpm": {
+      "value": "8300",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 218,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "JP market; US & EU 208 N·m"
+    },
+    "torque_lbft": {
+      "value": 161,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "JP market at 7,500 rpm; US & EU 153"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front-mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1274,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "curb, AP1 generation (infobox); not market-specific"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1999-2003 (AP1)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 110,673 for the whole S2000 (1999-2009); no AP1-only count opened."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda claimed the highest specific output of any naturally aspirated production engine: about 92 kW (124 hp) per litre.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The JDM F20C ran 11.7:1 compression versus 11.0:1 for US/EU cars, hence 250 PS vs 241 PS.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Honda never offered an official Type R S2000.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 247 hp / 161 lb-ft matches the Japanese-market F20C exactly (US/EU: 237 hp / 153 lb-ft). RWD matches. In-game weight 2,756 lb (1,250 kg) differs slightly from Wikipedia curb 1,274 kg.",
+  "notes": "All values rely on one Wikipedia article (single_source); opening Honda JP specs would upgrade them. Market chosen from the game values (Wikipedia gives each market's own figure, so this is not a pick from a range).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "title": "Honda S2000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

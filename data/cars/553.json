@@ -1,0 +1,258 @@
+{
+  "id": 553,
+  "name": "Porsche 918 Spyder",
+  "year": 2014,
+  "make": "Porsche",
+  "model": "918 Spyder",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Limited run of exactly 918 plug-in-hybrid mid-engine supercars, shown as production car in 2013 and built 2013-2015 (2014 model year per Wikipedia). The standard car is modelled; the Weissach package is a factory option."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.6 L (4,593 cc) naturally aspirated 90-degree V8, mid-mounted, + 2 electric motors (plug-in parallel hybrid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche press kit: 4.6-litre eight-cylinder, 4593 cm3, plug-in hybrid. '90 degree' from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: 'eight-cylinder engine'."
+    },
+    "displacement_cc": {
+      "value": 4593,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche press kit calls it the lightest production V8 naturally aspirated engine."
+    },
+    "fuel_or_energy": {
+      "value": "petrol plug-in hybrid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'V8 petrol engine'; Porsche press kit: plug-in hybrid with 6.8 kWh lithium-ion battery."
+    },
+    "electric": {
+      "value": "2 motors: 115 kW rear (parallel with engine) + 95 kW front; combined 210 kW / 286 hp; 6.8 kWh Li-ion battery, 230 kW max battery power",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Combined motor and battery figures: Porsche press kit; the 115/95 kW split: Wikipedia."
+    },
+    "power_hp": {
+      "value": 875,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 887 PS (x0.9863). Porsche's 'hp' is metric: 887 hp = 652 kW (Wikipedia gives 887 PS). Combined system output at 8,500 rpm. V8 alone 608 PS (447 kW) at 8,700 rpm; motors 286 PS (210 kW)."
+    },
+    "power_kw": {
+      "value": 652,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Combined system output."
+    },
+    "power_rpm": {
+      "value": "8500 (combined system); V8 alone 8700",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 1280,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche: 917-1280 Nm overall system depending on gear; 1280 Nm is the maximum. V8 alone 540 Nm at 6,700 rpm (Wikipedia, citing Porsche)."
+    },
+    "torque_lbft": {
+      "value": 944,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 1,280 Nm. Car and Driver quotes 'as much as 830 pound-feet' for the system, which does not match Porsche's 1,280 Nm."
+    },
+    "transmission": {
+      "value": "7-speed PDK dual-clutch (rear axle); front electric motor with own transmission",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: all-wheel drive concept; engine plus electric motor on the rear axle, a second electric motor on the front axle."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: 'V8 mid-engine'."
+    },
+    "weight_kg": {
+      "value": 1674,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche: DIN weight empty 1,674 kg (Weissach package 1,634 kg). DIN empty weight, i.e. a kerb-type weight. Wikipedia gives a range 3,602-3,791 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche official figure; Wikipedia cites independent tests of 2.5 s."
+    },
+    "zero_60_mph_s": {
+      "value": 2.2,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car and Driver measured 2.2 s; Porsche's own figure is 2.5 s."
+    },
+    "top_speed_kmh": {
+      "value": 345,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche official top speed."
+    },
+    "production_years": {
+      "value": "September 2013 - June 2015",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; Porsche's press kit expects the 918th unit by end of February 2015."
+    },
+    "units_built": {
+      "value": 918,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche press kit: exactly 918 units."
+    },
+    "body_style": {
+      "value": "2-seat Spyder with two-piece targa roof",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First road-homologated production car to lap the Nordschleife in 6:57 minutes (with the Weissach package), according to Porsche's 2013 press kit.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Exactly 918 units were planned and built, produced at Zuffenhausen.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 0-60 mph in 2.2 s and the quarter mile in 9.8 s, quicker than the Bugatti Veyron 16.4 it had tested.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Design pays homage to the 917 and the RS Spyder; the V8 is built on the RS Spyder's architecture.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power/torque do not match directly: in-game 887 hp equals Porsche's 887 'hp' (metric, PS), which is about 875 SAE hp, so the number is right if read as PS. In-game 829 lb-ft is close to Car and Driver's 'as much as 830 lb-ft' but not Porsche's 1,280 Nm (944 lb-ft). Weight 3,692 lb = 1,674 kg matches Porsche's DIN empty weight. AWD, mid V8, 7-speed and 4.6 L match.",
+  "notes": "Porsche's page states specs may vary by market; the press-kit figures are used. The Porsche press kit was retrieved from web.archive.org. Wikipedia and Car and Driver were opened; Autoblog (cited by the Forza Wiki) returned 403.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20230326024732if_/https://presse.porsche.de/presskits_until_2015/products/2013/spyder/text/presskit/918_Spyder_Fahrvorstellung_EN6_hp.pdf",
+      "title": "Press Information 918 Spyder (Porsche press kit, November 2013; archived)",
+      "publisher": "Porsche AG",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/features/the-2015-porsche-918-spyder-is-the-quickest-road-car-in-the-world-feature-performance-data-and-complete-specs-page-2",
+      "title": "The 2015 Porsche 918 Spyder Is the Quickest Road Car in the World",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "title": "Porsche 918 Spyder",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

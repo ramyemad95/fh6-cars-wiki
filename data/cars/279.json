@@ -1,0 +1,266 @@
+{
+  "id": 279,
+  "name": "Hennessey Venom F5",
+  "year": 2021,
+  "make": "Hennessey",
+  "model": "Venom F5",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Hennessey's first ground-up car: 24 first-run coupes (2021 model year), built in Sealy, Texas. All power, speed and acceleration numbers are manufacturer claims."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Hennessey 'Fury' 6.6 L twin-turbo pushrod V8 (cast-iron block, aluminum heads, dry sump)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Manufacturer spec table; C/D describes a 90-degree V8 with two ball-bearing turbos (up to 23 psi)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Stated as V8."
+    },
+    "displacement_cc": {
+      "value": 6600,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Converted/nominal from the stated 6.6 L; exact cc is not given in the sources opened."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol (gasoline)",
+      "confidence": "inferred",
+      "sources": [
+        3
+      ],
+      "note": "Follows from the Wikipedia infobox statement of '1542 hp on 91 octane'; Evolution package runs on E85 (Wikipedia)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid; no electric component mentioned in the sources opened."
+    },
+    "power_hp": {
+      "value": 1817,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Manufacturer figure at 8,000 rpm; this is Hennessey's claim, not an independently measured result. Wikipedia infobox also lists 1,542 hp on 91 octane; the 2025 Evolution package claims 2,031 hp on E85."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW figure stated by the manufacturer in the sources opened."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Peak power; redline 8,200 rpm (8,500 rpm in F5 mode)."
+    },
+    "torque_nm": {
+      "value": 1617,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Manufacturer states 1,617 Nm (1,193 lb-ft)."
+    },
+    "torque_lbft": {
+      "value": 1193,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Peak torque rpm differs: 5,000 rpm (Hennessey spec table) vs 5,500 rpm (Car and Driver)."
+    },
+    "transmission": {
+      "value": "7-speed CIMA single-clutch automated manual with paddle shift",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Manufacturer: single clutch, paddle shift; 7 speeds and CIMA supplier from Car and Driver. A 6-speed manual exists only on later F5-M/Revolution LF (Wikipedia)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "C/D: drive reaches the rear wheels via a limited-slip differential."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Mid-mounted (C/D, Wikipedia: rear mid-engine)."
+    },
+    "weight_kg": {
+      "value": 1385,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Kerb weight 1,385 kg (manufacturer); C/D quotes the claimed 3,053 lb. Dry weight 1,360 kg (manufacturer)."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.6,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Manufacturer CLAIM as reported by C/D ('zero-to-62-mph 2.6 s'; C/D notes Hennessey quotes km/h only so this is 0-100 km/h). Not independently measured."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated; claimed figure is for 0-62 mph / 100 km/h (see zero_100_kmh_s)."
+    },
+    "top_speed_kmh": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Converted from the claimed target 'in excess of 311 mph' (C/D). A target/claim, not a measured result: no independently verified top-speed run was found in the sources opened. For context: Hennessey's 1/2-mile record 14.44 s at 353 km/h (Wikipedia) and 193.10 mph on the COTA back straight (Hennessey) are not top speed."
+    },
+    "production_years": {
+      "value": "2021-present (model years)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox; production model debuted online Dec 2020."
+    },
+    "units_built": {
+      "value": 24,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "First production run of Coupes: 24 units. Revolution variant limited to 36 (24 coupes, 12 roadsters) per Wikipedia; roadsters are separate."
+    },
+    "body_style": {
+      "value": "2-door coupe (roadster variant also built)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Carbon-fibre monocoque weighs about 86 kg (190 lb) according to Hennessey's spec sheet.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Hennessey's F5 Revolution set a satellite-telemetry-verified 2:10.90 production-car lap record at Circuit of The Americas on 11 March 2024 (manufacturer-reported), hitting 193.10 mph on the back straight.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "Only 24 first-run coupes were built, priced at $2.1 million each (Car and Driver, Dec 2020).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The F5 name refers to the top rating on the Fujita tornado scale.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match with the manufacturer's claims: in-game 1,817 hp / 1,193 lb-ft equal Hennessey's figures; V8 twin-turbo, mid engine, RWD and 7 gears match. In-game 3,053 lb equals Hennessey's claimed kerb weight (1,385 kg). The in-game 0-60 (2.883 s) and top speed (304.6 mph) are game values; Hennessey only claims 2.6 s to 62 mph and >311 mph, neither independently verified.",
+  "notes": "Power/torque are the manufacturer's stated figures, not independent dyno results. Top speed and acceleration are claims. Car and Driver and Hennessey pages were opened with curl.",
+  "sources": [
+    {
+      "url": "https://hennesseyspecialvehicles.com/venom-f5/full-specifications/",
+      "title": "Venom F5 Specifications",
+      "publisher": "Hennessey Special Vehicles",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.hennesseyspecialvehicles.com/venom-f5/",
+      "title": "Hennessey Venom F5 Coupe",
+      "publisher": "Hennessey Special Vehicles",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a34961869/hennessey-venom-f5-revealed/",
+      "title": "1817-HP Hennessey Venom F5 Revealed, Claims 311-MPH Top Speed",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hennessey_Venom_F5",
+      "title": "Hennessey Venom F5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.hennesseyspecialvehicles.com/venom-f5/achievements/hennessey-venom-f5-sets-road-car-lap-record-at-circuit-of-the-americas/",
+      "title": "Venom F5 Sets Production Car Lap Record at Circuit of The Americas",
+      "publisher": "Hennessey Special Vehicles",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

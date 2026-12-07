@@ -1,0 +1,254 @@
+{
+  "id": 253,
+  "name": "Ford Mustang GT 2+2 Fastback",
+  "year": 1968,
+  "make": "Ford",
+  "model": "Mustang GT 2+2 Fastback",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1968 model-year first-generation Mustang fastback (2+2) with the GT Equipment Group and the 390 V8, the engine and body also associated with the film Bullitt. The in-game description cites the 390 at about 325 hp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "390 cu in (6.4 L) FE-series OHV V8, 4-barrel carburetor, 10.5:1 compression, code S (GT 390)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia calls it the 390 FE engine."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 6400,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 390 cu in (6.4 L); rounded litre figure, not an exact cc count."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced single four-barrel carburetor and no forced induction listed for the 390."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the carburetor fuel system."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "390 4-barrel GT engine, 325 hp @ 4800 rpm. Rating basis (gross vs net) is not stated in the pages opened; the era's Ford ratings are normally gross SAE but that is not confirmed by these sources. Other 1968 options: 428 Cobra Jet rated 335 hp, 302 V8 230 hp. Reviewer: carnut.com (source 1) also lists a 320 hp @ 4800 rating for a \"GT\" V8-390 4-barrel in 1968; 325 hp is used as it matches the other sources and the game."
+    },
+    "power_kw": {
+      "value": 242,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 325 hp (x0.7457)"
+    },
+    "power_rpm": {
+      "value": "4800",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 579,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 427 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 427,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 3200 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual or 3-speed Select-Shift Cruise-O-Matic automatic (both optional with the 390)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "In-game car has 4 gears (matches the 4-speed manual)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Autorestorer describes the 1968 GT 390 (convertible example) as front-engine, rear-drive; the fastback shares the 108 in platform."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Same source as drivetrain."
+    },
+    "weight_kg": {
+      "value": 1260,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 2,779 lb; Over-Drive lists 'overall weight' for the fastback without saying curb/dry, and not specific to the 390 car. Treat as unspecified base weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 time for the GT 390 fastback in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "1968 model year (first-generation Mustang built 1964-1973)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Total 1968 Mustang production was 317,148 (Over-Drive), but no count for GT 2+2 fastbacks with the 390 was found in the sources opened."
+    },
+    "body_style": {
+      "value": "2+2 fastback (2-door)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Over-Drive lists '2+2' fastback with optional fold-down rear seat; GT Equipment Group was optional with 230 or 325 hp V8s."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1968 Mustang GT Fastback was popularised by the film Bullitt: Steve McQueen drove a modified 1968 Mustang GT 2+2 Fastback in the San Francisco chase scene.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The Bullitt car, later owned by Robert Kiernan and his son Sean, sold at Mecum in January 2020 for US$3.7 million including fees.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "1968 Mustang model-year production peaked at 317,148 units despite a 60-day Ford strike in late 1967.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Ford rated the new 428 Cobra Jet at only 335 hp, just 10 more than the 325 hp 390 GT engine it replaced.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match for power and torque: in-game 325 hp / 427 lb-ft equals Ford's 1968 GT 390 rating; RWD and 4 gears match the optional 4-speed manual; 6.4 L V8 matches. In-game weight 3,548 lb is well above the 2,779 lb fastback weight in Over-Drive (which may be a base figure), so the weight differs.",
+  "notes": "Pulled with plain curl; Wikipedia API was rate limited so only the first-generation Mustang article was used. Gross-vs-net basis of 325 hp not stated by the sources; the 1968 engine charts predate net ratings but this is not asserted.",
+  "sources": [
+    {
+      "url": "https://over-drive-magazine.com/2023/07/31/1968-ford-mustang-fact-sheet/",
+      "title": "1968 Ford Mustang Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://carnut.com/specs/gen/ford68.html",
+      "title": "1968 Ford specifications (engine and chassis tables)",
+      "publisher": "carnut.com",
+      "type": "database"
+    },
+    {
+      "url": "https://autorestorer.com/articles/feature_restoration1968_ford_mustang_gt390-740",
+      "title": "Feature Restoration: 1968 Ford Mustang GT 390",
+      "publisher": "AutoRestorer",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)",
+      "title": "Ford Mustang (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

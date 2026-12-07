@@ -1,0 +1,254 @@
+{
+  "id": 197,
+  "name": "Ferrari F40",
+  "year": 1987,
+  "make": "Ferrari",
+  "model": "F40",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Ferrari's 40th-anniversary supercar, the last Ferrari Enzo oversaw (Supercars.net); 1,311-1,315 built (Wikipedia). This is the road car, not the LM/Competizione race versions (separate record)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9 L (2,936 cc) twin-turbocharged 90-degree V8, Tipo F120A/F120D",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia, Supercars.net and Rosso agree."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": 2936,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and Supercars.net 2,936 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from a twin-turbocharged V8 sports car with no other fuel mentioned; not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 471,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted: Wikipedia gives 478 PS (471 hp) at 7,000 rpm per the manufacturer (EU spec; US spec 484 PS / 477 hp). Supercars.net and Rosso Automobili print '478 bhp/hp' but 478 is the metric figure; unit labelling differs, so not marked verified."
+    },
+    "power_kw": {
+      "value": 352,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 352 kW"
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 577,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia and Rosso Automobili: 577 N.m at 4,000 rpm (Supercars.net 576 N.m)."
+    },
+    "torque_lbft": {
+      "value": 426,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia 426 lb-ft; Rosso 426; Supercars.net table 425, text 426."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Longitudinal rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1254,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Kerb: Europe 1,254 kg (2,765 lb), US 1,369 kg (3,018 lb) per Wikipedia; Supercars.net table 1,235 kg curb, text 1,369 kg; Rosso Automobili 1,100 kg dry."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.7,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 4.7 s (first independent measurements); Rosso Automobili 4.1 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Supercars.net: about 3.8 s manufacturer quoted; Car and Driver measured 4.2 s (as reported by Supercars.net). Left null since no primary source was opened; range 3.8-4.2 s."
+    },
+    "top_speed_kmh": {
+      "value": 321,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 321 km/h measured by Sport Auto (R&T 315, C&D 317); Supercars.net and Rosso quote 324 km/h (201 mph) as manufacturer figure."
+    },
+    "production_years": {
+      "value": "1987-1992",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia infobox 1987-1996 (lead 1987-1993, race versions to 1996); Supercars.net and Rosso 1987-1992."
+    },
+    "units_built": {
+      "value": 1311,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 1,311 to 1,315 including race variants; 213 for the US; Supercars.net 1,311 (some say 1,315)."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body style not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built for Ferrari's 40th anniversary and was the last Ferrari Enzo Ferrari oversaw before his death.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Composite body panels (Kevlar, carbon fiber, aluminum) over a steel tube chassis; interior had no carpet, radio, glovebox or interior door handles.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Early cars had no catalytic converters; US cars got them from model year 1990.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Road & Track measured 196 mph, Car and Driver 197 mph and Sport Auto 321 km/h, against a claimed 201-213 mph.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 478 hp matches the metric figure (478 PS) rather than mechanical hp (471). In-game 424 lb-ft vs real 426 lb-ft (about 2 off). In-game 2,980 lb (about 1,352 kg) is between the EU 1,254 kg and US 1,369 kg kerb values, closer to US. Twin-turbo V8, 5-speed, RWD, mid engine match. In-game 198.8 mph top speed is close to the measured 196-199 mph.",
+  "notes": "No manufacturer page could be opened (ferrari.com 403, archive.org unreachable), so no value is manufacturer-verified. Supercars.net and Rosso Automobili (a dealer) are typed 'other'.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "title": "Ferrari F40",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/the-ferrari-f40",
+      "title": "1987-1992 Ferrari F40",
+      "publisher": "Supercars.net",
+      "type": "other"
+    },
+    {
+      "url": "https://rossoautomobili.com/blogs/ferrari-models/1987-ferrari-f40",
+      "title": "1987 Ferrari F40",
+      "publisher": "Rosso Automobili (dealer)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

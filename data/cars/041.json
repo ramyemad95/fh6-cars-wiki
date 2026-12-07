@@ -1,0 +1,253 @@
+{
+  "id": 41,
+  "name": "Audi RS 6 Avant",
+  "year": 2021,
+  "make": "Audi",
+  "model": "RS 6 Avant (C8)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Fourth-generation (C8, Typ 5G) RS 6 Avant, standard 600 PS version. The later 630 PS 'performance' (2022) is not what the game models."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L TFSI twin-turbo V8 with 48 V mild-hybrid system and cylinder-on-demand",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Cylinder on demand shuts off four of the eight."
+    },
+    "displacement_cc": {
+      "value": 3996,
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (mild hybrid)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox lists petrol; Audi pages say 48 V mild-hybrid (MHEV)."
+    },
+    "electric": {
+      "value": "48 V mild-hybrid: belt alternator-starter, lithium-ion battery; recovers up to 12 kW; no electric drive",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi engine page."
+    },
+    "power_hp": {
+      "value": 591,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US-market figure from Audi of America (591 hp); Audi Germany states 441 kW (600 PS), which converts to ~592 mechanical hp. Base RS 6 Avant, not the later 'performance' (630 PS)."
+    },
+    "power_kw": {
+      "value": 441,
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "600 PS at 6,000-6,250 rpm."
+    },
+    "power_rpm": {
+      "value": "6000-6250",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ],
+      "note": "Constant from 2,050 to 4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "8-speed tiptronic automatic",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "quattro permanent AWD, 40:60 front/rear as standard."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: front-engine, all-wheel-drive layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kerb weight found on a manufacturer or press page opened. Wikipedia infobox shows 2,150 kg but without a source or definition, so not recorded. Audi only says the car is 'a bit heavier' than the C7."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Manufacturer claim; 0-200 km/h in 12 s."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Audi of America claim (US-market car)."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Electronically limited; 280 km/h with Dynamic package, 305 km/h (189.5 mph) with Dynamic plus. Audi of America: 155 mph, 190 mph with ceramic brakes."
+    },
+    "production_years": {
+      "value": "2019-2025",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia. Audi: C8 rolled out to dealerships in 2019; US sales started with model year 2021."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found in sources opened."
+    },
+    "body_style": {
+      "value": "5-door Avant (estate/wagon)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First RS 6 sold in the United States as the Avant: the C5 was the only earlier RS 6 offered in North America, and then as a saloon.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "First RS 6 with a 48 V mild-hybrid system, and first with all-wheel steering.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only the roof, front doors and tailgate are shared with the A6 Avant; the body is about 8 cm wider than the A6 Avant.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Unlike earlier RS 6 generations, which were finished by hand in a separate hall at Neckarsulm, the C8 comes off the normal Neckarsulm line ready for sale.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 591 hp / 590 lb-ft / AWD / 8-speed matches the US-market Audi figures (591 hp, 590 lb-ft). In-game weight 4,575 lb could not be checked because no source gave a kerb weight. Game 0-60 and top speed were blank in the baseline.",
+  "notes": "Weight left null. Tiptronic is Audi's name for the 8-speed ZF automatic. The Audi page titled 'Engine' is archived content (06/28/2023) for the RS 6 Avant performance launch but lists the base 441 kW car alongside.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/press-releases/20-years-four-generations-audi-rs-6-superior-performance-with-an-everyday-look-14768",
+      "title": "20 years, four generations – Audi RS 6: Superior performance with an everyday look (media release, 25 Jul 2022)",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/engine-12348",
+      "title": "The Audi RS 6 Avant and the new Audi RS 6 Avant performance – Engine",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.automotiveworld.com/news/money-cant-buy-happiness-but-it-can-buy-an-audi-rs-6-avant/",
+      "title": "Money can't buy happiness… but it can buy an Audi RS 6 Avant (reprint of Audi of America release, 9 Mar 2020)",
+      "publisher": "Automotive World",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_6",
+      "title": "Audi RS 6 (English Wikipedia, read as raw wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.audi.com/en/the-audi-rs-6-avant-and-the-new-audi-rs-6-avant-performance-12345/the-facts-12347",
+      "title": "The Audi RS 6 Avant and the new Audi RS 6 Avant performance – The Facts",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

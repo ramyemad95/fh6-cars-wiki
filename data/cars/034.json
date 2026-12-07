@@ -1,0 +1,265 @@
+{
+  "id": 34,
+  "name": "Aston Martin DB11",
+  "year": 2017,
+  "make": "Aston Martin",
+  "model": "DB11 V12",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Launch-spec DB11 V12 coupe (608 PS twin-turbo V12), not the later V8 or AMR. First model of Aston Martin's Second Century plan."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.2 L twin-turbocharged V12 (AE31), designed in-house",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from V12"
+    },
+    "displacement_cc": {
+      "value": 5204,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 5,204 cc."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Petrol not explicitly stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric drive; not applicable."
+    },
+    "power_hp": {
+      "value": 600,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Aston Martin: 608PS (600BHP). Auto Express and Carbuyer: 600bhp. The game's 608 'hp' equals the PS figure."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "kW not stated by the manufacturer page."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 700,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        4
+      ],
+      "note": "Aston Martin: 700Nm; AMR release: 'torque remains unchanged at 700Nm'."
+    },
+    "torque_lbft": {
+      "value": 516,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 516 lb-ft, 1,500-5,000 rpm; AM's AMR page quotes 700 Nm (516 lb ft) for the AMR with the same torque."
+    },
+    "transmission": {
+      "value": "8-speed automatic (ZF)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front (front mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1875,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox V12 coupe; kerb (the V8's 1,760 kg kerb is given as 115 kg less). Manufacturer figure not found."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "0-62 mph in 3.9 s (claimed)."
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia (Quiroga 2017), a test/second figure; differs from claimed 0-62 in 3.9 s."
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Converted from claimed 200 mph."
+    },
+    "production_years": {
+      "value": "2016-2023 (V12 coupe replaced by DB11 AMR in 2018)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in sources opened."
+    },
+    "body_style": {
+      "value": "2-door 2+2 grand tourer coupe (Volante convertible also built)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The DB11 was the first product launched under Aston Martin's 'Second Century' plan.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Official manufacture began on 28 September 2016 at Gaydon; the V12 got an in-house AE31 engine, development began summer 2012.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Aston Martin called it the most powerful, efficient and dynamically capable DB model in company history.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its AeroBlade channels air through the C-pillars to slots in the boot lid, mimicking a rear spoiler.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 608 hp reflects the PS figure; the real figure is 600 bhp (608 PS). In-game 516 lb-ft, 4,134 lb (~1,875 kg), RWD, 8 gears and 51% front weight match the sources (weight per Wikipedia).",
+  "notes": "Real 0-62 claim is 3.9 s but Wikipedia lists 3.6 s 0-60 (differing measures). Wikipedia says V12 produced 'Eighteen months' before the AMR replaced it.",
+  "sources": [
+    {
+      "url": "https://media.astonmartin.com/aston-martin-db11-the-latest-in-an-illustrious-bloodline/",
+      "title": "Aston Martin DB11: the latest in an illustrious bloodline",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB11",
+      "title": "Aston Martin DB11",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/aston-martin/db11/90946/new-aston-martin-db11-price-specs-and-video",
+      "title": "New Aston Martin DB11 price, specs and video",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carbuyer.co.uk:443/news/151935/aston-martin-db11-full-details-of-new-600bhp-154k-gt",
+      "title": "Aston Martin DB11: full details of new 600bhp, 154k GT",
+      "publisher": "Carbuyer",
+      "type": "press"
+    },
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2018/5/11/db11-amr---new-performance-flagship-of-the-db11-range",
+      "title": "DB11 AMR - new performance flagship of the DB11 range",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

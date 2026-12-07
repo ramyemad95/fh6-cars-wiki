@@ -1,0 +1,208 @@
+{
+  "id": 670,
+  "name": "Volkswagen Golf Gti 16v Mk2",
+  "year": 1992,
+  "make": "Volkswagen",
+  "model": "Golf GTI 16v Mk2",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production hot hatch (Golf Mk2 GTI 16V, 1986/87-1992). In-game 139 hp matches the European 139 PS non-catalyst version; US/Canada 16V cars used a 2.0 L engine from 1990."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1.8 L DOHC 16-valve inline-four",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1781,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and ultimatespecs (database) agree; not independent"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no electric drive)"
+    },
+    "power_hp": {
+      "value": 137,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 139 PS (137 hp; 102 kW) at 6,100 rpm; 129 PS for the catalyst version"
+    },
+    "power_kw": {
+      "value": 102,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "non-catalyst version"
+    },
+    "power_rpm": {
+      "value": "6100",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 168,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,600 rpm"
+    },
+    "torque_lbft": {
+      "value": 124,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "as stated by Wikipedia"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "ultimatespecs listing for the 129 PS catalyst version"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated explicitly in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "1,035 kg seen only for the 129 PS catalyst variant (ultimatespecs); not the in-game 139 PS version"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only 9.1 s seen for the 129 PS catalyst variant; not the in-game version"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only 203 km/h seen for the 129 PS catalyst variant; not the in-game version"
+    },
+    "production_years": {
+      "value": "1986/87-1992",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: introduced 1986 (1987 for North America), produced 1987 to 1992"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "3- or 5-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GTI generally"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Golf GTI 16V was introduced in 1986 (1987 North America) with a 139 PS 1.8 L 16-valve engine, marked by discreet red-and-black '16V' badges.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "North American 16V cars got a 2.0 L 134 hp engine for 1990-1992 instead of the 1.8 L.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The GTI was Motor Trend Car of the Year for 1985.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 139 hp / 1.8 L / FWD match the European 139 PS (137 hp) 16V. In-game 120 lb-ft is below Wikipedia's 168 N·m (124 lb-ft). Weight and performance times not matched to a sourced figure for this version.",
+  "notes": "The 1992 model year in Europe may also have been the 129 PS catalyst version; Wikipedia states both. Press sites (Classic Cars UK via pressreader) returned 403.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+      "title": "Volkswagen Golf Mk2 - Golf GTI & GTI 16v",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatespecs.com/car-specs/Volkswagen/3088/Volkswagen-Golf-2-GTI-16v.html",
+      "title": "Volkswagen Golf 2 GTI 16v",
+      "publisher": "UltimateSpecs",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

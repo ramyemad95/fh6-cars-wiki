@@ -1,0 +1,236 @@
+{
+  "id": 9,
+  "name": "Alfa Romeo Giulia GTAm",
+  "year": 2021,
+  "make": "Alfa Romeo",
+  "model": "Giulia GTAm",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-oriented two-seat version of the Giulia Quadrifoglio, announced 2 March 2020 to mark Alfa Romeo's 110th anniversary; 500 units of GTA and GTAm combined, mostly for Europe."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9 L twin-turbo V6 (Giulia Quadrifoglio engine, uprated)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: same 2.9 L twin-turbo V6 as the Quadrifoglio; Motor1: uprated, 2.9-litre twin-turbo V6."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 2891,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia gives 2,891 cc for the Quadrifoglio engine; GTAm said to use the same engine."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Wikipedia's description of a 2.9 L twin-turbo V6 with no electrification mentioned."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "none mentioned in sources; not applicable"
+    },
+    "power_hp": {
+      "value": 533,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 540 PS; Wikipedia: 540 PS (397 kW; 533 hp); Motor1 quotes 533 hp (398 kW) and Alfa's release 540 (metric). Applies to both GTA and GTAm."
+    },
+    "power_kw": {
+      "value": 397,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 397 kW (Motor1 says 398 kW)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources for the GTAm"
+    },
+    "torque_nm": {
+      "value": 600,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 600 N-m"
+    },
+    "torque_lbft": {
+      "value": 443,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 443 lb-ft"
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "GTAm transmission not stated in opened pages (Quadrifoglio uses 8-speed ZF automatic per Wikipedia, but not confirmed for GTAm)"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened GTAm sources"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in opened sources"
+    },
+    "weight_kg": {
+      "value": 1580,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: GTAm 1,580 kg (3,483 lb; matches game); Motor1 reports Alfa's press-release figure 1,520 kg (power-to-weight 2.82 kg/hp) attributed to the GTA; Wikipedia gives GTA 1,605 kg. Weight type unspecified."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Alfa claim 3.6 s with launch control (Motor1, press release, for GTA); Wikipedia text says 3.6 s for both but its table lists 3.8 s for GTAm."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "only 0-100 km/h / 0-62 mph claims found (3.6 s); no 0-60 figure"
+    },
+    "top_speed_kmh": {
+      "value": 300,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 300 km/h (186 mph); claimed"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "announced March 2020; production years not stated in opened sources"
+    },
+    "units_built": {
+      "value": 500,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "GTA and GTAm combined; most for Europe"
+    },
+    "body_style": {
+      "value": "4-door saloon body, two-seat interior (rear seats deleted)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Giulia is a 4-door saloon (Wikipedia); GTAm replaces rear seats with roll bar and helmet area (The Drive)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 500 Giulia GTA and GTAm cars combined were planned, mostly for Europe.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Uses the Sauber AeroKit; the GTA/GTAm aero (active front splitter, carbon rear wing on GTAm) comes from Alfa's partnership with Sauber Engineering.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "GTAm drops the rear seats for a roll bar, with two carbon-fibre-shell seats, six-point harnesses and Lexan side and rear windows, yet remains street legal.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Both versions have a 50 mm wider track, an Akrapovic exhaust and redesigned pistons with four oil jets for piston cooling.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 540 hp is the metric (540 PS) figure; real SAE hp is 533. In-game 442 lb-ft vs real 443 lb-ft (600 N-m), effectively matching. In-game weight 3,483 lb equals Wikipedia's 1,580 kg GTAm figure (Alfa's press release reportedly states 1,520 kg). In-game RWD/8-speed could not be confirmed from a GTAm-specific source.",
+  "notes": "Forza Wiki text quotes 533 hp / 3.6 s; not used as sources. Transmission, drivetrain and engine position left null because opened GTAm sources did not state them. Wikipedia is a single source for torque, kW, top speed.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)",
+      "title": "Alfa Romeo Giulia (952)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/401660/alfa-romeo-giulia-gta-gtam/",
+      "title": "Alfa Romeo Giulia GTA, GTAm Debut As Lightweight, 533-HP Sedans",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/32419/2021-alfa-romeo-gtam-a-540-hp-giulia-with-a-giant-wing-and-back-seat-delete",
+      "title": "2021 Alfa Romeo GTAm: A 540-HP Giulia With a Giant Wing and Back Seat Delete",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

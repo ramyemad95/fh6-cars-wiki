@@ -1,0 +1,232 @@
+{
+  "id": 676,
+  "name": "Volkswagen Type 2 De Luxe",
+  "year": 1963,
+  "make": "Volkswagen",
+  "model": "Type 2 (T1) De Luxe",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real: the first-generation (T1, split-screen) Type 2 Deluxe Microbus, nicknamed 'Samba' (23-window sunroof version in 1963). Forza spells it 'De Luxe'."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "1,493 cc (1500) air-cooled flat-4, US-market 1963",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the 1963 model year introduced the 1500 engine as standard equipment to the US market. carsales (Australia) lists 1963 Microbus/Samba variants with both 1,192 cc and 1,500 cc engines."
+    },
+    "engine_layout": {
+      "value": "flat-4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Beetle-derived flat-four engine in the rear"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1493,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 1,493 cc standard for US 1963; carsales Samba 1963 page lists 1,192 cc (other markets list 1,200 and 1,500 variants)"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "carsales: 4-cylinder petrol engine"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 51,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 38 kW (52 PS; 51 bhp) DIN for the 1963 US-market 1500 engine; bhp stated by source"
+    },
+    "power_kw": {
+      "value": 38,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the 1963 1500 in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found for the 1963 1500 engine"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found for the 1963 1500 engine"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "carsales; RM Sotheby's lot for a 1963 23-window also lists four-speed manual"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in sources opened"
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no kerb weight for the Samba found"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no figure found"
+    },
+    "production_years": {
+      "value": "1950-1967 (T1 Type 2)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "built 8 March 1950 to end of 1967 model year"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no Samba/1963 production count in sources opened"
+    },
+    "body_style": {
+      "value": "minibus / Microbus Deluxe, 4 doors, 8 seats (23 windows incl. 8 skylights in 1963)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 23-window had rear corner windows, dropped for 1964 (21-window)"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Samba (Microbus Deluxe) had bi-parting doors instead of a sliding door, a large optional fabric sunroof and eight skylight windows; VW advertised it for Alpine tourist trips.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "From model year 1964 the wider rear door removed the rear corner windows, turning the 23-window Samba into a 21-window.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1963 model year made the 1,493 cc 1500 engine standard for the US market; in 1962 a 1.5 L 42 PS DIN engine had been a heavy-duty factory option.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1963 23-window Microbus Super Deluxe with a period Eriba Puck camper sold for $159,500 at RM Sotheby's Amelia Island 2016.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1.5 L, 50 hp, rear engine, 4-speed match Wikipedia's 1,493 cc, 52 PS / 51 bhp DIN US-market figure within rounding (game 50 hp slightly lower). Torque (82 lb-ft) and weight (2513 lb) could not be checked. Real 1963 Sambas sold in other markets may have the 1.2 L engine.",
+  "notes": "Source gap: no manufacturer or second independent source states 1963 Samba power; conceptcarz pages found were for 1962/1965 and contradict each other, so not used. justkampers.com and Hagerty returned 403. 'Samba' name is nickname; Forza says 'De Luxe'.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Type_2",
+      "title": "Volkswagen Type 2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_air-cooled_engine",
+      "title": "Volkswagen air-cooled engine",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/volkswagen/kombi-transporter/1963/samba/19aa51d6-3abe-4a11-a3b5-103811740e26/",
+      "title": "Volkswagen Kombi Transporter 1963 Samba",
+      "publisher": "carsales.com.au",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am16/lots/r114-1963-volkswagen-type-2-23window-super-deluxe-microbus-with-eriba-puck",
+      "title": "1963 Volkswagen Type 2 '23-Window' Super Deluxe Microbus with Eriba Puck",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/volkswagen/kombi-transporter/1963/microbus/66e7d463-6772-47dc-934f-c4888107dfa4/",
+      "title": "Volkswagen Kombi Transporter 1963 Microbus",
+      "publisher": "carsales.com.au",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,245 @@
+{
+  "id": 370,
+  "name": "Lamborghini Miura P400",
+  "year": 1967,
+  "make": "Lamborghini",
+  "model": "Miura P400",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The first Miura, the P400 (1966-1968), before the P400 S and SV."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3,929 cc transverse mid-mounted DOHC V12, four Weber 40 IDL 3C triple-barrel carburettors",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's (Villa Erba 2013 P400): '350 bhp, 3,929 cc transverse DOHC V-12 engine with six Weber carburettors'. Wikipedia states four Weber IDL40 3C 3-barrel carburettors; sources differ on the carburettor description, so the carburettor detail is Wikipedia's."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3929,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Lamborghini's page says only '4 litre'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'naturally aspirated'; also follows from carburettors in RM Sotheby's text."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from the sourced fact of Weber carburettors on a V12."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable / not found"
+    },
+    "power_hp": {
+      "value": 345,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 350 PS/CV at 7,000 rpm (Lamborghini: '350 CV at 7,000rpm'; Wikipedia: 350 PS (257 kW; 345 hp); RM Sotheby's '350 bhp')."
+    },
+    "power_kw": {
+      "value": 257,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, for 350 PS."
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 355,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, at 5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 262,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, at 5,000 rpm."
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel-drive layout."
+    },
+    "engine_position": {
+      "value": "mid (transverse)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini: V12 mounted transversely behind the cockpit and ahead of the rear wheels."
+    },
+    "weight_kg": {
+      "value": 1125,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "dry, P400, Wikipedia spec table (P400S/SV: 1,298 kg). Wikipedia's infobox gives 1,292 kg for the Miura in general."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No clear 0-100 km/h figure in the pages opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia's table gives '7.0' and '6.7 sec' but the flattened text did not show which column is the P400, and the unit for 7.0 is missing."
+    },
+    "top_speed_kmh": {
+      "value": 275,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: measured 275 km/h (171 mph); claimed 300 km/h (186 mph)."
+    },
+    "production_years": {
+      "value": "1966-1968",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lamborghini: P400 built 1966-1968. Wikipedia: 1966-1969. Whole Miura run 1966-1973."
+    },
+    "units_built": {
+      "value": 265,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Lamborghini: 265 P400. Wikipedia: 'exactly 275'. RM Sotheby's: 'one of only 474 Miura P400s produced between 1966 and 1970' (which appears to count P400 and P400 S together; Lamborghini gives 265 + 338 = 603 for those, so the sources do not reconcile)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Bertone body; steel monocoque with aluminium front and rear sections (Wikipedia)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lamborghini presented the Miura at the Geneva Motor Show in March 1966; its transverse V12 behind the cockpit gave the first high-performance mid-engine, rear-drive production road car, per Wikipedia.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "The car was developed by Giampaolo Dallara, Paolo Stanzani and Bob Wallace largely in their own time, and Bertone's Marcello Gandini styled it.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "At the Geneva debut the engine bay held ballast because the engine fit had not been checked, yet the car was a highlight of the show.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Wikipedia says that when released it was the fastest production car in the world, with a measured 275 km/h.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 350 hp equals the 350 PS/CV rating (real 345 hp mechanical), a close match. In-game 272 lb-ft is 10 lb-ft above Wikipedia's 262 lb-ft. In-game weight 2,745 lb (about 1,245 kg) is between the Wikipedia dry weight (1,125 kg) and its 1,292 kg infobox figure. In-game top speed 163.3 mph is below the measured 171 mph. RWD, mid engine and 5-speed match.",
+  "notes": "lamborghini.com search snippets showed other figures (280 km/h, 985 kg) on pages I did not open, so they are not used. Wikipedia's production total (764) and its per-model counts differ slightly from Lamborghini's 763.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/miura",
+      "title": "Lamborghini History - Miura",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ve13/lots/r115-1967-lamborghini-miura-p400",
+      "title": "1967 Lamborghini Miura P400 (Villa Erba 2013)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura",
+      "title": "Lamborghini Miura",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

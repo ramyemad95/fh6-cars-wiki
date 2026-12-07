@@ -1,0 +1,226 @@
+{
+  "id": 420,
+  "name": "McLaren Sabre",
+  "year": 2021,
+  "make": "McLaren",
+  "model": "Sabre",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real car: US-only MSO hypercar, 15 units, homologated to US federal standards only."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "twin-turbo 4.0 L V8",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 says the press release did not confirm the 4.0 L"
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "4.0 L only reported by The Drive; exact cc not found"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "The Drive: combustion-only, not electrified"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 824,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Motor1: 824 hp (606 kW); Wikipedia: 824 hp (614 kW; 835 PS)"
+    },
+    "power_kw": {
+      "value": 606,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia gives 614 kW"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 800,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 590,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": 351,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "218 mph claimed; Wikipedia lists 351 km/h"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found"
+    },
+    "units_built": {
+      "value": 15,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "body_style": {
+      "value": "2-seat hypercar",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1: fastest McLaren two-seater"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only 15 built, all for the US market and homologated solely to US federal standards.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Most powerful non-hybrid McLaren engine at its launch per Motor1 coverage; Motor1 calls it the fastest McLaren two-seater.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "All 15 were pre-sold with no official price.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 824 hp / 590 lb-ft match real. Real weight, transmission and drivetrain not found; in-game 3258 lb, RWD, 7-speed unverified.",
+  "notes": "Wikipedia places the Sabre on the Senna page and says it borrows some aero elements from the Senna. Weight, transmission, drivetrain not found.",
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/461806/mclaren-sabre-supercar-debut/",
+      "title": "McLaren Sabre Makes Surprise Debut, Surpasses Senna With 824 HP",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/38386/the-218-mph-mclaren-sabre-is-an-aero-focused-weapon-thats-only-for-the-us",
+      "title": "The 218-MPH McLaren Sabre Is an Aero-Focused Weapon That's Only for the US",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "title": "McLaren Senna (Sabre section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

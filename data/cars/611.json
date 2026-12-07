@@ -1,0 +1,227 @@
+{
+  "id": 611,
+  "name": "Subaru Impreza 22B-STi Version",
+  "year": 1998,
+  "make": "Subaru",
+  "model": "Impreza 22B-STi Version",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Real 1998 Subaru Impreza 22B STi Version, built on the first-generation (GC8) Impreza, 400 units for Japan. The in-game Horizon Edition / Forza Edition / Touge Edition variants on the wiki are game creations, but this record is the base car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "EJ22G 2.2 L turbocharged horizontally opposed 4-cylinder (4-cam, 16-valve)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "STI page: '4-cylinder/4-cam, 16-valve turbo horizontally opposed engine' known as 'EJ22 modification'."
+    },
+    "engine_layout": {
+      "value": "flat-4 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 2212,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Follows from Wikipedia's statement that the EJ22G is fuel-fed by Electronic Fuel Injection with an IHI turbocharger (a petrol engine)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 276,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 280 PS (206 kW) at 6,000 rpm stated by STI (280 PS x 0.9863 = 276.2). Wikipedia also gives 276 hp."
+    },
+    "power_kw": {
+      "value": 206,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "STI: 206 kW (280 PS), net."
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 363,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "STI: 363 N·m (37.0 kgf·m) at 3,200 rpm, net."
+    },
+    "torque_lbft": {
+      "value": 268,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 268 lbf·ft; STI gives only 363 N·m."
+    },
+    "transmission": {
+      "value": "5-speed manual with driver-controlled centre differential, twin-plate clutch",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "STI page: transmission with 'driver-controlled centre differential' (full-time four-wheel drive)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened; left null rather than assumed."
+    },
+    "weight_kg": {
+      "value": 1270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "STI: kerb weight (reference value) 1,270 kg; the same page lists 'gross kerb weight' 1,545 kg. Wikipedia also says 1,270 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "March-August 1998",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "units_built": {
+      "value": 400,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "400 for Japan (STI: 'Limited to 400 units'); Wikipedia adds 24 export cars (16 UK, 5 Australia, 3 prototypes)."
+    },
+    "body_style": {
+      "value": "2-door widebody coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'widebody, coupe'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "STI says it recreated the look of the 'Impreza World Rally Car 97', with front and rear blister fenders, an aluminium bonnet and a large rear spoiler, in Sonic Blue Mica, and was limited to 400 units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 2.0 L engine was enlarged to 2,212 cc, but the maximum output stayed at 280 PS; the gain was a flat high torque band from 2,800 to 5,200 rpm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia: it marked Subaru's 40th anniversary and its third consecutive WRC manufacturers' title; all 400 Japanese cars reportedly sold out in 30 minutes to 48 hours.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 276 hp / 265 lb-ft, AWD, 5-speed and 2,800 lb: hp matches the manufacturer's 280 PS (converted 276 hp); torque is 3 lb-ft below the 268 lb-ft (363 N·m) real figure; weight matches the 1,270 kg (2,800 lb) kerb figure; 2.2 L flat-four turbo and AWD match.",
+  "notes": "STI's spec table lists 'Gross Kerb Weight' 1,545 kg beside 1,270 kg kerb weight. The 280 PS is the Japanese 'gentlemen's agreement' figure in PS, converted to hp here. 0-100 km/h and top speed were not found on a page opened, so left null.",
+  "sources": [
+    {
+      "url": "https://www.sti.jp/en/roadcars/1998/impreza-22b.html",
+      "title": "1998 - IMPREZA 22B STI version (STI Heritage, road cars; read via web.archive.org copy)",
+      "publisher": "Subaru Tecnica International",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza",
+      "title": "Subaru Impreza (Wikipedia, first-generation WRX/STI section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_EJ_engine",
+      "title": "Subaru EJ engine (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

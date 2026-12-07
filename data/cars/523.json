@@ -1,0 +1,225 @@
+{
+  "id": 523,
+  "name": "Pagani Zonda Cinque Roadster",
+  "year": 2010,
+  "make": "Pagani",
+  "model": "Zonda Cinque Roadster",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Open-top version of the Zonda Cinque, a road-legal derivative of the Zonda R; only five roadsters were built (and five coupes)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.3 L V12 (Mercedes-Benz AMG)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: '7.3-litre'; Pagani: 'Mercedes Benz AMG engine'."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "From 'V12'."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only '7.3 L' stated; exact cc not found."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the Cinque in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component mentioned."
+    },
+    "power_hp": {
+      "value": 669,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Pagani: 678 CV; Wikipedia: 678 PS (499 kW; 669 hp)."
+    },
+    "power_kw": {
+      "value": 499,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 780,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 575,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "6-speed sequential automated manual (Cima, robotised by Automac)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Zonda: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the Zonda family."
+    },
+    "weight_kg": {
+      "value": 1210,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dry."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 350 km/h (217 mph)."
+    },
+    "production_years": {
+      "value": "2009",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Deliveries set to June 2009."
+    },
+    "units_built": {
+      "value": 5,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Five Cinque Roadsters (five coupes were also built)."
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Meant to be the last iteration of the Zonda; a road-legal version of the Zonda R.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Carbo-titanium monocoque; Inconel and titanium exhaust; 0-200 km/h in 9.6 s (Pagani).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "1.45 G maximum lateral acceleration on road tyres (Pagani).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly match. In-game 678 hp equals the 678 PS rating (real mechanical hp 669); 575 lb-ft, RWD, mid engine, 6 gears match. In-game 7.3 L displacement matches. In-game 2,858 lb (1,296 kg) is well above Pagani's dry 1,210 kg. Game year 2010, real 2009 production.",
+  "notes": "Game stat shows 678 hp (PS value). Aspiration was not stated in pages opened, so left null.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda",
+      "title": "Pagani Zonda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.pagani.com/zonda-cinque-roadster/",
+      "title": "Zonda Cinque Roadster",
+      "publisher": "Pagani",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,233 @@
+{
+  "id": 377,
+  "name": "Land Rover Range Rover",
+  "year": 1973,
+  "make": "Land Rover",
+  "model": "Range Rover",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Original two-door Range Rover (later called Range Rover Classic), 3.5 L carburetted Rover V8. The game car is a 1973 model; most spec sources describe the 1970 launch car or the whole 1970-1996 first generation."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L (3,528 cc) Rover V8, carburetted, detuned 135 hp",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3528,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Follows from the sourced fact that petrol Range Rovers had carburettors until 1986 (Wikipedia) and autozine's 'cab' engine entry; no forced induction mentioned."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable (no hybrid)"
+    },
+    "power_hp": {
+      "value": 135,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto Express '135bhp'; Wikipedia 135 hp; autozine 135 hp."
+    },
+    "power_kw": {
+      "value": 101,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 135 hp (101 kW)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "torque_nm": {
+      "value": 251,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 185 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 185,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "autozine, for the 1970 Range Rover 3.5; applied to the 1973 car because the engine tune is described as 135 hp throughout, not separately sourced for 1973"
+    },
+    "transmission": {
+      "value": "4-speed manual, dual-range transfer box",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (permanent four-wheel drive)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": 1758,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "autozine, 1970 car, unspecified type"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found; Auto Express gives 0-62 mph in 14 s."
+    },
+    "zero_60_mph_s": {
+      "value": 13.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "autozine, tested by Autocar; Wikipedia says 'less than 15 seconds'"
+    },
+    "top_speed_kmh": {
+      "value": 146,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 91 mph (Auto Express and autozine/Autocar). Wikipedia says 95 mph and 'around 100 mph' claimed at launch."
+    },
+    "production_years": {
+      "value": "1970-1996 (first generation; two-door sold to 1994)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Auto Express says 1970-1994."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "autozine: 325,000 for all first-generation variants; no 1973 figure."
+    },
+    "body_style": {
+      "value": "2-door 4x4 estate (two-door only until 1981)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Range Rover was launched in June 1970 as 'A Car For All Reasons' and was only available as a two-door for its first 11 years.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It used coil springs, a four-speed dual-range permanent four-wheel-drive system and hydraulic disc brakes on all wheels, unlike the leaf-sprung Land Rovers of its time.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Power steering was added in 1973.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 135 hp, 185 lb-ft, 3.5 L V8, 4 gears and AWD match the sourced figures. In-game weight 3800 lb (about 1724 kg) is lower than autozine's 1758 kg for the 1970 car.",
+  "notes": "Torque, weight and 0-60 come from a database page describing the 1970 launch car, not a 1973 model.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Range_Rover_Classic",
+      "title": "Range Rover Classic",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autoexpress.co.uk/land-rover/range-rover/361308/range-rover-mk1-1970-1994-icon-drive-britains-first-luxury-suv",
+      "title": "Range Rover Mk1 (1970-1994) icon drive",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://autozine.org/Archive/Rover/classic/Range_Rover.html",
+      "title": "Range Rover",
+      "publisher": "Autozine",
+      "type": "database"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/24876/lot/311/1972-range-rover-4x4-estate-chassis-no-355-05144a",
+      "title": "1972 Range Rover 4x4 Estate",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

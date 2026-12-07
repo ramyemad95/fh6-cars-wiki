@@ -1,0 +1,264 @@
+{
+  "id": 35,
+  "name": "Aston Martin Vulcan",
+  "year": 2016,
+  "make": "Aston Martin",
+  "model": "Vulcan",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only hypercar revealed at the 2015 Geneva show; 24 customer cars built, one road-legal conversion by RML. This record is the base Vulcan (the in-game AMR Pro is a separate record covering the 2017 factory aero upgrade kit)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "7.0 L naturally aspirated V12, front mid-mounted, with Xtrac 6-speed sequential gearbox driving the rear wheels",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "GTspirit: 'V12 displacing 7.0-litres'; evo: '7.0-litre V12' at the front."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 6949,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox; manufacturer/press sources give only '7.0-litre'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "GTspirit calls it a naturally aspirated unit; Wikipedia agrees."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not a hybrid; no source mentions electrification"
+    },
+    "power_hp": {
+      "value": 820,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "note": "820 bhp, from Aston Martin's 2017 release ('the 820BHP Aston Martin Vulcan') and evo ('820bhp when fully lit'). Launch coverage said '800-plus bhp' (media.astonmartin.com/vulcan; GTspirit 'over 800 hp'). Wikipedia (citing Top Gear) gives 831 PS, which equals ~820 bhp. Three selectable modes: 550, 675 and 820 bhp (evo)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in an opened source other than via PS conversion"
+    },
+    "power_rpm": {
+      "value": "7750",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia (citing Top Gear) for 831 PS."
+    },
+    "torque_nm": {
+      "value": 780,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia infobox, 780 Nm @ 6,500 rpm; text gives the same as 575 lb-ft (converted)."
+    },
+    "torque_lbft": {
+      "value": 575,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia text (citing Top Gear): 575 lb-ft @ 6,500 rpm."
+    },
+    "transmission": {
+      "value": "6-speed sequential (Xtrac)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "evo: six-speed sequential sending power to the rear wheels; Wikipedia: rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "front (mid-front, behind the front axle)",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "evo: 'mounted at the front within the carbonfibre tub'; Wikipedia: front mid-engine."
+    },
+    "weight_kg": {
+      "value": 1350,
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "evo: 'kept to just 1350kg'; Wikipedia: dry kerb weight 1,350 kg (some listings 1,350-1,360). Type (dry vs kerb) is not clear in evo."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure found"
+    },
+    "zero_60_mph_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia, top speed without rear wing 208 mph; cites NY Daily News (not opened)."
+    },
+    "top_speed_kmh": {
+      "value": 335,
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "converted from 208 mph, stated for no-wing configuration; GTspirit says 'exceeding 320 km/h (200 mph)'."
+    },
+    "production_years": {
+      "value": "2015-2016",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        4
+      ],
+      "note": "Revealed at Geneva 2015 (Aston Martin media lists it under 2015); cars delivered throughout 2016 (Aston Martin 2017 release)."
+    },
+    "units_built": {
+      "value": 24,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "'Limited to just 24 examples worldwide'."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat track-only coupe",
+      "confidence": "verified",
+      "sources": [
+        2,
+        4
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Production was limited to 24 cars, delivered to customers throughout 2016.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The driver selects one of three power modes with a knob: 550, 675 or 820 bhp.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Only one Vulcan has been made road-legal, by RML Group, which took 18 months; Wikipedia reports owners can have it reverted to race spec.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "In the 2017 AMR Pro upgrade the standard car's downforce of 3,150 N at 100 mph rose to 4,000 N.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 820 hp matches the real 820 bhp. In-game 590 lb-ft is above the 575 lb-ft Wikipedia gives (single source). Weight 2,998 lb (about 1,360 kg) is close to the real ~1,350 kg. RWD front-engined layout, 6-speed and V12 match.",
+  "notes": "Variant: base 2015-16 Vulcan. Power 820 bhp (= ~831 PS). evo power modes 550/675/820 bhp. Wikipedia lists the AMR Pro weight distribution as 47/53 but the Aston Martin release's 47% is centre of pressure (aero), not weight distribution. Used WebFetch summaries: only numbers the tool quoted explicitly are recorded; top-speed and torque rely on Wikipedia alone.",
+  "sources": [
+    {
+      "url": "https://media.astonmartin.com/vulcan",
+      "title": "Vulcan (Historic Models, 2015)",
+      "publisher": "Aston Martin Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.astonmartin.com/aston-martin-vulcan-amr-pro-wildest-ever-aston-martin-taken-to-new-extremes/",
+      "title": "Aston Martin Vulcan AMR Pro - wildest-ever Aston Martin taken to new extremes (29 June 2017)",
+      "publisher": "Aston Martin Media",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/aston-martin/vulcan",
+      "title": "Aston Martin Vulcan review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://gtspirit.com/2015/02/25/official-2015-aston-martin-vulcan/",
+      "title": "Official: 2015 Aston Martin Vulcan",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vulcan",
+      "title": "Aston Martin Vulcan",
+      "publisher": "Wikipedia (English, wikitext via API)",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

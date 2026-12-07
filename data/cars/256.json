@@ -1,0 +1,236 @@
+{
+  "id": 256,
+  "name": "Ford Thunderbird",
+  "year": 1957,
+  "make": "Ford",
+  "model": "Thunderbird",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1957 first-generation two-seat Thunderbird. The game's 5.1 L / 270 hp / 336 lb-ft figures match the optional dual-carburetor 312 'High Output' engine, not the standard 292 or the supercharged 300-340 hp options (the in-game description mentions the supercharger)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "312 cu in (5.1 L) Y-block OHV V8, 'High Output' 270 hp version with two Holley four-barrel carburetors, 9.7:1 compression",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Over-Drive: two Holley 4000 four-barrels; MuscleCarFacts: 2x4bbl. Other 1957 options: 292 V8 (212 hp), 312 single four-barrel (245 hp), supercharged 312 (300 hp)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 5100,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 312 cu in (5.1 L); rounded litre figure."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Two carburetors, no supercharger on the 270 hp engine (the supercharged 300/340 hp versions are listed separately)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carbureted engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dual four-barrel 312. Gross/net basis not stated. Matches the in-game 270 hp."
+    },
+    "power_kw": {
+      "value": 201,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 270 hp (x0.7457)"
+    },
+    "power_rpm": {
+      "value": "4500",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Over-Drive: 4500 rpm; MuscleCarFacts: 4800 rpm."
+    },
+    "torque_nm": {
+      "value": 456,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 336 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 336,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "@ 3400 rpm in both sources"
+    },
+    "transmission": {
+      "value": "3-speed manual (optionally with overdrive) or Ford-O-Matic automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Over-Drive gives 3-speed manual and overdrive ratios; Wikipedia mentions Ford-O-Matic."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not explicitly stated for the T-Bird in the sources opened (it is a conventional front-engine, rear-drive car, but that was not read on a page)."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not explicitly stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1422,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3,134 lb; MuscleCarFacts curb weight listed alongside the 312/300 hp supercharged car, so it is not the 270 hp car's weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "MuscleCarFacts lists 8.5 s for the 300 hp supercharged car only, not the 270 hp car."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given for the 270 hp car in the sources opened."
+    },
+    "production_years": {
+      "value": "1955-1957 (first generation, two-seat); 1957 model year",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 21380,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "1957 model-year sales/production, including three extra months because the 1958 models were late (Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-seat convertible (removable hardtop)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: two-seat convertible with removable fiberglass top."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "1957 sales were 21,380, the highest of the three two-seat years, and it was the last two-seater Ford sold until the 1982 EXP.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "1957 offered McCulloch/Paxton supercharged 312 V8s rated at 300 hp @ 4,800 rpm and 340 hp, alongside dual-four-barrel 270 and 285 hp versions.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Ford positioned it as a luxury tourer, 'a personal car of distinction', not a Corvette-style sports car.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: in-game 270 hp / 336 lb-ft equals the dual-carb 312 rating; 5.1 L V8 and 3 gears match. In-game weight 3,417 lb is above the only curb weight found (3,134 lb, for the supercharged car). RWD is the game's value; not confirmed by a page opened.",
+  "notes": "Hagerty blocked (403). The 270 hp engine rating basis (gross/net) is not stated.",
+  "sources": [
+    {
+      "url": "https://over-drive-magazine.com/2024/10/09/1957-ford-thunderbird-fact-sheet/",
+      "title": "1957 Ford Thunderbird Facts, Figures, and Specifications",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.musclecarfacts.com/?p=317",
+      "title": "1957 Ford Thunderbird (specifications)",
+      "publisher": "MuscleCarFacts",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Thunderbird_(first_generation)",
+      "title": "Ford Thunderbird (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,225 @@
+{
+  "id": 633,
+  "name": "Toyota Crown Super Deluxe Taxi",
+  "year": 2005,
+  "make": "Toyota",
+  "model": "Crown Super Deluxe Taxi",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real production car: Crown Comfort (YXS10) LPG taxi sedan. The in-game name is 'Crown Super Deluxe Taxi'; the 3Y-PE LPG engine found in sources belongs to the Crown Comfort YXS10 (Wikipedia lists 'Super Deluxe' separately with 1G-series 6-cylinder engines), so specs are for the YXS10 2.0 LPG."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3Y-PE 2.0 L OHV inline-4, LPG",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1,998 cc 3Y-PE OHV I4"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": "LPG",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 78,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 79 PS (58 kW); Wikipedia states 78 hp; downgraded from verified: sources are wiki/database only"
+    },
+    "power_kw": {
+      "value": 58,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "power_rpm": {
+      "value": "4400",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 160,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "16.3 kgf·m (Wikipedia 160 N·m); downgraded from verified: sources are wiki/database only"
+    },
+    "torque_lbft": {
+      "value": 118,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "transmission": {
+      "value": "4-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: A43D standard from 2004 in some markets; response.jp lists 4AT grade; downgraded from verified: sources are wiki/database only"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "downgraded from verified: sources are wiki/database only"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive"
+    },
+    "weight_kg": {
+      "value": 1320,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "response.jp: 2.0 Standard 4AT vehicle weight 1,320 kg (curb); other grades not checked"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1995-2008 (YXS10 Crown Comfort; this 2.0 Standard variant June 2004-July 2008)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Comfort line ran from December 1995 to January 2018.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The YXS10 runs on LPG with the 1,998 cc 3Y-PE rated 79 PS (58 kW) and 160 N·m.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia lists the Crown Comfort/Super Deluxe family as front-engine, rear-wheel drive with 4-speed automatics (A340E, A42D, A43D).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Power matches: 78 hp in-game = 78 hp (79 PS). Torque 118 lb-ft matches. RWD and 4-speed match. Weight 3020 lb (~1370 kg) is ~50 kg heavier than the 1,320 kg listing.",
+  "notes": "Used the 'Standard' grade page on response.jp for specs; trim-name 'Super Deluxe' not matched to a 3Y-PE page. Wikipedia fetch summary did not state weight. Toyota's official spec PDF found was for a later 1TR-FPE model, not used.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Comfort",
+      "title": "Toyota Comfort",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://response.jp/assistance/catalog/model/TO/S054/F001/M007/G008/",
+      "title": "Toyota Crown Comfort 2.0 Standard (2004/06-2008/07)",
+      "publisher": "Response.jp (catalog)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

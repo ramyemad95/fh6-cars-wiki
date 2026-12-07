@@ -1,0 +1,240 @@
+{
+  "id": 357,
+  "name": "Lamborghini Urus",
+  "year": 2019,
+  "make": "Lamborghini",
+  "model": "Urus",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "First-generation Urus, the standard 641 hp car (before the 2022 Performante and later hybrids)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbocharged V8 (3,996 cc), uprated 'hot-vee' twin-scroll unit related to the Porsche Cayenne Turbo's",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3996,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbocharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_hp": {
+      "value": 641,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Autocar and MotorWeek both give 641 bhp/hp; Wikipedia lists 650 PS = 641 hp."
+    },
+    "power_kw": {
+      "value": 478,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 850,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 850 Nm @ 2,250-4,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 627,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Autocar's text says 626 lb ft but its summary box says 627."
+    },
+    "transmission": {
+      "value": "8-speed ZF automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 2285,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Autocar: '2285kg Urus' (unspecified). Wikipedia: 2,200 kg (4,850 lb) curb; manufacturer quoted 'less than 2,200 kg'. MotorWeek: about 4,800 lb."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only 0-62 mph (3.6 s claimed, Autocar) found."
+    },
+    "zero_60_mph_s": {
+      "value": 3.1,
+      "confidence": "conflicting",
+      "sources": [
+        3,
+        0,
+        1
+      ],
+      "note": "Car and Driver: the 641-hp 2019 version hit 60 mph in 3.1 s. Autocar tested 3.3 s; MotorWeek quotes 3.6 s (claimed)."
+    },
+    "top_speed_kmh": {
+      "value": 306,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 190 mph, manufacturer claim (Autocar, MotorWeek)."
+    },
+    "production_years": {
+      "value": "2017-present (model years 2018 onward)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": 5233,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "2019 sales per Wikipedia's table (VW annual report); calendar-year figure for all Urus, not model-year 2019."
+    },
+    "body_style": {
+      "value": "5-door SUV",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Urus was the first Lamborghini with active anti-roll bars; it also has four-wheel steering that shortens or lengthens the effective wheelbase by about 600 mm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It uses carbon-ceramic front discs of 440 mm with 10-piston calipers as standard.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Car and Driver recorded 0-60 mph in 3.1 s for the 2019 Urus.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Lamborghini sold 5,233 Urus in 2019 (Wikipedia table citing VW annual reports).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 641 hp, 627 lb-ft, V8 twin-turbo, 8-speed, front engine, AWD all match. In-game weight 4,850 lb (2,200 kg) matches Wikipedia's curb figure but is below Autocar's 2,285 kg. In-game 0-60 of 3.337 s sits between C&D's 3.1 s and Autocar's 3.3 s tests; in-game top speed 196.5 mph is higher than the 190 mph claimed.",
+  "notes": "Fuel type and electric fields left null: no opened source states them in words. Lamborghini's current Urus page is for later models, so it was not used.",
+  "sources": [
+    {
+      "url": "https://www.autocar.co.uk/car-review/lamborghini/urus-2018-2024/specs",
+      "title": "Lamborghini Urus (2018-2024) review",
+      "publisher": "Autocar",
+      "type": "press"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2019-lamborghini-urus-2",
+      "title": "2019 Lamborghini Urus",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Urus",
+      "title": "Lamborghini Urus",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.caranddriver.com/lamborghini/urus",
+      "title": "Lamborghini Urus (model page)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

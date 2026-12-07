@@ -1,0 +1,254 @@
+{
+  "id": 325,
+  "name": "Jaguar XJ220",
+  "year": 1993,
+  "make": "Jaguar",
+  "model": "XJ220",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The standard production XJ220 (JaguarSport, Bloxham), not the TWR XJ220S (id 324) or the XJ220C race car. The 1988 concept had a 6.2 L V12 and four-wheel drive; the production car has a 3.5 L twin-turbo V6 and rear-wheel drive."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.5 L twin-turbocharged V6 (JV6 / JRV-6)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia names it Jaguar JRV-6; RM ny23 calls it the JV6, developed from Austin-Rover's Group B rally engine"
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "V6"
+    },
+    "displacement_cc": {
+      "value": 3498,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 3.5 L (3,498 cc); RM lf22 says 3.5-litre"
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fuel type not named in any opened source"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no electric assistance; not applicable"
+    },
+    "power_hp": {
+      "value": 542,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Wikipedia gives 542 hp (550 PS; 405 kW); RM ny23 and supercars.net also 542 hp"
+    },
+    "power_kw": {
+      "value": 405,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "7200",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: at 7,200 rpm"
+    },
+    "torque_nm": {
+      "value": 644,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 644 N·m (475 lb-ft) at 4,500 rpm"
+    },
+    "torque_lbft": {
+      "value": 475,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia and supercars.net both give 475; supercars.net may derive from Wikipedia so treated as one source"
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "supercars.net contradicts itself (also mentions six-speed in text)"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: rear-wheel drive; RM lf22: prototype's 4WD was dropped"
+    },
+    "engine_position": {
+      "value": "mid (rear mid-engine)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "weight_kg": {
+      "value": 1470,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "kerb weight (3,240.8 lb); supercars.net equals Wikipedia"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no 0-100 km/h figure in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Jaguar's claimed figure per Wikipedia and supercars.net; Wikipedia says Road & Track measured 4.8 s"
+    },
+    "top_speed_kmh": {
+      "value": 342,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from Wikipedia's 212.3 mph (341.7 km/h) standard-trim runs; 217.1 mph (349.4 km/h) with catalytic converters removed and higher rev limit; RM lots claim 213 mph"
+    },
+    "production_years": {
+      "value": "1992-1994",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 281,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0,
+        3
+      ],
+      "note": "RM lf22: 'one of just 281 constructed' (69 in RHD). Wikipedia infobox says 282 but its text also gives 275 and 281; supercars.net says 282."
+    },
+    "body_style": {
+      "value": "2-door, 2-seat coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Wikipedia says the XJ220 was the fastest production car from 1992 to 1993, and records a 217.1 mph run (catalytic converters removed) that Guinness recognised until the McLaren F1 beat it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The project began as an out-of-hours effort by Jaguar engineers known as 'The Saturday Club', led by Jim Randle, with Keith Helfet as senior designer; the concept was shown at the 1988 Birmingham Motor Show.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The concept's V12 and four-wheel drive were dropped for the production car, which got a 3.5 L twin-turbo V6 derived from TWR's XJR-10/-11 race cars (RM lf22) / Austin-Rover Group B engine (RM ny23).",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "In 1993 three works XJ220-Cs won their Le Mans class, but were disqualified for running without catalytic converters.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 542 hp matches the real figure; in-game 473 lb-ft is near the quoted 475 lb-ft. In-game 3,241 lb equals the 1,470 kg kerb weight (3,240.8 lb). Mid-engine RWD, 5 gears and 3.5 L twin-turbo V6 match. In-game 0-60 of 3.8 s sits between Jaguar's claimed 3.6 s and Road & Track's 4.8 s; in-game top speed 208 mph is below Wikipedia's 212-217 mph.",
+  "notes": "Engine code: Wikipedia JRV-6 (RM calls it JV6) - names differ. Production totals disagree: RM 281, supercars.net 282, Wikipedia 275/281/282. For the TWR road version see id 324 (XJ220S) - different power (680 hp) and weight (~1,080 kg).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJ220",
+      "title": "Jaguar XJ220",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0045-1993-jaguar-xj220/",
+      "title": "1993 Jaguar XJ220 (London 2022)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ny23/lots/r0016-1994-jaguar-xj220/",
+      "title": "1994 Jaguar XJ220 (New York 2023)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/all-brands/jaguar/jaguar-xj220-guide",
+      "title": "Jaguar XJ220 guide",
+      "publisher": "Supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

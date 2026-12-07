@@ -1,0 +1,234 @@
+{
+  "id": 32,
+  "name": "Aston Martin Vantage",
+  "year": 2019,
+  "make": "Aston Martin",
+  "model": "Vantage",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation Vantage (2018+), V8 coupe, unveiled 21/22 November 2017; successor to the 2005 Vantage. Game car is the 4.0 L twin-turbo V8 automatic."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L twin-turbo all-alloy quad-cam V8 (Mercedes-AMG M177)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "M177 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "from V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give '4.0 litre' only; exact cc not stated."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Petrol not explicitly stated in sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric drive; not applicable."
+    },
+    "power_hp": {
+      "value": 503,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Aston Martin: 510PS / 503BHP / 375kW at 6000rpm."
+    },
+    "power_kw": {
+      "value": 375,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 685,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: 685Nm from 2000-5000rpm."
+    },
+    "torque_lbft": {
+      "value": 505,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 505 lb-ft; Aston Martin gives Nm only (685 Nm is about 505 lb-ft)."
+    },
+    "transmission": {
+      "value": "8-speed ZF automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "front (front mid-mounted)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1530,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: MINIMUM DRY weight 1530 kg 'inclusive of lightweight options'; Wikipedia infobox 1,630 kg (2018 coupe, Autocar). Kerb weight conflicts with this and is not firmly known."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin 0-62 mph (0-100 km/h) in 3.6 s in spec table; same page says 3.7 s in text. Claimed."
+    },
+    "zero_60_mph_s": {
+      "value": 3.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin page: '0-60mph in 3.5 seconds' (claimed)."
+    },
+    "top_speed_kmh": {
+      "value": 314,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Aston Martin: 195 mph (314 kph), claimed; Wikipedia 195 mph."
+    },
+    "production_years": {
+      "value": "2018-present (first-generation V8 coupe 2018-2023)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: V8 Vantage (2018-2023); deliveries began June 2018."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "It is the first Aston Martin with an Electronic Rear Differential (E-Diff), per Aston Martin's launch release.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The engine sits as far back as possible giving 50:50 weight distribution.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its design draws on the Vulcan track car and the DB10 built for Spectre.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia: Vantage AMR variant limited to 200 units with a 7-speed manual.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 503 hp and 505 lb-ft match real figures; V8 twin-turbo, RWD, 8 gears and 50% front weight also match. In-game 3,497 lb (~1,586 kg) falls between the 1,530 kg minimum dry weight and Wikipedia's 1,630 kg.",
+  "notes": "Aston Martin page itself is inconsistent on 0-62 mph (3.6 s spec vs 3.7 s text). Wikipedia quotes 0-60 in 3.6 s. Aston Martin: 510 PS = 503 bhp. Forza describes it as '2019' model year; Aston Martin launch spec used.",
+  "sources": [
+    {
+      "url": "https://www.astonmartin.com/en/our-world/news/2017/11/22/introducing-the-new-vantage-the-successor-to-a-true-sporting-dynasty",
+      "title": "Introducing the new Vantage: the successor to a true sporting dynasty (22 Nov 2017)",
+      "publisher": "Aston Martin",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vantage_(2018)",
+      "title": "Aston Martin Vantage (2018)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

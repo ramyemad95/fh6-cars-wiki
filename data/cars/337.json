@@ -1,0 +1,206 @@
+{
+  "id": 337,
+  "name": "Jimco #240 Fastball Racing Spec Trophy Truck",
+  "year": 2019,
+  "make": "Jimco",
+  "model": "#240 Fastball Racing Spec Trophy Truck",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Real SCORE Trophy Truck Spec race truck built by Jimco for Bobby Patton's Fastball Racing team in 2019, in Dodger Blue livery (Off Road Xtreme). SCORE lists Patton's entry as #240, Trophy Truck Spec."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "SCORE-spec Chevrolet Performance LS3 6.2 L V8, built by Danzio Performance",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "The Drive: Score Spec Chevrolet Performance LS3 modified by Danzio; Off Road Xtreme: SCORE-spec LS3 by Danzio. SCORE lists 'Chevrolet, built by Dougans' for Patton's #240 entry, which conflicts on the builder."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Not stated in words; LS3 is a V8."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources say LS3 but none opened states 6.2 L or cc; the in-game 6.2 L is not sourced."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No horsepower stated in The Drive or Off Road Xtreme; Trophy Truck Spec engines are rule-limited (not researched)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "transmission": {
+      "value": "3-speed Turbo 400 automatic, built by Gearworks",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "The Drive and Off Road Xtreme say 3-speed Turbo 400 by Gearworks; SCORE lists Gearworks transmission."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": 2313,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 5,100 lb; The Drive, weight type not stated."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "production_years": {
+      "value": "2019",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Off Road Xtreme article dated 4 April 2019; truck started at SCORE San Felipe 250 2019."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any opened source."
+    },
+    "body_style": {
+      "value": "Ford F-150 Raptor-style trophy truck body, customized by Jimco",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Drive describes a Raptor body; SCORE lists chassis 'Jimco (Raptor model)'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built in 2019 for Bobby Patton, a Los Angeles Dodgers owner, in 'Dodger Blue'.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Suspension travel is 26 in front and 32 in rear on Fox shocks, with 40 in BFGoodrich KR3 tires.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "In SCORE results Patton's #240 finished 9th in Trophy Truck Spec in the 2019 Baja 1000 (#63 overall).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 495 hp / 450 lb-ft, 6.2 L: no opened source gives power or torque; the LS3 and 5,100 lb weight and 3-speed transmission match. In-game RWD and front engine are plausible but not stated in sources I opened.",
+  "notes": "The Drive and Off Road Xtreme state 40 in tires, 26/32 in travel; the Drive gives 125 in wheelbase and 92 in track width, which I did not record (not a field). Engine-builder conflict: Danzio (press) vs Dougans (SCORE).",
+  "sources": [
+    {
+      "url": "https://SCORE-International.com/race-teams/racers/55-Bobby-Patton-SCORE.html",
+      "title": "Bobby Patton - Trophy Truck Spec #240",
+      "publisher": "SCORE International",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.thedrive.com/news/27614/dodgers-owner-readies-his-weapons-grade-ford-raptor-trophy-truck",
+      "title": "Dodgers Owner Readies His Weapons-Grade Ford Raptor Trophy Truck",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.offroadxtreme.com/news/big-league-build-l-a-dodgers-owner-unveils-fastball-trophy-truck/",
+      "title": "Big League Build: L.A. Dodgers Owner Unveils Fastball Trophy Truck",
+      "publisher": "Off Road Xtreme",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

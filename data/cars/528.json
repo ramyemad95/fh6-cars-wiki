@@ -1,0 +1,228 @@
+{
+  "id": 528,
+  "name": "Peugeot 207 Super 2000",
+  "year": 2007,
+  "make": "Peugeot",
+  "model": "207 Super 2000",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Peugeot Sport's Super 2000 rally car based on the 207, production from 2007. Specs are the 2007 original; later Evolution cars differ."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L inline-4, 16-valve (EW10 J4S)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 2.0 L 4-cylinder 16-valve; supercars.net: EW 10 J4S"
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net 1998 cc; Wikipedia says 2.0 L"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net: 'Natural'"
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia 207 article calls the S2000 engine 'petrol'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 280,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "280 hp / 280 bhp; Wikipedia's 207 article gives it for the RCup S2000 concept, supercars.net for the rally car. Rally power depends on regulations."
+    },
+    "power_kw": {
+      "value": 209,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "209 kW per Wikipedia (208.8 kW supercars.net)"
+    },
+    "power_rpm": {
+      "value": "redline 8500",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net redline, not peak-power rpm"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "6-speed sequential (Sadev)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "front-engine, transverse (supercars.net) [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "weight_kg": {
+      "value": 1200,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia kerb 1,200 kg; supercars.net 1,100 kg (its imperial figure is garbled). In-game 2,425 lb = 1,100 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "2007 onward",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: production 2007 onward; first test 2006 Antibes Rally (supercars.net)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "body_style": {
+      "value": "rally hatchback (Super 2000)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won 23 IRC rounds (2007-2011) and 22 ERC rounds (2007-2013), per Wikipedia's results tables.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Wikipedia says IRC drivers' titles in 2007, 2008 and 2009 went to Peugeot 207 S2000 drivers (Garcia Ojeda, Vouilloz, Meeke); the article's own tables don't clearly match, so treat names as uncertain.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Won the 2009 Monte Carlo Rally and first tested at the 2006 Antibes Rally with Gilles Panizzi (supercars.net).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 280 hp NA I4 6-speed AWD front engine matches the sources. In-game 184 lb-ft not checked (no torque found). In-game 2,425 lb (1,100 kg) matches supercars.net but not Wikipedia's 1,200 kg.",
+  "notes": "Torque, 0-100 and top speed are null: not stated. The Wikipedia IRC-title attribution was flagged inconsistent by the page itself. Autoblog's 2006 article returned 403.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peugeot_207_S2000",
+      "title": "Peugeot 207 S2000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peugeot_207",
+      "title": "Peugeot 207",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/2007-peugeot-207-s2000/",
+      "title": "2007 Peugeot 207 S2000",
+      "publisher": "supercars.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

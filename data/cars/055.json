@@ -1,0 +1,240 @@
+{
+  "id": 55,
+  "name": "Audi RS 6",
+  "year": 2009,
+  "make": "Audi",
+  "model": "RS 6 (C6)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (C6, Typ 4F) RS 6 with 5.0 L twin-turbo V10. The game car is described as a saloon/sedan; an Avant also existed."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L twin-turbo V10 (dry sump, direct injection)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V10",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 4991,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia; C&D describes direct-injected twin-turbo V10 without saying petrol."
+    },
+    "electric": {
+      "value": "none (not a hybrid)",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Sources describe a plain twin-turbo V10 with no electric components."
+    },
+    "power_hp": {
+      "value": 572,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 580 PS (Audi). C&D lists '580 hp', i.e. the PS figure; Wikipedia gives 426.5 kW. Game's 570 hp is the Forza description's rounding of this."
+    },
+    "power_kw": {
+      "value": 426.5,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6250-6700",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 650,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "From 1,500 rpm."
+    },
+    "torque_lbft": {
+      "value": 479,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "C&D spec box; equals 650 Nm."
+    },
+    "transmission": {
+      "value": "6-speed automatic (tiptronic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: only offered with quattro; Audi release also describes all-wheel drive for the RS 6 generally."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "weight_kg": {
+      "value": 2041,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "C&D: 4,500 lb curb weight, manufacturer estimate, Avant (converted); Wikipedia infobox 2,025 kg (unsourced). Saloon weight not found."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.5,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Saloon; Audi gives 4.6 s for the Avant. Manufacturer claim."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "C&D gives only a claimed 0-62 mph in 4.6 s (Avant), not 0-60."
+    },
+    "top_speed_kmh": {
+      "value": 250,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Limited; 280 km/h optional; 303 km/h for the later RS 6 plus."
+    },
+    "production_years": {
+      "value": "2007-2010",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: production started Dec 2007; Avant launched April 2008, saloon August 2008; ended Q3 2010."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only a plan found (Wikipedia: 8,000 planned, 6,500 Avant); no actual count. Audi: 500 limited RS 6 plus models."
+    },
+    "body_style": {
+      "value": "4-door saloon (sedan)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Matches the Forza description (executive car / 'sports sedan' citation). The C6 RS 6 was also built as an Avant, which the in-game car is not described as."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At 580 PS and 650 Nm, the twin-turbo V10 was the largest and most powerful RS engine Audi built, and weighed 278 kg; it uses motorsport-derived dry-sump lubrication.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "C&D: the V10 is closely related to the Gallardo and R8 5.2 V10 but is the most powerful version of that engine.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Ended as the RS 6 plus Sport / plus Audi Exclusive, 500 numbered cars, with a 303 km/h top speed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Not sold in North America.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 570 hp vs real 580 PS (572 hp): close (game rounds). 478 lb-ft vs 479 lb-ft (650 Nm): match. AWD and 6-speed match. In-game 4,376 lb is below the 4,500 lb C&D estimate (Avant).",
+  "notes": "Saloon vs Avant weights not separately found. C&D did not state 0-60. Forza text never says 'saloon' explicitly; inferred from 'sedan' in its cited title.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/press-releases/20-years-four-generations-audi-rs-6-superior-performance-with-an-everyday-look-14768",
+      "title": "20 years, four generations – Audi RS 6: Superior performance with an everyday look (media release, 25 Jul 2022)",
+      "publisher": "Audi AG (Audi MediaCenter)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "http://www.caranddriver.com/reviews/2010-audi-rs6-avant-first-drive-review",
+      "title": "2010 Audi RS6 Avant First Drive (spec box, Germany-market car)",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_6",
+      "title": "Audi RS 6 (English Wikipedia, read as raw wikitext via API)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

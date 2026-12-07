@@ -1,0 +1,240 @@
+{
+  "id": 367,
+  "name": "Lamborghini Diablo SV",
+  "year": 1997,
+  "make": "Lamborghini",
+  "model": "Diablo SV",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Rear-wheel-drive, lighter, higher-powered Diablo introduced at the 1995 Geneva Motor Show. 1997 is the original 510 PS SV; Lamborghini raised it to 530 PS in 1998 (Wikipedia, SC Nostalgia)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.7 L naturally aspirated V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM: '5.7-litre, naturally aspirated V-12'; SC Nostalgia: 5709 cc."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5709,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "SC Nostalgia; RM and Wikipedia say 5.7 L."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states fuel type explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid."
+    },
+    "power_hp": {
+      "value": 503,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Converted from 510 PS (Wikipedia: 510 PS / 375 kW / 503 hp @ 7,100 rpm); RM and SC Nostalgia state 503 / 510 bhp. The 1998 facelift SV is 530 PS (523 hp)."
+    },
+    "power_kw": {
+      "value": 375,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "7100",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 580,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 580 N·m @ 5,900 rpm (1998 facelift: 605 N·m)."
+    },
+    "torque_lbft": {
+      "value": 428,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM, Wikipedia, SC Nostalgia agree (1998 facelift: 446 lb-ft)."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the SV gearbox (RM gives rear-wheel drive only)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM: rear-wheel drive; Wikipedia: SV lacks the VT's four-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: Diablo is a longitudinal, mid-engined car."
+    },
+    "weight_kg": {
+      "value": 1576,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia 1,576 kg (3,474 lb); SC Nostalgia 1576 kg, dry/kerb not specified (they are not independent). Facelift SV: 1,530 kg (Wikipedia)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "SC Nostalgia gives 0-62 mph 3.8 s (used for 0-100 km/h); RM says 0-60 'under four seconds'."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM: 'under four seconds'; SC Nostalgia gives 0-62 mph 3.8 s; no exact 0-60 figure."
+    },
+    "top_speed_kmh": {
+      "value": 328,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 204 mph (SC Nostalgia, original SV). RM says 191 mph; Wikipedia says top speed was raised to 335 km/h (208 mph) for 1998 models."
+    },
+    "production_years": {
+      "value": "1995-1999",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia; original SV 1995-1998, facelift 1998-1999. RM: unveiled at the 1995 Geneva show."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Conflict: Wikipedia ~250 original SV + ~100 facelift; SC Nostalgia 196 cars before the 1999 model year (including six roadsters)."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "SC Nostalgia mentions SV coupe and SV Roadster as separate."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Despite more power, the SV was priced as the entry-level Diablo, slightly below the standard car.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The original rear-drive SV was not initially sold in the USA on emissions grounds; the 1998 update added variable valve timing, which allowed US sales, including a 20-car Monterey Edition.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "The SV revived the SV badge first used on the Miura SV.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "RM Sotheby's catalogued a UK car delivered in 1997 to a Gran Turismo and Lamborghini World Trophy racing driver; it carried a factory Diablo SVR carbon-fibre rear wing, believed unique among UK SVs.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mixed. In-game 530 hp and 446 lb-ft are the 1998 facelift figures (530 PS), but in-game weight 3,474 lb equals the original SV's 1,576 kg, and the 1997 model year is the original SV (503 hp / 428 lb-ft). RWD, mid engine, 5.7 L V12 and naturally aspirated all match. In-game top speed 210.8 mph is near the 208 mph quoted for 1998 models and above RM's 191 mph.",
+  "notes": "Transmission null: no opened source states it. SV was sold in 1997 only in the original 510 PS form per Wikipedia's two-stage description.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/lf25/lots/r0031-1997-lamborghini-diablo-sv/",
+      "title": "1997 Lamborghini Diablo SV (London 2025, Lot 134)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Diablo",
+      "title": "Lamborghini Diablo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lamborghini-diablo-sv",
+      "title": "Back-to-Basics: a Historical & Technical Appraisal of the Lamborghini Diablo SV",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

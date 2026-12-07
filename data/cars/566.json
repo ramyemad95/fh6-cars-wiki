@@ -1,0 +1,262 @@
+{
+  "id": 566,
+  "name": "Porsche 959",
+  "year": 1987,
+  "make": "Porsche",
+  "model": "959",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Porsche's Group B-era technology demonstrator road car, built as the 292-car (Porsche Museum / RM Sotheby's figure) series of road cars; this is the road car, not the 961 circuit racer or the Paris-Dakar rally 959 that are separate FH6 entries. The specs below are the Komfort (standard) road car; the lighter 959 S Sport is noted where sources give it."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.85 L sequential twin-turbo flat-six, DOHC, 4 valves per cylinder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "flat-6 (boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2849,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche press kit: 2849 ccm."
+    },
+    "aspiration": {
+      "value": "sequential twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the fuel explicitly."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable (no electric drive)."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "RM Sotheby's and Wikipedia: 444 bhp/hp at 6,500 rpm. Porsche press kit: 331 kW (450 HP), i.e. 450 PS. Wikipedia: 450 PS (331 kW; 444 hp). The in-game 450 equals the PS figure."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 500,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 500 N·m at 5,000 rpm."
+    },
+    "torque_lbft": {
+      "value": 369,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia (369 lbf·ft) and Stuttcars (369 ft lbs @ 5,000 rpm) agree but are not independent press."
+    },
+    "transmission": {
+      "value": "6-speed manual (PSK all-wheel-drive system)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Porsche: electronically controlled all-wheel drive."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: rear-engine, four-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1450,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: curb weight 1,450 kg (3,197 lb). Stuttcars: 'just under 1500kg' kerb in the spec panel and 1450 kg elsewhere. Komfort version; the 959 S Sport was about 100 kg lighter (Stuttcars)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.7,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia attributing Auto, Motor und Sport; not opened directly."
+    },
+    "zero_60_mph_s": {
+      "value": 3.6,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Wikipedia: 3.6 s (Road & Track and Car and Driver, not opened directly). Stuttcars: 3.9 s in spec panel, 3.6 s standard / 3.2 s Sport in its Q&A."
+    },
+    "top_speed_kmh": {
+      "value": 315,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Porsche press kit: 315 km/h. Wikipedia: 318 km/h (Auto, Motor und Sport) / 319 km/h (Road & Track); Stuttcars: 196-197 mph. 959 S: 339 km/h in a 1988 Auto, Motor und Sport Nardò test (Wikipedia)."
+    },
+    "production_years": {
+      "value": "1986-1993 (all cars); Porsche Museum lists model year 1987",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "Wikipedia: production 1986-1993, with eight further cars assembled from spares in 1992/93."
+    },
+    "units_built": {
+      "value": 292,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche press kit and RM Sotheby's: 292 units. Wikipedia: 337 total including 37 prototypes/pre-production cars (and 8 later spares-built cars); 29 of them 959 S. Stuttcars gives conflicting counts."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche describes the 959 as a technology demonstrator for the Group B category, built as a series of 292 units with an engine closely related to the one in the 956 racing car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "RM Sotheby's says Porsche lost money on every one of the 292 cars sold.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "A 959 won the 1986 Paris-Dakar Rally (Metge), with Ickx 2nd and a third 959 6th (Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Launch price was DM 431,550 (about US$225,000) per Wikipedia; the Porsche press kit gives DM 420,000.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 450 hp matches Porsche's 450 PS (331 kW) figure (444 bhp/hp in English units), 369 lb-ft matches Wikipedia/Stuttcars, 3,190 lb (about 1,447 kg) matches Wikipedia's 3,197 lb curb weight, AWD and 6 gears match, rear engine matches. No mismatches found.",
+  "notes": "Source 3 (Stuttcars) contradicts itself on several figures; those are marked conflicting. Wikipedia figures attributed to magazines were not checked at the magazines.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/pdf/942bc73e-709e-46c4-a9df-dbe214374223",
+      "title": "Porsche 959 Coupé (Porsche Museum press kit)",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0621/lots/r0018-1987-porsche-959-komfort/",
+      "title": "1987 Porsche 959 'Komfort'",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_959",
+      "title": "Porsche 959",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.stuttcars.com/porsche-models/959/",
+      "title": "The Porsche 959 Story",
+      "publisher": "Stuttcars.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

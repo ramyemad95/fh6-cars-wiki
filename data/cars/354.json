@@ -1,0 +1,235 @@
+{
+  "id": 354,
+  "name": "Lamborghini Sián Roadster",
+  "year": 2020,
+  "make": "Lamborghini",
+  "model": "Sián Roadster",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Open-top version of the Sián FKP 37 hybrid; limited to 19 examples, all sold before the reveal. Mild-hybrid V12 with a supercapacitor instead of a battery."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L V12 (60°, MPI) + 48 V supercapacitor system with a 34 CV electric motor in the gearbox",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver: 'naturally aspirated 6.5-liter V-12'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol hybrid (supercapacitor)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini: Hybrid (Petrol + Electric)."
+    },
+    "electric": {
+      "value": "48 V supercapacitor system, 34 CV motor, 35 Nm, max 600 A, system weight 34 kg",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C&D: motor up to 34 hp; electrical side adds about 75 lb."
+    },
+    "power_hp": {
+      "value": 808,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 819 CV combined (819 x 0.9863). C&D: 774 hp V12 + 34 hp motor."
+    },
+    "power_kw": {
+      "value": 602,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "combined, @ 8,500 rpm; V12 alone 785 CV (577 kW)."
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini spec table: combined 819 CV @ 8,500 rpm; V12 785 CV @ 8,500 rpm."
+    },
+    "torque_nm": {
+      "value": 720,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Max torque of the V12 only (Lamborghini JSON-LD); combined torque not stated. E-motor adds 35 Nm."
+    },
+    "torque_lbft": {
+      "value": 531,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 720 Nm (V12 only)."
+    },
+    "transmission": {
+      "value": "7-speed ISR single-clutch automated manual with electric boost",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Electronically controlled AWD (Haldex gen. IV) with rear mechanical self-locking differential."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: mid-engine."
+    },
+    "weight_kg": {
+      "value": 1645,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "dry weight (Lamborghini); weight distribution 43% front / 57% rear."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed (Lamborghini JSON-LD). Car and Driver quotes 'under 2.9 seconds' to 62 mph."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure found; Lamborghini and C&D quote 0-100 km/h / 0-62 mph."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "claimed 'over 350 km/h' (217 mph)."
+    },
+    "production_years": {
+      "value": "2020-2022",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia, for the Sián line."
+    },
+    "units_built": {
+      "value": 19,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "body_style": {
+      "value": "2-door roadster",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lamborghini calls it the first open-top hybrid Lamborghini to feature a supercapacitor; it claims the V12 is the most powerful Lamborghini engine to date.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The electric system (supercapacitor plus 34 CV motor) weighs only 34 kg, a 1.0 kg/CV weight-to-power ratio.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Limited to 19 cars, all sold before the reveal; the preceding Sián coupé had 63 built.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The name Sián is Bolognese dialect for 'flash' or 'lightning'.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Matches: 808 hp equals the converted 819 CV combined output; AWD, 7 gears, mid engine, 43% front weight and the 6.5 L V12 all match. In-game 557 lb-ft (about 755 Nm) is higher than Lamborghini's 720 Nm V12 figure; it equals 720 Nm plus the motor's 35 Nm (simple addition, not a source figure). In-game 3,827 lb (about 1,736 kg) is heavier than the 1,645 kg dry weight, so it is probably a wet/curb-style figure. In-game description cites 217 mph, in line with Lamborghini's >350 km/h (217 mph).",
+  "notes": "Weight is dry; Lamborghini's JSON-LD (spec data on the model page) also gives 0-200 km/h in 8.6 s. Car and Driver says the coupé sold 63 units. Lamborghini page was fetched in Dec 2026 and describes the car as limited to 19.",
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/models/few-off/sian-roadster",
+      "title": "Lamborghini Sián Roadster (model page and technical specifications)",
+      "publisher": "Automobili Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a33250882/807-hp-lamborghini-sian-roadster-revealed/",
+      "title": "807-HP Lamborghini Sián Roadster Revealed, but It's Already Sold Out",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Sián",
+      "title": "Lamborghini Sián",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

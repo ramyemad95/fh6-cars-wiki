@@ -1,0 +1,241 @@
+{
+  "id": 396,
+  "name": "Maserati Ghibli Cup",
+  "year": 1997,
+  "make": "Maserati",
+  "model": "Ghibli Cup",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The 1990s AM336 Ghibli Cup coupé (Biturbo-derived, 2.0 L twin-turbo V6, not the 2013-onward Ghibli sedan), launched December 1995 and built to 1997 in a run of about 60-75."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L (1,996 cc) twin-turbo 90-degree V6, 24 valves, DOHC (AM336 / Biturbo-derived), two intercoolers",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1996,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Inferred from Wikipedia: electronic fuel injection and ignition system (spark ignition); no page says 'petrol' in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric component."
+    },
+    "power_hp": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 330 PS (Wikipedia: 330 PS; 243 kW; 325 hp). Maserati says '330hp @ 6,500rpm' without naming the unit; RM Sotheby's states both 325 hp (headline) and 330 hp (text). If 330 were mechanical hp, the value would be 330."
+    },
+    "power_kw": {
+      "value": 243,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure found in the sources opened."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: Getrag 6-speed on the 2.0 L cars."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's: 2+2 front-engine layout."
+    },
+    "weight_kg": {
+      "value": 1365,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Dry weight (Maserati)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 270,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Maserati: 270 km/h; RM Sotheby's: nearly 168 mph (equal to 270 km/h)."
+    },
+    "production_years": {
+      "value": "1995-1997",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "units_built": {
+      "value": 60,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Maserati: 60 Ghibli Cups (2.0 L) plus 15 more with a 2.8 L V6 made on request; RM Sotheby's: 75 examples total."
+    },
+    "body_style": {
+      "value": "2-door coupé",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Maserati: '2-door, 5-seater three-box coupè'; Wikipedia: two-door four-seater coupé."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At its launch (Bologna Motor Show, December 1995) Maserati called it the world's most powerful 2.0-litre production car.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia: at the time it had the highest specific output of any street-legal car, 163 hp per litre, above the Bugatti EB110 and Jaguar XJ220.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "It is the road version of the Ghibli Open Cup single-make racer; Wikipedia says 25 Open Cup cars were prepared and the series ran in 1995 and 1996.",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "In 1996 a boat powered by the Ghibli Cup's twin-turbo V6 set a 216.7 km/h flying-kilometre water speed record in the 5-litre class on Lake Lugano (Wikipedia).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 326 hp matches the 330 figure converted (330 PS = 325 hp); V6 twin-turbo, 2.0 L, front engine, RWD and 6 gears match. In-game weight 3,009 lb equals Maserati's 1,365 kg, but that is a dry weight, so the game car's curb weight is understated. In-game top speed 182.1 mph (293 km/h) is above Maserati's 270 km/h (about 168 mph). Torque 273 lb-ft and 0-60 5.466 s have no real source found.",
+  "notes": "The game's year 1997 falls inside the 1995-1997 production run. Maserati's own page says Ghibli Cup top speed 270 km/h and 'Dry weight 1,365kg'.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20231129131149/https://www.maserati.com/us/en/brand/maserati-classic-cars/biturbo-and-derivates/ghibli-cup",
+      "title": "Ghibli Cup classic cars page, archived copy",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0120/lots/r0001-1996-maserati-ghibli-cup/",
+      "title": "1996 Maserati Ghibli Cup",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_Ghibli_(AM336)",
+      "title": "Maserati Ghibli (AM336)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

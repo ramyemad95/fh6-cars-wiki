@@ -1,0 +1,236 @@
+{
+  "id": 603,
+  "name": "Subaru WRX STI",
+  "year": 2015,
+  "make": "Subaru",
+  "model": "WRX STI",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "2015 US-market WRX STI, the first VA-generation (separate from the Impreza) sedan; no hatchback in this generation. Specs are the US-market car."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.5 L horizontally opposed (BOXER) turbocharged/intercooled 4-cylinder, DOHC 16-valve, Dual AVCS",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "boxer (horizontally opposed) 4-cylinder",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2457,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged and intercooled",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (91 AKI minimum)",
+      "confidence": "verified",
+      "sources": [
+        1
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 305,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE, @ 6,000 rpm"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "power_rpm": {
+      "value": "6000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 393,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "converted from 290 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 290,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 4,000 rpm"
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Symmetrical AWD with Driver Controlled Center Differential, nominal split 41:59"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver: \"front-engine, 4-wheel-drive\""
+    },
+    "weight_kg": {
+      "value": 1536,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "converted from 3,386 lb curb (Base, Premium, Launch Edition; Base Harman Kardon 3,419 lb)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 5.3,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Car and Driver estimate in first-drive spec box"
+    },
+    "top_speed_kmh": {
+      "value": 241,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "converted from 150 mph, C/D estimate"
+    },
+    "production_years": {
+      "value": "2015 model year (VA generation, US)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "body_style": {
+      "value": "4-door wide-body sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Launch Edition was limited to 1,000 cars for the US.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Curb weight is two pounds more than the 2014 STI despite the new chassis, thanks to more high-tensile steel and an aluminum hood.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Engine output stayed at 305 hp like the outgoing car, which drew enthusiast criticism at its reveal according to Car and Driver.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Driver Controlled Center Differential is combined with new Active Torque Vectoring.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 305 hp, 290 lb-ft, AWD and 3,386 lb match the Subaru US specification sheet.",
+  "notes": "Game 0-60/top speed not compared (game values blank in baseline). The 2015 STI is a different generation (VA) from the 2011 STI (id 605).",
+  "sources": [
+    {
+      "url": "https://media.subaru.com/pressrelease/574/1/all-new-2015-subaru-wrx-sti-brings-motorsports",
+      "title": "All-New 2015 Subaru WRX STI Brings Motorsports-Derived Performance Pedigree to the Road",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.subaru.com/download.do?id=559&mid=133",
+      "title": "2015 Subaru WRX STI Specifications",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2015/https://www.caranddriver.com/reviews/2015-subaru-wrx-sti-first-drive-review",
+      "title": "2015 Subaru WRX STI First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

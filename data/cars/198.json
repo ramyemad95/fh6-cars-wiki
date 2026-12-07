@@ -1,0 +1,238 @@
+{
+  "id": 198,
+  "name": "Ferrari 288 GTO",
+  "year": 1984,
+  "make": "Ferrari",
+  "model": "288 GTO",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Homologation special for Group B rallying (FIA required 200 road cars); Ferrari built 272 (Wikipedia, RM Sotheby's) or 273 (Ultimatecarpage). Group B was cancelled before it raced."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9-litre twin-turbo V8 (F114 B 000), longitudinal, rear mid-mounted, two IHI turbochargers",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Code F114 B 000 and displacement from Wikipedia; Ultimatecarpage names two IHI turbochargers; RM Sotheby's 'twin-turbocharged V-8'."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2855,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 2,855 cc and the FIA 2.85 L x 1.4 note; the article's engine section says 2,927 cc (the 308 figure). Ultimatecarpage says only 'slightly smaller than the 308's 3-litre'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 395,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 400 PS (294 kW; 395 bhp) at 7,000 rpm; converted-equivalent of 400 PS. Ultimatecarpage says '400 bhp' (apparently the PS number, same as Ferrari's CV)."
+    },
+    "power_kw": {
+      "value": 294,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "7000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 496,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, at 3,800 rpm."
+    },
+    "torque_lbft": {
+      "value": 366,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: rear mid-engine, rear-wheel drive."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": 1160,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox 1,160 kg labelled dry (text 1,159 kg); Ultimatecarpage 1,160 kg labelled kerb. Weight type therefore unclear. In-game 2,822 lb = 1,280 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 5.0,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Road & Track test as cited by Wikipedia."
+    },
+    "top_speed_kmh": {
+      "value": 288,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Measured (179 mph, Road & Track via Wikipedia); Ferrari claimed 189 mph (304 km/h)."
+    },
+    "production_years": {
+      "value": "1984-1986/87",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 1984-1987; Ultimatecarpage 1984-1986."
+    },
+    "units_built": {
+      "value": 272,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia and RM Sotheby's 272; Ultimatecarpage 273."
+    },
+    "body_style": {
+      "value": "2-door berlinetta",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built to homologate Group B: FIA required 200 cars; Ferrari planned 220 (Ultimatecarpage) and built 272-273. Group B was cancelled for 1987.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "The 288 GTO Evoluzione (650 hp claimed, 940 kg, six built) never raced; its styling and a larger version of the V8 fed into the F40.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia: Enzo Ferrari gave the last of the 272 cars to Niki Lauda; Ferrari did not officially sell it in the USA.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 1985 car with Ferrari Classiche papers, formerly owned by golfer Ian Poulter, sold for $3,882,500 at RM Sotheby's.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 395 hp and 366 lb-ft match Wikipedia's bhp and lb-ft. RWD, mid engine, 5 gears match. In-game weight 2,822 lb (1,280 kg) is about 120 kg above the 1,160 kg real figure. In-game 0-60 of 3.67 s is much quicker than the 5.0 s Road & Track test.",
+  "notes": "Wikipedia's article contradicts itself on displacement and top speed (see fields). No manufacturer source opened. RM Sotheby's lot has no figures other than 272 built.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+      "title": "Ferrari 288 GTO",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/169/Ferrari-288-GTO.html",
+      "title": "Ferrari 288 GTO",
+      "publisher": "Ultimatecarpage.com",
+      "type": "racing"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/dd24/lots/r0035-1985-ferrari-288-gto/",
+      "title": "1985 Ferrari 288 GTO (Dare to Dream Collection, lot 308)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

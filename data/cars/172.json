@@ -1,0 +1,250 @@
+{
+  "id": 172,
+  "name": "Ferrari 488 Pista",
+  "year": 2019,
+  "make": "Ferrari",
+  "model": "488 Pista",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Special-series, track-derived version of the 488 GTB. CAR says it is 'a series production car, albeit a low-volume one' rather than a limited edition; the 2019 in-game year is the model year. Not the 488 GTB (id 182) or the F8 Tributo (id 173), which uses the same 720 CV engine."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.9 L (3,902 cc) 90-degree twin-turbo V8, dry sump",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari spec table: 'V8 - 90 twin-turbo - Dry sump', 3902 cc. Wikipedia infobox gives code F154 CB for the 488 range."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3902,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari: 3902 cc; Wikipedia infobox 3902 cc for the 488 range."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari quotes fuel consumption and '98 RON petrol' in the notes."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: petrol engine, no electric drive"
+    },
+    "power_hp": {
+      "value": 710,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 720 CV (x0.9863 = 710.2) per Ferrari; CAR gives 710bhp and Wikipedia 710 hp directly. Ferrari spec table: 530 kW (720 cv) at 8000 rpm, 98 RON petrol."
+    },
+    "power_kw": {
+      "value": 530,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari: 530 kW (720 cv)."
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 770,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari: 770 Nm at 3000 rpm (7th gear)."
+    },
+    "torque_lbft": {
+      "value": 568,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "CAR: 568lb ft @ 3000rpm; Wikipedia 568 lb-ft. Not stated in lb-ft by Ferrari's metric table."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch (Ferrari F1 DCT)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "CAR: 'rear-wheel drive'; Wikipedia infobox: rear mid-engine, rear-wheel-drive (488 range)."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "CAR calls it a mid-engined Ferrari; Wikipedia infobox: rear mid-engine."
+    },
+    "weight_kg": {
+      "value": 1385,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "kerb, 'with optional lightweight content' (Ferrari); CAR also lists 1385 kg. Dry weight 1280 kg with the same lightweight content. Wikipedia lists 1,500 kg kerb (standard)."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.85,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari claimed 2.85 s (page headline rounds to 2.8); CAR quotes 2.85 s 0-62 mph. 0-200 km/h 7.6 s (Ferrari)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened; 0-100 km/h given instead."
+    },
+    "top_speed_kmh": {
+      "value": 340,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari: > 340 km/h (claimed minimum); Wikipedia 340 km/h (211 mph); CAR 211mph."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Pista unveiled 6 March 2018 at Geneva (Wikipedia); no production-year range in the sources opened."
+    },
+    "units_built": {
+      "value": 3500,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR (pre-production drive article on the same page): 'around 3500 Pista units' planned, all pre-sold. Planned/approximate, not a final count."
+    },
+    "body_style": {
+      "value": "2-door berlinetta (coupe)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox lists '2-door berlinetta' for the 488 range; Pista Spider is the separate convertible."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Ferrari calls it powered by the most powerful V8 in the marque's history, at 185 cv/litre; the name 'Pista' is Italian for 'track'.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Drew on the 488 Challenge and 488 GTE race cars; Ferrari's Fiorano lap time is 1'21.5.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Up to 90 kg lighter than the 488 GTB with all lightweight options; engine changes alone save 18 kg (titanium-alloy crankshaft 1.7 kg lighter, 17% less inertia).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Unveiled at the Geneva Motor Show on 6 March 2018.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Near match. In-game 711 hp vs real 710 hp (720 CV converted); in-game 567 lb-ft vs 568 lb-ft; mid engine, RWD and 7-speed DCT match; in-game 3,053 lb = 1,385 kg, Ferrari's kerb weight with lightweight content; in-game 42% front vs Ferrari 41.5% front; in-game 210.5 mph vs Ferrari's >340 km/h (211 mph).",
+  "notes": "488 Pista only (not the Spider). The Ferrari page was read from its web.archive.org copy; the CAR page via curl; Wikipedia via WebFetch. Wheel hp not used.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://www.ferrari.com/en-EN/auto/ferrari-488-pista",
+      "title": "Ferrari 488 Pista (archived ferrari.com model page, tech specs)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/ferrari-488-pista-2018-review",
+      "title": "Ferrari 488 Pista (2018) review",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "title": "Ferrari 488",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

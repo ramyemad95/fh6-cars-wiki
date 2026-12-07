@@ -1,0 +1,230 @@
+{
+  "id": 334,
+  "name": "Jeep Trailcat",
+  "year": 2016,
+  "make": "Jeep",
+  "model": "Trailcat",
+  "classification": {
+    "kind": "concept",
+    "is_real": true,
+    "real_world_note": "Moab Easter Jeep Safari concept: a lengthened Wrangler with the 707 hp Hellcat V8 and six-speed manual. Never sold; the Forza version is the same one-off concept made drivable."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L supercharged HEMI Hellcat V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "V8"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give only '6.2 L'."
+    },
+    "aspiration": {
+      "value": "supercharged",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in an opened source."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 707,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "claimed (Hellcat engine rating); The Drive only says 'seven-hundred-something'."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only TopSpeed gives torque, in lb-ft (650); not converted."
+    },
+    "torque_lbft": {
+      "value": 650,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "TopSpeed."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "4WD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "TopSpeed: six-speed manual 'sending power to all four wheels'; Dana 60 axles front and rear."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source gives a weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jeep published no performance numbers (TopSpeed's estimates are the author's guesses)."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "As above."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "As above."
+    },
+    "production_years": {
+      "value": "2016 (one-off concept)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        3
+      ]
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "One of seven one-off concepts shown at the 2016 Easter Jeep Safari."
+    },
+    "body_style": {
+      "value": "Wrangler-based open off-road concept (cut-down windshield, wheelbase stretched 12 in)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Shown at the 50th Easter Jeep Safari in Moab, Utah (March 19-27, 2016), one of seven one-off concepts built for Jeep's 75th anniversary year.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "The Wrangler was stretched 12 inches to fit the Hellcat engine; it has Dana 60 axles front and rear.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "WardsAuto reports none of the Safari concepts was headed for production.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Seats are carbon-fibre Dodge Viper sport buckets (AutoGuide).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 707 hp, 650 lb-ft, V8 6.2 L supercharged, AWD and 6 gears match TopSpeed's figures. Game weight 4,600 lb has no real-world source. Forza's description says the 2017 50th Safari; sources say the 50th Safari was in 2016.",
+  "notes": "Tyre size conflict: TopSpeed 40-inch BFGoodrich Krawler T/A KX; The Drive 39-inch. AutoGuide says 17-inch wheels. Cars.com and Road & Track pages could not be opened.",
+  "sources": [
+    {
+      "url": "https://www.topspeed.com/cars/jeep/2016-jeep-trailcat-concept-ar172715/pictures.html",
+      "title": "2016 Jeep Trailcat Concept",
+      "publisher": "TopSpeed",
+      "type": "press"
+    },
+    {
+      "url": "https://autoguide.com/auto-news/2016/03/jeep-reveals-hellcat-powered-wrangler-and-other-crazy-concepts.html",
+      "title": "Jeep Reveals Hellcat-Powered Wrangler and Other Crazy Concepts",
+      "publisher": "AutoGuide",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/new-cars/2667/behind-the-wheel-of-the-jeep-trailcat-wrangler-concept.md",
+      "title": "Behind the Wheel of the Jeep Trailcat Wrangler Concept",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://wardsauto.com/jeep/jeep-safari-signals-future-product",
+      "title": "Jeep Safari Signals Future Product",
+      "publisher": "WardsAuto",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

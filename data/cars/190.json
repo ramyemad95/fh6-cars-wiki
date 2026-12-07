@@ -1,0 +1,222 @@
+{
+  "id": 190,
+  "name": "Ferrari FXX",
+  "year": 2005,
+  "make": "Ferrari",
+  "model": "FXX",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Track-only Enzo-based car of Ferrari's FXX client programme: sold to selected existing clients who could drive it only at circuits arranged by Ferrari. Not road-legal and not homologated for racing."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Uprated 6.3 L 65 degree V12 derived from the Enzo's",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: highly tuned 6.3 L Enzo engine; RM: uprated V-12"
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia: 6.3 L; RM Evoluzione lot gives 6,262 cc but that is an Evoluzione lot; not asserted for the original FXX"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "power_hp": {
+      "value": 789,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from approx. 800 PS (Wikipedia: 588 kW / 789 hp); RM states 789 hp"
+    },
+    "power_kw": {
+      "value": 588,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": 686,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 506 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 506,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at 5,570 rpm"
+    },
+    "transmission": {
+      "value": "F1-style electrohydraulic automated manual gearbox (paddle shift)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM: new version of F1 electrohydraulic automated manual; Evoluzione lot spec block lists 6-speed"
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM; Wikipedia gives 0-97 km/h 2.8 s"
+    },
+    "top_speed_kmh": {
+      "value": 344,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "converted from 214 mph (RM Monterey 2019); RM Monaco 2012 lot says 227 mph for the original FXX"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    },
+    "units_built": {
+      "value": 30,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM: 29 initially commissioned + a 30th presented to Schumacher; another RM lot says 30 built, a third lot says 31st of 38 across the programme"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated by the sources opened"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Sold at an initial price of 1.3 million euros, with owners acting as semi-official test drivers for Ferrari.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only 30 built, the 30th given to Michael Schumacher in 2006.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Later upgraded by Ferrari to FXX Evoluzione spec: 860 PS at 9,500 rpm and 60 ms shift time.",
+      "sources": [
+        0,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 789 hp / 506 lb-ft match the sources. Weight 2,731 lb (1,239 kg) not verifiable (no weight stated for the FXX). Drivetrain/engine position not stated by sources opened.",
+  "notes": "Wikipedia Enzo section figures were not used. Aspiration, drivetrain, engine position, weight, displacement not stated for the original FXX in sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_FXX",
+      "title": "Ferrari FXX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo19/lots/r0079-2006-ferrari-fxx/",
+      "title": "2006 Ferrari FXX (Monterey 2019)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc12/lots/r386-2006-ferrari-fxx-evoluzione/",
+      "title": "2006 Ferrari FXX Evoluzione (Monaco 2012)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

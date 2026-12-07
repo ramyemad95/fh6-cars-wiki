@@ -1,0 +1,230 @@
+{
+  "id": 362,
+  "name": "Lamborghini Aventador LP700-4",
+  "year": 2012,
+  "make": "Lamborghini",
+  "model": "Aventador LP700-4",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The original Aventador (2011-2016), 700 PS, replacing the Murciélago. It is distinct from the later 740 PS S, 770 PS SVJ and 780 PS Ultimae also in the game."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.5 L (6,498 cc) 60 degree V12 (L539)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Lamborghini's fifth in-house engine, weighing about 235 kg."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 6498,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia and auto-data agree, but both are non-press sources."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Aventador used a naturally aspirated V12 throughout the lineage (stated for later models)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from the sourced fact that it is a naturally aspirated V12 combustion engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "None; combustion only."
+    },
+    "power_hp": {
+      "value": 690,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 700 PS (CV) x 0.9863 = 690.4. Wikipedia: 700 PS (515 kW; 690 hp); auto-data lists '700 hp'."
+    },
+    "power_kw": {
+      "value": 515,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia"
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data"
+    },
+    "torque_nm": {
+      "value": 690,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "at 5,500 rpm, auto-data. Wikipedia gives 690 Nm only for the later Veneno/Centenario."
+    },
+    "torque_lbft": {
+      "value": 509,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data: 690 Nm (509 lb-ft)."
+    },
+    "transmission": {
+      "value": "7-speed single-clutch automated manual (Graziano)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia."
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: electronically controlled Haldex AWD."
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: mid-engine two-seater."
+    },
+    "weight_kg": {
+      "value": 1575,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "kerb (auto-data: 1,575 kg / 3,472 lb). Wikipedia states the roadster at 1,625 kg is 50 kg heavier than the coupe but does not give the coupe figure itself."
+    },
+    "zero_100_kmh_s": {
+      "value": 2.9,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "claimed; Wikipedia and auto-data agree but are non-press."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 0-62 mph 2.9 s only; no separate 0-60 figure."
+    },
+    "top_speed_kmh": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "auto-data (217 mph). Wikipedia leaves the coupe's top speed blank; it gives 349 km/h for the roadster."
+    },
+    "production_years": {
+      "value": "2011-2016",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia heading: 2011-2016; auto-data: production Sept 2011 to Jan 2017."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia: 5,000 Aventadors of all variants built by March 2016; no separate LP 700-4 coupe count."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Launched at the Geneva Motor Show on 28 February 2011 as the Murciélago's replacement, internally codenamed LB834.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Lamborghini announced it had sold 12 cars soon after the unveiling, with deliveries from the second half of 2011.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It posted the fifth-fastest time on the Top Gear test track at the time, 1:16.5.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A silver LP 700-4 appears in the 2012 film The Dark Knight Rises.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game 700 hp equals the PS figure and is about 10 above the 690 hp conversion; 509 lb-ft matches auto-data's 690 Nm. 7 gears, mid, AWD match. Game weight 3,816 lb (about 1,731 kg) is about 155 kg above the 1,575 kg kerb figure.",
+  "notes": "No manufacturer or press source was opened for this car (Lamborghini and press pages for the LP 700-4 were not reachable), so all values are single_source from Wikipedia and auto-data.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador",
+      "title": "Lamborghini Aventador",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/lamborghini-aventador-lp-700-4-coupe-6.5-v12-700hp-4wd-17484",
+      "title": "Lamborghini Aventador LP 700-4 Coupe 6.5 V12 (700 Hp) 4WD",
+      "publisher": "auto-data.net",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

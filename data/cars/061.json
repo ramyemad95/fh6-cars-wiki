@@ -1,0 +1,229 @@
+{
+  "id": 61,
+  "name": "Austin-Healey 3000 MkIII",
+  "year": 1965,
+  "make": "Austin-Healey",
+  "model": "3000 MkIII",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Final 'big Healey' (BJ8) sports convertible; the 1965 car is the Phase II version."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2,912 cc BMC C-Series OHV in-line six with two SU HD8 carburettors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: 2,912 cc OHV inline six, dual two-inch SU carburetors; Wikipedia: C-Series I6, HD8 carbs on Mk III."
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 2912,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Fed by two SU carburettors with no forced induction mentioned (RM Sotheby's)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carburettor-fed engine (RM Sotheby's)."
+    },
+    "electric": {
+      "value": "none",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Carburettor engine only; 1960s car."
+    },
+    "power_hp": {
+      "value": 150,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: 150 horsepower / 150 bhp; Wikipedia: raised from 136 bhp to 150 bhp by a higher-lift camshaft. bhp is gross rating."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states kW."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No rpm figure in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure in the sources opened (game says 173 lb-ft)."
+    },
+    "transmission": {
+      "value": "4-speed manual with Laycock de Normanville overdrive",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's lot description of a 1965 car; game shows 5 gears (4 + overdrive)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: FR layout."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Wikipedia's infobox 2,550 lb for the whole 3000 range; not Mk III specific, so not recorded."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": 9.8,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's lot text; test source not stated."
+    },
+    "top_speed_kmh": {
+      "value": 193,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 'around 120 mph' (RM Sotheby's), approximate"
+    },
+    "production_years": {
+      "value": "late 1963 - December 1967",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM: introduced late 1963, built through Dec 1967. Wikipedia says announced Feb 1964."
+    },
+    "units_built": {
+      "value": 17712,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 17,712 Mark IIIs built (BJ8), citing Clausager."
+    },
+    "body_style": {
+      "value": "2+2 sports convertible",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Mk III's 150 bhp made it the most powerful production Austin-Healey 3000.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Body panels were made by Jensen Motors; cars were assembled at BMC's MG works in Abingdon.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The first 1,390 Mk IIIs had the original rear suspension; later cars got a revised rear for more ground clearance (the Phase II).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "In 1963, 91.5 percent of all Austin-Healey 3000s were exported, mostly to North America.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial match. In-game 147 hp is 3 below the sourced 150 bhp; RWD, front engine, I6 and ~2.9 L match. In-game 173 lb-ft, weight 2,604 lb and 0-60 6.8 s could not be checked (no torque or weight source; RM's 0-60 is 9.8 s). In-game 141 mph top speed far exceeds the ~120 mph claim.",
+  "notes": "RM Sotheby's lot text is the only auction/press source for performance; its 1966 BJ8 lot (https://rmsothebys.com/auctions/sj16/lots/r113-1966-austinhealey-3000-mk-iii-bj8/) repeats the same text. Gooding, Classics World and Cars.com pages did not load or blocked access. Other web summaries cite 2,548-2,601 lb kerb weight but not opened as sources.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/hf15/lots/r219-1965-austinhealey-3000-mk-iii-bj8/",
+      "title": "1965 Austin-Healey 3000 Mk III BJ8, Hershey 2015 Lot 286",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austin-Healey_3000",
+      "title": "Austin-Healey 3000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

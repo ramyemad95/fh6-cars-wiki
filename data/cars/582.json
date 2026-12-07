@@ -1,0 +1,212 @@
+{
+  "id": 582,
+  "name": "Renault 4L Export",
+  "year": 1968,
+  "make": "Renault",
+  "model": "4L Export",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Mass-market French small car. 'Export' was a better-trimmed finish level (the R4 L later called R4 L Export). The in-game car's 0.75 L / 27 hp figures do not clearly match any single 1968 engine in the sources."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Which engine the 1968 4L Export carried is not stated by the sources opened: Wikipedia (en) says L and Super used the 845 cc engine from 1963; the fr table lists 747 cc (1961-1971, 27.6/30 ch) and 845 cc (34 ch)."
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "en: four-cylinder, water-cooled."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "No forced induction is mentioned for any engine; carburettor engines in the fr table."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Water-cooled carburettor petrol engines listed; no diesel/electric option for this era."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Engine variant unconfirmed. fr table: 747 cc 20 kW (27.6 ch) at 4,500 rpm or 22 kW (30 ch) at 4,700; 845 cc 25 kW (34 ch) at 5,000 (text elsewhere says 30 ch). en: 1961 R4 26.5 or 32 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "fr table: 747 cc 55 or 50 N·m; 845 cc 59 N·m. Variant unconfirmed."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "en: 'In 1968 the Renault 4 finally received a four-speed transmission'; fr says 1967 models got the 4-speed (sections disagree)."
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Front, longitudinal."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "en: whole-range kerb weight 600-750 kg; fr: 570 kg for R4 L; no Export-specific figure."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Variant-dependent: fr table 106-115 km/h by engine."
+    },
+    "production_years": {
+      "value": "1961-1992",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Whole Renault 4 range, not the 1968 Export trim."
+    },
+    "units_built": {
+      "value": 8135424,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "fr: 8,135,424 for the whole Renault 4 (en: 'over eight million'); not trim-specific."
+    },
+    "body_style": {
+      "value": "5-door hatchback",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Also sold as panel van and pickup."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The Renault 4 received a four-speed gearbox in 1968 (3-speed at launch).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The 1968 Plein Air, a doorless and roofless variant, ended in March 1970 after only 563 units.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The R4 Export became the 4 TL for 1976.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Over 8 million Renault 4s were built, in 28 countries between 1961 and 1992.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 27 hp / 41 lb-ft / 0.75 L / FWD front-engine / 4 gears. 0.75 L is consistent with the 747 cc engine (27.6 ch in the fr table) but the sources do not confirm that engine for the 1968 Export, so hp/torque cannot be checked. Layout, drivetrain and gear count agree.",
+  "notes": "Left power, torque, displacement null by rule (sources give ranges across engines). Wikipedia en/fr not independent, so nothing is verified.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Renault_4",
+      "title": "Renault 4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Renault_4",
+      "title": "Renault 4 (fr)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

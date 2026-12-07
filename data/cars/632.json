@@ -1,0 +1,213 @@
+{
+  "id": 632,
+  "name": "Toyota Hilux Arctic Trucks AT38",
+  "year": 2007,
+  "make": "Toyota",
+  "model": "Hilux Arctic Trucks AT38",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real Icelandic Arctic Trucks conversion of the seventh-generation Toyota Hilux, with 38-inch tyres. The in-game pre-tune is a Forza detail."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L common-rail turbo-diesel I4 (D-4D)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Arctic Trucks: '3.0L Diesel Common Rail'; Wikipedia seventh-gen list: '3.0 L diesel D-4D DOHC I4, turbo-diesel, common rail 16-valve'. Engine code not stated for the 2007 truck in sources opened (1KD-FTV appears only in Wikipedia's 6th-gen/Thai listing)."
+    },
+    "engine_layout": {
+      "value": "I4 (inline-4)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "stated as 3.0 L; exact cc not given for this generation"
+    },
+    "aspiration": {
+      "value": "turbocharged",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'Turbo-diesel'"
+    },
+    "fuel_or_energy": {
+      "value": "diesel",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 171,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Arctic Trucks lists '171hp 360 Nm' without saying hp or PS. Wikipedia lists the base 3.0 D-4D at 121 kW (165 PS; 162 hp), so 171 may be a different rating or Euro 5 update; flagged conflicting-ish, value as listed by AT."
+    },
+    "power_kw": {
+      "value": 121,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "base Toyota 3.0 D-4D per Wikipedia (2005 listing), not the AT figure"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": 360,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_lbft": {
+      "value": 266,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 360 N·m"
+    },
+    "transmission": {
+      "value": "5-speed automatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "AT page text cut off after '5-speed automatic' in the fetch result; low-range transfer case 2.6:1"
+    },
+    "drivetrain": {
+      "value": "4WD (part-time, high and low range)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": 2150,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'net weight approx.'; unspecified whether curb or dry"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Arctic Trucks page gives no model year; seventh-gen Hilux built from 2004 (Wikipedia)"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated"
+    },
+    "body_style": {
+      "value": "double-cab pickup (conversion)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "inferred from AT description of a 5,255 mm-long, 3,125 mm-wheelbase truck; cab type not explicitly stated"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Three AT38s were used on the 2007 Top Gear trip to the Magnetic North Pole, about 1,400 km.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The AT38 runs 38x15.5R15 tyres on 15x12 Arctic Trucks rims with 100% front and rear diff locks, adjustable down to 3 psi, and has 300 mm ground clearance.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Arctic Trucks-modified Hiluxes supported the 2008/2009 Amundsen Omega 3 South Pole Race and were the first 4x4s to reach the Geographic South Pole and return to Novo Station (Wikipedia, referring to Arctic Trucks conversions generally, not the AT38 specifically).",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 169 hp / 265 lb-ft vs real: AT lists 171 hp / 360 N·m (about 266 lb-ft converted). Hp is close; torque matches only in the rough sense that 265 lb-ft is near the 266 lb-ft conversion. AWD/4WD, I4 turbodiesel and 5-speed match. Weight 4,740 lb (~2,150 kg) matches AT's 2,150 kg net weight.",
+  "notes": "Arctic Trucks spec page is current (2026 copyright) and describes the AT38 generally; the 2007 build year is from Top Gear trip date only. The UK/European 2007 Hilux brochure was not opened. Hp unit (hp vs PS) is unclear.",
+  "sources": [
+    {
+      "url": "https://arctictrucks.com/toyota-hilux-at38/",
+      "title": "Toyota Hilux AT38",
+      "publisher": "Arctic Trucks",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Hilux",
+      "title": "Toyota Hilux",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

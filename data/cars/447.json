@@ -1,0 +1,238 @@
+{
+  "id": 447,
+  "name": "Mercedes-Benz SL 65 AMG Black Series",
+  "year": 2009,
+  "make": "Mercedes-Benz",
+  "model": "SL 65 AMG Black Series",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Black Series version of the R230 SL 65 AMG, fixed-roof coupé, 350 built."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M275 AMG 6.0 L twin-turbo V12",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia engine table lists M275 AMG for the SL 65 AMG; Black Series row has no code."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "From V12."
+    },
+    "displacement_cc": {
+      "value": 5980,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: SL 65 AMG 5,980 cc twin-turbo V12; evo calls the Black Series engine '6-litre'."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: turbochargers 12% larger than the SL 65."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in pages opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no hybrid/electric system."
+    },
+    "power_hp": {
+      "value": 661,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 670 PS (493 kW; 661 hp) @ 5400; TTAC: 661 HP advertised. evo's 670 bhp is the PS figure."
+    },
+    "power_kw": {
+      "value": 493,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": "5400",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 1000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 1,000 N-m (738 lb-ft) @ 2200-4200."
+    },
+    "torque_lbft": {
+      "value": 738,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Electronically limited; evo: 885 lb-ft otherwise."
+    },
+    "transmission": {
+      "value": "5-speed automatic (AMG Speedshift Plus)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia R230 infobox: front-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No absolute kerb weight found; Wikipedia and evo: 250 kg lighter than the standard SL 65 AMG; TTAC says ~500 lb lighter."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.8,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia 3.8 s; evo reports AMG claim 3.9 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened this session."
+    },
+    "top_speed_kmh": {
+      "value": 322,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: limited to about 200 mph (322 km/h); evo: 198 mph limited; TTAC: limiter relaxed from 155 to 199 mph."
+    },
+    "production_years": {
+      "value": "2008-2009",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia engine table; heading says 2008-2011."
+    },
+    "units_built": {
+      "value": 350,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: half to the US market."
+    },
+    "body_style": {
+      "value": "2-door coupé, fixed carbon roof",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: replaced the folding hardtop with a fixed roof."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "A total of 350 SL 65 AMG Black Series were made, half for the US.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It is 250 kg lighter than the regular SL 65 AMG and has 57 hp more.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The car's torque is electronically limited to 738 lb-ft (evo: 885 lb-ft otherwise).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "TTAC dyno-tested a car at 580 hp at the wheels and ~700 lb-ft.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 661 hp / 738 lb-ft / RWD / front V12 twin-turbo match the real figures. In-game weight 4215 lb (~1912 kg) not checkable (no real kerb weight found).",
+  "notes": "Weight null; top speed/0-100 sources differ slightly.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)",
+      "title": "Mercedes-Benz SL-Class (R230)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thetruthaboutcars.com/review-2009-sl65-amg-black-series/",
+      "title": "Review: 2009 SL65 AMG Black Series",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/news/evonews/225033/sl65_amg_black_series.html",
+      "title": "SL65 AMG Black Series",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

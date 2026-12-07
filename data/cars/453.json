@@ -1,0 +1,242 @@
+{
+  "id": 453,
+  "name": "Mercedes-Benz 300 SL Coupé",
+  "year": 1954,
+  "make": "Mercedes-Benz",
+  "model": "300 SL Coupé (W198 Gullwing)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The W198 300 SL Gullwing coupe, derived from the 300 SL race car; debuted in February 1954 at the New York International Motor Sports Show."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "M198 3.0 L SOHC straight-six with Bosch mechanical direct fuel injection",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 2996,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's states 2,992 cc"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol (gasoline direct injection)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable: no hybrid/electric system"
+    },
+    "power_hp": {
+      "value": 240,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "SAE gross at 6,100 rpm (Wikipedia, RM: 240 bhp SAE; supercars.net lists 240 PS for the optional camshaft). Standard DIN rating 215 PS / 212 hp at 5,800 rpm (Wikipedia, RM, Motor1 215 PS). In-game 241 matches the SAE gross figure."
+    },
+    "power_kw": {
+      "value": 179,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "for the 240 hp SAE gross figure"
+    },
+    "power_rpm": {
+      "value": "6100",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "SAE gross; DIN 5,800"
+    },
+    "torque_nm": {
+      "value": 294,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 294 N·m SAE gross at 4,800 rpm; supercars.net: 275 N·m (standard) / 281 N·m (optional)"
+    },
+    "torque_lbft": {
+      "value": 217,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia; supercars.net 203/207 lb-ft"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: front-engine, rear-wheel-drive (FR)"
+    },
+    "weight_kg": {
+      "value": 1295,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "curb"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated in any source opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "supercars.net gives a 7.4-8.8 s range; not used as unspecified"
+    },
+    "top_speed_kmh": {
+      "value": 260,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia/Motor1: 260 km/h (162 mph) depending on axle ratio; Wikipedia up to 263 km/h"
+    },
+    "production_years": {
+      "value": "1954-1957",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "supercars.net: August 1954 to May 1957"
+    },
+    "units_built": {
+      "value": 1400,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": "Wikipedia, supercars.net, Motor1: 1,400 coupes; RM Sotheby's: 1,374"
+    },
+    "body_style": {
+      "value": "2-door coupé with gullwing doors",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "One of the first production cars with mechanical direct petrol injection; Motor1 says Mercedes presented direct injection for the first time in a four-stroke car on sale.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Gullwing doors were needed because the tubular frame was as wide as possible in the cabin area.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "1,400 coupes and 1,858 roadsters were built in total.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 241 hp matches the 240 hp SAE gross figure (DIN 212 hp); 217 lb-ft matches Wikipedia's SAE gross torque; RWD front engine matches; game weight 2,960 lb is above the real 1,295 kg (2,855 lb).",
+  "notes": "Debut location from Motor1 (New York, 6-14 Feb 1954).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL",
+      "title": "Mercedes-Benz 300 SL",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/am17/lots/r152-1954-mercedesbenz-300-sl-gullwing/",
+      "title": "1954 Mercedes-Benz 300 SL Gullwing",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1954-mercedes-benz-300-sl-gullwing/",
+      "title": "1954 Mercedes-Benz 300 SL Gullwing",
+      "publisher": "Supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.motor1.com/news/707918/mercedes-300sl-70th-anniversary/",
+      "title": "The legendary Mercedes 300 SL made its debut 70 years ago",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

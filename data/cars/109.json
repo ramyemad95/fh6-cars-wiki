@@ -1,0 +1,221 @@
+{
+  "id": 109,
+  "name": "Chevrolet Silverado LT Trail Boss",
+  "year": 2020,
+  "make": "Chevrolet",
+  "model": "Silverado LT Trail Boss",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Off-road trim of the fourth-generation Silverado 1500 (2019 on). Introduced as the Silverado LT Trail Boss at the 2018 NAIAS; for 2020 the 6.2 L V8 became optional on it."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.2 L EcoTec3 V8 (L87) with Dynamic Fuel Management",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "6.2 L V8 optional on LT Trail Boss for 2020 (GM release copy). L87 designation only from Wikipedia infobox list. The standard LT Trail Boss engine was the 5.3 L V8; the game models the 6.2."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 6200,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Nominal 6.2 L; exact cc not stated in sources opened."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Follows from Wikipedia listing the 6.2 L as plain 'EcoTec3 V8' whereas the turbo engines are labelled turbocharged."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 'gasoline engine' for the 6.2 L V8."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 420,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "SAE-certified. Performance Upgrade Package (intake+exhaust) raises it to 435 hp / 469 lb-ft per the GM release copy."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 624,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 460 lb-ft"
+    },
+    "torque_lbft": {
+      "value": 460,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "transmission": {
+      "value": "10-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "4WD",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: four-wheel drive is standard on Trail Boss trims, and 6.2 L is only offered with 4WD. Game lists AWD."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "inferred",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia layout: front-engine, four-wheel-drive."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "LT Trail Boss trim sold from model year 2019 (reveal Jan 2018) until it was replaced by a plain 'Trail Boss' trim; exact end year not confirmed in sources opened."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "full-size pickup truck",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Unveiled in January 2018 at the Detroit auto show as the Silverado LT Trail Boss; it is a factory-modified Silverado 1500 LT Z71.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Custom and LT Trail Boss with the 6.2 L V8 come with a 2-inch factory suspension lift and the Z71 Off Road Package.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "For 2020 the 6.2 L V8 became available on five of the Silverado's eight trims, up from two in 2019.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "Engine and power match: in-game 6.2 L V8, 420 hp, 460 lb-ft and 10 speeds equal the 6.2 L option. In-game drivetrain is AWD, real truck is 4WD; Forza Wiki's own quote calls it a '5.8 L' V8, which is an error. In-game 5,100 lb weight not verified (no real curb weight found).",
+  "notes": "Weight null: only dealer-site/aggregator listings seen via search snippets, none opened. cars.com, autoblog and Car and Driver pages were blocked or not found. Conceptcarz page reproduces GM's May 2019 release.",
+  "sources": [
+    {
+      "url": "https://Conceptcarz.com/view/z29771/news.aspx",
+      "title": "More Where It Matters: 2020 Silverado 1500 (GM release copy)",
+      "publisher": "Conceptcarz (reproducing Chevrolet release)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.thedrive.com/news/28159/gm-building-even-more-2020-chevrolet-silverado-pickup-trucks-with-6-2-liter-v-8-report.md",
+      "title": "GM building even more 2020 Silverado trucks with the 6.2-liter V8",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado",
+      "title": "Chevrolet Silverado",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

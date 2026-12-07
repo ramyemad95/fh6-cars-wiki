@@ -1,0 +1,245 @@
+{
+  "id": 554,
+  "name": "Porsche 911 GT3 RS 4.0",
+  "year": 2012,
+  "make": "Porsche",
+  "model": "911 GT3 RS 4.0 (997.2)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Final 997-generation GT3 RS, limited to 600 cars. Sold as a 2011 model (Porsche US: 'goes on sale in late 2011'); the game labels it 2012."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L naturally aspirated flat-six, RSR crankshaft, titanium rods, forged pistons",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "flat-six",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "From 'flat-six'."
+    },
+    "displacement_cc": {
+      "value": 3996,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 3,996 cc; Porsche '4.0-liter'."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 493,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Converted from 500 PS (Wikipedia 500 PS / 493 hp; Stuttcars 493 bhp). Porsche US release prints '500 hp'. In-game 493 hp. Converted from Porsche's own 500 PS figure (printed as '500 hp'), so verified per the PS-conversion rule."
+    },
+    "power_kw": {
+      "value": 368,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "8250",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 460,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 339,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "@ 5,750 rpm."
+    },
+    "transmission": {
+      "value": "6-speed manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche: available exclusively with six-speed manual."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1360,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche US: 2,998 lb 'ready-for-action' with full fuel tank; Wikipedia 1,360 kg (2,998 lb)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia table and Stuttcars (0-62 mph). [Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "zero_60_mph_s": {
+      "value": 3.8,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche US release: 3.8 s; Wikipedia text says 3.5 s."
+    },
+    "top_speed_kmh": {
+      "value": 310,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia table 310 km/h (193 mph), text 311 km/h; Stuttcars 195 mph."
+    },
+    "production_years": {
+      "value": "2011",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "[Downgraded from verified by reviewer: only wiki/database sources agree.]"
+    },
+    "units_built": {
+      "value": 600,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Porsche and Wikipedia: limited to 600; Stuttcars lists 613 units."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Largest-displacement engine ever offered in a street-legal 911, and highest output per litre of any naturally aspirated Porsche flat-six at the time (125 hp/L per Porsche).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Crankshaft taken unchanged from the 911 GT3 RSR race car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nordschleife lap of 7:27.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "First production Porsche with front air-deflection 'flics' (dive planes).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match: 493 hp (500 PS), 339 lb-ft, 2,998 lb, 6 gears all match. Game year 2012 vs real 2011 production. Drivetrain and engine position not stated in the pages opened.",
+  "notes": "Sources agree closely except 0-60 and unit count (see notes).",
+  "sources": [
+    {
+      "url": "https://prnewswire.com/news-releases/porsche-911-gt3-rs-40-biggest-911-engine-ever-offered-120846624.html",
+      "title": "Porsche 911 GT3 RS 4.0: Biggest 911 Engine Ever Offered",
+      "publisher": "Porsche Cars North America (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_GT3",
+      "title": "Porsche 911 GT3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.stuttcars.com/porsche-911-gt3-rs-4-0-997-2011/",
+      "title": "Porsche 911 GT3 RS 4.0 (997) (2011)",
+      "publisher": "Stuttcars",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

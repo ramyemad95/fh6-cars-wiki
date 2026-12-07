@@ -1,0 +1,193 @@
+{
+  "id": 640,
+  "name": "Toyota J&J Motorsport Supra WTAC",
+  "year": 1995,
+  "make": "Toyota",
+  "model": "J&J Motorsport Supra WTAC",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "Real time-attack Supra built by J&J Motorsport (Richmond, per Royal Purple) based on a 1995 Toyota Supra (A80). Its link to the Forza car's driver, John Sebelic, comes only from the Forza Wiki; a 2024 WTAC Open-class Supra driven by John Sebelic ran for Dahtone Racing and no page I opened ties it to J&J. In-game 'WTAC' name/pack is a Forza label."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2JZ-GTE 3.0 L twin-turbo, single Precision 6466 turbo, Haltech Elite 2500 ECU",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Royal Purple says '3L 2JZGTE ... Precision 6466 turbo'; page doesn't say twin-turbo was converted to single, 'turbo' singular"
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "displacement_cc": {
+      "value": 3000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'3L' per Royal Purple, nominal"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [
+        0
+      ],
+      "note": "only a wheel figure is published: '630RWKW' at 26 psi (rear-wheel kW, ~845 whp converted); per RESEARCH.md wheel power is not engine power"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [
+        0
+      ],
+      "note": "630 kW is at the rear wheels, not crank"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "6-speed V161 manual",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Royal Purple reports 630 rear-wheel kW at 26 psi from the 3.0 L 2JZ-GTE with a Precision 6466 turbo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The car is run by J&J Motorsport of Richmond (per Royal Purple Australia), using Royal Purple Syncromax gearbox oil in its V161 6-speed.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 700 hp / 539 lb-ft can't be compared directly: the real build publishes only a wheel figure (630 rear-wheel kW, ~845 whp), which already exceeds the game's engine hp. Torque and weight not found. 6-speed manual and 2JZ-GTE match; layout/RWD not verified.",
+  "notes": "Only one real-world source on the build (Royal Purple Australia blog, Chris Jack). World Time Attack Challenge 2024 results (worldtimeattack.com, hpacademy.com) list John Sebelic, Toyota Supra, Dahtone Racing, Open class P10, 1:39.3980; neither lists J&J Motorsport, so the 2024 car is not confirmed to be this one. No source for weight, torque, drivetrain, year of build. Royal Purple Australia: 630 rear-wheel kW (~845 whp, converted) at 26 psi; no crank figure published.",
+  "sources": [
+    {
+      "url": "https://www.royalpurple.com.au/blogs/jampj-motorsport-95-toyota-supra",
+      "title": "J&J Motorsport '95 Toyota Supra",
+      "publisher": "Royal Purple Australia",
+      "type": "other"
+    },
+    {
+      "url": "https://www.worldtimeattack.com/wtac-years/wtac-2024-results",
+      "title": "WTAC 2024 results",
+      "publisher": "World Time Attack",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.hpacademy.com/blog/wtac-2024-results/",
+      "title": "WTAC 2024 Results",
+      "publisher": "HPA",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

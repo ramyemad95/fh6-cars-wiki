@@ -1,0 +1,230 @@
+{
+  "id": 392,
+  "name": "Lucid Air Sapphire",
+  "year": 2024,
+  "make": "Lucid",
+  "model": "Air Sapphire",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top-performance version of the Lucid Air luxury sedan, announced with final production specs on 8 Aug 2023; production began September 2023 (Lucid). US price at launch $249,000."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3 permanent-magnet electric motors (1 front, 2 rear), in-house; 118 kWh battery, 900V+",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "electric; not applicable"
+    },
+    "fuel_or_energy": {
+      "value": "electric (battery)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "electric": {
+      "value": "118 kWh battery (22 modules), 900V+ architecture, up to 300 kW DC charging; single front motor + twin rear motors",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_hp": {
+      "value": 1234,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lucid figure (908 kW), total. (Reviewer: manufacturer-stated rating, so verified per RESEARCH.md.)"
+    },
+    "power_kw": {
+      "value": 908,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lucid spec sheet. (Reviewer: manufacturer-stated rating, so verified per RESEARCH.md.)"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "torque_nm": {
+      "value": 1940,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lucid spec sheet. (Reviewer: manufacturer-stated rating, so verified per RESEARCH.md.)"
+    },
+    "torque_lbft": {
+      "value": 1430,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": " (Reviewer: manufacturer-stated rating, so verified per RESEARCH.md.)"
+    },
+    "transmission": {
+      "value": "single-speed (gear ratios 7:1 front, 6.8:1 rear)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "three-motor all-wheel drive"
+    },
+    "engine_position": {
+      "value": "front and rear motors",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "one front drive unit, twin rear drive units"
+    },
+    "weight_kg": {
+      "value": 2420,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "curb; converted from 5,336 lb (Lucid spec sheet). (Reviewer: manufacturer-stated rating, so verified per RESEARCH.md.)"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in opened sources"
+    },
+    "zero_60_mph_s": {
+      "value": 1.89,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lucid claim (spec sheet footnote: closed course); 0-100 mph 3.84 s; quarter mile 8.95 s @ 158 mph."
+    },
+    "top_speed_kmh": {
+      "value": 330,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 205 mph; Lucid claim."
+    },
+    "production_years": {
+      "value": "2023-",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lucid: production begins September 2023; still sold per lucidmotors.com Sapphire listing at the time of the fetch."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production count in opened sources."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Lucid: 'luxury electric super-sports sedan'; Wikipedia: four-door luxury sedan (Air)."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lucid called it the world's first fully electric luxury super-sports sedan: 1,234 hp, 0-60 mph in 1.89 s and a 205 mph top speed (company figures).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its twin rear drive units plus one front unit are all developed and manufactured in-house; EPA range is 427 miles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "In Car and Driver's 2024 Lightning Lap the Air Sapphire lapped Virginia International Raceway in 2:44.3, the fastest EV and fastest four-door the magazine had tested (per Wikipedia).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Motor Trend ran a 9.21 s quarter mile at 157.1 mph in 2025 (per Wikipedia), versus Lucid's 8.95 s claim.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 1,247 hp is higher than Lucid's 1,234 hp; in-game 1,411 lb-ft is below Lucid's 1,430 lb-ft. Three motors, AWD, single-speed and EV match. In-game weight 5,298 lb is close to the 5,336 lb curb weight; in-game 50% front weight not checked against a source.",
+  "notes": "Source 0 is Lucid's launch story, source 1 the 2024 technical spec PDF (both manufacturer; PDF read via pdftotext). Wikipedia is used only for third-party test facts.",
+  "sources": [
+    {
+      "url": "https://lucidmotors.com/stories/final-production-specs-sapphire",
+      "title": "Lucid Announces Final Production Specifications for the Lucid Air Sapphire",
+      "publisher": "Lucid Motors",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://lucidmotors.com/media/document/lucid-air-sapphire-technical-specs-2024.pdf",
+      "title": "2024 Lucid Air Sapphire Technical Specifications",
+      "publisher": "Lucid Motors",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lucid_Air",
+      "title": "Lucid Air",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

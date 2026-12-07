@@ -1,0 +1,221 @@
+{
+  "id": 569,
+  "name": "Porsche 911 Turbo 3.3",
+  "year": 1982,
+  "make": "Porsche",
+  "model": "911 Turbo 3.3 (930)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The 930-generation 911 Turbo with the 3.3 L intercooled engine (introduced for model year 1978). The game's 296 hp matches the European 300 PS rating; the 930 was not sold new in the US or Japan in 1982 (withdrawn 1980, returned 1986 with 282 hp)."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.3 L turbocharged six-cylinder, type 930 engine, air-to-air intercooler",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 3,299 cc with intercooler from 1978; RM: '3.3-liter turbocharged six-cylinder type 930 engine'."
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: turbo technology applied to the 3.0 litre flat-six; 3.3 by 2 mm bore increase."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3299,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "aspiration": {
+      "value": "turbocharged, intercooled",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: petrol/turbo car, no electric drive in the sources."
+    },
+    "power_hp": {
+      "value": 296,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 300 PS (221 kW; 296 hp) at 5,500 rpm. RM Sotheby's lists a 1982 car as '300 horsepower' (same number, likely PS). Converted/stated hp = 296."
+    },
+    "power_kw": {
+      "value": 221,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "power_rpm": {
+      "value": 5500,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "torque_nm": {
+      "value": 412,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "DIN, at 4,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 304,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "at 4,000 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "verified",
+      "sources": [
+        2,
+        0
+      ],
+      "note": "RM 1982 lot: four-speed manual; Wikipedia: 5-speed G50 only arrived for 1989."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RWD is not stated in the sources opened."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'rear engine layout'"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kerb/dry weight in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Car and Driver 4.9 s for the 1975 and 1978 cars (Wikipedia); not the 1982 car."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any source opened."
+    },
+    "production_years": {
+      "value": "1978-1989 (3.3 L; 930 overall 1975-1989)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated for the 3.3."
+    },
+    "body_style": {
+      "value": "coupé",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM lists '1982 Porsche 911 Turbo Coupe' elsewhere; sunroof/whale-tail example."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Porsche had to build 400 road cars to homologate the Turbo for Group 4; the 1,000th was completed on 5 May 1976.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Nicknamed 'the Widowmaker' for its snap-oversteer and turbo lag; Porsche still mandates 'Turbo Training' for staff driving 911 Turbos.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "For 1978 the bore grew 2 mm to 3,299 cc and an intercooler lifted output to 300 PS; the whale tail became the raised 'tea tray' spoiler.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "A 330 PS 'WLS' performance option became available to order in Europe from 1983.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 296 hp / 304 lb-ft match Wikipedia's 300 PS (296 hp) / 304 lb-ft; 4 gears matches the four-speed. Game weight (2,866 lb), RWD and 0-60 are not verifiable from the sources opened.",
+  "notes": "930 generation, European-spec 300 PS (US models were not sold in 1982). Other ratings per Wikipedia: 260 PS (3.0, 1975), 282 hp US 1986. RM 1982 lots opened: lot 5159 (Auburn 2016, four-speed) and lot 180 (Fort Lauderdale 2012, '300 horsepower').",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(930)",
+      "title": "Porsche 911 (930)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af16/lots/r0212-1982-porsche-911-turbo/",
+      "title": "1982 Porsche 911 Turbo - Auburn Fall 2016 Lot 5159",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl12/lots/r268-1982-porsche-911-turbo",
+      "title": "1982 Porsche 911 Turbo - Fort Lauderdale 2012 Lot 180",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

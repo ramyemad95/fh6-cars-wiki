@@ -1,0 +1,207 @@
+{
+  "id": 312,
+  "name": "Honda Z GT",
+  "year": 1972,
+  "make": "Honda",
+  "model": "Z360 GT",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "1970-1974 Honda Z (Z360 kei coupe, 354/356 cc twin; Z600 export 598 cc). Per the Forza Wiki (not real-world source) the game car is the 356 cc EA-engined Z after the November 1972 facelift; Wikipedia does not describe a trim called GT in text (only a photo caption 'Late Honda Z360 GT')."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "356 cc EA SOHC inline-2, water-cooled",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "After the Nov 1972 facelift (EA engine); December 1971 water-cooled version made 36 PS."
+    },
+    "engine_layout": {
+      "value": "I2",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 2,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 356,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "EA engine, 356 cc, after the Nov 1972 facelift. Earlier Z360: 354 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: carburetted-era motorcycle-style twin with no forced induction mentioned (weak)."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from: kei-class SOHC twin with no other fuel mentioned (weak)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable."
+    },
+    "power_hp": {
+      "value": 35.5,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 36 PS (x0.9863); Wikipedia: 36 PS (26 kW) at 9,000 rpm for the Z360 water-cooled engine and the EA engine. Trim GT not named in the text."
+    },
+    "power_kw": {
+      "value": 26,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "power_rpm": {
+      "value": "9000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "transmission": {
+      "value": "4/5-speed manual or 2-speed Hondamatic",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "FF layout"
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "FF layout"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Infobox 595 kg is for the Z in general, not this trim; left null."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "production_years": {
+      "value": "1970-1974",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 40586,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Total Honda Z production per Wikipedia (flagged citation needed there)."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Total Honda Z production was 40,586 units; only 918 were sold in Europe, mostly in France and Switzerland.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Some European cars had engines sleeved down to 242 cc to fit a German licence class that needed no exam.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Its high-revving twin reflected influences from Honda's 1.3 L air-cooled four used in the Honda 1300 coupe.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Roughly matches: in-game 35 hp equals the converted 36 PS (35.5 hp), FWD and front engine match. In-game 23 lb-ft cannot be checked: no source gave torque. Displacement note: game 0.4 L = 356 cc.",
+  "notes": "Torque, weight null (no source). Whether the 'GT' trim matches 36 PS is unconfirmed; searched carbaze/ultimatespecs show a 1970 GT with 354 cc (not used).",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Z",
+      "title": "Honda Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

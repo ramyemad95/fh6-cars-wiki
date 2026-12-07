@@ -1,0 +1,209 @@
+{
+  "id": 563,
+  "name": "Porsche #65 Rothsport Racing 911 \"Desert Flyer\"",
+  "year": 1989,
+  "make": "Porsche",
+  "model": "911 (964) Desert Flyer",
+  "classification": {
+    "kind": "modified_build",
+    "is_real": true,
+    "real_world_note": "A real off-road racing build by Rothsport Racing (Sherwood, Oregon) on a 1989 911 Type 964, converted to rear-wheel drive and prepared for the NORRA Mexican 1000 and driven by Cameron Healy; it is not a factory Porsche. Race number #65 was not confirmed by any opened source."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.6 L flat-six, mildly built (stock internals; headers, muffler, induction, wiring, engine management)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Off Road Xtreme: internals left stock; Jalopnik: '3.6-liter', 'very mildly built' (Jalopnik describes the two Rothsport 911s of the Mexican 1000 program; it does not name the Desert Flyer)."
+    },
+    "engine_layout": {
+      "value": "flat-6",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3600,
+      "confidence": "single_source",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "Stock 964 displacement 3,600 cc (Wikipedia); Jalopnik says 3.6 L for the Rothsport cars."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated explicitly by the sources; stock internals and bolt-ons only."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "power_hp": {
+      "value": 325,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Off Road Xtreme: 325 hp. Jalopnik: 320 hp for the Rothsport Mexican 1000 cars (stock 247 hp). Wikipedia: stock 964 is 250 PS (247 hp)."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No torque figure for the build in any source opened (stock 964: 310 Nm / 229 lb-ft per Wikipedia)."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Off Road Xtreme: gearbox strengthened, gear ratio and ring and pinion changed; type/speeds not stated."
+    },
+    "drivetrain": {
+      "value": "RWD (converted from the 964 Carrera 4 AWD)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Jalopnik: about 3,200 lb with everyone aboard and full fuel (a loaded race weight, not curb); not stored as curb weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "production_years": {
+      "value": "1989 base car; built for the 2017 NORRA Mexican 1000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    },
+    "body_style": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in any source opened."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Rothsport (Jeff Gamroth, Sherwood, Oregon) converted a 1989 964 from all-wheel drive to two-wheel drive for the NORRA Mexican 1000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Driver Cameron Healy won his class in the 2018 NORRA Mexican 1000 and took 2nd in class in the 2019 Mexican 500; a podium was taken in the 2017 debut.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Jalopnik: two Rothsport-prepped 911s finished the Mexican 1000, among about 130 finishers of 260 starters, in the Vintage Production Car class, on longer shocks with nine inches of travel.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 325 hp, 3.6 L naturally aspirated F6 and RWD match Off Road Xtreme's 325 hp and the RWD conversion. In-game 287 lb-ft and 5 gears have no source found; in-game weight 2,840 lb is lighter than Jalopnik's ~3,200 lb loaded figure for the sister cars.",
+  "notes": "The '#65' and 'Desert Flyer' name come from the game; the name and Healy/1989 facts come from Off Road Xtreme. Jalopnik's article is about the Rothsport Mexican 1000 cars generally.",
+  "sources": [
+    {
+      "url": "https://www.offroadxtreme.com/?p=6574",
+      "title": "Mini-Feature: 1989 Porsche 911 Type 964 \"Desert Flyer\"",
+      "publisher": "Off Road Xtreme",
+      "type": "press"
+    },
+    {
+      "url": "https://www.jalopnik.com/how-two-old-porsche-911s-survived-1-000-miles-of-truck-1795212255/",
+      "title": "How Two Old Porsche 911s Survived 1,000 Miles Of Truck-Killing Off-Roading",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_964",
+      "title": "Porsche 964",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,220 @@
+{
+  "id": 245,
+  "name": "Ford F-150 XLT Lariat",
+  "year": 1986,
+  "make": "Ford",
+  "model": "F-150 XLT Lariat Forza Edition",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base truck is the real 1986 Ford F-150 XLT Lariat (seventh generation). The 'Forza Edition' is a Forza-only pre-tuned variant: per the fan-maintained Forza Wiki it is an electric, drift-oriented build (four electric motors, lowered, carbon widebody). No opened real-world source documents an electric 1986 F-150 of this kind, so its 1,085 hp EV powertrain is a game creation; real_specs below are the stock base truck's."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L (302 cu in, 4,949 cc) Windsor V8, electronic fuel injection",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 302 V8 'branded as 5.0 L', EFI 1985-86; Auto-Data: 5.0 V8 Windsor, multi-port injection, 4,949 cc. Other engines (e.g. 4.9 L inline-six) were also offered."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "V8 per Auto-Data (Wikipedia also lists the 302 as a V8)."
+    },
+    "displacement_cc": {
+      "value": 4949,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto-Data: 4949 cm3 (302 cu in)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto-Data: naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto-Data fuel type: petrol (gasoline)."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable for the real truck."
+    },
+    "power_hp": {
+      "value": 185,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto-Data (4x4, 5.0 V8 EFI): 185 hp. Wikipedia's engine table lists the 1985-86 302 EFI at 190 hp / 285 lb-ft. No manufacturer page opened."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "torque_nm": {
+      "value": 366,
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "Auto-Data: 366 Nm (270 lb-ft). Wikipedia: 285 lb-ft (386 Nm) for the same engine."
+    },
+    "torque_lbft": {
+      "value": 270,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto-Data: 270 lb-ft; Wikipedia table: 285 lb-ft."
+    },
+    "transmission": {
+      "value": "4-speed manual (Auto-Data entry for this 4x4 variant)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "An automatic was also offered per Auto-Data listings; not opened."
+    },
+    "drivetrain": {
+      "value": "4x4",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 4WD offered on all but the F-100; Auto-Data: 4x4 variant."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened page states engine placement in words."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only maximum permissible mass (2,835 kg / 6,250 lb) found, which is not curb weight."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "production_years": {
+      "value": "1980-1986 (model years; seventh generation)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia 1980-1986; Auto-Data lists this variant from 1986. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "body_style": {
+      "value": "pickup truck (regular cab / SuperCab / crew cab offered)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 1986 model year was the last of the seventh-generation ('bullnose') F-Series (1980-1986).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It used Twin Traction Beam, the first standard-equipment independent front suspension in a four-wheel-drive pickup truck; the F-150 used a light-duty Dana 44 TTB.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Electronic fuel injection arrived on the 302 V8 in 1985-86 (Wikipedia lists 190 hp / 285 lb-ft for it, versus 133 hp / 233 lb-ft for the 2-barrel 302).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Large mismatch by design: the Forza Edition is a game-only electric conversion (1,085 hp / 1,420 lb-ft, 4 motors, AWD, 1-speed) versus the real base truck's 185 hp (or 190) / 270 lb-ft (or 285), gasoline V8, 4x4. Only the AWD/4x4 layout loosely corresponds.",
+  "notes": "Pages opened with curl. Wikipedia says the XLT Lariat trim was renamed XLT for 1984 and does not list a 1986 'XLT Lariat'; the game uses that name, and the game's own text calls the truck 'XLT Lariat'. The 4x4 variant of the 5.0 EFI is used because the game car is AWD. Specs conflict between sources; neither is a manufacturer. real_specs are those of the stock base truck, not the game's electric build.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_F-Series_(seventh_generation)",
+      "title": "Ford F-Series (seventh generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-data.net/en/ford-f-series-f-150-viii-regular-cab-5.0-v8-windsor-185hp-4x4-39736",
+      "title": "1986 Ford F-Series F-150 Regular Cab 5.0 V8 Windsor (185 Hp) 4x4",
+      "publisher": "Auto-Data.net",
+      "type": "database"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Ford_F-150_XLT_Lariat_Forza_Edition",
+      "title": "Ford F-150 XLT Lariat Forza Edition",
+      "publisher": "Forza Wiki (fan-maintained)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

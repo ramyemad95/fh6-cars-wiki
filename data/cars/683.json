@@ -1,0 +1,260 @@
+{
+  "id": 683,
+  "name": "Honda S2000 'Touge Edition'",
+  "year": 2003,
+  "make": "Honda",
+  "model": "S2000 'Touge Edition'",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The base car, the Honda S2000 (AP1, F20C 2.0 L), is a real production roadster. 'Touge Edition' is a Forza Horizon 6 creation: a pre-tuned, unobtainable variant driven by an AI rival (Jordan Chambers) in the Mount Haruna Touge event. Specs below are for the real AP1; the in-game numbers (247 hp / 161 lb-ft) match the Japanese-market output, so JDM figures are used for power and torque."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "F20C 2.0 L naturally aspirated inline-4, DOHC VTEC",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "JDM F20C; the US-market sheet lists the same 1,997 cc in-line 4-cylinder 16-valve DOHC VTEC"
+    },
+    "engine_layout": {
+      "value": "inline-4",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "US 2003 factsheet: In-Line 4-Cylinder"
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda JP release: 4気筒"
+    },
+    "displacement_cc": {
+      "value": 1997,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "US 2003 factsheet: 1997 cc; Honda JP release says 2リッター"
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Honda JP: 自然吸気"
+    },
+    "fuel_or_energy": {
+      "value": "petrol (premium unleaded)",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "US 2003 factsheet: Required Fuel Premium Unleaded"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not applicable"
+    },
+    "power_hp": {
+      "value": 247,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 250 PS (Honda JP release, 1999 launch). Wikipedia also gives 247 hp for the JDM F20C. US-market 2003 car is rated 240 hp (SAE net) @ 8300 rpm per Honda US factsheet; European and other markets 241-250 PS per Wikipedia. The 1999 launch release is the Honda document found; no JDM 2003-model sheet was opened, but Wikipedia states the F20C stayed on the AP1 through the facelift."
+    },
+    "power_kw": {
+      "value": 184,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 184 kW (250 PS; 247 hp) for the JDM F20C"
+    },
+    "power_rpm": {
+      "value": "8300",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda JP: 250 PS at 8,300 rpm; US sheet also 8300 rpm (240 hp)"
+    },
+    "torque_nm": {
+      "value": 218,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 22.2 kgm @ 7,500 rpm (Honda JP, 1999 launch). US 2003: 153 lb-ft (207 N-m, converted) @ 7500 rpm per Honda US factsheet"
+    },
+    "torque_lbft": {
+      "value": 161,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "converted from 22.2 kgm; Wikipedia gives 153-161 lbf-ft depending on market (161 for JDM). US 2003 sheet: 153"
+    },
+    "transmission": {
+      "value": "6-speed manual (close ratio), Torsen limited-slip differential",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda JP release: 6速マニュアルトランスミッション; US sheet: Close-Ratio 6-Speed Manual, Torque-Sensing LSD"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Honda JP: FR (front engine, rear drive)"
+    },
+    "engine_position": {
+      "value": "front (behind the front axle, front-mid)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Honda JP: FRビハインドアクスル・レイアウト, 50:50 weight distribution"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "no JDM 2003 kerb weight found in sources opened. US 2003 curb weight per Honda US factsheet: 2810 lb (about 1,275 kg, converted; weight distribution 49/51). In-game is 2756 lb (about 1,250 kg)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "1999-2009 (all S2000; AP1 launched 15 April 1999)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia; Honda JP release dates launch 15 April 1999; AP1 facelift (still AP1/F20C in JDM) 2004-2005"
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only the whole-run total (113,889 by end of 2009, all generations); no 2003 or AP1-only figure found"
+    },
+    "body_style": {
+      "value": "2-seat open roadster (electric soft top)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda JP: 2シーターオープンスポーツ; US sheet: Electrically Powered Soft Top"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Honda said the F20C was the world's highest specific output for a production naturally aspirated engine: 125 PS per litre, 250 PS at 8,300 rpm, 9,000 rpm limit.",
+      "sources": [
+        0,
+        4
+      ]
+    },
+    {
+      "fact": "Honda's engine page recounts that after the team reached 225 PS, then-president Nobuhiko Kawamoto told them to make it rev to 10,000 rpm; they instead proposed 9,000 rpm with 250 PS and he agreed.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "The front-engine layout sits entirely behind the front axle to give a 50:50 weight distribution, and production was at Takanezawa alongside the NSX.",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    {
+      "fact": "Wikipedia notes it held the production naturally aspirated specific-output record (about 92 kW/L) until 2010.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 247 hp / 161 lb-ft RWD matches the Japanese-market F20C (250 PS = 247 hp, 22.2 kgm = 161 lb-ft, both converted). It does not match the US 2003 car (240 hp / 153 lb-ft). 2756 lb in-game vs US 2810 lb curb (JDM weight not found). Naturally aspirated I4, 2.0 L and 6-speed match. The Touge Edition pre-tune is game-only.",
+  "notes": "Market choice: in-game numbers equal the JDM output, so JDM figures (Honda Japan) are used for power/torque; US 2003 figures from Honda's US factsheet (a Honda document, but the opened copy is hosted at xr793.com, a third-party fan site) are quoted in notes. Honda's JP spec pages (honda.co.jp auto-archive) returned 403; the 1999 press releases were read directly and via archive.org. 'Touge Edition' status is from Forza Wiki only (game info).",
+  "sources": [
+    {
+      "url": "https://global.honda/jp/news/1999/4990415.html",
+      "title": "ホンダ、新世代リアルオープンスポーツ「S2000」を発売 (1999-04-15)",
+      "publisher": "Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.honda.co.jp/factbook/auto/s2000/199904/005.html",
+      "title": "S2000 1999.04 プレスインフォメーション",
+      "publisher": "Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://xr793.com/wp-content/uploads/2019/05/2003-Honda-S2000-Factsheet.pdf",
+      "title": "2003 Honda S2000 Factsheet (Honda brochure, copy hosted by a fan site)",
+      "publisher": "American Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_S2000",
+      "title": "Honda S2000",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/jp/tech/engine/car/F20C_S2000_vtec/",
+      "title": "F20C型 S2000専用に開発した超高回転VTECエンジン",
+      "publisher": "Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://forza.fandom.com/wiki/Honda_S2000_'Touge_Edition'",
+      "title": "Honda S2000 'Touge Edition'",
+      "publisher": "Forza Wiki (Fandom)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

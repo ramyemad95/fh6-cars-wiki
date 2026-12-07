@@ -1,0 +1,232 @@
+{
+  "id": 538,
+  "name": "Porsche Macan GTS",
+  "year": 2025,
+  "make": "Porsche",
+  "model": "Macan GTS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "The combustion first-generation Macan GTS (2.9 L twin-turbo V6, 434 hp version introduced for the 2022 model year). Porsche also built an all-electric Macan GTS (second generation, market launch spring 2026); the game's V6 / 434 hp stats show it models the petrol car, not the electric one."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.9 L twin-turbo V6, 434 hp version (also used in the previous Macan Turbo)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Engine family EA839TT per Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give 2.9 L only for the GTS; cc not stated for the GTS."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fuel type not stated in words in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable to the petrol Macan GTS."
+    },
+    "power_hp": {
+      "value": 434,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "US-market 2022-on spec (Porsche US press release: 434 hp). Wikipedia: 440 PS / 434 hp."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not given in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia, 2022-present GTS."
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche US press release says 406 lb-ft; Wikipedia 406 lb-ft (550 N-m)."
+    },
+    "transmission": {
+      "value": "7-speed PDK dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": ""
+    },
+    "drivetrain": {
+      "value": "AWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press release: all 2022 models have standard all-wheel drive."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in words in the sources opened."
+    },
+    "weight_kg": {
+      "value": 1960,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "kerb weight, Wikipedia (2022-present GTS)."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.5,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 4.5 s (4.3 s with Sport Chrono)."
+    },
+    "zero_60_mph_s": {
+      "value": 4.1,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Porsche US claim with optional Sport Chrono Package; the figure without the package is not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 272,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "converted from 169 mph 'top track speed' (Porsche US). Wikipedia gives 270 km/h (168 mph) for the European spec."
+    },
+    "production_years": {
+      "value": "2022 model year onward (first generation built Feb 2014 to 2026)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: first-generation production ended in 2026; the 434 hp GTS is listed as 2022-present."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "compact SUV",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Press release: 'the compact SUV'."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The 434 hp Macan GTS was the top model of the 2022 Macan range and used a version of the 2.9 L twin-turbo V6 from the previous Macan Turbo.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "2022 US starting price was $79,900 for the GTS (excluding $1,350 destination).",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The combustion Macan was sold alongside the second-generation electric Macan (revealed 25 January 2024) until petrol production ended in 2026.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Porsche's separate electric Macan GTS quotes up to 420 kW (571 PS) overboost and 0-100 km/h in 3.8 s.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Mostly a match. In-game 434 hp, V6 twin-turbo, AWD, 7-speed (PDK) match Porsche's figures; in-game torque 405 lb-ft vs Porsche's 406 lb-ft (1 lb-ft difference). In-game 4,400 lb is close to the 1,960 kg (about 4,320 lb) Wikipedia kerb weight. The game does not model the electric Macan GTS.",
+  "notes": "Specs are for the 2022-on petrol GTS; no 2025-specific Porsche spec sheet was opened (auto123, C/D GTS page and the Porsche configurator could not be read). The game car is year 2025, the final petrol year.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:a0f28ba8-66cf-45c5-9b60-93d162ddeffb/59%20-%20The%20new%202022%20Porsche%20Macan.pdf",
+      "title": "The new 2022 Porsche Macan (US press release 59/21)",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "title": "Porsche Macan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/press-kits/the-new-macan-gts/Highlights.html",
+      "title": "The new Macan GTS (electric) press kit highlights",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

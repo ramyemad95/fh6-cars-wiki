@@ -1,0 +1,262 @@
+{
+  "id": 83,
+  "name": "BMW M3 GTS",
+  "year": 2010,
+  "make": "BMW",
+  "model": "M3 GTS",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The E92 M3 GTS (announced Nov 2009, built 2010-2011) is a road-legal, track-oriented special of the E92 M3 coupé with an enlarged 4.4 L V8 and 7-speed M DCT. BMW built it to customer order in about 135 units (sources disagree); it was not planned for North America."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "BMW S65B44 4.4 L V8 (enlarged version of the M3's S65, 4,361 cc, built exclusively for the GTS)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        5
+      ],
+      "note": "BMW: a version of the V8 with increased displacement, power and torque 'exclusively conceived for the BMW M3 GTS'; engine code S65B44 from Wikipedia."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "displacement_cc": {
+      "value": 4361,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "BMW: 4,361 cc (up from 3,999 cc), stroke 82 mm (up from 75.2 mm)."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia describes the S65 family (including the S65B44) as naturally aspirated."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Wikipedia: the S65 is a naturally aspirated V8 petrol engine."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable / none mentioned: BMW's and RM Sotheby's descriptions list no electric or hybrid system."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 450 PS: BMW's English release says '450 bhp' (331 kW), which equals 450 PS; 450 x 0.9863 = 444. RM Sotheby's independently states 444 bhp."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: 331 kW (BMW M3: 309 kW)."
+    },
+    "power_rpm": {
+      "value": "8300",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ]
+    },
+    "torque_nm": {
+      "value": 440,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW: 440 Nm at 3,750 rpm, +40 Nm over the standard M3."
+    },
+    "torque_lbft": {
+      "value": 325,
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "RM Sotheby's and BMW M Registry both give 325 lb-ft (440 Nm = 324.5 lb-ft)."
+    },
+    "transmission": {
+      "value": "7-speed M Dual Clutch Transmission (M DCT Drivelogic)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Wikipedia's E90/E92/E93 infobox gives front-engine, rear-wheel-drive for the whole generation; BMW describes the GTS as based on the M3 Coupe but does not state the drive layout in the pages opened."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Same Wikipedia infobox (front-engine, rear-wheel-drive layout)."
+    },
+    "weight_kg": {
+      "value": 1530,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "BMW (May 2010): unloaded weight to DIN 1,530 kg incl. roll bar and M DCT (standard M3 1,600 kg). BMW's Nov 2009 US release had promised 'less than 1,500 kg (3,300 lb)' (DIN). RM Sotheby's: 75 kg lighter than a standard M3; BMW M Registry: 70 kg saving."
+    },
+    "zero_100_kmh_s": {
+      "value": 4.4,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Manufacturer claim, repeated by RM Sotheby's."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the opened sources (BMW gives 0-100 km/h 4.4 s and 0-1000 m in 22.5 s)."
+    },
+    "top_speed_kmh": {
+      "value": 305,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Manufacturer claim (BMW: 305 km/h; RM Sotheby's repeats it)."
+    },
+    "production_years": {
+      "value": "2010-2011",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "BMW M Registry: 05/2010 to 12/2011; Wikipedia: announced Nov 2009, production began 2010."
+    },
+    "units_built": {
+      "value": 135,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        4,
+        3
+      ],
+      "note": "RM Sotheby's ('eighth of a total of 135') and Wikipedia say 135; BMW M Registry counts 138 (113 LHD + 25 RHD, mentions an announced cap of 150). Search results also showed dealer listings saying 137, not opened."
+    },
+    "body_style": {
+      "value": "2-door coupé (based on the E92 M3 Coupé)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        4
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Its 4,361 cc V8 (stroke lengthened from 75.2 mm to 82 mm) was conceived exclusively for the GTS and makes 331 kW / 450 PS at 8,300 rpm.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "BMW built it to individual customer order; RM Sotheby's lists the car it sold as number 8 of 135, while the BMW M Registry counts 138 and says production was announced as limited to no more than 150.",
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "fact": "BMW's US newsroom said the GTS was not currently planned for the North American market.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "BMW quotes 0-100 km/h in 4.4 s and 0-1000 m in 22.5 s, with a 305 km/h top speed.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 444 hp, 325 lb-ft, 4.4 L V8, front engine, RWD and 7 gears all match the real car (444 hp is BMW's 450 PS converted; RM Sotheby's states 444 bhp / 325 lb-ft). In-game weight 3,462 lb (about 1,570 kg) is higher than BMW's DIN unladen figure of 1,530 kg. The game lists no 0-60 or top speed.",
+  "notes": "Weight basis: BMW's 1,530 kg is the DIN unladen figure (no driver), not a wet/curb figure with driver. Forza Wiki is not cited. BMW newsroom pages were opened directly; search-engine snippets were not used.",
+  "sources": [
+    {
+      "url": "https://newsroom.bmwgroup.com/global/all-clear-given-for-market-launch-of-the-bmw-m3-gts",
+      "title": "All clear given for market launch of the BMW M3 GTS (12 May 2010)",
+      "publisher": "BMW Group PressClub",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/ready-to-go---also-on-the-road-the-bmw-m3-gts",
+      "title": "Ready to Go - also on the Road: The BMW M3 GTS (5 Nov 2009)",
+      "publisher": "BMW Group Newsroom USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc18/lots/r0033-2011-bmw-m3-gts/",
+      "title": "2011 BMW M3 GTS (chassis no. 8 of 135)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://bmwmregistry.com/model_faq.php?id=50",
+      "title": "FAQ E90 + E92 + E93 M3",
+      "publisher": "BMW M Registry (enthusiast club, fan-maintained)",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_S65",
+      "title": "BMW S65",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

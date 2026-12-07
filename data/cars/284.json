@@ -1,0 +1,225 @@
+{
+  "id": 284,
+  "name": "Holden Monaro GTS 327",
+  "year": 1968,
+  "make": "Holden",
+  "model": "Monaro GTS 327 (HK)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Top model of the first-generation (HK) Monaro coupe, introduced July 1968 and powered by an imported Chevrolet 327 V8. Replaced in mid-1969 by the HT Monaro GTS 350."
+  },
+  "unique_facts": [
+    {
+      "fact": "The HK Monaro GTS 327 gave Holden its first victory in the Hardie-Ferodo 500, in 1968 (Bruce McPhee / Barry Mulholland), with pole position and fastest lap.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The Chevrolet V8 fitted only because Holden's own V8 ran behind schedule; engineers had originally claimed the engine bay was too small, then found their measurements were wrong.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "The HK Monaro range won Wheels magazine's Car of the Year award for 1968, announced in early 1969.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "All Monaro HKs: 8,945 built; the GTS 327 was available only with a four-speed manual.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 249 hp / 325 lb-ft vs real 250 bhp / 325 lb-ft (440 Nm), a 1 hp rounding difference. RWD and 4-speed manual match. In-game 3,280 lb vs Carfolio's claimed 1,495 kg kerb (3,296 lb), within about 16 lb.",
+  "notes": "Only Wikipedia and Carfolio were opened for this car; Wikipedia gives the 250 hp output and four-speed manual, Carfolio the detailed figures, so only power and gearbox are verified. Carfolio's page contradicts itself: its text and detailed data table give 250 bhp / 440 Nm / 1,495 kg kerb, while an auto-generated 'Full specs' block at the top shows 266 bhp, 449 Nm and 2,051 kg, so weight is marked conflicting. Wikipedia lists 5,360 cc for the 327; Carfolio 5,354 cc. A third page (carmanualsdirect.com) gave about 250 bhp at 4,600 rpm; it is a blog and not used. The GTS 327 build total was not found; 8,945 is the whole HK Monaro run. The Shannons Club article could not be reached.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Monaro",
+      "title": "Holden Monaro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carfolio.com/holden-monaro-gts-327-250800",
+      "title": "1968 Holden Monaro GTS 327 HK: detailed specifications, performance and economy data",
+      "publisher": "Carfolio",
+      "type": "database"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "5.4 L (327 cu in) Chevrolet small-block V8, OHV, Rochester carburettor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 5354,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: 5,354 cc (326.7 cu in); Wikipedia converts 327 cu in to 5,360 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: 'naturally aspirated petrol'."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 250,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Gross/SAE not stated; Carfolio: 250 bhp (253 PS). Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "power_kw": {
+      "value": 186,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "4800",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 440,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "@ 3200 rpm"
+    },
+    "torque_lbft": {
+      "value": 325,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "@ 3200 rpm"
+    },
+    "transmission": {
+      "value": "4-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: available only with a four-speed manual. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: power transmitted through the rear wheels."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1495,
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "Carfolio: 'claimed 1495 kg at the kerb' (3,296 lb); an unlabeled block on the same page shows 2,051 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Blank on the Carfolio page; no other source opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Blank on the Carfolio page; no other source opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Blank on the Carfolio page; no other source opened."
+    },
+    "production_years": {
+      "value": "1968-1969",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Introduced July 1968; replaced by the HT (GTS 350) in June 1969."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No GTS 327-specific count found; 8,945 HK Monaros of all types were built (Wikipedia)."
+    },
+    "body_style": {
+      "value": "2-door pillarless hardtop coupé",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

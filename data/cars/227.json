@@ -1,0 +1,198 @@
+{
+  "id": 227,
+  "name": "Ford #11 Rockstar F-150 Trophy Truck",
+  "year": 2014,
+  "make": "Ford",
+  "model": "#11 Rockstar F-150 Trophy Truck",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "F-150-bodied SCORE Trophy Truck (Unlimited Production Trucks class) run by MacCachren Motorsports, the #11 truck that won the 2014 Tecate SCORE Baja 1000 overall with Rob MacCachren, Andy McMillin and Jason Voss. The game's description says the same race; the game's engine/power figures are not backed by any real source found."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened describes this truck's engine; the 'Rockstar' branding is from the game description (Xbox Wire). 7.5 L / 850 hp appear only in the game."
+    },
+    "engine_layout": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "cylinders": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only the game's description ('850hp beast', Xbox Wire) gives a figure; no real source found."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "transmission": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "drivetrain": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in any real source opened."
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "production_years": {
+      "value": "2014 season (won Nov 2014 Baja 1000)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in the sources opened."
+    },
+    "body_style": {
+      "value": "SCORE Trophy Truck (Unlimited Production Trucks class), Ford F-150 body",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "SCORE class name and truck model from the official 2014 results."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Won the 2014 SCORE Baja 1000 overall and the Trophy Truck class in 22:31:28 (56.64 mph); runner-up Luke and Dan McMillin (F-150) finished at 23:00:08.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Driving was split three ways: MacCachren drove the opening 472 miles, McMillin the next 450 and Voss the last 373 miles.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "MacCachren won the Baja 1000 overall in 2014, 2015 and 2016, per SCORE's milestone list.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Cannot be checked: in-game 850 hp / 690 lb-ft / RWD / 7.5 L NA V8 / 6,250 lb are not stated by any real source found (only the game's own description, 'Take this 850hp beast'). No real hp, torque, weight or drivetrain data located for the 2014 truck.",
+  "notes": "Real engine, power, weight and drivetrain are left null on purpose: team/Ford race-spec pages were not found, and WebFetch/curl of offroadxtreme.com returned 403. The Forza wiki's own source refs cite a 2016 result page (17:12:57); the 2014 win matches the game year and the game text's 'margin of almost 30 minutes' (23:00:08 vs 22:31:28).",
+  "sources": [
+    {
+      "url": "https://www.off-road.com/blog/2014/11/16/2014-score-baja-1000-official-results/",
+      "title": "2014 SCORE Baja 1000 Official Results",
+      "publisher": "Off-Road.com (SCORE official results)",
+      "type": "racing"
+    },
+    {
+      "url": "https://bleacherreport.com/articles/2269147-baja-1000-results-2014-race-winners-video-highlights-and-more",
+      "title": "Baja 1000 Results 2014: Race Winners, Video Highlights and More",
+      "publisher": "Bleacher Report",
+      "type": "press"
+    },
+    {
+      "url": "https://score-international.com/score-news-story.php?newsID=2232",
+      "title": "All-time SCORE Baja 1000 Milestones",
+      "publisher": "SCORE International",
+      "type": "racing"
+    },
+    {
+      "url": "https://news.xbox.com/en-us/2017/01/03/forza-horizon-3-rockstar-car-pack-now-available/",
+      "title": "Ring in the New Year with the Forza Horizon 3 Rockstar Car Pack",
+      "publisher": "Xbox Wire (game description)",
+      "type": "game"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,254 @@
+{
+  "id": 489,
+  "name": "Nissan R390 (GT1)",
+  "year": 1998,
+  "make": "Nissan",
+  "model": "R390 GT1",
+  "classification": {
+    "kind": "one_off",
+    "is_real": true,
+    "real_world_note": "The game models the single ROAD car (550 hp, type 'production', 5 gears listed), not the Le Mans GT1 race car. Nissan built one R390 GT1 road car to homologate the race car for the 24 Hours of Le Mans; it was never sold. Race-car specs (about 650 PS per Wikipedia) differ and are not recorded here."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "VRH35L 3.5 L (3,495 cc) twin-turbo DOHC V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3495,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": 550,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "Wikipedia: 558 PS (410 kW; 550 hp) at 6,800 rpm; supercars.net quotes 410 kW at 6,800 rpm (549.9 bhp). Nissan's own Heritage page claims only 'over 257 kW (350 PS)' at 5,200 rpm. Best supported: 550 hp, as in game."
+    },
+    "power_kw": {
+      "value": 410,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "410 kW (Wikipedia, supercars.net) vs Nissan 'over 257 kW'"
+    },
+    "power_rpm": {
+      "value": "6800",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "Nissan Heritage: 5,200 rpm for its lower figure"
+    },
+    "torque_nm": {
+      "value": 637,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "637 N·m at 4,400 rpm (Wikipedia, supercars.net); Nissan: 'over 490 Nm' at 4,000 rpm"
+    },
+    "torque_lbft": {
+      "value": 470,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2,
+        0
+      ],
+      "note": "470 lb-ft (Wikipedia, supercars.net); Nissan 'over 50.0 kgm' (~362 lb-ft)"
+    },
+    "transmission": {
+      "value": "6-speed sequential (Xtrac)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Game lists 5 gears"
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": ""
+    },
+    "weight_kg": {
+      "value": 1098,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "supercars.net: 1,098 kg curb; Nissan: 'over 1,000 kg'; Wikipedia infobox: 1,440 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": 3.9,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net '~3.9 s' (Wikipedia repeats it); press text says 'sub-4.0 s 0-100 km/h'"
+    },
+    "top_speed_kmh": {
+      "value": 354,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "claimed 220 mph, 'never proven' (Wikipedia)"
+    },
+    "production_years": {
+      "value": "1997",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Wikipedia infobox: 1997; Nissan Heritage dates the car 1998 (approved for Le Mans '98)"
+    },
+    "units_built": {
+      "value": 1,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: only one road car built; supercars.net: production 1"
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Only one R390 road car was built, to meet the Le Mans rule requiring a road-going version of GT1 entries; it was never marketed (Nissan said it was rumored to be worth 100 million yen).",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "fact": "Nissan built the road car first and derived the race car from it (supercars.net).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "In the 1998 Le Mans 24 Hours, R390 GT1s took four of the top ten places (supercars.net).",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game models the road car. In-game 550 hp, 471 lb-ft, V8 twin-turbo, mid engine and RWD match Wikipedia/supercars.net (550 hp, 470 lb-ft). Mismatches: Nissan itself claims only 'over 350 PS'; game lists 5 gears vs 6-speed sequential; game weight 2,264 lb (~1,027 kg) is close to Nissan's 'over 1,000 kg' but below supercars.net's 1,098 kg.",
+  "notes": "Nissan Heritage page opened with curl, as were Wikipedia and supercars.net. The Wikipedia and supercars.net power/torque figures are likely related, so the power is marked conflicting rather than verified. ultimatecarpage returned an unrelated page.",
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE/nissan_r390_gt1_182.html",
+      "title": "Nissan R390GT1 Road car (1998: R390), No.182",
+      "publisher": "Nissan Global Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_R390_GT1",
+      "title": "Nissan R390 GT1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1998-nissan-r390-gt1/",
+      "title": "1998 Nissan R390 GT1",
+      "publisher": "Supercars.net",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

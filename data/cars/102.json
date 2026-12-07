@@ -1,0 +1,208 @@
+{
+  "id": 102,
+  "name": "Cadillac XTS Limousine",
+  "year": 2013,
+  "make": "Cadillac",
+  "model": "XTS Limousine",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Real car: the XTS 'Professional' limousine chassis that Cadillac sold to coachbuilders (e.g. Lehmann-Peterson, a Cadillac Master Coachbuilder), who stretch it. Wikipedia says limousine and hearse versions were sold for fleet and coachbuilder markets. Which coachbuilder the game's car models (Federal Coach, Royale, etc.) is not stated by any source opened; Federal Coach/Royale specs could not be confirmed."
+  },
+  "real_specs": {
+    "engine": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "engine_layout": {
+      "value": "V6",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: XTS 3.6 L V6 (LFX 304 hp NA; LF3 410 hp turbo). Which engine the limousine chassis uses is not stated in sources opened."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "from 'V6'"
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_hp": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not stated for the limousine chassis; XTS lists 304 hp (LFX, NA) and 410 hp (LF3 turbo, V-Sport, AWD) and no opened source says which the limo uses"
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "transmission": {
+      "value": "6-speed automatic (6T70 or 6T75)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "XTS sedan range; limousine-specific transmission not stated"
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Wikipedia: XTS FWD with optional AWD; iSeeCars lists FWD for the XTS Pro (2013 page; AWD shown as '-')"
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "limo curb weight not stated; Lehmann-Peterson gives GVWR 6,885 lb (about 3,123 kg, converted) for the limo chassis, not curb weight"
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "production_years": {
+      "value": "2013-2019 model years (US/Canada, built Oshawa, Ontario); limousine and hearse discontinued late 2019",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "not found in sources opened"
+    },
+    "body_style": {
+      "value": "stretch limousine (5- or 6-door), up to 70 in stretch; wheelbase 171.7 in, overall length 272.0 in (vs 111.7 / 202.0 in for the sedan)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Lehmann-Peterson conversion figures"
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Lehmann-Peterson, a Cadillac Master Coachbuilder, offers a 5- or 6-door XTS limo with a maximum stretch of 70 in on the limo chassis (GVWR 6,885 lb).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Cadillac built the livery version itself, left funeral coaches to authorized aftermarket companies and said it would determine the officially supported stretch length for limousines (2012 report).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "XTS was built in Oshawa, Ontario (US/Canada market, May 2012 to October 2019).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Game: 304 hp / 264 lb-ft / FWD / 6 gears / 5,500 lb. 304 hp and 264 lb-ft match the XTS LFX V6 as listed by Wikipedia, and FWD matches, but no source opened states the limousine's own power or curb weight, so those are null here. In-game 5,500 lb is not confirmed.",
+  "notes": "Wikipedia 304 hp/264 lb-ft (LFX at 6800/5300 rpm) was deliberately not recorded for the limo because the limo engine is unspecified. Autoblog, GM Authority, GM Fleet pages were blocked (403) and not used. Federal Coach/Royale not found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadillac_XTS",
+      "title": "Cadillac XTS",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://lehmann-peterson.com/vehicles/limo",
+      "title": "Cadillac XTS 5- or 6-Door Limousine",
+      "publisher": "Lehmann-Peterson",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.foxnews.com/auto/cadillac-gets-down-to-business-with-professional-vehicles.amp",
+      "title": "Cadillac gets down to business with professional vehicles",
+      "publisher": "Fox News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.iseecars.com/car/2013-cadillac-xts_pro-specs",
+      "title": "2013 Cadillac XTS Pro specs",
+      "publisher": "iSeeCars",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

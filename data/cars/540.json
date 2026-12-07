@@ -1,0 +1,235 @@
+{
+  "id": 540,
+  "name": "Porsche 911 GT3 RS",
+  "year": 2023,
+  "make": "Porsche",
+  "model": "911 GT3 RS",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Production 992-generation 911 GT3 RS, unveiled August 2022 (the 2023 model). Not the 991.2 GT3 RS."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "4.0 L naturally aspirated flat-six, DOHC 24-valve, direct injection, 9,000 rpm redline",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "F6 (flat-six / boxer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 3996,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver: 3996 cm3 (244 in3); Porsche says 4.0-litre."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated on any page opened for this record."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not electrified."
+    },
+    "power_hp": {
+      "value": 518,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: 386 kW (525 PS) = 518 hp (converted, 525 x 0.9863); Car and Driver lists 518 hp."
+    },
+    "power_kw": {
+      "value": 386,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "8500",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 465,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: 465 N.m at 6,300 rpm."
+    },
+    "torque_lbft": {
+      "value": 342,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver (342 lb-ft at 6,300 rpm). Consistent with 465 N.m in Wikipedia."
+    },
+    "transmission": {
+      "value": "7-speed Porsche Doppelkupplung (PDK) dual-clutch",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver: rear-engine, rear-wheel-drive."
+    },
+    "engine_position": {
+      "value": "rear",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    },
+    "weight_kg": {
+      "value": 1450,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: kerb weight per DIN, European spec. Car and Driver measured 3,216 lb (about 1,459 kg) as tested (curb)."
+    },
+    "zero_100_kmh_s": {
+      "value": 3.2,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche claim."
+    },
+    "zero_60_mph_s": {
+      "value": 2.7,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Car and Driver test."
+    },
+    "top_speed_kmh": {
+      "value": 296,
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche claim; Car and Driver lists 184 mph (mfr claim). Car and Driver notes 177 mph in the high-downforce wing setting."
+    },
+    "production_years": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Unveiled August 2022 (Porsche, 17/08/2022); end of production not stated."
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a numbered edition; no unit count found."
+    },
+    "body_style": {
+      "value": "2-door coupe",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First production Porsche fitted with a drag reduction system (DRS): the rear wing has an active part that flattens at the push of a button, as in Formula 1.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Total downforce is 409 kg at 200 km/h and 860 kg at 285 km/h, twice the 991.2 GT3 RS.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Porsche set an official Nordschleife lap of 6:44.848 (20.6 km) with Jorg Bergmeister on 5 October 2022 per Wikipedia (6:49.328 over the 20.8 km distance).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Car and Driver measured 1.16 g on the skidpad and 70-0 mph braking in 133 ft.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 518 hp / 343 lb-ft / RWD / 7 gears / 3,197 lb match the real car: 518 hp (525 PS), 342-343 lb-ft, RWD, 7-speed PDK, 1,450 kg (= 3,197 lb) DIN kerb weight.",
+  "notes": "Variant: 992 GT3 RS (EU 525 PS; hp by conversion). Wikipedia gives the 20.6 km lap 6:44.848 and 20.8 km lap 6:49.328; Forza Wiki quotes 6:49.3.",
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2022/products/porsche-911-gt3-rs-world-premiere-29177.html",
+      "title": "Porsche presents the new 911 GT3 RS",
+      "publisher": "Porsche Newsroom (Porsche AG)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a44903120/2023-porsche-911-gt3-rs-test/",
+      "title": "2023 Porsche 911 GT3 RS Tested",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

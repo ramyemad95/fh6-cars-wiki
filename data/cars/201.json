@@ -1,0 +1,242 @@
+{
+  "id": 201,
+  "name": "Ferrari #24 Ferrari Spa 330 P4",
+  "year": 1967,
+  "make": "Ferrari",
+  "model": "#24 Ferrari Spa 330 P4",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Works Group 6 prototype. Wikipedia's 1967 24 Hours of Daytona article lists car #24 as a brand-new closed-top P4 berlinetta entered by 'Ferrari s.p.a.' (Mike Parkes / Ludovico Scarfiotti), second overall in the 1-2-3 finish. The game's 'Spa' most likely reads 'S.p.A.' (the entrant name), but no source opened says so. Chassis identity of #24 is not stated in the Daytona article; the Ferrari P article lists chassis 0856 second at Daytona and originally a berlinetta, which fits but is not stated as #24."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "Tipo 237 60-degree V12 (Colombo-based, redesigned by Franco Rocchi), 3,967.44 cc, twin overhead camshafts per bank, three valves per cylinder (two inlet, one exhaust), Lucas indirect fuel injection, dry sump, twin spark plugs per cylinder",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari spec table and text. 'Tipo 237' name comes from the Forza Wiki and is not used here."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 3967,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 3,967.44 cc (bore/stroke 77 x 71 mm); Wikipedia infobox 3,967.44 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Ferrari's spec table (indirect fuel injection, no forced induction mentioned); not stated in words."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Follows from Ferrari's spec table: spark plugs and ignition coils, i.e. spark ignition."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electric drive."
+    },
+    "power_hp": {
+      "value": 444,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 450 CV (x0.9863). Ferrari prints \"450 hp\" next to 331 kW, which is the metric (CV) figure; 331 kW = 444 SAE hp. Previous note: Ferrari: 331 kW (450 hp) at 8,000 rpm. Wikipedia: up to 450 hp / 331 kW. Works spec; output varied by event."
+    },
+    "power_kw": {
+      "value": 331,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_nm": {
+      "value": 523,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: 523 Nm at 6,000 rpm. Ferrari's table gives no torque."
+    },
+    "torque_lbft": {
+      "value": 386,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 523 Nm"
+    },
+    "transmission": {
+      "value": "5-speed + reverse manual",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: 5-speed + reverse; Wikipedia: ZF 5-speed manual."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: Mid Engine, RWD."
+    },
+    "engine_position": {
+      "value": "mid (Ferrari: 'rear, longitudinal')",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari: engine rear, longitudinal; Wikipedia: mid-engined."
+    },
+    "weight_kg": {
+      "value": 792,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "dry, per Ferrari; Wikipedia infobox also 792 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari's performance table leaves 0-100 km/h blank."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": 320,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari spec table (converted ~199 mph). Wikipedia's Le Mans article lists the P4 at 310 km/h in the 1967 Le Mans speed trap, a different measure."
+    },
+    "production_years": {
+      "value": "1967",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: introduced for the 1967 season."
+    },
+    "units_built": {
+      "value": 4,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        3
+      ],
+      "note": "Wikipedia (Ferrari P): four P4-engined cars, three new 330 P4s plus the upgraded P3 chassis 0846; the Le Mans article also says four were built. Both Wikipedia."
+    },
+    "body_style": {
+      "value": "two-seater berlinetta (the #24 car) / spider",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Ferrari lists two-seater spider and berlinetta bodies; Wikipedia's Daytona article says #24 was the closed-top berlinetta."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "At the 1967 24 Hours of Daytona, #24 (Parkes/Scarfiotti) finished second, three laps behind the winning #23 P4, as three Ferraris crossed the line side by side in response to Ford's 1966 Le Mans photo finish.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The 450 hp V12 was redesigned with a three-valve head (two inlet, one exhaust) and Lucas fuel injection; the car weighs 792 kg dry per Ferrari.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Only four P4-engined cars existed: three new P4s and one converted P3 chassis (0846); the same Daytona #23 car was the converted P3.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 450 hp matches Ferrari's 450 hp, and 385 lb-ft is essentially Wikipedia's 523 Nm (386 lb-ft converted). In-game weight 2,271 lb (1,030 kg) is well above Ferrari's 792 kg dry. In-game top speed 198.2 mph (319 km/h) matches Ferrari's 320 km/h. Mid engine and RWD match. 4.0 L V12 matches (3,967 cc). [Reviewer: real power is 444 hp mechanical, converted from 450 CV; compare in-game hp against that.]",
+  "notes": "Race car; works output and gearing varied by circuit. The record uses the 1967 works P4 spec; nothing is taken from the 412 P customer version. Ferrari page read via its web.archive.org copy (plain curl).",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2020/https://auto.ferrari.com/en_EN/sports-cars-models/past-models/330-p4/",
+      "title": "Ferrari 330 P4 - Ferrari.com (archived 2020)",
+      "publisher": "Ferrari S.p.A.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_P",
+      "title": "Ferrari P (section 330 P4)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1967_24_Hours_of_Daytona",
+      "title": "1967 24 Hours of Daytona",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1967_24_Hours_of_Le_Mans",
+      "title": "1967 24 Hours of Le Mans",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

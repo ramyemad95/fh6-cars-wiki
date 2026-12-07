@@ -1,0 +1,253 @@
+{
+  "id": 366,
+  "name": "Lamborghini Diablo GTR",
+  "year": 1999,
+  "make": "Lamborghini",
+  "model": "Diablo GTR",
+  "classification": {
+    "kind": "race",
+    "is_real": true,
+    "real_world_note": "Track-only one-make race car built for the Lamborghini Supertrophy (run by Stéphane Ratel Organisation) from the 2000 season, as successor to the Diablo SV-R; introduced at the 1999 Bologna Motor Show (Wikipedia, RM Sotheby's, SC Nostalgia). Not a road car; output is that of the Supertrophy spec car, not BoP-restricted."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "6.0 L (5,992 cc) V12, individual throttle bodies, titanium con-rods",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: 6.0 L V12 from the Diablo GT with revised fuel and ignition, variable valve timing, titanium connecting rods."
+    },
+    "engine_layout": {
+      "value": "V12",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "cylinders": {
+      "value": 12,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": 5992,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net (road GT engine); others say 6.0 L."
+    },
+    "aspiration": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states aspiration explicitly."
+    },
+    "fuel_or_energy": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia mentions a racing fuel cell and gasoline tank replaced; no explicit fuel type stated."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not a hybrid."
+    },
+    "power_hp": {
+      "value": 590,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "RM, supercars.net (590 bhp / 440 kW @ 7,300 rpm) and dkeng say 590 hp/bhp; Wikipedia says 590 PS = 582 hp. Not a manufacturer figure."
+    },
+    "power_kw": {
+      "value": 440,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "supercars.net; Wikipedia gives 434 kW for 590 PS."
+    },
+    "power_rpm": {
+      "value": "7300",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 640,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia and supercars.net."
+    },
+    "torque_lbft": {
+      "value": 472,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "transmission": {
+      "value": "5-speed manual",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Other ratios could be specified (supercars.net)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM: engine 'mounted behind the driver'; Wikipedia: Diablo is mid-engined."
+    },
+    "weight_kg": {
+      "value": 1395,
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Wikipedia, supercars.net ('curb') and dkeng agree on 1,395 kg (3,075 lb); none is a manufacturer figure."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states a 0-100 km/h time for the GTR."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "supercars.net gives about 3.5 s but the page mixes GT and GTR data; not attributed."
+    },
+    "top_speed_kmh": {
+      "value": 338,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Converted from 210 mph, as claimed by RM Sotheby's and supercars.net; gearing-dependent race car."
+    },
+    "production_years": {
+      "value": "1999-2000",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Introduced at the 1999 Bologna Motor Show for the 2000 season (Wikipedia); RM lists the car as 2000."
+    },
+    "units_built": {
+      "value": 30,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3,
+        1
+      ],
+      "note": "RM Sotheby's: '19 of the 30 examples ever built'; dkeng: 30. Wikipedia: 30 planned but 40 produced, including replacement chassis."
+    },
+    "body_style": {
+      "value": "track-only coupé (carbon-fibre body, integrated roll cage)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM: body mostly carbon fibre, roof and doors remain metal."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "RM Sotheby's catalogued chassis number 19 of the 30 GTRs built; the car was first bought by SRO, raced by Autovitesse in 2001 and by Reiter Engineering in 2002, and restored in 2012-2013.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "Reiter Engineering's 2000 FIA GT Championship entry was based on the GTR.",
+      "sources": [
+        4
+      ]
+    },
+    {
+      "fact": "A Diablo GTR run by Team Lamborghini Australia and driver Paul Stokell won the 2003 and 2004 Australian Nations Cup Championships.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Wikipedia says 40 chassis were built because 30 were planned and 40 were prepared to replace race-wrecked cars.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "ingame_vs_real": "In-game 590 hp matches the commonly quoted '590 hp' (Wikipedia's 590 PS would be 582 hp); 472 lb-ft, 6.0 L V12, 5 gears, RWD and mid engine match. In-game weight 3,086 lb (about 1,400 kg) is near the quoted 1,395 kg. In-game top speed 218 mph is above the claimed 210 mph. The game lists it as a production car, but it is a Supertrophy race car.",
+  "notes": "Power conflict is hp vs PS interpretation of '590'. Lamborghini's history page only names the SV-R and GTR competition versions; no manufacturer spec was found. The Diablo SV-R preceded it (Wikipedia: 31 built). Weight is probably dry/curb for a race car; sources do not say.",
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo17/lots/r181-2000-lamborghini-diablo-gtr/",
+      "title": "2000 Lamborghini Diablo GTR (Monterey 2017, Lot 258)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Diablo",
+      "title": "Lamborghini Diablo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/?p=218592",
+      "title": "1999 Lamborghini Diablo GTR",
+      "publisher": "supercars.net",
+      "type": "database"
+    },
+    {
+      "url": "https://www.dkeng.co.uk/Vehicle_Archive/1974/lamborghini_diablo_gtr.html",
+      "title": "Lamborghini Diablo GTR (2000)",
+      "publisher": "DK Engineering (dealer archive)",
+      "type": "other"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lamborghini-diablo-gt",
+      "title": "Turned Up to Eleven: Lamborghini Diablo 6.0 GT",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

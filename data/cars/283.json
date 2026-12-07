@@ -1,0 +1,245 @@
+{
+  "id": 283,
+  "name": "Holden Torana A9X",
+  "year": 1977,
+  "make": "Holden",
+  "model": "Torana A9X (LX)",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "The A9X was a limited performance option package for the LX Torana (SL/R 5000 sedan and SS hatchback), built to homologate the car for Group C touring-car racing. Roughly 400 road cars were made."
+  },
+  "unique_facts": [
+    {
+      "fact": "Peter Brock and Jim Richards won the 1978 and 1979 Bathurst 1000 in A9X Toranas; in 1979 they won by a record six laps.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Debut: Peter Brock won the 1977 Hang Ten 400 at Sandown, but the A9X lost its first Bathurst (1977) to the Ford Falcons of Allan Moffat and Colin Bond.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "The road-car engine was not modified; the A9X package added rear disc brakes, heavy-duty axles and a heavy-duty 10-bolt differential, plus a rear-facing bonnet scoop.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "fact": "Launch price of the SL/R 5000 A9X was $10,600 and the SS A9X $10,800, against $6,619 for the SL/R 5000 it was based on.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Partial match. In-game 216 hp matches the post-July 1976 (ADR27A) L31 308 V8 rating of 161 kW (216 bhp) in the AustralianHolden factory-spec listing; other sources conflict (186 kW / 250 bhp pre-ADR27A; 186 kW @ 4800 rpm quoted for the A9X by the ACT Torana Club; Wikipedia's 126 kW). In-game 295 'lb-ft' matches only the number 295 Nm printed in the factory listing, which also prints it as '400 lb-ft', so real torque is unresolved (left null). In-game 2,520 lb equals 1,143 kg, the bottom of the 1,143-1,183 kg LX range (not A9X-specific). RWD and 4-speed manual match.",
+  "notes": "Power is marked conflicting. The factory-spec page lists the 308 V8 at 186 kW (250 bhp) up to July 1976 and 161 kW (216 bhp) @ 5000 rpm after 1 July 1976 (ADR27A emissions rules); Wikipedia says the A9X road car used the standard L31 5.0 V8 'detuned to comply with emissions laws', so the post-July 1976 figure is the best-supported one for a 1977 car. Wikipedia's own table says '240 hp to 126 kW', which are not the same quantity, and the ACT Torana Club gives 186 kW @ 4800 rpm / 434 Nm and 0-100 km/h 7.2 s, 400 m 15.4 s for the A9X. Another page (motrs.au) lists 155 kW but looked unreliable and is not used. Unit count conflicts: AustralianHolden 307 SL/R 5000 A9X + 100 SS A9X; ACT Torana Club 305 sedans + 100 hatchbacks + 33 lightweight race shells. Torque and weight left null because the sources are inconsistent or not A9X-specific. automobile-catalog.com was blocked by Cloudflare and not used.",
+  "sources": [
+    {
+      "url": "https://australianholden.com/index.php/australian-holden/torana/lx-torana-2/lx-torana-specifications/",
+      "title": "LX Torana Specifications: Engines & Option Codes",
+      "publisher": "AustralianHolden.com",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden_Torana",
+      "title": "Holden Torana",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://acttoranaclub.org/racing-history/a9x-torana/",
+      "title": "A9X Torana",
+      "publisher": "ACT Torana Club",
+      "type": "other"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/holden/torana/1977/a9x/",
+      "title": "Holden Torana 1977 A9X Pricing & Specifications",
+      "publisher": "carsales.com.au (data from Redbook)",
+      "type": "database"
+    }
+  ],
+  "real_specs": {
+    "engine": {
+      "value": "5.0 L (308 cu in) Holden V8 (L31), OHV, 4-barrel Rochester Quadrajet carburettor",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        3
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "displacement_cc": {
+      "value": 5035,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "AustralianHolden factory spec: 5,035 cc (308 cu in); carsales/Redbook: 5,044 cc."
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "carsales: 'Induction: Aspirated'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not applicable: no electrification."
+    },
+    "power_hp": {
+      "value": 216,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "216 bhp (161 kW) @ 5000 rpm is the post-July 1976 ADR27A factory rating; other figures: 250 bhp (186 kW) pre-July 1976; 186 kW @ 4800 rpm (ACT Torana Club, A9X); Wikipedia 126 kW. See notes."
+    },
+    "power_kw": {
+      "value": 161,
+      "confidence": "conflicting",
+      "sources": [
+        0
+      ],
+      "note": "ADR27A factory rating; see power_hp."
+    },
+    "power_rpm": {
+      "value": "5000",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "For the 161 kW rating."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory page prints '295 Nm (400 lb-ft)', internally inconsistent; ACT Torana Club says 434 Nm for the A9X; unresolved."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory page prints '400 lb-ft' next to 295 Nm; unresolved, see torque_nm."
+    },
+    "transmission": {
+      "value": "4-speed manual (M21); Borg-Warner Super T10 4-speed optional (rarely fitted)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ]
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Front mounted, longitudinal. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No A9X-specific weight found; AustralianHolden gives LX kerb weight 1,143 to 1,183 kg for the range."
+    },
+    "zero_100_kmh_s": {
+      "value": 7.2,
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "ACT Torana Club; tester/conditions not named. 400 m: 15.4 s."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not found in a source opened."
+    },
+    "production_years": {
+      "value": "1977",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "During 1977; the LX series ran February 1976 to March 1978. Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    },
+    "units_built": {
+      "value": "about 405-407 (305-307 SL/R 5000 A9X sedans + 100 SS A9X hatchbacks); plus 33 lightweight race shells per one source",
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    "body_style": {
+      "value": "4-door sedan (SL/R 5000 A9X) or 3-door hatchback (SS A9X)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Downgraded from verified: its sources are wikis/databases only (stricter rule, 2026-12-07)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

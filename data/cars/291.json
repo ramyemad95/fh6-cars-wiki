@@ -1,0 +1,248 @@
+{
+  "id": 291,
+  "name": "Honda Civic Type R",
+  "year": 2008,
+  "make": "Honda",
+  "model": "Civic Type R (FD2)",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Japanese-market Civic Type R (FD2), the first Civic Type R sold as a 4-door sedan. This is not the European FN2 hatchback, which is the 2007 entry in the game."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "2.0 L naturally aspirated DOHC i-VTEC inline-four (K20A)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "engine_layout": {
+      "value": "I4",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Honda: water-cooled inline 4-cylinder, transverse."
+    },
+    "cylinders": {
+      "value": 4,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "displacement_cc": {
+      "value": 1998,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "aspiration": {
+      "value": "naturally aspirated",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Honda: 'naturally-aspirated K20A 2.0-liter i-VTEC engine'."
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda spec sheet: unleaded premium gasoline."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not an electrified car; no electric component stated in the sources opened."
+    },
+    "power_hp": {
+      "value": 222,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from Honda's 225 PS (x0.9863); Japanese net figure. Honda also gives 165 kW."
+    },
+    "power_kw": {
+      "value": 165,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "power_rpm": {
+      "value": "8000",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    "torque_nm": {
+      "value": 215,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "21.9 kgf-m at 6,100 rpm."
+    },
+    "torque_lbft": {
+      "value": 158.6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 215 N-m (Honda gives N-m / kgf-m)."
+    },
+    "transmission": {
+      "value": "6-speed close-ratio manual, torque-sensing helical LSD",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "drivetrain": {
+      "value": "FWD",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda 2007 release: front-wheel drive."
+    },
+    "engine_position": {
+      "value": "front",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: Type R series is front-engine, front-wheel drive."
+    },
+    "weight_kg": {
+      "value": 1260,
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "curb (Honda 'vehicle weight' from the Japanese type-approval table)."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-100 km/h figure in the sources opened."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 0-60 mph figure in the sources opened."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No top speed in the sources opened."
+    },
+    "production_years": {
+      "value": "March 2007 - August 2010",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Start: Honda release (on sale in Japan 30 March 2007). End: Wikipedia (production ceased August 2010 over emissions rules)."
+    },
+    "units_built": {
+      "value": 14062,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: 14,062 FD2 units produced."
+    },
+    "body_style": {
+      "value": "4-door sedan",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia: Japanese model sold as a 4-door sedan."
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "First Japan-market Civic Type R to be a four-door sedan rather than a three-door hatchback.",
+      "sources": [
+        3
+      ]
+    },
+    {
+      "fact": "Honda said its body was 50% more rigid than the 2001-2006 Integra Type R; the K20A used NSX-style smoothed port surfacing and a compression ratio raised from 11.5 to 11.7.",
+      "sources": [
+        0,
+        2
+      ]
+    },
+    {
+      "fact": "Honda's factbook gives 112.5 PS per litre, which it called world-class for a mass-production 2.0 L naturally aspirated engine (Honda's own survey).",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Production ended in August 2010 because it could not meet upcoming emission requirements, after 14,062 were built.",
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "ingame_vs_real": "Match. In-game 221 hp / 158 lb-ft equal Honda's 225 PS (222 hp) / 215 N-m (158.6 lb-ft) within rounding; FWD matches. Real kerb weight 1,260 kg = 2,778 lb vs in-game 2,800 lb.",
+  "notes": "Game car is identified as the JDM FD2 sedan (K20A, 221 hp) from baseline/wiki; the 2007 entry (198 hp, K20Z4) is the FN2. Honda Japan's pages returned 403 directly, so web.archive.org copies were read. Honda's 225 PS is the Japanese net figure.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2012/https://global.honda/en/newsroom/news/2007/4070329-civic-eng.html",
+      "title": "Honda Adds New Type R to Civic Lineup (29 March 2007, archived)",
+      "publisher": "Honda Motor Co.",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2013/https://www.honda.co.jp/auto-archive/civic/type-r/2011/webcatalog/spec/",
+      "title": "Civic Type R (model ended March 2011) Web catalogue - Specifications (archived, Japanese)",
+      "publisher": "Honda Japan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2012/https://www.honda.co.jp/factbook/auto/CIVIC_TYPE_R/200703/04.html",
+      "title": "Civic Type R Fact Book - Engine (archived, Japanese)",
+      "publisher": "Honda Japan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_Type_R",
+      "title": "Honda Civic Type R (FD2/FN2 section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,239 @@
+{
+  "id": 375,
+  "name": "Land Rover Defender 110 X",
+  "year": 2020,
+  "make": "Land Rover",
+  "model": "Defender 110 X",
+  "classification": {
+    "kind": "production",
+    "is_real": true,
+    "real_world_note": "Second-generation (L663) Defender 110 in X trim with the P400 3.0 L six-cylinder mild-hybrid petrol engine (the engine the game names). Auto Express says the P400 was sold only as the top-spec Defender X in the UK. The 2.0 L P300, diesels and later P400e/V8 are different engines. 400 PS (EU/UK rating) is 395 bhp."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.0 L Ingenium turbocharged six-cylinder petrol, 48V mild hybrid, electric supercharger in series with twin-scroll turbo (P400)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "engine_layout": {
+      "value": "I6",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "CarExpert: '3.0L in-line 6-cylinder hybrid'; other sources say only 'six-cylinder'."
+    },
+    "cylinders": {
+      "value": 6,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "displacement_cc": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sources give '3.0-litre' only; no exact cc figure found."
+    },
+    "aspiration": {
+      "value": "turbocharged + electric supercharger",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "fuel_or_energy": {
+      "value": "petrol, 48V mild hybrid (MHEV)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "electric": {
+      "value": "48V mild-hybrid system (no plug-in)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ]
+    },
+    "power_hp": {
+      "value": 395,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "converted from 400 PS (JLR) = 394.5 hp; Auto Express and Wikipedia state 395 bhp. EU/UK rating; no separate US-market page opened."
+    },
+    "power_kw": {
+      "value": 295,
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "Wikipedia 295 kW; CarExpert (Australia) 294 kW."
+    },
+    "power_rpm": {
+      "value": "6500",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "carsales (Australian spec): 294 kW @ 6500 rpm"
+    },
+    "torque_nm": {
+      "value": 550,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "torque_lbft": {
+      "value": 406,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "converted from 550 Nm"
+    },
+    "transmission": {
+      "value": "8-speed automatic",
+      "confidence": "verified",
+      "sources": [
+        1,
+        4
+      ]
+    },
+    "drivetrain": {
+      "value": "AWD (permanent four-wheel drive, two-speed transfer case)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ]
+    },
+    "engine_position": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in opened sources."
+    },
+    "weight_kg": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kerb weight found for the 110 P400 X. carsales lists 'Tare Mass' 2238 kg, which is not a kerb weight; not used. In-game 5260 lb = about 2386 kg."
+    },
+    "zero_100_kmh_s": {
+      "value": 6.1,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "JLR: 6.1 s for the 110 P400; carsales (Australian listing) 6.4 s."
+    },
+    "zero_60_mph_s": {
+      "value": 5.8,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "JLR: 5.8 s for the 110 P400 (5.7 s for the 90); Auto Express quotes 6.1 s."
+    },
+    "top_speed_kmh": {
+      "value": 208,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "converted from 129 mph (Auto Express). carsales lists '191' with no unit."
+    },
+    "production_years": {
+      "value": "2020-present (L663 unveiled 10 Sept 2019; 110 deliveries from early 2020)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    },
+    "units_built": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No production figure found for this trim."
+    },
+    "body_style": {
+      "value": "5-door SUV (Defender 110), aluminium unibody",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ]
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "The L663 Defender shares no components with the original Defender and uses an aluminium unibody instead of a body-on-frame chassis; it is built in Nitra, Slovakia.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "The P400 pairs an electric supercharger with a twin-scroll turbo and a 48V mild-hybrid system.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "fact": "It was unveiled at the Frankfurt Motor Show on 10 September 2019.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "ingame_vs_real": "Engine layout (I6 turbo mild hybrid), AWD, 8 gears and 395 hp / 406 lb-ft match the real P400. In-game top speed 149.5 mph is far above the quoted 129 mph, and in-game 0-60 5.717 s is close to JLR's 5.8 s (110).",
+  "notes": "The JLR infographic is for the 21MY engine line-up (Sept 2020) and quotes EU figures; the X trim shares the P400 engine. Weight in-game 5260 lb has no matching source.",
+  "sources": [
+    {
+      "url": "https://cdn.uc.assets.prezly.com/a52f438c-23e4-4230-ae98-657a52ef8d5c/-/inline/no/2.%20DEF_ENGINE_LINEUP_INFOGRAPHIC_21MY_090920.pdf",
+      "title": "Defender engine line-up infographic 21MY (9 Sept 2020)",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://autoexpress.co.uk/land-rover/defender/352281/new-land-rover-defender-p400-2020-review",
+      "title": "New Land Rover Defender P400 2020 review",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender_(L663)",
+      "title": "Land Rover Defender (L663)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carsales.com.au/research/land-rover/defender/2020/110-p400-x",
+      "title": "Land Rover Defender 2020 110 P400 X",
+      "publisher": "carsales",
+      "type": "database"
+    },
+    {
+      "url": "https://carexpert.com.au/land-rover/defender/2020-110-p400-x-294kw-40fb52b1",
+      "title": "2020 Land Rover Defender 110 P400 X (294kW)",
+      "publisher": "CarExpert",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

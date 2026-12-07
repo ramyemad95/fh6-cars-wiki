@@ -1,0 +1,248 @@
+{
+  "id": 180,
+  "name": "Ferrari J50",
+  "year": 2017,
+  "make": "Ferrari",
+  "model": "J50",
+  "classification": {
+    "kind": "limited_production",
+    "is_real": true,
+    "real_world_note": "Special Projects 'fuori serie' roadster based on the 488 Spider, 10 built for Japan to celebrate 50 years of Ferrari in Japan; revealed in Tokyo in December 2016."
+  },
+  "real_specs": {
+    "engine": {
+      "value": "3.9 L twin-turbo V8 (488 Spider unit, tuned +20 PS), mid-rear mounted",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "Ultimatecarpage: 90-degree V8, mid longitudinal."
+    },
+    "engine_layout": {
+      "value": "V8",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Ultimatecarpage '90 degree V8'; sources 0-2 say 3.9 L twin-turbo V8 in words."
+    },
+    "cylinders": {
+      "value": 8,
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": ""
+    },
+    "displacement_cc": {
+      "value": 3902,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Other sources say only 3.9 L."
+    },
+    "aspiration": {
+      "value": "twin-turbo",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    "fuel_or_energy": {
+      "value": "petrol",
+      "confidence": "inferred",
+      "sources": [
+        0
+      ],
+      "note": "Twin-turbo V8 derived from the 488 Spider; no hybrid element mentioned; petrol not stated in words."
+    },
+    "electric": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No electric/hybrid system mentioned."
+    },
+    "power_hp": {
+      "value": 681,
+      "confidence": "conflicting",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "converted from 690 CV (690 x 0.9863 = 680.5). Openers 690 ps and paultan 690 PS; Auto Express 681 bhp. Ultimatecarpage lists 659 bhp (492 kW), matching the standard 488 not the +20 PS J50."
+    },
+    "power_kw": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No kW quoted by the J50 sources opened (Ultimatecarpage 492 kW is the 659 bhp figure)."
+    },
+    "power_rpm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ultimatecarpage gives 8,000 rpm alongside a 659 bhp figure that conflicts; not used."
+    },
+    "torque_nm": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only Ultimatecarpage (760 Nm) states it, matching the standard 488; Auto Express/paultan say torque not released."
+    },
+    "torque_lbft": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Same as torque_nm: not stated for the J50 by press."
+    },
+    "transmission": {
+      "value": "7-speed dual-clutch",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Ultimatecarpage: 7-speed semi-automatic."
+    },
+    "drivetrain": {
+      "value": "RWD",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": ""
+    },
+    "engine_position": {
+      "value": "mid",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "Openers: mid-rear-engine roadster; ultimatecarpage mid-mounted."
+    },
+    "weight_kg": {
+      "value": 1525,
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Ultimatecarpage; type (dry/curb) unspecified and probably not an official J50 figure since paultan says no performance figures released."
+    },
+    "zero_100_kmh_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Paultan: Ferrari released no performance figures. Ultimatecarpage's 3.0 s was not used."
+    },
+    "zero_60_mph_s": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated."
+    },
+    "top_speed_kmh": {
+      "value": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not released by Ferrari per paultan; Ultimatecarpage's 325 km/h not used."
+    },
+    "production_years": {
+      "value": "2017-2018 (deliveries; revealed December 2016)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    "units_built": {
+      "value": 10,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "For Japan only (Openers)."
+    },
+    "body_style": {
+      "value": "two-seat mid-rear-engine targa-top roadster, two-piece carbon hardtop",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": ""
+    }
+  },
+  "unique_facts": [
+    {
+      "fact": "Built in just 10 units for Japan, to mark 50 years of Ferrari in Japan; each was tailored to its customer.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Based on the 488 Spider and built by Ferrari's Special Projects division; its power was raised 20 PS to 690 PS.",
+      "sources": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "fact": "Targa roof with a two-part carbon-fibre hardtop that stows behind the seats.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "fact": "Design cues from 1950s Ferrari barchettas and the 308 GTS; first Ferrari with full LED headlights (Openers).",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "ingame_vs_real": "Hp matches (681 hp = 690 CV). Game 560 lb-ft and 3362 lb: real torque/weight unconfirmed by press (the 3362 lb equals Ultimatecarpage's 1,525 kg unspecified). Game 0-60 2.967 s and 231 mph top speed have no Ferrari figures to compare. Mid/RWD match.",
+  "notes": "Ferrari's own page unreachable. Ultimatecarpage's performance/torque figures match the standard 488 and were excluded. Gap: no Ferrari primary source opened.",
+  "sources": [
+    {
+      "url": "https://openers.jp/en/car/car_news/1521109",
+      "title": "Ferrari Announces the Special Edition 'J50' to Mark 50 Years in Japan",
+      "publisher": "Openers (Japan)",
+      "type": "press"
+    },
+    {
+      "url": "https://paultan.org/2016/12/14/ferrari-j50-edisi-terhad-10-unit-khas-untuk-jepun/",
+      "title": "Ferrari J50 - edisi terhad 10 unit khas untuk Jepun",
+      "publisher": "paultan.org",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ferrari/98017/ferrari-j50-special-projects-supercar-marks-ferraris-50-years-in-japan",
+      "title": "Ferrari J50 Special Projects supercar marks Ferrari's 50 years in Japan",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/6712/Ferrari-J50.html",
+      "title": "Ferrari J50 specifications",
+      "publisher": "Ultimatecarpage.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
