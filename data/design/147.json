@@ -1,0 +1,63 @@
+{
+  "id": 147,
+  "name": "DeLorean DMC-12",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "body designer at Italdesign",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'The body design of the DeLorean was a product of Giorgetto Giugiaro of Italdesign'; infobox 'Giorgetto Giugiaro at Italdesign' (cites CNN Style). Same body as the 1982 US car."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: DMC contracted Italdesign in March 1975 to have Giugiaro design the car."
+  },
+  "design_note": "Giorgetto Giugiaro of Italdesign designed the body, drawing on his 1970 Porsche Tapiro concept; the brushed stainless-steel panels and gull-wing doors are its signature. Colin Chapman's Lotus re-engineered the chassis (an engineering role, not a design credit).",
+  "price": {
+    "new": {
+      "value": 29825,
+      "currency": "USD",
+      "year": 1982,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: MSRP rose to $29,825 for 1982 (from $25,000 in 1981 and to $34,000 in 1983); trim, option and destination basis not stated. Not confirmed by a second source."
+    },
+    "latest": {
+      "value": 51700,
+      "currency": "USD",
+      "date": "2021-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Open Roads, Feb 2021, lot 244: 1982 DMC-12 sold, just under 13,800 miles. The page does not say whether the figure includes the buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "title": "DMC DeLorean",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0221/lots/r0012-1982-delorean-dmc12",
+      "title": "1982 DeLorean DMC-12",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

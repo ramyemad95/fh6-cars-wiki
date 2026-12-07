@@ -4,34 +4,71 @@
   "designers": [
     {
       "name": "Pietro Camardella",
-      "role": "designed the body, under Aldo Brovarone's supervision at Pininfarina",
-      "confidence": "single_source",
+      "role": "body designer at Pininfarina",
+      "confidence": "verified",
       "sources": [
         0,
-        1
+        2
       ],
-      "note": "Wikipedia (F40 article, citing TopClassico, which could not be opened) and Wikipedia's Brovarone article ('with its designer Pietro Camardella'). Same-family sources, so single_source."
+      "note": "Wikipedia: body 'designed by Pietro Camardella under the supervision of Aldo Brovarone'; RM Sotheby's Monterey 2026: 'Pietro Camardella's coachwork design, executed under the direction of Leonardo Fioravanti'. The two sources agree on Camardella but name different supervisors."
     },
     {
       "name": "Aldo Brovarone",
-      "role": "supervised the body design (Pininfarina)",
-      "confidence": "single_source",
+      "role": "supervised body design (Pininfarina)",
+      "confidence": "conflicting",
       "sources": [
         0,
         1
       ],
-      "note": "Wikipedia: Camardella designed it 'under the supervision of' Brovarone. Brovarone page: he 'collaborated on the 1987 Ferrari F40'."
+      "note": "Wikipedia says Camardella worked 'under the supervision of' Brovarone; the Brovarone article says he 'collaborated on the 1987 Ferrari F40'. RM Sotheby's names Fioravanti as the director instead."
+    },
+    {
+      "name": "Leonardo Fioravanti",
+      "role": "directed body design (per RM Sotheby's)",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2026: design 'executed under the direction of Leonardo Fioravanti'; RM Miami 2026: bodywork 'credited to Leonardo Fioravanti'. Not supported by the Wikipedia F40 article, which names Brovarone."
     }
   ],
   "design_house": {
     "value": "Pininfarina",
-    "confidence": "single_source",
+    "confidence": "verified",
     "sources": [
-      0
+      0,
+      2,
+      3,
+      4
     ],
-    "note": "Wikipedia: 'an entirely new design by Pininfarina'."
+    "note": "Wikipedia, both RM Sotheby's lots and Ferrari ('Crafted by Pininfarina') agree."
   },
-  "design_note": "Wikipedia says the F40 body was designed by Pietro Camardella under the supervision of Aldo Brovarone at Pininfarina. Ferrari's own page and the TopClassico source could not be opened, so nothing here is manufacturer-confirmed.",
+  "design_note": "All sources agree the F40 body is Pininfarina's, with Pietro Camardella credited as designer. Sources differ on who directed him: Aldo Brovarone (Wikipedia) or Leonardo Fioravanti (RM Sotheby's). Ferrari's page credits the technical and stylistic design to engineer Nicola Materazzi, with the body crafted by Pininfarina.",
+  "price": {
+    "new": {
+      "value": 380000000,
+      "currency": "ITL",
+      "year": 1987,
+      "market": "Italy",
+      "confidence": "verified",
+      "sources": [
+        4
+      ],
+      "note": "Ferrari history page: 'its original list price was 380 million lire'. Manufacturer statement; the page gives no trim or tax detail. Wikipedia gives about US$400,000, not used because it is 'approximately'."
+    },
+    "latest": {
+      "value": 8365000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey Auction 2026, lot 317, 1991 car with about 320 miles, first owner Lee Iacocca; the lot page does not say whether the figure includes buyer's premium and gives no exact date. An earlier 2026 result: $5,230,000 at RM Miami 2026 (1992 car, 1,418 km)."
+    }
+  },
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
@@ -44,6 +81,24 @@
       "title": "Aldo Brovarone",
       "publisher": "Wikipedia",
       "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0049-1991-ferrari-f40/",
+      "title": "1991 Ferrari F40",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0071-1992-ferrari-f40/",
+      "title": "1992 Ferrari F40",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.ferrari.com/en-EN/history/moments/1987/enzos-dream",
+      "title": "Enzo's dream (1987)",
+      "publisher": "Ferrari (web.archive.org copy)",
+      "type": "manufacturer"
     }
   ],
   "researched_on": "2026-12-07"

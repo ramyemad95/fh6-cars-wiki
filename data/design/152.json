@@ -1,0 +1,67 @@
+{
+  "id": 152,
+  "name": "Dodge Challenger SRT Demon",
+  "designers": [
+    {
+      "name": "Michael Castiglione",
+      "role": "lead designer (2008 Challenger)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chicago Tribune, 8 Feb 2008: 'Lead designer for the Challenger at Chrysler's Carlsbad, Calif., Pacifica Studio is Michael Castiglione'. This credits the 2008 third-generation body; the Demon uses the widebody of the same generation."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The Demon is the 2018 drag-strip Challenger with wide-body fender flares. The Chicago Tribune credits Michael Castiglione as lead designer of the 2008 Challenger body it is built on; no source opened credits the Demon's own styling.",
+  "price": {
+    "new": {
+      "value": 84995,
+      "currency": "USD",
+      "year": 2018,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Starting MSRP including $1,700 gas guzzler tax, excluding $1,095 destination (Dodge release, 23 May 2017)."
+    },
+    "latest": {
+      "value": 99000,
+      "currency": "USD",
+      "date": "2025-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Mecum Kissimmee Jan 2025, lot W104, 2018 Demon, 5,300 miles, MoparInsiders 'sold price'; fees not stated. Low-mileage Demons in the same sale made $124,300 to $184,250."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chicagotribune.com/2008/02/08/modernizing-dodge-muscle-a-challenger/",
+      "title": "Modernizing Dodge muscle a challenger",
+      "publisher": "Chicago Tribune",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2018/https://media.stellantisnorthamerica.com/text.do?id=18303",
+      "title": "Dodge Announces Pricing for 2018 Dodge Challenger SRT Demon",
+      "publisher": "Stellantis North America media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://moparinsiders.com/?p=81590",
+      "title": "Dodge Challenger SRTs Shine at Mecum Kissimmee 2025",
+      "publisher": "MoparInsiders",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

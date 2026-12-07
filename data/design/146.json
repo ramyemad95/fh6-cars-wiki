@@ -1,0 +1,47 @@
+{
+  "id": 146,
+  "name": "DeBerti Jeep Wrangler Unlimited",
+  "designers": [
+    {
+      "name": "DeBerti Designs",
+      "role": "builder",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "DeBerti's blog lists it as the 'DeBerti Designs 2008 Jeep Wrangler Unlimited' and says 'The DeBerti's transformed this budget build Jeep into a rock crawler' on the TV show TwinTurbos. No individual is named in that page."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "Budget-built rock crawler by DeBerti Designs from the TV show TwinTurbos, with long-travel suspension and a 707 hp Hellcat engine according to the builder's blog. Base car designers not researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "TV-show one-off build; no list price exists."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation of this build found in the sources opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles",
+      "publisher": "DeBerti",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

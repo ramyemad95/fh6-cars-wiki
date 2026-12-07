@@ -1,0 +1,61 @@
+{
+  "id": 148,
+  "name": "De Tomaso Pantera GT5",
+  "designers": [
+    {
+      "name": "Tom Tjaarda",
+      "role": "designer at Ghia (original Pantera body)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'designed by the Italian design firm Carrozzeria Ghia's American-born designer Tom Tjaarda'; Ultimatecarpage's GT5 page: 'Designed by: Tom Tjaarda / Ghia'. Credits the Pantera body; the GT5's wide arches are not credited to anyone in the sources opened."
+    }
+  ],
+  "design_house": {
+    "value": "Ghia",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Carrozzeria Ghia per Wikipedia; Ultimatecarpage 'Tom Tjaarda / Ghia'."
+  },
+  "design_note": "The Pantera was styled at Ghia by Tom Tjaarda. The GT5 is the 1980s wide-body version with flared arches; Ultimatecarpage lists 242 built from 1980 to 1985. No source opened credits the GT5 arches to a named designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No new price for the GT5 found. Motor Sport (Nov 1985) quotes £38,250 for a test GT5-S and a range 'starting at £25,691', which is a different version and a 'from' price."
+    },
+    "latest": {
+      "value": 126500,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Ultimatecarpage lists a Pantera GT5 sold for EUR 126,500 at Gooding Christie's Retromobile 2026; the page opened does not confirm the sold car's model year (the game's car is a 1984) or whether the figure includes buyer's premium. Gooding's own result page could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/De_Tomaso_Pantera",
+      "title": "De Tomaso Pantera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/641/DeTomaso-Pantera-GT5.html",
+      "title": "De Tomaso Pantera GT5",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

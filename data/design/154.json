@@ -1,0 +1,66 @@
+{
+  "id": 154,
+  "name": "Dodge Charger SRT Hellcat",
+  "designers": [
+    {
+      "name": "Ralph Gilles",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the LD Charger lists 'Ralph Gilles (2002)' (cited to a Road & Track article that could not be checked). Credits the generation, not the 2015 facelift."
+    },
+    {
+      "name": "Freeman Thomas",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists 'Freeman Thomas (2002)'. Credits the generation, not the 2015 facelift."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "Wikipedia's infobox credits Ralph Gilles and Freeman Thomas for the LD-generation Charger, dating the credit to 2002. No source opened names who styled the 2015 refresh or the Hellcat specifics.",
+  "price": {
+    "new": {
+      "value": 64990,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Automotive Fleet (23 Oct 2014): pricing 'up to $64,990 for the SRT Hellcat'; the article does not say whether destination ($995) is included. Dodge's release was not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house or price-guide result page for this car could be opened in this session (Bring a Trailer, Barrett-Jackson, Hagerty and Gooding pages were blocked or empty; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(LD)",
+      "title": "Dodge Charger (LD)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.automotive-fleet.com/126098/2015-dodge-charger-starts-at-27-995",
+      "title": "2015 Dodge Charger Starts at $27,995",
+      "publisher": "Automotive Fleet",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

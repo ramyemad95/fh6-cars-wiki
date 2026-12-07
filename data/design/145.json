@@ -1,0 +1,54 @@
+{
+  "id": 145,
+  "name": "DeBerti Ford Mustang GT",
+  "designers": [
+    {
+      "name": "Brad DeBerti",
+      "role": "build designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ford Authority (2017): a SEMA build by 'Brad DeBerti and DeBerti Design', with 'a custom hood, designed by Brad DeBerti'; DeBerti's own blog calls it 'the first DeBerti designed vehicle' released into Forza. Base car designers not researched."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "Custom widebody build on a Mustang GT by DeBerti Design for Ford's SEMA 2017 display. Ford Authority lists a TS Designs wide-body kit, a custom hood designed by Brad DeBerti and a DeBerti billet grille. The blog calls the base a 2019 Mustang GT, Ford Authority a 2018.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off SEMA show build; no list price exists."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or valuation of this build found in the sources opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.deberti.com/blogs/blog-1/deberti-forza-vehicles",
+      "title": "DeBerti Forza Vehicles",
+      "publisher": "DeBerti",
+      "type": "other"
+    },
+    {
+      "url": "https://web.archive.org/web/20250808170527/https://fordauthority.com/2017/10/deberti-designs-sinister-looking-2018-mustang-gt-for-sema-2017/",
+      "title": "DeBerti Design's Sinister-Looking 2018 Mustang GT For SEMA 2017",
+      "publisher": "Ford Authority (archived)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

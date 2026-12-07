@@ -1,0 +1,41 @@
+{
+  "id": 151,
+  "name": "Dodge Durango SRT Hellcat",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "No individual body designer was found in the sources opened. Dodge's release says the 2021 Durango has updated aggressive exterior styling and that the Hellcat was built only for the 2021 model year.",
+  "price": {
+    "new": {
+      "value": 80995,
+      "currency": "USD",
+      "year": 2021,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Starting MSRP of the Durango SRT Hellcat, excluding destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house or price-guide result page for this car could be opened in this session (Bring a Trailer, Barrett-Jackson, Hagerty and Gooding pages were blocked or empty; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://prnewswire.com/news-releases/dodge-announces-pricing-for-new-2021-durango-lineup-including-the-710-horsepower-durango-srt-hellcat--the-most-powerful-suv-ever-301118723.html",
+      "title": "Dodge Announces Pricing for New 2021 Durango Lineup, Including the 710-horsepower Durango SRT Hellcat",
+      "publisher": "FCA via PR Newswire",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

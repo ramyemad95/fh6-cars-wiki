@@ -1,0 +1,67 @@
+{
+  "id": 150,
+  "name": "Dodge Challenger SRT Super Stock",
+  "designers": [
+    {
+      "name": "Michael Castiglione",
+      "role": "lead designer (2008 Challenger)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chicago Tribune, 8 Feb 2008: 'Lead designer for the Challenger at Chrysler's Carlsbad, Calif., Pacifica Studio is Michael Castiglione'. This credits the 2008 third-generation body; the Super Stock is the same 2008-generation widebody Challenger."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The Super Stock is the drag-strip Challenger on the standard widebody. The Chicago Tribune credits Michael Castiglione as lead designer of the 2008 Challenger body it descends from; no source opened credits the Super Stock itself.",
+  "price": {
+    "new": {
+      "value": 79595,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Dodge's release (titled 2020 Super Stock; the car reached customers as a 2021 model) gives starting MSRP $79,595 excluding destination."
+    },
+    "latest": {
+      "value": 88000,
+      "currency": "USD",
+      "date": "2025-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Mecum Kissimmee Jan 2025, lot F144, 2022 Super Stock, 687 miles, MoparInsiders 'sold price'; buyer's fees not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chicagotribune.com/2008/02/08/modernizing-dodge-muscle-a-challenger/",
+      "title": "Modernizing Dodge muscle a challenger",
+      "publisher": "Chicago Tribune",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://www.media.stellantisnorthamerica.com/text.do?id=21999",
+      "title": "2020 Dodge Challenger SRT Super Stock pricing release",
+      "publisher": "Stellantis media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://moparinsiders.com/?p=81590",
+      "title": "Dodge Challenger SRTs Shine at Mecum Kissimmee 2025",
+      "publisher": "MoparInsiders",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 196,
+  "name": "Ferrari F40 Competizione",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No source opened names a design house for the Competizione body; Wikipedia says the LM racing cars were prepared by Michelotto and the road F40 body is by Pininfarina."
+  },
+  "design_note": "No source opened credits an individual designer for the Competizione. Wikipedia credits the road F40 body to Pietro Camardella under Aldo Brovarone's supervision at Pininfarina, and says the LM cars were prepared by Michelotto of Padua; it describes the Competizione as a more powerful LM version, ten built to customer request. RM Sotheby's says the LM programme was entrusted to Giuliano Michelotto.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened gives a list price for the Competizione (customer cars built to order)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The RM Sotheby's Sealed press release (11 August 2022) for the one-off Nardo grey F40 Competizione (a road car converted in Holland and the UK, not a factory Competizione) gives no price or result, and no completed sale of a Michelotto Competizione was opened. The 1993 F40 LM sold for USD 11,005,000 at RM Monterey 2025 is a different model."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F40",
+      "title": "Ferrari F40",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/media-center/press-releases/breathtaking-one-off-nardo-grey-ferrari-f40-competizione-to-be-auctioned-through-sotheby-s-sealed-due-to-immense-interest/",
+      "title": "One-off Nardo Grey Ferrari F40 Competizione to be auctioned through Sotheby's Sealed",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0053-1993-ferrari-f40-lm-by-michelotto/",
+      "title": "1993 Ferrari F40 LM by Michelotto",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

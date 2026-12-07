@@ -1,0 +1,67 @@
+{
+  "id": 149,
+  "name": "Dodge Challenger SRT Demon 170",
+  "designers": [
+    {
+      "name": "Michael Castiglione",
+      "role": "lead designer (2008 Challenger)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chicago Tribune, 8 Feb 2008: 'Lead designer for the Challenger at Chrysler's Carlsbad, Calif., Pacifica Studio is Michael Castiglione'. This credits the 2008 third-generation body; it is the same body family as the Demon 170, whose later facelift is not separately credited in the sources."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The Demon 170 is the final 2023 Last Call Challenger on the 2008-generation body, whose lead designer the Chicago Tribune names as Michael Castiglione. No source opened credits the Demon 170's own styling changes.",
+  "price": {
+    "new": {
+      "value": 96666,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Dodge MSRP excluding destination and fees; customer orders certified sold at MSRP got priority scheduling."
+    },
+    "latest": {
+      "value": 187000,
+      "currency": "USD",
+      "date": "2025-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Mecum Kissimmee Jan 2025, lot S173, 2023 Demon 170, 19 miles, reported by MoparInsiders as 'sold price'; whether buyer's fees are included is not stated. Same sale listed other Demon 170s at $143,000 to $209,000."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chicagotribune.com/2008/02/08/modernizing-dodge-muscle-a-challenger/",
+      "title": "Modernizing Dodge muscle a challenger",
+      "publisher": "Chicago Tribune",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.media.stellantisnorthamerica.com/text.do?id=24764",
+      "title": "2023 Dodge Challenger SRT Demon 170 release",
+      "publisher": "Stellantis North America media site (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://moparinsiders.com/?p=81590",
+      "title": "Dodge Challenger SRTs Shine at Mecum Kissimmee 2025",
+      "publisher": "MoparInsiders",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

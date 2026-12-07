@@ -1,0 +1,74 @@
+{
+  "id": 153,
+  "name": "Dodge Viper ACR",
+  "designers": [
+    {
+      "name": "Scott Krugger",
+      "role": "exterior design lead (fifth-gen Viper)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MoparInsiders (2025): 'leading the exterior design of the fifth-generation Dodge Viper'. Wikipedia's infobox for the VX I also lists 'Scott Krugger (2010)' without a citation. Covers the 2013-2017 body the ACR uses."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The final-generation Viper's exterior was led by Scott Krugger according to MoparInsiders. The ACR is the track-focused 2016 version with the Extreme Aero Package; no source opened credits its aero parts to a named designer.",
+  "price": {
+    "new": {
+      "value": 122490,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car and Driver spec box: base price $122,490, 'MSRP' (probably includes the $1,095 destination, not stated). MotorTrend: $117,895 'not including gas-guzzler tax and destination'. Wikipedia gives $121,395 (not opened as a source here)."
+    },
+    "latest": {
+      "value": 220000,
+      "currency": "USD",
+      "date": "2021",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Auburn Fall 2021, lot 6138: a 2017 Viper SRT ACR (same generation and trim, one model year later), under 4,450 miles, sold. The page does not say whether the figure includes buyer's premium. Later sales exist but no auction-house page for them could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://moparinsiders.com/scott-krugger-named-head-of-north-america-design-at-stellantis/",
+      "title": "Scott Krugger Named Head Of North America Design At Stellantis",
+      "publisher": "MoparInsiders",
+      "type": "press"
+    },
+    {
+      "url": "https://www.caranddriver.com/reviews/a15105289/2016-dodge-viper-acr-first-drive-review",
+      "title": "2016 Dodge Viper ACR First Drive",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motortrend.com/reviews/2016-dodge-viper-acr-review/",
+      "title": "2016 Dodge Viper ACR Review",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af21/lots/r0210-2017-dodge-viper-srt-acr/",
+      "title": "2017 Dodge Viper SRT ACR",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

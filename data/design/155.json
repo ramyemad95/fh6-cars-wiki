@@ -1,0 +1,57 @@
+{
+  "id": 155,
+  "name": "Dodge Challenger SRT Hellcat",
+  "designers": [
+    {
+      "name": "Michael Castiglione",
+      "role": "lead designer (2008 Challenger)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chicago Tribune, 8 Feb 2008: 'Lead designer for the Challenger at Chrysler's Carlsbad, Calif., Pacifica Studio is Michael Castiglione'. This credits the 2008 third-generation body; the 2015 facelift and Hellcat changes are not credited in the sources opened."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The first Hellcat Challenger uses the 2008-generation body, whose lead designer the Chicago Tribune names as Michael Castiglione. No source opened credits the 2015 refresh.",
+  "price": {
+    "new": {
+      "value": 59995,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "WardsAuto spec box: 'Base price $59,995 plus $995 destination charge'. Dodge's own pricing release could not be opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house or price-guide result page for this car could be opened in this session (Bring a Trailer, Barrett-Jackson, Hagerty and Gooding pages were blocked or empty; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chicagotribune.com/2008/02/08/modernizing-dodge-muscle-a-challenger/",
+      "title": "Modernizing Dodge muscle a challenger",
+      "publisher": "Chicago Tribune",
+      "type": "press"
+    },
+    {
+      "url": "https://www.wardsauto.com/news/archive-wards-dodge-challenger-srt-hellcat-heck-of-a-car/785272/",
+      "title": "Wards: Dodge Challenger SRT Hellcat, Heck of a Car",
+      "publisher": "WardsAuto",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

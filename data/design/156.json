@@ -1,0 +1,56 @@
+{
+  "id": 156,
+  "name": "Dodge Viper SRT-10 ACR",
+  "designers": [
+    {
+      "name": "Osamu Shikado",
+      "role": "lead on final exterior design (2003 Viper SRT10)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Chrysler 2002 release: 'Osamu Shikado had the lead on the final exterior design, while Ralph Gilles lead the interior design efforts.' Covers the 2003 car whose body the 2008 ACR continues; who styled the 2008 revisions is not stated."
+    },
+    {
+      "name": "Ralph Gilles",
+      "role": "interior design lead (2003 Viper SRT10)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Same Chrysler 2002 release."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources found."
+  },
+  "design_note": "The 2003 Viper SRT10 body was developed at Chrysler Group Design Studios under Trevor Creed, senior vice president of design. The ACR is the track-focused version of the 2008 update; no source opened credits its aero parts to a named designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No new price for the 2008 SRT-10 ACR found in a source opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house or price-guide result page for this car could be opened in this session (Bring a Trailer, Barrett-Jackson, Hagerty and Gooding pages were blocked or empty; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.stellantisnorthamerica.com/print.do?id=573",
+      "title": "2003 Dodge Viper SRT10 design release (18 Aug 2002)",
+      "publisher": "Chrysler Group / Stellantis media site",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
