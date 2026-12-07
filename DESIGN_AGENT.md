@@ -29,6 +29,7 @@ Accuracy beats coverage: a null or empty list with a note is correct; a guessed 
    versions were priced differently, leave null and quote the figures in `note`.
    BMW Group Classic pages (bmwgroup-classic.com) carry an AI-generated notice: usable, but never enough for `verified`.
    Race/drift cars: a driver, owner or engine builder is not the car's designer; mention them in `design_note`.
+   `currency` is an ISO 4217 code: DEM for Deutsche Mark, ITL lire, FRF francs (never "DM").
    Charity auctions are not prices. A person merely quoted or interviewed about a car's design is not its designer
    unless the source credits them; mention them in `design_note` instead.
    Designer credits that Wikipedia tags "citation needed" or "unreliable source" are not used (mention them in `design_note`). "From", "more than", "about" and ranges are not prices: leave null.

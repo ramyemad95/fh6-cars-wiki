@@ -1,0 +1,95 @@
+{
+  "id": 559,
+  "name": "Porsche 911 GT2",
+  "designers": [
+    {
+      "name": "Tony Hatter",
+      "role": "993 exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: responsible as a designer for the 993; Wikipedia: the 993 exterior was penned by Hatter. Base 993 body, not the GT2 add-ons specifically."
+    },
+    {
+      "name": "Harm Lagaaij",
+      "role": "head designer",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Porsche: as head designer from 1989 he designed, among others, the last air-cooled 911 (the 993)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The GT2 is a wider, homologation version of the 993, whose exterior Tony Hatter drew while Harm Lagaaij headed Porsche design.",
+  "price": {
+    "new": {
+      "value": 268000,
+      "currency": "DEM",
+      "year": 1995,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "German Wikipedia (citing Bongers): base price for model year 1995."
+    },
+    "latest": {
+      "value": 1848000,
+      "currency": "GBP",
+      "date": "2016",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "RM Sotheby's London 2016, 1995 road-going 993 GT2, 12,730 km, shown as sold. A 2024 Broad Arrow sale (USD 1,242,500, PCA) is not used: the page does not say if that car is road or race spec."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/Contemporary-witness---Tony-Hatter.html",
+      "title": "Contemporary witness - Tony Hatter",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_993",
+      "title": "Porsche 993",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/christophorus/porsche-924-944-968-928-transaxle-era-history-museum-exhibition-12537.html",
+      "title": "Transaxle era: When Porsche redefined itself",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Porsche_911_GT2",
+      "title": "Porsche 911 GT2 (de)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.pca.org/news/driving-real-porsche-993-gt2-monterey-2024-pca-spotlight",
+      "title": "Driving a REAL Porsche GT2! PCA Spotlight",
+      "publisher": "Porsche Club of America",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf16/lots/r187-1995-porsche-911-gt2/",
+      "title": "1995 Porsche 911 GT2, London 2016, Lot 132",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

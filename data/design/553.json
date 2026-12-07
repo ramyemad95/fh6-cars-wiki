@@ -1,0 +1,90 @@
+{
+  "id": 553,
+  "name": "Porsche 918 Spyder",
+  "designers": [
+    {
+      "name": "Michael Mauer",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Porsche Newsroom: joined Porsche in 2004 as Chief Designer, where he developed models including the 918 Spyder."
+    },
+    {
+      "name": "Hakan Saracoğlu",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car News China: helped design the exteriors of models including the 918 Spyder. Wikipedia cites this article."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "Porsche's chief designer was Michael Mauer; Hakan Saracoğlu is reported to have helped design the exterior.",
+  "price": {
+    "new": {
+      "value": 845000,
+      "currency": "USD",
+      "year": 2011,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "US base MSRP announced in 2011 for the standard car, excluding destination and handling; without the Weissach package."
+    },
+    "latest": {
+      "value": 2700000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's Monterey 2025, car no. 587, under 400 miles, shown as sold on the lot page. A standard car; Weissach-package cars have sold for more."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/company/porsche-michael-mauer-chief-designer-13372.html",
+      "title": "Interview with Michael Mauer",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carnewschina.com/2013/02/26/from-porsche-to-chery-top-designer-hakan-saracoglu-makes-a-move/",
+      "title": "From Porsche to Chery; top designer Hakan Saracoglu makes a Move",
+      "publisher": "Car News China",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_918_Spyder",
+      "title": "Porsche 918 Spyder",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/porsches-plug-in-hybrid-918-spyder-goes-from-dream-to-reality-118349734.html",
+      "title": "Porsche's Plug-In Hybrid 918 Spyder Goes from Dream to Reality",
+      "publisher": "Porsche Cars North America (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0145-2015-porsche-918-spyder/",
+      "title": "2015 Porsche 918 Spyder, Monterey 2025, Lot 259",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

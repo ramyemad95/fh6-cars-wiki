@@ -1,0 +1,67 @@
+{
+  "id": 554,
+  "name": "Porsche 911 GT3 RS 4.0",
+  "designers": [
+    {
+      "name": "Grant Larson",
+      "role": "designer (997 body)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Larson's final design for the 997 generation was approved; the GT3 RS 4.0 is a 997. Not a credit for the RS aero parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The GT3 RS 4.0 uses the 997-generation 911 body; no individual is credited for its RS-specific parts in the sources found.",
+  "price": {
+    "new": {
+      "value": 185000,
+      "currency": "USD",
+      "year": 2011,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "US starting MSRP, excluding destination."
+    },
+    "latest": {
+      "value": 651875,
+      "currency": "GBP",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Woodcote Park 2026, car 254 of 600, UK registered, shown as sold."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(997)",
+      "title": "Porsche 911 (997)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://prnewswire.com/news-releases/porsche-911-gt3-rs-40-biggest-911-engine-ever-offered-120846624.html",
+      "title": "Porsche 911 GT3 RS 4.0: Biggest 911 Engine Ever Offered",
+      "publisher": "Porsche Cars North America (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/wp26/lots/r0017-2011-porsche-911-gt3-rs-40",
+      "title": "2011 Porsche 911 GT3 RS 4.0, Woodcote Park 2026, Lot 127",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,69 @@
+{
+  "id": 555,
+  "name": "Porsche Cayman GT3 WTAC",
+  "designers": [
+    {
+      "name": "Takayuki Mizumoto",
+      "role": "builder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "M's Machine Works owner who built the time-attack car from a 987 Cayman S; he also makes its parts."
+    },
+    {
+      "name": "Pinky Lai",
+      "role": "base car designer (987 Cayman)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox: Pinky Lai (Cayman; 2002). Credit for the stock body only."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Private build by M's Machine Works; not a design house."
+  },
+  "design_note": "A one-off time-attack build by Takayuki Mizumoto of M's Machine Works, with a 997 GT3 front end and a 997 Cup engine.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off private build; no build price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.topgear.com/car-news/weird/most-extreme-porsche-cayman-world",
+      "title": "Is this the most extreme Porsche Cayman in the world?",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2019/09/meet-maddest-cayman-world/",
+      "title": "Meet The Maddest Cayman In The World",
+      "publisher": "Speedhunters (archive mirror)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Boxster_and_Cayman_(987)",
+      "title": "Porsche Boxster and Cayman (987)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

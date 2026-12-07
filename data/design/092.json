@@ -31,7 +31,7 @@
   "price": {
     "new": {
       "value": 59800,
-      "currency": "DM",
+      "currency": "DEM",
       "year": "production period 1986-1990 (page gives no year for the price)",
       "market": "Germany",
       "confidence": "single_source",

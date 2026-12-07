@@ -1,0 +1,82 @@
+{
+  "id": 556,
+  "name": "Porsche 911 GT3",
+  "designers": [
+    {
+      "name": "Tony Hatter",
+      "role": "designer (996 II GT3)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: Hatter was responsible as a designer for cars including the 996 II GT3."
+    },
+    {
+      "name": "Pinky Lai",
+      "role": "996 body designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: the 996 was developed by Pinky Lai under design chief Harm Lagaay (original 996 body)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The 996 body was developed by Pinky Lai under design chief Harm Lagaay; Porsche credits Tony Hatter as a designer of the facelifted GT3.",
+  "price": {
+    "new": {
+      "value": 101965,
+      "currency": "USD",
+      "year": 2004,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MotorWeek: base sticker including freight and gas guzzler tax, before options."
+    },
+    "latest": {
+      "value": 159500,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Magnus Walker collection sale; Walker's own car, so provenance may affect the price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/Contemporary-witness---Tony-Hatter.html",
+      "title": "Contemporary witness - Tony Hatter",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(996)",
+      "title": "Porsche 911 (996)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2004_porsche_911_gt3_program_2307/",
+      "title": "2004 Porsche 911 GT3 road test",
+      "publisher": "MotorWeek",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mw26/lots/r0016-2004-porsche-911-gt3/",
+      "title": "2004 Porsche 911 GT3, Magnus Walker: The Outlaw Collection, Lot 102",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

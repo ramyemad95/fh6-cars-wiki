@@ -71,6 +71,7 @@ def check_design(path, r):
                 continue
             if not isinstance(f['value'], (int, float)): errs.append(f'price.{k}: value must be a number')
             if not f.get('currency'): errs.append(f'price.{k}: currency missing')
+            elif not (len(f['currency']) == 3 and f['currency'].isupper()): errs.append(f"price.{k}: currency must be an ISO 4217 code (e.g. DEM, not DM)")
             for x in extra:
                 if not f.get(x): errs.append(f'price.{k}: {x} missing')
             if k == 'latest' and f.get('kind') not in ('auction sale', 'price guide', 'current list price'):

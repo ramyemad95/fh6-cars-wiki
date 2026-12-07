@@ -1,0 +1,74 @@
+{
+  "id": 560,
+  "name": "Porsche 911 Turbo S Leichtbau",
+  "designers": [
+    {
+      "name": "Benjamin Dimson",
+      "role": "964 designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the 964 was designed by Benjamin Dimson through January 1986. Covers the base 964 body, not the lightweight parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "A lightweight version of the 964 Turbo, developed by Porsche's Exclusive department.",
+  "price": {
+    "new": {
+      "value": 295000,
+      "currency": "DEM",
+      "year": 1991,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "German Wikipedia's list price for the Turbo S lightweight column, dated 1991 there (cars were built in 1992)."
+    },
+    "latest": {
+      "value": 2480000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "RM Sotheby's Arizona 2026; an unusually low-mileage, specially ordered car. Other examples have sold for much less (USD 962,000, RM Arizona 2023)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(964)",
+      "title": "Porsche 911 (964)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Porsche_964",
+      "title": "Porsche 964 (de)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az26/lots/r0041-1993-porsche-911-turbo-s-lightweight/",
+      "title": "1993 Porsche 911 Turbo S Lightweight, Arizona 2026, Lot 149",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az23/lots/r0082-1993-porsche-turbo-s-lightweight/",
+      "title": "1993 Porsche Turbo S 'Lightweight', Arizona 2023, Lot 154",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

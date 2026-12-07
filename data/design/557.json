@@ -1,0 +1,97 @@
+{
+  "id": 557,
+  "name": "Porsche Carrera GT",
+  "designers": [
+    {
+      "name": "Tony Hatter",
+      "role": "designer (production Carrera GT)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche lists the production Carrera GT among the cars Hatter was responsible for as a designer."
+    },
+    {
+      "name": "Harm Lagaay",
+      "role": "designer (production, per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: Harm Lagaay (production). He headed Porsche design then."
+    },
+    {
+      "name": "Jason Hill",
+      "role": "designer (concept, per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox: Jason Hill (concept), the 2000 show car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The production car grew out of a 2000 show concept; the sources credit different people for the concept and the production design.",
+  "price": {
+    "new": {
+      "value": 452690,
+      "currency": "EUR",
+      "year": 2004,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "German list price per German Wikipedia. A conceptcarz US base price of USD 440,000 is shown there only as approximate."
+    },
+    "latest": {
+      "value": 2625000,
+      "currency": "EUR",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Artcurial Paris, 2006 car with about 7,300 km, as reported by Old Cars Weekly; premium inclusion not stated there."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/press-kits/50-years-porsche-turbo/Contemporary-witness---Tony-Hatter.html",
+      "title": "Contemporary witness - Tony Hatter",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "title": "Porsche Carrera GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/s7741/porsche-carrera-gt.aspx",
+      "title": "2004 Porsche Carrera GT",
+      "publisher": "conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://www.oldcarsweekly.com/artcurial-motorcars-automobiles-sur-les-champs-auction-2026-results",
+      "title": "Artcurial Motorcars sale hammers home nearly $10 million in sales",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Porsche_Carrera_GT",
+      "title": "Porsche Carrera GT (de)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

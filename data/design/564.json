@@ -1,0 +1,69 @@
+{
+  "id": 564,
+  "name": "Porsche 944 Turbo",
+  "designers": [
+    {
+      "name": "Harm Lagaay",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia 944 infobox: Harm Lagaay (Porsche AG). The 944 body derives from the 924, which Porsche says Lagaaij designed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "Porsche credits Harm Lagaaij with the winning exterior design of the 924, the car the 944 line grew from.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The only US base price found ($47,625) is marked approximate by its database, so it is not recorded."
+    },
+    "latest": {
+      "value": 27000,
+      "currency": "USD",
+      "date": "2022-02",
+      "kind": "price guide",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Sports Car Market valuation shown on its February 2022 profile; condition grade not stated. No newer openable auction result found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_944",
+      "title": "Porsche 944",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/christophorus/porsche-924-944-968-928-transaxle-era-history-museum-exhibition-12537.html",
+      "title": "Transaxle era: When Porsche redefined itself",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.conceptcarz.com/s764/porsche-944-turbo.aspx",
+      "title": "1989 Porsche 944 Turbo",
+      "publisher": "conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/profile/1989-porsche-944-turbo",
+      "title": "1989 Porsche 944 Turbo",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

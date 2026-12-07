@@ -1,0 +1,81 @@
+{
+  "id": 561,
+  "name": "Porsche 968 Turbo S",
+  "designers": [
+    {
+      "name": "Harm Lagaaij",
+      "role": "968 designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: Lagaaij designed the 968. Covers the base 968 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "A turbocharged road version of the 968 from Porsche's motorsport department; Jürgen Barth and Gerd Schmid were responsible for its development.",
+  "price": {
+    "new": {
+      "value": 175000,
+      "currency": "DEM",
+      "year": 1993,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Road version including 15 percent VAT."
+    },
+    "latest": {
+      "value": 792000,
+      "currency": "USD",
+      "date": "2021-05",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Gooding Geared Online, chassis ...890064. A second car failed to sell in 2026."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/christophorus/porsche-924-944-968-928-transaxle-era-history-museum-exhibition-12537.html",
+      "title": "Transaxle era: When Porsche redefined itself",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_968",
+      "title": "Porsche 968",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/porsche-968-turbo-s-305-ps-280-km-h-promi-vorbesitz/",
+      "title": "Porsche 968 Turbo S (auto motor und sport)",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/auction/251/2021-Gooding-and-Co.-Geared-Online---May-2021.html",
+      "title": "2021 Gooding & Co. Geared Online, May 2021",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/profile/1993-porsche-968-turbo-rs",
+      "title": "1993 Porsche 968 Turbo RS",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

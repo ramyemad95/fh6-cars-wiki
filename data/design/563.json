@@ -1,0 +1,62 @@
+{
+  "id": 563,
+  "name": "Porsche #65 Rothsport Racing 911 \"Desert Flyer\"",
+  "designers": [
+    {
+      "name": "Jeff Gamroth",
+      "role": "builder (Rothsport Racing)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jalopnik: Gamroth, build boss of Rothsport Racing, and his team built two 911s for the 2017 Mexican 1000; the article does not name the Desert Flyer."
+    },
+    {
+      "name": "Benjamin Dimson",
+      "role": "base car designer (964)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: the 964 was designed by Benjamin Dimson through January 1986."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by Rothsport Racing, a Porsche preparer; not a design house."
+  },
+  "design_note": "Rothsport Racing of Oregon prepared 964-generation 911s for the 2017 NORRA Mexican 1000, keeping the original outer sheet metal.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Custom off-road race build; no build price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.jalopnik.com/how-two-old-porsche-911s-survived-1-000-miles-of-truck-1795212255/",
+      "title": "How Two Old Porsche 911s Survived 1,000 Miles Of Truck-Killing Off-Roading",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(964)",
+      "title": "Porsche 911 (964)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

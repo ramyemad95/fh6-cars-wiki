@@ -1,0 +1,100 @@
+{
+  "id": 562,
+  "name": "Porsche 928 GTS",
+  "designers": [
+    {
+      "name": "Wolfgang Möbius",
+      "role": "original 928 designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: the original sketches of the 928 came from Möbius. Wikipedia: body styled by Möbius."
+    },
+    {
+      "name": "Anatole Lapine",
+      "role": "chief designer (928)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche: Lapine was in charge of the 928; Wikipedia: Möbius styled it under his guidance."
+    },
+    {
+      "name": "Harm Lagaaij",
+      "role": "928 GTS designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche: returning as head designer in 1989, he designed the 928 GTS."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The 928 body was styled under Anatole Lapine in the 1970s; the final GTS version was designed after Harm Lagaaij returned in 1989.",
+  "price": {
+    "new": {
+      "value": 80920,
+      "currency": "USD",
+      "year": 1993,
+      "market": "US",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "928 Owners Club gives base MSRP of USD 80,920 for 1993; conceptcarz gives USD 82,260."
+    },
+    "latest": {
+      "value": 126500,
+      "currency": "EUR",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's Paris 2025, a European-delivered car (not US specification)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/christophorus/porsche-924-944-968-928-transaxle-era-history-museum-exhibition-12537.html",
+      "title": "Transaxle era: When Porsche redefined itself",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_928",
+      "title": "Porsche 928",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.928oc.org/the-porsche-928/model-info/93-95-gts-info",
+      "title": "93-95 GTS info",
+      "publisher": "928 Owners Club",
+      "type": "other"
+    },
+    {
+      "url": "https://www.conceptcarz.com/vehicle/series.aspx?modelID=976",
+      "title": "Porsche 928 model information",
+      "publisher": "conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa25/lots/b0049-1993-porsche-928-gts/",
+      "title": "1993 Porsche 928 GTS, Paris 2025, Lot 130",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

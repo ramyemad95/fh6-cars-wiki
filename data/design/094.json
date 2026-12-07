@@ -25,7 +25,7 @@
   "price": {
     "new": {
       "value": 100000,
-      "currency": "DM",
+      "currency": "DEM",
       "year": 1978,
       "market": "Germany",
       "confidence": "verified",

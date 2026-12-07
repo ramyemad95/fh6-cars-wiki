@@ -35,7 +35,7 @@
   "price": {
     "new": {
       "value": 2860,
-      "currency": "DM",
+      "currency": "DEM",
       "year": "production period 1956-1962 (page gives no year for the price)",
       "market": "Germany",
       "confidence": "single_source",
