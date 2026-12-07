@@ -1,0 +1,56 @@
+{
+  "id": 130,
+  "name": "Chevrolet Corvette",
+  "designers": [
+    {
+      "name": "Harley Earl",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the C1 lists Harley Earl; text calls him head of GM's Styling Section and says the team was 'headed by Earl'."
+    },
+    {
+      "name": "Bob Cadaret",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists 'Bob Cadaret (1956)'; no role given beyond that, so he may relate to the 1956 restyle only."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia credits Harley Earl, head of GM's Styling Section, with leading the Corvette design team; Bob Cadaret is listed in the infobox for 1956.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia lists a 1960 base price of $3,872 for the Corvette, but that is not stated for the 290 hp fuel-injected version modelled in the game, so left null."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The only 1960 sold results opened or seen were 250 hp / 270 hp / carburettor cars (the RM Amelia 2013 car I opened was 270 hp dual-carb), not the 290 hp fuel-injected version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)",
+      "title": "Chevrolet Corvette (C1)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

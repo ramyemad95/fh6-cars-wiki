@@ -1,0 +1,66 @@
+{
+  "id": 128,
+  "name": "Chevrolet Corvette Stingray 427",
+  "designers": [
+    {
+      "name": "Pete Brock",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the C2 lists Pete Brock as designer; text: 'Pete Brock was also instrumental'."
+    },
+    {
+      "name": "Larry Shinoda",
+      "role": "styling lead",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Styling was led by Larry Shinoda'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia says styling of the C2 Sting Ray was led by Larry Shinoda with Pete Brock also instrumental; its infobox lists Brock as designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives a 1967 base price of $4,240.75 for the base Sting Ray but no price for the 427/435 version, so left null."
+    },
+    "latest": {
+      "value": 168000,
+      "currency": "USD",
+      "date": "2023",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Arizona 2023, Lot 107, 1967 Sting Ray 427/435 coupe, four-speed, restored; listed 'Sold'. Exact date and buyer's-premium inclusion not stated on the page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C2)",
+      "title": "Chevrolet Corvette (C2)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az23/lots/r0059-1967-chevrolet-corvette-sting-ray-427435-coupe/",
+      "title": "1967 Chevrolet Corvette Sting Ray 427/435 Coupe",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

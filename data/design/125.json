@@ -1,0 +1,47 @@
+{
+  "id": 125,
+  "name": "Chevrolet Chevelle Super Sport 454",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia's Chevelle article has no designer in its infobox and the 1970 section names none; John Z. DeLorean is mentioned only as general manager during the design of a later generation.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives no price for the 1970 SS 454; no period source opened."
+    },
+    "latest": {
+      "value": 43000,
+      "currency": "USD",
+      "date": "2014",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Fort Lauderdale 2014, Lot 203, 1970 SS 454 with LS6 454 450 hp and four-speed; listed 'Sold'. Body style, mileage and buyer's-premium inclusion not stated on the page. Several other LS6 lots were Not Sold; no newer sold LS6 coupe found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Chevelle",
+      "title": "Chevrolet Chevelle",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl14/lots/r0062-1970-chevrolet-chevelle-ss-454-ls6/",
+      "title": "1970 Chevrolet Chevelle SS 454 LS6",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

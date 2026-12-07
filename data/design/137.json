@@ -1,0 +1,62 @@
+{
+  "id": 137,
+  "name": "Datsun 240Z #5 Rallye",
+  "designers": [
+    {
+      "name": "Yoshihiko Matsuo",
+      "role": "design team lead (S30 Fairlady Z / 240Z)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Wikipedia: designed by a team led by Yoshihiko Matsuo, head of Nissan's Sports Car Styling Studio; Japanese Nostalgic Car: he 'led the Nissan design team that penned the S30 Fairlady Z, known as the Datsun 240Z'. Credit is for the production body that the works rally car is based on."
+    }
+  ],
+  "design_house": {
+    "value": "Nissan in-house (Sports Car Styling Studio)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia names Matsuo as head of Nissan's Sports Car Styling Studio."
+  },
+  "design_note": "The Nissan Heritage page describes the car as the 240Z that finished third in the 1972 Rallye Monte-Carlo with Aaltonen and Todt; it names no designer of the rally car itself. Its body is the production S30 design led by Yoshihiko Matsuo.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works rally car, not sold new to the public."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this works car found in sources opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_240z_061.html",
+      "title": "Datsun 240Z No.061 (Rallye Monte-Carlo 1972)",
+      "publisher": "Nissan Heritage Collection",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Datsun_240Z",
+      "title": "Nissan S30 (Datsun 240Z)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://japanesenostalgiccar.com/rip-yoshihiko-matsuo-nissan-fairladyz-240z-designer-1934-2020/",
+      "title": "RIP Yoshihiko Matsuo, Nissan Fairlady Z and Datsun 240Z designer, 1933-2020",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

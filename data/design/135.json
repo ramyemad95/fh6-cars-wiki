@@ -1,0 +1,64 @@
+{
+  "id": 135,
+  "name": "Citroën 2CV",
+  "designers": [
+    {
+      "name": "Flaminio Bertoni",
+      "role": "stylist (body restyling)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Silodrome calls him 'Italian stylist Flaminio Bertoni' on the TPV design team; Wikipedia says the post-war steel body was a restyling by Flaminio Bertoni and lists him in the infobox designer field. Covers the 2CV body generally, not a specific 1970 change."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Citroën"
+  },
+  "design_note": "Wikipedia says Pierre Boulanger put engineer Andre Lefevre in charge of the TPV project and that Walter Becchia designed the air-cooled engine; Silodrome gives the same split (Lefebvre chief engineer, Bertoni stylist, Becchia engine). The car was launched in 1948 and the 1970 car keeps that body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1970 list price found in the sources opened (Goodwood buyers guide and the Autocar 1975 test on citroenet gave no usable new price for this version)."
+    },
+    "latest": {
+      "value": 18400,
+      "currency": "EUR",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Paris 2025, lot 172: a restored 1960 2CV with the early 425 cc AZ engine, so a different year and engine from the game's 1970 602 cc car. Page shows 'Sold' price; does not state if it includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV",
+      "title": "Citroën 2CV",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://silodrome.com/citroen-2cv-history/",
+      "title": "A Brief History of the Citroën 2CV",
+      "publisher": "Silodrome",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa25/lots/b0019-1960-citroen-2cv/",
+      "title": "1960 Citroën 2CV (Paris 2025, lot 172)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

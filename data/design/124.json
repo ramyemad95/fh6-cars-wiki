@@ -1,0 +1,55 @@
+{
+  "id": 124,
+  "name": "Chevrolet Camaro Z28",
+  "designers": [
+    {
+      "name": "Henry Haga",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the second-generation Camaro (1970-1981) lists Henry Haga under 'Designer'; the text names no one else."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia credits Henry Haga as designer of the second-generation Camaro in its infobox.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives only the Z/28 Special Performance Package price (US$572.95), not a car price; no other source opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "An RM Sotheby's sale ($45,650) was found, but the lot page says only '350 V-8', not that it is the LT-1 the game models, so it is not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation)",
+      "title": "Chevrolet Camaro (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af18/lots/r0123-1970-chevrolet-camaro-z28-coupe/",
+      "title": "1970 Chevrolet Camaro Z28 Coupe",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

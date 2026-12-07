@@ -1,0 +1,37 @@
+{
+  "id": 138,
+  "name": "Datsun #46 V-Sport 1600 WTAC",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house named; HPA does not say who built the car"
+  },
+  "design_note": "HPA describes it as an Open Class 1971 Datsun 1600 (510) time-attack car with an SR20, owned and driven by John Healey of V-Sport Australia. It names no builder or designer, and no designer of the original 510 body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off time-attack build; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hpacademy.com/blog/is-this-the-fastest-brick-youve-ever-seen/",
+      "title": "Is this the fastest brick you've ever seen?",
+      "publisher": "High Performance Academy",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

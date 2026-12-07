@@ -1,0 +1,57 @@
+{
+  "id": 126,
+  "name": "Chevrolet Camaro Super Sport Coupe",
+  "designers": [
+    {
+      "name": "Henry Haga",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the first-generation Camaro lists Henry Haga under 'Designer'. Article text says the 1967 styling was done by the team that had designed the 1965 Corvair."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia's infobox credits Henry Haga; its text says the 1967 styling came from the team behind the 1965 second-generation Corvair. The 1969 car is the same generation.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives no 1969 base or SS 396 price (only RS option $131.65); no other source opened."
+    },
+    "latest": {
+      "value": 42350,
+      "currency": "USD",
+      "date": "2011",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Fort Lauderdale 2011, Lot 469, 1969 Camaro SS 396 L78; listed 'Sold'. Page gives no body style, mileage or buyer's-premium statement. Newer sales of other 1969 SS cars did not name the L78 engine."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(first_generation)",
+      "title": "Chevrolet Camaro (first generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl11/lots/r126-1969-chevrolet-camaro-ss-396-l78/",
+      "title": "1969 Chevrolet Camaro SS 396 L78",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

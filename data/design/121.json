@@ -1,0 +1,47 @@
+{
+  "id": 121,
+  "name": "Chevrolet K-10 Custom",
+  "designers": [
+    {
+      "name": "Bill Mitchell",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the second-generation Chevrolet C/K (1967-1972) lists Bill Mitchell under 'Designer'; the article text gives no further role."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia credits Bill Mitchell as designer of the second-generation C/K (1967-1972) in its infobox only; no role detail is given. In 1971 the base trim was renamed Custom.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No original 1972 K10 Custom list price found in a source opened (Wikipedia article has no prices; a search snippet cited an unrelated trim and was not opened)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auction pages (Hagerty Marketplace) returned 403 and classic.com aggregator figures are not accepted; no opened auction result for a 1972 K10 Custom."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation)",
+      "title": "Chevrolet C/K (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

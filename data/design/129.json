@@ -1,0 +1,57 @@
+{
+  "id": 129,
+  "name": "Chevrolet Impala Super Sport 409",
+  "designers": [
+    {
+      "name": "Bill Mitchell",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the 1961-1964 third-generation Impala lists Bill Mitchell under 'Designer'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia's infobox credits Bill Mitchell for the 1961-1964 Impala generation; no further role detail.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives no price for the 1964 Impala SS 409; no period source opened."
+    },
+    "latest": {
+      "value": 35100,
+      "currency": "USD",
+      "date": "2011-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bonhams, Wallace 'Wally' Lewis Collection, 11 June 2011, 1964 Impala SS coupe, 409/425 hp dual-quad, four-speed, 20,381 miles; 'Sold for US$35,100 inc. premium'. Newer 409 results found only without dates."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Impala",
+      "title": "Chevrolet Impala",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/19515/lot/159/409425hp-dual-quad-4-speed-manual1964-chevrolet-impala-ss-coupe-chassis-no-41447u151469/",
+      "title": "409/425hp Dual-Quad, 4-Speed Manual, 1964 Chevrolet Impala SS Coupe",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

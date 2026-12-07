@@ -1,0 +1,65 @@
+{
+  "id": 122,
+  "name": "Chevrolet Corvette ZR-1",
+  "designers": [
+    {
+      "name": "Bill Mitchell",
+      "role": "chief stylist (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the C3 Corvette lists Bill Mitchell as 'chief stylist'; text says the Mako Shark II concept was executed under his direction. The 1970 ZR1 uses the C3 body."
+    },
+    {
+      "name": "Larry Shinoda",
+      "role": "designer of Mako Shark II concept",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the C3 'was patterned after the Mako Shark II designed by Larry Shinoda'."
+    },
+    {
+      "name": "Henry Haga",
+      "role": "studio adapted concept for production",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Henry Haga's studio adapted it for production on the existing Stingray chassis'. Credited as a studio, so listed with that role."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Per Wikipedia, the C3 was patterned after the Mako Shark II concept and adapted for production by Henry Haga's studio; Dave McLellan is listed in the infobox as chief engineer (not a designer). The ZR1 is an engine package on that body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia lists a 1970 base price of $5,192 and the ZR1 special engine package as a $1,221.00 option (LT1 only); no source states a single list price for the ZR1 car, and no sum is stated, so left null. Only first 100,000 characters of the article were read."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Mecum, Barrett-Jackson and GM Authority pages returned 403 to plain fetches; search snippets are not sources, so no auction result was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)",
+      "title": "Chevrolet Corvette (C3)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

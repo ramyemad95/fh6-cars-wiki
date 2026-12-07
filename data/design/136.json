@@ -1,0 +1,61 @@
+{
+  "id": 136,
+  "name": "Datsun #269 Attacking the Clock Racing 240Z 'All Carbon Hill Climb Beast'",
+  "designers": [
+    {
+      "name": "Shawn Bassett",
+      "role": "builder (owner, Attacking the Clock Racing)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "LSX Magazine: the Z 'was built in a matter of four years at Shawn's 750-square-foot shop' and he found the 240Z in Miami; PASMAG calls it 'Shawn Bassett's Carbon LS-Z' and says he tore into the rusty car; the shop's build page lists the custom tube chassis and carbon wide body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "built in Bassett's home shop; Attacking the Clock Racing (his company)"
+  },
+  "design_note": "LSX Magazine says the 1972 240Z was too rotted to save, so Bassett kept only a few original metal pieces and rebuilt it with carbon fibre and tubing, aiming to race Pikes Peak. The sources do not name a designer of the original 240Z body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Custom one-off build; never sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found. LSX Magazine mentions only the $1,100 asking price of the rusty donor 240Z, which is not a price of this build."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.attackingtheclockracing.com/blogs/builds/1972-datsun-240z",
+      "title": "1972 Datsun 240Z All Carbon Hill Climb Beast",
+      "publisher": "Attacking the Clock Racing",
+      "type": "other"
+    },
+    {
+      "url": "https://www.pasmag.com/features/vehicle-features/shawn-bassett-s-carbon-ls-z",
+      "title": "Shawn Bassett's Carbon LS-Z",
+      "publisher": "PASMAG",
+      "type": "press"
+    },
+    {
+      "url": "https://www.attackingtheclockracing.com/blogs/press/lsx-magazine-sema-2019-a-carbon-copy-1972-datsun-240z-pikes-peak-racer",
+      "title": "LSX Magazine // SEMA 2019: A Carbon Copy 1972 Datsun 240Z Pikes Peak Racer",
+      "publisher": "LSX Magazine (via Attacking the Clock Racing)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

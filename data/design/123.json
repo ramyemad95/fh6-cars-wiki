@@ -1,0 +1,37 @@
+{
+  "id": 123,
+  "name": "Chevrolet El Camino Super Sport 454",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia's Chevrolet El Camino article names no designer and says only that the 1970 models received sheet metal revisions; no individual designer was found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia article gives no price for the 1970 SS 454; no period source opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Barrett-Jackson and Hagerty pages returned 403; no auction result page was opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_El_Camino",
+      "title": "Chevrolet El Camino",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

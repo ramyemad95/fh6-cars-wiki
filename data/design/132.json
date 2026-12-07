@@ -1,0 +1,37 @@
+{
+  "id": 132,
+  "name": "Chevrolet 150 Utility Sedan",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house stated in the sources opened."
+  },
+  "design_note": "Wikipedia's One-Fifty article names no designer (no designer field in its infobox).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives no price for the 1955 One-Fifty Utility Sedan."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sold 1955 150 Utility Sedan result found on RM Sotheby's or Bonhams (only Bel Air and Nomad)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_One-Fifty",
+      "title": "Chevrolet One-Fifty",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
