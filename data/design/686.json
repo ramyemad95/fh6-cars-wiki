@@ -1,0 +1,72 @@
+{
+  "id": 686,
+  "name": "Nissan GT-R NISMO 'Initial Drive'",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'Chief Designer' of the R35. Nissan's profile: Product Chief Designer who developed the GT-R Concept (2001) and GT-R Proto (2005) and handled development for the GT-R (R35). Covers the base R35 body, not the later NISMO or 2024 changes."
+    },
+    {
+      "name": "Shiro Nakamura",
+      "role": "design director",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Design Director' of the R35. Covers the base R35 body, not the later NISMO or 2024 changes."
+    },
+    {
+      "name": "Hirohisa Ono",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia lists him for the exterior and says he joined during development to refine parts of the car. Covers the base R35 body, not the later NISMO or 2024 changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Nissan."
+  },
+  "design_note": "Wikipedia says development began in 2000 with sketches from Nissan designers in Japan, the US and Europe, and that exterior designer Masato Taguchi also joined to refine parts of the car. No designer for the 2024 NISMO changes was found. 'Initial Drive' is a game variant.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Initial Drive' variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Initial Drive' variant; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_GT-R",
+      "title": "Nissan GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

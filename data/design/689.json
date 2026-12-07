@@ -1,0 +1,43 @@
+{
+  "id": 689,
+  "name": "Toyota Sprinter Trueno GT Apex 'Touge Edition'",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named in the sources found."
+  },
+  "design_note": "No stylist is credited in the sources opened. The English Wikipedia infobox names Fumio Agetsuma as 'designer', but the Japanese article lists him as 設計統括 (engineering/design chief), so he is not recorded as a stylist. 'Touge Edition' is a game variant.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_AE86",
+      "title": "Toyota AE86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E3%83%BBAE86",
+      "title": "トヨタ・AE86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,63 @@
+{
+  "id": 688,
+  "name": "Subaru Impreza 22B-STi Version 'Touge Edition'",
+  "designers": [
+    {
+      "name": "Peter Stevens",
+      "role": "bodywork designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audrain: the 22B's aerodynamic bodywork was his work. Wikipedia: the flared widebody was taken from the Stevens-designed WRC car."
+    },
+    {
+      "name": "Hidefumi Kato",
+      "role": "base car designer (Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "First-generation Impreza (1990); the cited design patents also name Tetsuya Hayashi and Masashi Takahashi."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house credited."
+  },
+  "design_note": "The 22B was built to mark Subaru's 40th anniversary and its third consecutive World Rally Championship manufacturers' title. 'Touge Edition' is a game variant.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only 'Touge Edition' variant; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.audrainautomuseum.org/1997-subaru-impreza-22b-sti-prototype",
+      "title": "1997 Subaru Impreza 22B-STI Prototype",
+      "publisher": "Audrain Auto Museum",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza",
+      "title": "Subaru Impreza",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
