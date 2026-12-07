@@ -1,0 +1,67 @@
+{
+  "id": 168,
+  "name": "Ferrari Purosangue",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "head of Ferrari Styling Centre",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ferrari press kit: 'the Ferrari Styling Centre headed by Flavio Manzoni'; Wallpaper*: 'the man who led the team that designed it' and 'Ferrari's chief design officer'. Led the team; no individual surface designers named."
+    }
+  ],
+  "design_house": {
+    "value": "Ferrari Styling Centre",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Ferrari's in-house design department (Centro Stile) in Maranello."
+  },
+  "design_note": "Ferrari's press kit credits the Ferrari Styling Centre headed by Flavio Manzoni; Wallpaper* says Manzoni led the team that designed it.",
+  "price": {
+    "new": {
+      "value": 390000,
+      "currency": "EUR",
+      "year": 2022,
+      "market": "not stated",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Fortune, 14 Sept 2022: 'listed at 390,000 euros' at the unveiling; taxes and market not stated. The Manual (22 Feb 2023) reports $398,350 for the US including a $5,000 destination fee, per Ferrari to Car and Driver."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or sale result opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_Purosangue_EN.pdf",
+      "title": "Ferrari Purosangue press kit",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.wallpaper.com/transportation/flavio-manzoni-interview-ferrari-purosangue",
+      "title": "Flavio Manzoni on the Ferrari Purosangue",
+      "publisher": "Wallpaper*",
+      "type": "press"
+    },
+    {
+      "url": "https://fortune.com/2022/09/14/ferrari-unveiled-purosangre-first-ever-4-door-model-please-not-call-390000-car-suv/",
+      "title": "Ferrari unveiled Purosangue",
+      "publisher": "Fortune",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

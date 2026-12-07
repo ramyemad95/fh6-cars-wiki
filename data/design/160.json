@@ -1,0 +1,49 @@
+{
+  "id": 160,
+  "name": "Dodge Coronet Super Bee",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; styled in-house at Chrysler."
+  },
+  "design_note": "No source opened credits an individual designer for the 1970 Coronet / Super Bee body. Wikipedia's Coronet infobox names Elwood Engel and Virgil Exner for the whole 1949-1976 nameplate, which is not a credit for this body, so it is not used.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the car's list price when new (an Over-Drive fact sheet lists only option prices, e.g. the 426 Hemi option; that is not a car price). Hemi Super Bee option cost $848 per the fact sheet."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Hemi Super Bee sale results found only on aggregator pages (Classic.com) or blocked pages (Hagerty, Barrett-Jackson); the RM Sotheby's 1970 Super Bee lot opened did not sell."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Coronet",
+      "title": "Dodge Coronet",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/02/28/1970-dodge-mid-size-cars-fact-sheet/",
+      "title": "1970 Dodge mid-size cars fact sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/bb13/lots/r266-1970-dodge-coronet",
+      "title": "1970 Dodge Coronet (Super Bee)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

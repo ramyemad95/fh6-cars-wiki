@@ -1,0 +1,72 @@
+{
+  "id": 163,
+  "name": "Dodge Charger R/T",
+  "designers": [
+    {
+      "name": "Richard Sias",
+      "role": "exterior stylist (1968 Charger)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia (Charger B-body article): the second-generation Charger 'featured coke bottle styling by Richard Sias'; infobox for that generation lists Harvey J. Winn, Richard Sias, Bill Brownlie, Diran Yazejian (cites Allpar and Hemmings, not opened). 1969 is a facelift of the 1968 body."
+    },
+    {
+      "name": "Harvey J. Winn",
+      "role": "designer, front/rear sheet metal and 1969 grille and taillights",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Harvey J. Winn designed the front and rear end sheet metal'; 1969 changes: 'a new grille with a center divider and new longitudinal taillights designed by Harvey J. Winn'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Chrysler in-house."
+  },
+  "design_note": "Wikipedia says the 1968 redesign gave the Charger coke-bottle styling; the 1969 model year added a new grille and taillights. Other infobox names (Bill Brownlie, Diran Yazejian) are not given a role in the text opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the 1969 Charger R/T list price when new (Over-Drive fact sheet lists only the Hemi option at $648)."
+    },
+    "latest": {
+      "value": 176000,
+      "currency": "USD",
+      "date": "2025-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1969 Charger R/T 426 Hemi, A727 automatic, restored, Mecum Harrisburg 2025; Mopar Insiders says $176,000 with buyer premiums included. Rare Bright Green car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(B-body)",
+      "title": "Dodge Charger (B-body)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/05/31/1969-dodge-mid-size-cars-fact-sheet/",
+      "title": "1969 Dodge mid-size cars fact sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://moparinsiders.com/one-of-one-1969-dodge-hemi-charger-r-t-sells-for-176k/",
+      "title": "One-of-One 1969 Dodge HEMI Charger R/T Sells for $176K",
+      "publisher": "Mopar Insiders",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

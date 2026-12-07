@@ -1,0 +1,43 @@
+{
+  "id": 165,
+  "name": "Eunos Cosmo",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources opened; Mazda in-house."
+  },
+  "design_note": "No source opened names a designer or design house for the fourth-generation (JC) Cosmo; PistonHeads' spotted article names none, and the Japanese Motor Fan archive page could not be opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only one grade's launch price was opened: Type E CCS (JCESE) 5,300,000 yen incl. tax, March 1990 (221616.com catalogue); prices for the other 20B grades (Type S, Type E) were not opened, and the game car's grade is not specified, so no single value is chosen."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auction results found only on aggregator pages (Classic.com, The Classic Valuer) or unopened pages; PistonHeads' listing shows 'Sold' with no sale price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pistonheads.com/news/general/eunos-cosmo-20b-type-s-spotted/32718",
+      "title": "Eunos Cosmo 20B Type S spotted",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://221616.com/catalog/eunos/eunoscosmo/199003_199606/3000107/",
+      "title": "Eunos Cosmo 20B Type E CCS (JCESE) catalogue entry",
+      "publisher": "221616.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

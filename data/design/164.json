@@ -1,0 +1,41 @@
+{
+  "id": 164,
+  "name": "Dodge Dart HEMI Super Stock",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Hurst Performance built the cars for Chrysler per Sports Car Market."
+  },
+  "design_note": "No designer is credited in the sources opened. Sports Car Market says Chrysler had Hurst Performance build the LO23 Hemi Darts, of which only 80 were Darts, as a one-year offering.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states a list price when new."
+    },
+    "latest": {
+      "value": 220000,
+      "currency": "USD",
+      "date": "2019-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "1968 Dart LO23 Super Stock (Dick Landy car, chassis L023M8B297859), Mecum Harrisburg, August 2019; Sports Car Market says $220,000 including buyer's premium (its own valuation $165,000)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.sportscarmarket.com/profile/1968-dodge-dart-lo23-dick-landy-super-stock",
+      "title": "1968 Dodge Dart LO23 Dick Landy Super Stock",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

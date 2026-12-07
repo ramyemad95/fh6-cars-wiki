@@ -1,0 +1,57 @@
+{
+  "id": 161,
+  "name": "Dodge Challenger R/T",
+  "designers": [
+    {
+      "name": "Carl Cameron",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia (1970 Challenger article): 'The exterior design was penned by Carl Cameron, who was also responsible for the exterior designs of the 1966 Dodge Charger'; infobox also lists Carl Cameron. Covers the first-generation 1970 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Chrysler in-house."
+  },
+  "design_note": "Wikipedia says Cameron based the 1970 Challenger grille on an older sketch of a stillborn 1966 Charger turbine-engine prototype.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the car's list price when new (an Over-Drive fact sheet lists only option prices, e.g. the 426 Hemi option; that is not a car price)."
+    },
+    "latest": {
+      "value": 150000,
+      "currency": "USD",
+      "date": "2015-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "1970 Hemi Challenger R/T (Mecum Seattle, 5-6 June 2015, lot S96, John Wickey Collection); Sports Car Digest says top-ten figures 'reflect hammer prices', so buyer's premium is not included. Older result; more recent Hemi sales could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Challenger_(1970)",
+      "title": "Dodge Challenger (1970)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://sportscardigest.com/mecum-seattle-2015-auction-results/",
+      "title": "Mecum Seattle 2015 auction results",
+      "publisher": "Sports Car Digest",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

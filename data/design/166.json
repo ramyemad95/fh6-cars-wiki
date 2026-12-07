@@ -1,0 +1,43 @@
+{
+  "id": 166,
+  "name": "Exomotive Exocet Sport V8 XP-5",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Exomotive builds the Mazda Miata-based Exocet platform (exomotive.com)."
+  },
+  "design_note": "Exomotive's pages name no individual designer or builder. The XP-5 was built by the company in 2014 to test a GM LS V8 swap kit designed by V8Roadsters/Exomotive, on its Miata-based Exocet kit car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Exomotive's XP-5 page and home page state no price for the XP-5 or the kit (home page says only 'Average build costs under $10k', an estimated build cost, not a list price); the pricing page was not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://exomotive.com/project/9950/",
+      "title": "Exocet Sport V8 XP-5 project",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://exomotive.com",
+      "title": "Exomotive",
+      "publisher": "Exomotive",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

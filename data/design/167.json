@@ -1,0 +1,66 @@
+{
+  "id": 167,
+  "name": "Ferrari F80",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "design lead, Centro Stile",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1: 'designed by the Centro Stile led by Flavio Manzoni'; evo: 'Designer Flavio Manzoni', also responsible for the LaFerrari. Led the team; individual surface designers are not named."
+    }
+  ],
+  "design_house": {
+    "value": "Ferrari Centro Stile (Ferrari Styling Centre)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Motor1: 'Centro Stile led by Flavio Manzoni'; in-house at Maranello."
+  },
+  "design_note": "Motor1 and evo credit the car's design to Ferrari's Centro Stile under Flavio Manzoni; evo adds he was also responsible for the LaFerrari.",
+  "price": {
+    "new": {
+      "value": 3600000,
+      "currency": "EUR",
+      "year": 2024,
+      "market": "Italy",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1: 'in Italy costs EUR 3.6 million (approx. GBP 3 million) including taxes', 17 Oct 2024. evo gives c.GBP 3.1m (19 Oct 2024); CarExpert gives a EUR 2.9 million 'European list price' (tax basis not stated), a different basis."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Car not yet in customers' hands, so no sale or current price guide; the launch price above is the only figure found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/737736/ferrari-f80-hypercar-debut-information-engine-price/",
+      "title": "Ferrari F80 revealed: 1,200 PS and GBP 3 million for the LaFerrari successor",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/ferrari/f80/203573/new-ferrari-f80-hypercar-ps31m-laferrari-successor-with-1184bhp-v6-hybrid",
+      "title": "New Ferrari F80 hypercar",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carexpert.com.au/car-news/ferrari-f80-how-the-new-1200hp-hypercar-came-to-be",
+      "title": "Ferrari F80: how the new 1200hp hypercar came to be",
+      "publisher": "CarExpert",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

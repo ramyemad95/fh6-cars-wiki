@@ -1,0 +1,77 @@
+{
+  "id": 162,
+  "name": "Dodge Charger Daytona HEMI",
+  "designers": [
+    {
+      "name": "Bob Marcell",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Charger Daytona infobox lists 'Designer: Bob Marcell, Gary Romberg, John Pointer', citing MotorTrend (page could not be opened). No role words."
+    },
+    {
+      "name": "Gary Romberg",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia infobox credit; no role words."
+    },
+    {
+      "name": "John Pointer",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia infobox credit; no role words."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Chrysler/Dodge in-house."
+  },
+  "design_note": "Wikipedia credits Marcell, Romberg and Pointer for the 1969 Daytona (winged aero special). RM Sotheby's credits Chrysler racing engineer Bob Rodger with ordering the wind-tunnel testing behind the Charger 500 changes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source states the Daytona's price when new (Over-Drive fact sheet lists only 'only 503 1969 Daytona models built')."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The RM Sotheby's Daytona opened sold for $269,500 but had a 440 Magnum, not the Hemi; the Hemi was fitted to only 70 cars, so that price is not for the game's version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dodge_Charger_Daytona",
+      "title": "Dodge Charger Daytona",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0521/lots/r0040-1969-dodge-charger-daytona/",
+      "title": "1969 Dodge Charger Daytona",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/05/31/1969-dodge-mid-size-cars-fact-sheet/",
+      "title": "1969 Dodge mid-size cars fact sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
