@@ -7,7 +7,7 @@ Real-world specs for every car in Forza Horizon 6 (689 cars), each figure tied t
 
 Unofficial fan project, not affiliated with Microsoft, Playground Games or any car maker.
 
-Or open `site/index.html` locally: search, filter by engine type, aspiration, power band, power-to-weight,
+Open the site (or `site/index.html` locally) to search, filter by engine type, aspiration, power band, power-to-weight,
 drivetrain, engine position, game-vs-real power gap, decade, country and kind (production / race / concept /
 fictional…). Click a car for its specs, sources, confidence per figure, and what makes it special.
 
@@ -15,7 +15,7 @@ fictional…). Click a car for its specs, sources, confidence per figure, and wh
 - `RESEARCH.md` — the research rules (sources, verification levels, record format).
 - `data/source_fh6_cars.wiki` — the Forza Wiki car list as downloaded (roster source).
 - `data/roster.json`, `data/baseline.json` — the 689 cars with in-game data from the Forza Wiki (game data, not real-world).
-- `data/wiki_pages.json` — Forza Wiki page text for every car.
+- `data/wiki_pages.json` — Forza Wiki page text for every car (not in the repo; regenerate with `scripts/fetch_pages.py`).
 - `data/batches.json` — the 7 research batches (one session each).
 - `data/cars/NNN.json` — one researched record per car.
 - `site/template.html` → `site/index.html` — the wiki page (data embedded, works offline).
