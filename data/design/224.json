@@ -1,0 +1,56 @@
+{
+  "id": 224,
+  "name": "Ford #25 'Brocky' Ultra4 Bronco RTR",
+  "designers": [
+    {
+      "name": "Randy Rodd",
+      "role": "buggy builder at Jimmy's 4x4",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "DrivingLine: Vaughn Gittin Jr. 'teamed up with buggy builder extraordinaire Randy Rodd at Jimmy's 4x4 to create the one-of-a-kind buggy dubbed Brocky'."
+    }
+  ],
+  "design_house": {
+    "value": "Jimmy's 4x4 (Cortez, Colorado)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Speedhunters: Jimmy's 4x4 built the IFS 4500 chassis and 'handled the body work' (a classic first-generation Bronco body); DrivingLine also credits Jimmy's 4x4 as the builder."
+  },
+  "design_note": "Both sources say the buggy was built by Jimmy's 4x4 for Vaughn Gittin Jr. on its IFS 4500-class chassis and skinned like a classic early Bronco. Neither names a designer of the Bronco shape itself.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off race buggy; no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2016/12/meet-brocky-vaughn-gittin-jr-s-latest-toy/",
+      "title": "Meet Brocky, Vaughn Gittin Jr.'s latest toy",
+      "publisher": "Speedhunters (archive)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.drivingline.com/articles/vaughn-gittin-jr-and-brocky-the-bronco-take-on-koh-2017/",
+      "title": "Vaughn Gittin Jr. and Brocky the Bronco take on KOH 2017",
+      "publisher": "DrivingLine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

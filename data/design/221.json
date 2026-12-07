@@ -1,0 +1,37 @@
+{
+  "id": 221,
+  "name": "Ford #14 Rahal Letterman Lanigan Racing GRC Fiesta",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The sources opened do not say who built or designed the car."
+  },
+  "design_note": "The RLLR announcement names only the entrant, driver and car (Fiesta ST); no designer or builder is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race car; no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://au.motorsport.com/global-rx/news/rahal-letterman-lanigan-racing-to-enter-global-rallycross-series-881105/3017840/",
+      "title": "Rahal Letterman Lanigan Racing to enter Global Rallycross series",
+      "publisher": "Motorsport.com",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,41 @@
+{
+  "id": 228,
+  "name": "Ford FPV Limited Edition Pursuit Ute",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "FPV (Ford Performance Vehicles) in Australia; no individual designer or outside design house found."
+  },
+  "design_note": "No designer is named in the sources opened; the carsales article only describes the final Pursuit ute as a limited run priced like the FPV GS ute it is based on.",
+  "price": {
+    "new": {
+      "value": 52990,
+      "currency": "AUD",
+      "year": 2014,
+      "market": "Australia",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "carsales.com.au: 'priced at $52,990 plus on-road costs', the same as the FPV GS ute it is based on; limited to 120 units."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result for a 2014 Pursuit could be opened; dealer listings are asking prices."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.carsales.com.au/editorial/details/final-fpv-pursuit-ute-revealed-44080",
+      "title": "Final FPV Pursuit ute revealed",
+      "publisher": "carsales.com.au",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

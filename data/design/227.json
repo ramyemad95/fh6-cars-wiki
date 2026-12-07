@@ -1,0 +1,37 @@
+{
+  "id": 227,
+  "name": "Ford #11 Rockstar F-150 Trophy Truck",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No builder or design house for the 2014 truck found in the sources opened."
+  },
+  "design_note": "The sources opened report the race result only; no designer or chassis builder is named for this truck.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race truck; no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.off-road.com/blog/2014/11/16/2014-score-baja-1000-official-results/",
+      "title": "2014 SCORE Baja 1000 official results",
+      "publisher": "Off-Road.com",
+      "type": "racing"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

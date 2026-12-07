@@ -1,0 +1,53 @@
+{
+  "id": 202,
+  "name": "Ferrari 275 GTB4 Spider",
+  "designers": [],
+  "design_house": {
+    "value": "Scaglietti",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: 'Scaglietti designed the 275 GTS/4 NART Spyder, of which only 10 were made'; RM Sotheby's titles the car 'by Scaglietti' but says nothing more about design."
+  },
+  "design_note": "Wikipedia says Scaglietti designed the NART Spyder, built to the order of importer Luigi Chinetti, and that the 275 coupe and standard spider bodies were designed by Pininfarina. Its infobox lists Francesco Salamone at Pininfarina for the 275 range generally, but no individual is credited for the NART Spyder, so none is listed here.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives a USD 14,400 retail price for the NART Spider but tags it 'citation needed', so it is not used; the RM Sotheby's lot page gives no purchase price."
+    },
+    "latest": {
+      "value": 27500000,
+      "currency": "USD",
+      "date": "2013-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2013, 1967 275 GTB/4*S N.A.R.T. Spider (chassis 10709), one owner from 1968; the lot page does not say whether it includes buyer's premium, Wikipedia says USD 25 million hammer and USD 27.5 million after commissions. A later sale (Steve McQueen's car, reported at USD 18.9 million in November 2026) could not be confirmed because the auction house site did not respond."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_275",
+      "title": "Ferrari 275",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo13/lots/r197-1967-ferrari-275-gtb4s-nart-spider-by-scaglietti",
+      "title": "1967 Ferrari 275 GTB/4*S N.A.R.T. Spider by Scaglietti",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

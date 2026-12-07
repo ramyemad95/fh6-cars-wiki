@@ -1,0 +1,45 @@
+{
+  "id": 223,
+  "name": "Ford M-Sport Fiesta RS",
+  "designers": [],
+  "design_house": {
+    "value": "M-Sport",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "FIA news: the 2017 Fiesta WRC was built by M-Sport, 'conceived from a completely clean-sheet of paper'."
+  },
+  "design_note": "Neither FIA nor Motorsport.com names an individual designer; both credit M-Sport's team and say about 95 percent of the car was designed from scratch. Team boss Malcolm Wilson is quoted but not credited as designer. The game year points to the 2017 car, though the in-game 'RS' name matches the older Fiesta RS WRC (see car record).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car; no list price found in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale result for this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.fia.com/news/2017-ford-fiesta-wrc-unveiled-0",
+      "title": "The 2017 Ford Fiesta WRC unveiled",
+      "publisher": "FIA",
+      "type": "racing"
+    },
+    {
+      "url": "https://au.motorsport.com/wrc/news/m-sport-reveals-2017-spec-ford-fiesta-wrc-858243/3008323/",
+      "title": "M-Sport reveals 2017-spec Ford Fiesta WRC",
+      "publisher": "Motorsport.com",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
