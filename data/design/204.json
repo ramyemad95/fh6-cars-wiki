@@ -1,0 +1,67 @@
+{
+  "id": 204,
+  "name": "Ferrari 250 GT Berlinetta Lusso",
+  "designers": [],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia ('designed by the Turinese coachbuilder Pininfarina, and bodied by Carrozzeria Scaglietti') and RM Sotheby's ('Designed by Pininfarina', Scaglietti coachwork) agree."
+  },
+  "design_note": "Pininfarina designed the Lusso and Scaglietti built the body. No individual designer is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 13375,
+      "currency": "USD",
+      "year": 1963,
+      "market": "not stated (dollar figure for a 1963 car)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "SCM vehicle data: 'Original list price $13,375' for a 1963 car; the page does not name the currency or market. Wikipedia gives the same figure ('originally sold for $13,375') but cites an aggregator page."
+    },
+    "latest": {
+      "value": 1298750,
+      "currency": "EUR",
+      "date": "2023-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's Villa Erba, 20 May 2023, lot 110, 1963 car; the lot page does not say whether it includes buyer's premium. RM's 2024 Monaco and 2025 Cliveden House Lusso lots did not sell. Newer sales reported elsewhere in 2025-2026 (Gooding, Broad Arrow, Bonhams) could not be checked on the auction houses' own pages."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_250_GT_Lusso",
+      "title": "Ferrari 250 GT Lusso",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ve23/lots/r0023-1963-ferrari-250-gtl-berlinetta-lusso-by-scaglietti/",
+      "title": "1963 Ferrari 250 GT/L Berlinetta Lusso by Scaglietti",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ve23/",
+      "title": "RM Sotheby's Villa Erba 2023",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/?p=755995",
+      "title": "SCM Analysis: 1963 Ferrari 250 GT/L Lusso",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 243,
+  "name": "Ford Escort RS Cosworth",
+  "designers": [
+    {
+      "name": "Stephen Harper",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's Steve Harper page says he is 'responsible for' the Ford Escort RS Cosworth among other cars; British Classic Cars lists 'Designer Stephen Harper (exterior)'. Both are non-independent secondary sources (the guide may draw on Wikipedia), so single_source."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Ford (SVE/SVO); no studio is named in the pages read."
+  },
+  "design_note": "A homologation special built on a shortened Sierra Cosworth 4x4 platform dressed in Mk5 Escort-style body panels, with Stephen Harper credited for the exterior design and Rod Mansfield leading the engineering (British Classic Cars). The large adjustable rear wing was homologated for rally downforce.",
+  "price": {
+    "new": {
+      "value": 20524,
+      "currency": "GBP",
+      "year": 1992,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo spec table lists the 1992 Escort RS Cosworth at 20,524 pounds (the 1995 car 26,750). Other pages reported figures near 21,000 pounds but were not opened; whether the figure includes taxes or delivery is not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auction results exist (Collecting Cars, Iconic Auctioneers) but their own result pages were blocked; an aggregator guide (British Classic Cars) quotes a median of about 51,750 pounds, which is not used as a price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Steve_Harper_(designer)",
+      "title": "Steve Harper (designer)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://britishclassiccars.co.uk/ford/escort/rs-cosworth/",
+      "title": "Ford Escort RS Cosworth (1992-1996)",
+      "publisher": "British Classic Cars",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/ford-escort-rs-cosworth/18710/ford-escort-rs-cosworth-1992-1996-history-review-and-specs-of",
+      "title": "Ford Escort RS Cosworth (1992 - 1996)",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Escort_RS_Cosworth",
+      "title": "Ford Escort RS Cosworth",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

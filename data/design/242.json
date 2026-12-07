@@ -1,0 +1,47 @@
+{
+  "id": 242,
+  "name": "Ford Mustang SVT Cobra R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by Ford's Special Vehicle Team (SVT), 1993."
+  },
+  "design_note": "The 1993 Cobra R was a 107-unit race-oriented SVT special on the Fox-body Mustang; the Wikipedia pages opened credit no individual designer for it. (Camilo Pardo is credited there only for the 2003 Cobra's styling updates, a different car.)",
+  "price": {
+    "new": {
+      "value": 25692,
+      "currency": "USD",
+      "year": 1993,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MSRP of the 1993 Cobra R hatchback as listed on Wikipedia (citing Bowling and Heasley, Mustang Special Editions); standard 1993 Cobra was $18,505. Whether destination is included is not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A Barrett-Jackson Scottsdale sale of $132,000 for a 1993 Cobra R was reported in a search summary, but the Ford Authority article returned 403 and the Barrett-Jackson pages did not load, so nothing was read and no figure is recorded."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_SVT_Cobra",
+      "title": "Ford Mustang SVT Cobra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation)",
+      "title": "Ford Mustang (third generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

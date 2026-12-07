@@ -1,0 +1,78 @@
+{
+  "id": 203,
+  "name": "Ferrari 250 GTO",
+  "designers": [
+    {
+      "name": "Giotto Bizzarrini",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists him as designer, but its text says he headed development as chief engineer, is 'usually credited as the designer', and that the design 'was a collaborative effort and cannot be ascribed to a single person'."
+    },
+    {
+      "name": "Sergio Scaglietti",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists him; the article says the bodies were constructed by Scaglietti and that new engineer Mauro Forghieri worked with Scaglietti to continue developing the body. RM Sotheby's says GTOs were bodied at Scaglietti 'from the outset'."
+    }
+  ],
+  "design_house": {
+    "value": "Scaglietti",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia ('bodies were constructed by Scaglietti') and RM Sotheby's (title 'by Scaglietti', bodied there from the outset) agree on the coachbuilder. RM credits Pininfarina only with the 1964 Series II bodywork."
+  },
+  "design_note": "Wikipedia says the 250 GTO's design was a collaborative effort that cannot be ascribed to one person, with Giotto Bizzarrini heading development, then Mauro Forghieri working with Scaglietti on the body. RM Sotheby's says Pininfarina designed the improved Series II (1964) bodywork. Ferrari's page names no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Wikipedia gives 18,500 USD in a table tagged 'more citations needed'; no other source found, so it is not used."
+    },
+    "latest": {
+      "value": 48405000,
+      "currency": "USD",
+      "date": "2018-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2018, lot 247, chassis 3413GT (Series II bodied); the lot page does not say whether it includes buyer's premium, Wikipedia says the final price was inclusive of buyer's fee. Later private sales were not found on a page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_250_GTO",
+      "title": "Ferrari 250 GTO",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo18/lots/r0117-1962-ferrari-250-gto-by-scaglietti",
+      "title": "1962 Ferrari 250 GTO by Scaglietti",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://auto.ferrari.com/en_EN/sports-cars-models/past-models/250-gto/",
+      "title": "Ferrari 250 GTO (1962)",
+      "publisher": "Ferrari (web.archive.org copy)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
