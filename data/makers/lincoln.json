@@ -1,0 +1,117 @@
+{
+  "slug": "lincoln",
+  "name": "Lincoln",
+  "kind": "brand",
+  "founded": {
+    "value": "1917",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded August 1917 by Henry and Wilfred Leland as Lincoln Motor Company."
+  },
+  "founders": {
+    "value": [
+      "Henry M. Leland",
+      "Wilfred Leland"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Article: founded by Henry Leland and his son Wilfred."
+  },
+  "origin": {
+    "value": "Detroit, Michigan, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The Lelands broke ground on the Lincoln Motor Company Plant in Detroit."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Since the 2021 model year the brand sells only SUVs and crossovers."
+  },
+  "parent_now": {
+    "value": "Ford Motor Company",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Ford has owned Lincoln since 1922; luxury division of Ford."
+  },
+  "ownership": [
+    {
+      "owner": "Lincoln Motor Company (Leland family)",
+      "from": 1917,
+      "to": 1922,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Went into receivership by 1922."
+    },
+    {
+      "owner": "Ford Motor Company",
+      "from": 1922,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought on 4 February 1922 for $8,000,000; Lincoln-Mercury division formed after WWII (Mercury closed 2010)."
+    }
+  ],
+  "history": [
+    {
+      "year": 1917,
+      "fact": "Founded by Henry Leland, a Cadillac founder, and his son Wilfred; the firm first built Liberty V12 aircraft engines for World War I.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1920,
+      "fact": "The first car, the Model L, was produced on 16 September 1920.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1922,
+      "fact": "Near bankruptcy, Lincoln was bought by Henry Ford on 4 February 1922; the Lelands were forced out that June.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1936,
+      "fact": "Edsel Ford introduced the Lincoln-Zephyr, the first Ford Motor Company vehicle with unibody construction.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2010,
+      "fact": "Ford closed Mercury, leaving Lincoln as its only luxury nameplate.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Lincoln was founded in 1917 by Henry Leland and his son Wilfred, first building aircraft engines and then cars. Ford bought the company in 1922 and still owns it as its luxury brand.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Motor_Company",
+      "title": "Lincoln Motor Company (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

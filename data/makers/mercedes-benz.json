@@ -1,0 +1,142 @@
+{
+  "slug": "mercedes-benz",
+  "name": "Mercedes-Benz",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1926",
+    "confidence": "verified",
+    "sources": [
+      1
+    ],
+    "note": "Daimler-Motoren-Gesellschaft and Benz & Cie. merged in 1926 into Daimler-Benz AG; the predecessor firms are older (Benz's car 1886)."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes-Benz's pages credit Carl Benz and Gottlieb Daimler with the first automobiles (1886) but give no founding dates for their firms."
+  },
+  "origin": {
+    "value": "Stuttgart, Germany",
+    "confidence": "verified",
+    "sources": [
+      1
+    ],
+    "note": "Daimler-Benz AG had its administrative headquarters in Stuttgart and registered office in Berlin."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0,
+      3
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Mercedes-Benz Group AG (formerly Daimler AG)",
+    "confidence": "verified",
+    "sources": [
+      3
+    ],
+    "note": "Daimler Truck was spun off in 2021."
+  },
+  "ownership": [
+    {
+      "owner": "Daimler-Benz AG",
+      "from": 1926,
+      "to": 1998,
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Merger contract with Chrysler signed 7 May 1998; completion date not given."
+    },
+    {
+      "owner": "DaimlerChrysler AG",
+      "from": 1998,
+      "to": 2007,
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Daimler sold its majority stakes in Chrysler in 2007."
+    },
+    {
+      "owner": "Daimler AG",
+      "from": 2007,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Renamed in October 2007; later Mercedes-Benz Group AG (rename year not given)."
+    }
+  ],
+  "history": [
+    {
+      "year": 1886,
+      "fact": "Carl Benz's motor car and Gottlieb Daimler's motor carriage are regarded as the first automobiles.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1902,
+      "fact": "The Mercedes trademark was registered on 23 September; the name came from a 1901 racing car for Emil Jellinek, named for his daughter.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1926,
+      "fact": "Daimler-Motoren-Gesellschaft and Benz & Cie. merged to form Daimler-Benz AG.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "Daimler-Benz and Chrysler signed a merger contract on 7 May, creating DaimlerChrysler AG.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "Daimler sold its majority stakes in Chrysler and renamed itself Daimler AG in October.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "summary": "Mercedes-Benz traces to the 1886 inventions of Carl Benz and Gottlieb Daimler and to the 1926 merger that formed Daimler-Benz. The company was DaimlerChrysler from 1998 to 2007 and is now Mercedes-Benz Group AG.",
+  "sources": [
+    {
+      "url": "https://group.mercedes-benz.com/company/tradition/company-history/1886-1920.html",
+      "title": "Company history 1886-1920",
+      "publisher": "Mercedes-Benz Group",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://group.mercedes-benz.com/company/tradition/company-history/1920-1933.html",
+      "title": "Company history 1920-1933",
+      "publisher": "Mercedes-Benz Group",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://group.mercedes-benz.com/company/tradition/company-history/1995-2007.html",
+      "title": "Company history 1995-2007",
+      "publisher": "Mercedes-Benz Group",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://group.mercedes-benz.com/company/tradition/company-history/",
+      "title": "Company history",
+      "publisher": "Mercedes-Benz Group",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "mg",
+  "name": "MG",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1924",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Established in Oxford as MG (Morris Garages)."
+  },
+  "founders": {
+    "value": [
+      "Cecil Kimber"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Oxford, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "MG Motor is a division of SAIC; manufacturing mainly in China."
+  },
+  "parent_now": {
+    "value": "SAIC Motor",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Chinese state-owned carmaker; SAIC gained control in December 2007."
+  },
+  "ownership": [
+    {
+      "owner": "British Motor Corporation, later British Leyland",
+      "from": null,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Article gives no years for these steps."
+    },
+    {
+      "owner": "BMW (as part of Rover Group)",
+      "from": 1994,
+      "to": 2000,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMW bought Rover Group in 1994 and sold off MG in 2000."
+    },
+    {
+      "owner": "Phoenix Venture Holdings (MG Rover Group)",
+      "from": 2000,
+      "to": 2005,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MG Rover Group went into administration in 2005."
+    },
+    {
+      "owner": "Nanjing Automobile Corporation",
+      "from": 2005,
+      "to": 2007,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought the MG marque and Longbridge plant in July 2005 for 53 million pounds."
+    },
+    {
+      "owner": "SAIC Motor",
+      "from": 2007,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "NAC merged into SAIC on 26 December 2007."
+    }
+  ],
+  "history": [
+    {
+      "year": 1924,
+      "fact": "MG (Morris Garages) was established in Oxford by Cecil Kimber.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2000,
+      "fact": "BMW sold off the MG marque after ongoing losses; MG Rover Group was then formed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "MG Rover Group went into administration with debts over 1.4 billion pounds; Nanjing Automobile bought the marque.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2011,
+      "fact": "The MG6, the first all-new MG-branded model in 16 years, was launched on 26 June.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "All vehicle production at Longbridge in the UK ceased in September 2016.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "MG was established in Oxford in 1924 by Cecil Kimber and passed through BMC, British Leyland, BMW and MG Rover. Since 2007 it has belonged to China's SAIC Motor, which builds MG cars mainly in China.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/MG_Motor",
+      "title": "MG Motor (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

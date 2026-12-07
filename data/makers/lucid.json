@@ -1,0 +1,108 @@
+{
+  "slug": "lucid",
+  "name": "Lucid",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "2007",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded as Atieva; renamed Lucid Motors in October 2016."
+  },
+  "founders": {
+    "value": [
+      "Bernard Tse",
+      "Sam Weng",
+      "Sheaupyng Lin"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Peter Rawlinson joined in 2013 as CTO and became CEO in April 2019."
+  },
+  "origin": {
+    "value": "Newark, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters; cars are built in Casa Grande, Arizona."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Public Investment Fund (Saudi Arabia), majority shareholder",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "A publicly listed company since 2021; PIF is the majority shareholder since April 2019."
+  },
+  "ownership": [
+    {
+      "owner": "Public Investment Fund (Saudi Arabia), majority shareholder",
+      "from": 2019,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Investment completed April 2019; about 60 percent after the 2021 listing."
+    }
+  ],
+  "history": [
+    {
+      "year": 2007,
+      "fact": "Founded as Atieva to build electric vehicle batteries and powertrains.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "Renamed Lucid Motors in October and announced plans for its own long-range electric car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2019,
+      "fact": "Saudi Arabia's Public Investment Fund completed its investment in April, becoming majority shareholder.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Went public in July and began producing the Lucid Air at Casa Grande, Arizona, in September.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2024,
+      "fact": "Production of the Gravity SUV started in December 2024.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Lucid began in 2007 as battery maker Atieva and became Lucid Motors in 2016. It has been majority owned by Saudi Arabia's Public Investment Fund since 2019 and builds the Air sedan and Gravity SUV.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lucid_Motors",
+      "title": "Lucid Motors (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

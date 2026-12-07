@@ -1,0 +1,104 @@
+{
+  "slug": "meyers-manx",
+  "name": "Meyers Manx",
+  "kind": "custom_builder",
+  "founded": {
+    "value": "1964",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "B. F. Meyers & Co. built the Manx from 1964 to 1971; prototype built late 1963 to May 1964."
+  },
+  "founders": {
+    "value": [
+      "Bruce F. Meyers"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Meyers died on 19 February 2021."
+  },
+  "origin": {
+    "value": "Fountain Valley, California, USA",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The company's location; the prototype was built in Newport Beach."
+  },
+  "status": {
+    "value": "dormant",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original company ceased in 1971; re-founded in 2000 as Meyers Manx, Inc. (status today not read in source)."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent small firm; no parent named in the source."
+  },
+  "ownership": [
+    {
+      "owner": "Bruce F. Meyers",
+      "from": 1964,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Meyers had left the original company by 1971; he founded Meyers Manx, Inc. in 2000. Later ownership not given."
+    }
+  ],
+  "history": [
+    {
+      "year": 1964,
+      "fact": "Bruce Meyers built his first fibreglass dune buggy, 'Old Red', on a shortened VW Beetle pan, and began selling kits.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1967,
+      "fact": "A Manx won the inaugural Mexican 1000, the predecessor of the Baja 1000.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1971,
+      "fact": "The original company ceased operation after financial troubles including with the IRS; about 6,000 original kits were made.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2000,
+      "fact": "Meyers founded Meyers Manx, Inc. and offered the Classic Manx, a limited run of 100.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2024,
+      "fact": "Meyers' original Manx prototype was inducted into the National Historic Vehicle Register.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Bruce Meyers built the first Manx dune buggy in 1964 and sold about 6,000 fibreglass kits before the original company closed in 1971. He re-founded the firm in 2000.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meyers_Manx",
+      "title": "Meyers Manx (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

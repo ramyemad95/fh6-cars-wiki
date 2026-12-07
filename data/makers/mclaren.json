@@ -1,0 +1,126 @@
+{
+  "slug": "mclaren",
+  "name": "McLaren",
+  "kind": "manufacturer",
+  "founded": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Pages opened date only the McLaren team (created by Bruce McLaren in 1963); no page gave McLaren Automotive's founding date."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren's site says Bruce McLaren created the McLaren team in 1963; the car company's founder is not stated in the pages opened."
+  },
+  "origin": {
+    "value": "Woking, England",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Press describes the Woking headquarters (sold and leased back in 2021 for about 170 million pounds)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1,
+      2
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "McLaren Group (wholly owned by Mumtalakat, Bahrain)",
+    "confidence": "verified",
+    "sources": [
+      1,
+      2
+    ],
+    "note": "Full takeover March 2024; McLaren Automotive wholly owned by the McLaren Group since mid-2017."
+  },
+  "ownership": [
+    {
+      "owner": "McLaren Group (McLaren Automotive as wholly owned subsidiary)",
+      "from": 2017,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Carexpert: McLaren Automotive became wholly owned by McLaren Group in mid-2017."
+    },
+    {
+      "owner": "Mumtalakat Holding Company (Bahrain)",
+      "from": 2007,
+      "to": null,
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "15% in 2007, 50% in 2012, 60% in late 2022 and full control March 2024 per Carexpert; Autosport says a majority since 2017."
+    }
+  ],
+  "history": [
+    {
+      "year": 1963,
+      "fact": "Bruce McLaren created the McLaren racing team.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "McLaren Automotive became wholly owned by the McLaren Group.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "Pandemic cut car sales 64 percent to 1,659 units; road car production was suspended and 1,200 jobs cut.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "The Woking headquarters was sold and leased back for 170 million pounds; the group raised 400 million pounds from Saudi Arabia's PIF and Ares.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": 2024,
+      "fact": "Bahrain's Mumtalakat completed a full takeover of McLaren Group in March.",
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "summary": "McLaren's racing team dates to 1963, while its road car business sits in the Woking-based McLaren Group. Bahrain's Mumtalakat built up its stake from 2007 and took full ownership in March 2024.",
+  "sources": [
+    {
+      "url": "https://www.mclaren.com/racing/heritage/",
+      "title": "McLaren heritage",
+      "publisher": "McLaren",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carexpert.com.au/car-news/bahrain-investors-take-full-control-of-mclaren",
+      "title": "Bahrain investors take full control of McLaren",
+      "publisher": "CarExpert",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/the-choppy-waters-mclaren-has-navigated-behind-the-scenes-of-its-f1-success/10616681/",
+      "title": "The choppy waters McLaren has navigated behind the scenes of its F1 success",
+      "publisher": "Autosport",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "mercedes-amg",
+  "name": "Mercedes-AMG",
+  "kind": "brand",
+  "founded": {
+    "value": "1967",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Founded as the Aufrecht Melcher Grossaspach engineering firm."
+  },
+  "founders": {
+    "value": [
+      "Hans Werner Aufrecht",
+      "Erhard Melcher"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Both had worked on the 300 SE racing engine at Daimler-Benz."
+  },
+  "origin": {
+    "value": "Burgstall, near Grossaspach, Germany",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "First headquarters was a former mill in Burgstall; moved to Affalterbach in 1976."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Mercedes-Benz (100 percent owned since 2005)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The page names DaimlerChrysler AG as the 2005 owner; the group is now Mercedes-Benz Group AG."
+  },
+  "ownership": [
+    {
+      "owner": "Hans Werner Aufrecht and Erhard Melcher",
+      "from": 1967,
+      "to": 1999,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Aufrecht transferred a majority stake on 1 January 1999."
+    },
+    {
+      "owner": "DaimlerChrysler AG (majority)",
+      "from": 1999,
+      "to": 2005,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Took 100 percent on 1 January 2005."
+    },
+    {
+      "owner": "DaimlerChrysler AG, later Daimler AG / Mercedes-Benz (100 percent)",
+      "from": 2005,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1967,
+      "fact": "Hans Werner Aufrecht and Erhard Melcher founded AMG as an engineering firm for racing engines.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1971,
+      "fact": "The AMG Mercedes 300 SEL 6.8 won its class and finished second overall at the 24 Hours of Spa.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1976,
+      "fact": "AMG moved to a purpose-built workshop in Affalterbach.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "A cooperation contract with Daimler-Benz let AMG cars be sold through Mercedes-Benz dealers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1999,
+      "fact": "Aufrecht transferred a majority stake to DaimlerChrysler; full ownership followed on 1 January 2005.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "AMG was founded in 1967 by Hans Werner Aufrecht and Erhard Melcher and made its name at Spa in 1971. It partnered with Daimler-Benz from 1990 and has been fully owned by it since 2005.",
+  "sources": [
+    {
+      "url": "https://customerracing.mercedes-amg.com/en/history",
+      "title": "The History (AMG)",
+      "publisher": "Mercedes-AMG",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

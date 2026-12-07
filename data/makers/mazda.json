@@ -1,0 +1,115 @@
+{
+  "slug": "mazda",
+  "name": "Mazda",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1920",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Founded as Toyo Cork Kogyo Co., Ltd."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda's pages say the firm was founded to rescue a struggling cork producer; Jujiro Matsuda became second president in March 1921. No founder named."
+  },
+  "origin": {
+    "value": "Hiroshima, Japan",
+    "confidence": "verified",
+    "sources": [
+      1
+    ],
+    "note": "Founded in Hiroshima."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Launched the MX-30 in 2020."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Pages opened name no parent; Mazda announced a capital alliance with Toyota in the mid-2010s."
+  },
+  "ownership": [
+    {
+      "owner": "Ford Motor Company (minority stake)",
+      "from": 1979,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Capital alliance in 1979 (25%); raised to 33.4% in 1996; Ford then gradually sold its stock after the Lehman collapse. End year not given."
+    }
+  ],
+  "history": [
+    {
+      "year": 1920,
+      "fact": "Toyo Cork Kogyo was founded in Hiroshima to rescue a struggling cork producer.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1927,
+      "fact": "Renamed Toyo Kogyo Co., Ltd.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "Production of the three-wheel Mazda-go truck began in October.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1960,
+      "fact": "The R360 Coupe, Mazda's first passenger vehicle, was produced.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1967,
+      "fact": "The Cosmo Sports launched with the world's first two-rotor rotary engine.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1984,
+      "fact": "The company changed its name to Mazda Motor Corporation.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Mazda began in 1920 in Hiroshima as Toyo Cork Kogyo and built its first vehicle, the Mazda-go truck, in 1931. It became Mazda Motor Corporation in 1984 after a 1979 tie-up with Ford.",
+  "sources": [
+    {
+      "url": "https://www.mazda.com/en/about/history/highlights/",
+      "title": "Mazda history highlights",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www2.mazda.com/en/100th/virtual_museum/history/",
+      "title": "Mazda 100 Years Timeline",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

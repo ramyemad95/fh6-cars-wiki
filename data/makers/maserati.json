@@ -1,0 +1,177 @@
+{
+  "slug": "maserati",
+  "name": "Maserati",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1914",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Established on 1 December 1914 in Bologna; the article also says the brothers founded the marque after Diatto stopped racing in 1926."
+  },
+  "founders": {
+    "value": [
+      "Alfieri Maserati",
+      "Bindo Maserati",
+      "Ernesto Maserati",
+      "Ettore Maserati",
+      "Carlo Maserati"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The five Maserati brothers are listed; the article says Alfieri, Bindo and Ernesto built cars for Diatto before founding the marque."
+  },
+  "origin": {
+    "value": "Bologna, Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters moved to Modena in 1940."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Owned by Stellantis since 2021."
+  },
+  "ownership": [
+    {
+      "owner": "Adolfo Orsi family",
+      "from": 1937,
+      "to": 1968,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "The remaining brothers sold their shares in 1937."
+    },
+    {
+      "owner": "Citroen",
+      "from": 1968,
+      "to": 1975,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Put into liquidation by Citroen in May 1975."
+    },
+    {
+      "owner": "GEPI and Alejandro de Tomaso",
+      "from": 1975,
+      "to": 1993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Agreement signed 8 August 1975; Fiat took 49% in 1989."
+    },
+    {
+      "owner": "Fiat",
+      "from": 1993,
+      "to": 1997,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sole owner from 19 May 1993."
+    },
+    {
+      "owner": "Ferrari (Fiat group)",
+      "from": 1999,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fiat sold Ferrari 50% in 1997; Ferrari took full control in 1999. End year not read in the source extract."
+    },
+    {
+      "owner": "Fiat Chrysler Automobiles",
+      "from": 2014,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fiat merged with Chrysler in 2014."
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "FCA merged with PSA in 2021."
+    }
+  ],
+  "history": [
+    {
+      "year": 1914,
+      "fact": "Established on 1 December in Bologna; the trident logo is based on Neptune's statue in Bologna's Piazza Maggiore.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1926,
+      "fact": "One of the first Maseratis, driven by Alfieri, won the Targa Florio.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1939,
+      "fact": "An 8CTF won the Indianapolis 500, repeated in 1940, making Maserati the only Italian maker to win it.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1957,
+      "fact": "Juan Manuel Fangio won the Formula One world championship in a Maserati 250F; the 3500 GT became the first series-produced road car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1968,
+      "fact": "Citroen took over the company and Maserati supplied the engine for the Citroen SM.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1975,
+      "fact": "Alejandro de Tomaso took over after Citroen put Maserati into liquidation.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Maserati was set up in Bologna in 1914 by the Maserati brothers and has been based in Modena since 1940. It has changed hands from the Orsi family to Citroen, De Tomaso, Fiat and Ferrari, and now belongs to Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati",
+      "title": "Maserati (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

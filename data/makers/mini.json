@@ -1,0 +1,142 @@
+{
+  "slug": "mini",
+  "name": "MINI",
+  "kind": "brand",
+  "founded": {
+    "value": "1969",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Became a marque in its own right in 1969; the Mini car dates from 1959."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The original Mini was designed for BMC by Sir Alec Issigonis; the marque had no single founder in the source."
+  },
+  "origin": {
+    "value": "Oxford, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Article: a British brand founded in Oxford in 1969."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original Mini built until 2000; BMW relaunched it in 2001."
+  },
+  "parent_now": {
+    "value": "BMW",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "BMW has marketed the brand since 2000 and acquired it in 1994 with Rover Group."
+  },
+  "ownership": [
+    {
+      "owner": "British Motor Corporation",
+      "from": 1959,
+      "to": 1966,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BMC became part of British Motor Holdings in 1966."
+    },
+    {
+      "owner": "British Motor Holdings",
+      "from": 1966,
+      "to": 1968,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Merged with Leyland Motors in 1968 to form British Leyland."
+    },
+    {
+      "owner": "British Leyland (later Rover Group)",
+      "from": 1968,
+      "to": 1988,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "British Leyland was broken up in the 1980s; Rover Group was acquired by British Aerospace in 1988."
+    },
+    {
+      "owner": "British Aerospace",
+      "from": 1988,
+      "to": 1994,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Owned Rover Group, which included Mini."
+    },
+    {
+      "owner": "BMW",
+      "from": 1994,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought Rover Group in early 1994, kept the Mini brand."
+    }
+  ],
+  "history": [
+    {
+      "year": 1959,
+      "fact": "The original Mini, designed by Alec Issigonis, was launched by BMC and sold as the Austin Seven and Morris Mini-Minor.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1964,
+      "fact": "The Mini Cooper S won the Monte Carlo Rally, repeating in 1965 and 1967.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1969,
+      "fact": "Mini became a marque in its own right.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1994,
+      "fact": "BMW acquired Rover Group, including Mini.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2001,
+      "fact": "BMW launched a modern successor, built at the former Morris Motors plant in Cowley, Oxford.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Mini grew from the 1959 BMC car designed by Alec Issigonis and became a marque in 1969. BMW bought it with Rover Group in 1994 and has built the modern Mini since 2001.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mini_(marque)",
+      "title": "Mini (marque) (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

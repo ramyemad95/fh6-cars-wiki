@@ -1,0 +1,146 @@
+{
+  "slug": "lotus",
+  "name": "Lotus",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1952",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Formed 1952 as Lotus Engineering Ltd.; Chapman built his first trials car in 1948."
+  },
+  "founders": {
+    "value": [
+      "Colin Chapman"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Original partners Michael and Nigel Allen are also mentioned."
+  },
+  "origin": {
+    "value": "Hethel, Norfolk, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquarters since 1966; first factory was in Hornsey, North London, then Cheshunt from 1959."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Geely",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Article says fully owned by Geely; Geely took 51% in 2017 and consolidated Lotus Cars into Lotus Technology in August 2026 by buying the rest from Etika."
+  },
+  "ownership": [
+    {
+      "owner": "Colin Chapman",
+      "from": 1952,
+      "to": 1982,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Owned by Chapman until his death in 1982."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1986,
+      "to": 1993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Majority sale in January 1986; 91% stake by October 1986; sold 27 August 1993."
+    },
+    {
+      "owner": "A.C.B.N. Holdings S.A. (Romano Artioli)",
+      "from": 1993,
+      "to": 1996,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bought for 30 million pounds; Artioli also owned Bugatti Automobili SpA."
+    },
+    {
+      "owner": "Proton (DRB-HICOM)",
+      "from": 1996,
+      "to": 2017,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Majority share bought in 1996."
+    },
+    {
+      "owner": "Geely (with Etika Automotive)",
+      "from": 2017,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Geely 51%, Etika Automotive 49% from 24 May 2017."
+    }
+  ],
+  "history": [
+    {
+      "year": 1952,
+      "fact": "Colin Chapman formed Lotus Engineering Ltd.; the logo's four central letters stand for his full name.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1959,
+      "fact": "Moved to a purpose-built factory at Cheshunt; the group of companies was formed that year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1966,
+      "fact": "Moved to the current Hethel factory and test track, a former RAF airfield.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "General Motors bought a majority of the company after British investors lacked capital to fund production.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "Geely took a 51% controlling stake.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Lotus was formed by Colin Chapman in 1952 and has built its cars at Hethel since 1966. After Chapman's death it passed through General Motors, Romano Artioli's group and Proton, and is now owned by Geely.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Cars",
+      "title": "Lotus Cars (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

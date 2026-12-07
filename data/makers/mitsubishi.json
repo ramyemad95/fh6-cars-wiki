@@ -1,0 +1,122 @@
+{
+  "slug": "mitsubishi",
+  "name": "Mitsubishi",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1970",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Mitsubishi Motors Corporation formed 22 April 1970 from Mitsubishi Heavy Industries' automotive division; Mitsubishi built its first car, the Model A, in 1917."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Formed as a wholly owned subsidiary of Mitsubishi Heavy Industries under Tomio Kubo; no founder named."
+  },
+  "origin": {
+    "value": "Tokyo, Japan",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquartered in Minato, Tokyo."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Renault-Nissan-Mitsubishi Alliance (Nissan holds about a quarter)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Nissan took 34% in October 2016; scaled to a quarter in November 2024."
+  },
+  "ownership": [
+    {
+      "owner": "Mitsubishi Heavy Industries",
+      "from": 1970,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wholly owned subsidiary at formation; MHI later held 15% after a 2005 rescue."
+    },
+    {
+      "owner": "Chrysler (15% stake)",
+      "from": 1971,
+      "to": 1993,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chrysler bought 15% in 1971; cut below 3% in 1992 and planned to sell the remainder in 1993."
+    },
+    {
+      "owner": "Nissan (about one third, now one quarter)",
+      "from": 2016,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Completed in October 2016 after the fuel-economy scandal."
+    }
+  ],
+  "history": [
+    {
+      "year": 1917,
+      "fact": "Mitsubishi Shipbuilding introduced the Model A, Japan's first series-production car; only 22 were built before 1921.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1937,
+      "fact": "The PX33 prototype was the first Japanese-built passenger car with full-time four-wheel drive.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1970,
+      "fact": "Mitsubishi Motors Corporation was formed on 22 April as a subsidiary of Mitsubishi Heavy Industries.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1971,
+      "fact": "Chrysler bought a 15% share, selling the Galant in the US as the Dodge Colt.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2016,
+      "fact": "Nissan completed the acquisition of a 34% stake, bringing Mitsubishi into the Renault-Nissan Alliance.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Mitsubishi's first car dates from 1917, and Mitsubishi Motors became a separate company in 1970. After a Chrysler partnership it joined the Renault-Nissan Alliance in 2016.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_Motors",
+      "title": "Mitsubishi Motors (Wikipedia)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
