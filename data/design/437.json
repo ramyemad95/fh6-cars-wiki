@@ -1,0 +1,48 @@
+{
+  "id": 437,
+  "name": "Mercedes-AMG GT 4-Door Coupé",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "Wikipedia's infobox names Mark Fetherston but tags the credit 'citation needed', so it is not used; no other credit was found on an opened page.",
+  "price": {
+    "new": {
+      "value": 159000,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GT 63 S 4-Door Coupe MSRP, excluding the $995 destination charge."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a GT 63 S 4-Door Coupe could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20190824044223/https://media.mbusa.com/releases/mercedes-amg-gt-4-door-coupe-v8-models-to-start-at-136500",
+      "title": "Mercedes-AMG GT 4-Door Coupe V8 models to start at $136,500",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/news/25548/2019-mercedes-amg-gt-4-door-coupe-v-8-models-will-start-at-136500",
+      "title": "2019 Mercedes-AMG GT 4-Door Coupe V-8 Models Will Start at $136,500",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

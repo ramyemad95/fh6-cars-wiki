@@ -1,0 +1,117 @@
+{
+  "id": 438,
+  "name": "Mercedes-AMG GT R",
+  "designers": [
+    {
+      "name": "Mark Fetherston",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body; the GT R is a variant of it. CarAdvice (2014): 'exterior designer for Mercedes-Benz', interviewed as the GT's designer; Wikipedia: 'exterior lead designer', citing that same article, so not independent."
+    },
+    {
+      "name": "Robert Lešnik",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body; the GT R is a variant of it. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Gabriel Nemeth",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body; the GT R is a variant of it. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Huey Lee",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body; the GT R is a variant of it. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Jan Kaul",
+      "role": "interior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body; the GT R is a variant of it. Wikipedia: interior designed by Jan Kaul."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "CarAdvice reports the design brief was a more compact sports car to compete with the Porsche 911. No source found names who designed the GT R changes.",
+  "price": {
+    "new": {
+      "value": 157000,
+      "currency": "USD",
+      "year": 2018,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "US MSRP excluding destination ($157,995 with it)."
+    },
+    "latest": {
+      "value": 195000,
+      "currency": "USD",
+      "date": "2026-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer, 2018 GT R with 2,100 miles, sold price as published (30 September 2026)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20151117030120/http://www.caradvice.com.au/320652/mercedes-amg-gt-designer-says-similarities-with-porsche-911-unavoidable/",
+      "title": "Mercedes-AMG GT designer says similarities with Porsche 911 unavoidable",
+      "publisher": "CarAdvice",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/20211019223621/https://media.mbusa.com/releases/mercedes-amg-gt-r-msrp-is-157000",
+      "title": "Mercedes-AMG GT R MSRP is $157,000",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.autoguide.com/auto-news/2017/04/mercedes-amg-announces-pricing-for-entire-gt-range.html",
+      "title": "Mercedes-AMG Announces Pricing for Entire GT Range",
+      "publisher": "AutoGuide",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2018-mercedes-benz-amg-gt-r-7/",
+      "title": "2,100-Mile 2018 Mercedes-AMG GT R",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 433,
+  "name": "Mercedes-AMG SL 63",
+  "designers": [
+    {
+      "name": "Mark Fetherston",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "R232 SL. Infobox cites a Mercedes design sketch page that could not be read for the name."
+    },
+    {
+      "name": "Slavche Tanevski",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "R232 SL. Infobox cites a Mercedes design sketch page that could not be read for the name."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "Wikipedia's R232 infobox names two designers; no press or manufacturer credit was opened.",
+  "price": {
+    "new": {
+      "value": 178100,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "SL 63 base price, excluding the $1,050 destination charge."
+    },
+    "latest": {
+      "value": 190500,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Mercedes-Benz USA starting MSRP shown for the 2027 AMG SL 63 Roadster."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R232)",
+      "title": "Mercedes-Benz SL-Class (R232)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carscoops.com/2022/07/2022-mercedes-amg-sl-arrives-in-america-this-summer-priced-from-137400/",
+      "title": "2022 Mercedes-AMG SL Arrives In America This Summer Priced From $137,400",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.mbusa.com/en/vehicles/model/sl/roadster/sl63r4",
+      "title": "2027 AMG SL 63 Roadster",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

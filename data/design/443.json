@@ -1,0 +1,37 @@
+{
+  "id": 443,
+  "name": "Mercedes-Benz Unimog U5023",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named in the sources found."
+  },
+  "design_note": "No individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price found; Unimog prices depend on body and equipment, and only dealer asking prices turned up."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a U 5023 was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unimog",
+      "title": "Unimog",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 444,
+  "name": "Mercedes-Benz A 45 AMG",
+  "designers": [
+    {
+      "name": "Mark Fetherston",
+      "role": "base car exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "W176 A-Class. A-Class infobox: 'Mark Fetherston (2009)'; the Wikipedia AMG GT article lists the W176 among his previous works. Not specific to the A 45 AMG."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "No source found names who designed the AMG changes.",
+  "price": {
+    "new": {
+      "value": 37845,
+      "currency": "GBP",
+      "year": 2013,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UK base price of the A 45 AMG. A separate Euro-market figure of €49,682.50 was also reported (source 3)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a 2013-2015 A 45 AMG could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_A-Class_(W176)",
+      "title": "Mercedes-Benz A-Class (W176)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.cardekho.com/news/general/mercedesbenz-a45-amg-prices-announced-for-uk-10572.htm",
+      "title": "Mercedes-Benz A45 AMG prices announced for UK",
+      "publisher": "CarDekho",
+      "type": "press"
+    },
+    {
+      "url": "https://emercedesbenz.com/autos/mercedes-benz/a-class/mercedes-a45-amg-euro-pricing-announced/",
+      "title": "Mercedes A45 AMG Euro Pricing Announced",
+      "publisher": "eMercedesBenz",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

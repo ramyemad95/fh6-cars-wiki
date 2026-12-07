@@ -1,0 +1,58 @@
+{
+  "id": 442,
+  "name": "Mercedes-Benz G 63 AMG 6x6",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "No individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": 451010,
+      "currency": "EUR",
+      "year": 2013,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "German price including VAT (€379,000 before VAT)."
+    },
+    "latest": {
+      "value": 631000,
+      "currency": "GBP",
+      "date": "2022-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, Bond Street Sale, 16 December 2022; a 2013 G 63 6x6, price includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pistonheads.com/news/ph-germancars/mercedes-g63-amg-6x6-price-announced/28517",
+      "title": "Mercedes G63 AMG 6x6 price announced",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorward.com/2013/09/mercedes-g63-amg-6x6-priced-451010-euros/",
+      "title": "Mercedes G63 AMG 6x6 Priced at 451,010 Euros",
+      "publisher": "Motorward",
+      "type": "press"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/27525/lot/138/2013-mercedes-benz-amg-g-63-6x6-pickup-chassis-no-wdcyc7cfiex211817/",
+      "title": "2013 Mercedes-Benz AMG G-63 6x6 Pickup",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

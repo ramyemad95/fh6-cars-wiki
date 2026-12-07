@@ -1,0 +1,48 @@
+{
+  "id": 439,
+  "name": "Mercedes-AMG C 63 S Coupé",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "No designer credit for the C 205 Coupe was found. Wikipedia's W205 infobox lists Volker Leutz (exterior, 2010) and Robert Lešnik, but nothing says these credits cover the coupe body.",
+  "price": {
+    "new": {
+      "value": 75000,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "C 63 S Coupe base price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a standard C 63 S Coupe could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/reviews/130060/2017-mercedes-amg-c63-coupe/",
+      "title": "2017 Mercedes-AMG C63 S Coupe Review",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoguide.com/manufacturer/amg/2017-mercedes-amg-c63-s-coupe-review",
+      "title": "2017 Mercedes-AMG C63 S Coupe Review",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

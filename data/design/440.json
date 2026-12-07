@@ -1,0 +1,110 @@
+{
+  "id": 440,
+  "name": "Mercedes-AMG GT S",
+  "designers": [
+    {
+      "name": "Mark Fetherston",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body. CarAdvice (2014): 'exterior designer for Mercedes-Benz', interviewed as the GT's designer; Wikipedia: 'exterior lead designer', citing that same article, so not independent."
+    },
+    {
+      "name": "Robert Lešnik",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Gabriel Nemeth",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Huey Lee",
+      "role": "exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body. Wikipedia infobox, exterior."
+    },
+    {
+      "name": "Jan Kaul",
+      "role": "interior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body. Wikipedia: interior designed by Jan Kaul."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes car; no outside design house is named in the sources found."
+  },
+  "design_note": "CarAdvice reports the design brief was a more compact sports car to compete with the Porsche 911, Aston Martin Vantage and Jaguar F-Type.",
+  "price": {
+    "new": {
+      "value": 129900,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "US MSRP for the 2016 model year AMG GT S; the game car record uses EU specs."
+    },
+    "latest": {
+      "value": 72500,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Bring a Trailer, 2016 GT S with 9k miles, sold price as published (29 November 2026)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20151117030120/http://www.caradvice.com.au/320652/mercedes-amg-gt-designer-says-similarities-with-porsche-911-unavoidable/",
+      "title": "Mercedes-AMG GT designer says similarities with Porsche 911 unavoidable",
+      "publisher": "CarAdvice",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/20230102124358/https://media.mbusa.com/releases/release-7e818d30973e4c39be331310d04ce185-mercedes-benz-announces-2016-model-year-pricing-and-product-updates",
+      "title": "Mercedes-Benz Announces 2016 model year pricing and product updates",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2016-mercedes-amg-gt-s-89/",
+      "title": "9k-Mile 2016 Mercedes-AMG GT S",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
