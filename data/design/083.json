@@ -1,0 +1,83 @@
+{
+  "id": 83,
+  "name": "BMW M3 GTS",
+  "designers": [
+    {
+      "name": "Karl Elmitt",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's E9x M3 infobox lists 'Karl Elmitt, Hans-Bruno Starke (E92)'; credit is for the E92 body the GTS is based on."
+    },
+    {
+      "name": "Hans-Bruno Starke",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox field, E92 body; no role word."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "The GTS is a limited track-oriented special of the E92 M3 coupe; no source opened credits designers for the GTS changes. evo says 138 were built; bmwblog says 135.",
+  "price": {
+    "new": {
+      "value": 117630,
+      "currency": "GBP",
+      "year": 2010,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo 'Price new' for the UK, 2010; the German BMW price list PDF could not be read."
+    },
+    "latest": {
+      "value": 269375,
+      "currency": "EUR",
+      "date": "2025-10",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "RM Sotheby's Munich, 18 Oct 2025, Best of M Collection (no reserve): the first production GTS, 176 km. RM's release lists EUR 269,375; BMWBLOG reports that as the winning bid with EUR 301,700 paid after premium, so whether the RM figure includes buyer's premium is unclear."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M3",
+      "title": "BMW M3",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/bmw/3-series-coupe/11324/bmw-m3-gts-price-revealed",
+      "title": "BMW M3 GTS price revealed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-celbrates-its-best-ever-munich-auction-with-26-million-sale-at-motorworld",
+      "title": "RM Sotheby's celebrates its best ever Munich auction with EUR 26 million sale at Motorworld",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.bmwblog.com/2025/10/28/bmw-e92-m3-gts-number-1-auction-price/",
+      "title": "BMW E92 M3 GTS number 1 auction price",
+      "publisher": "BMWBLOG",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

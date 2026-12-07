@@ -1,0 +1,66 @@
+{
+  "id": 78,
+  "name": "BMW M4 GTS",
+  "designers": [
+    {
+      "name": "Florian Nissl",
+      "role": "designer (M4 coupé)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMWBLOG (2014 Detroit show) calls him 'the BMW M designer responsible for the design' of the M3 sedan and M4 coupe (F80/F82). The GTS is a variant of that body; no source opened credits the GTS changes separately. Wikipedia's M4 infobox lists him too."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW M"
+  },
+  "design_note": "The GTS body is a track-focused variant of the F82 M4; the sources opened credit Nissl for the M4 coupe design and do not name a separate GTS designer.",
+  "price": {
+    "new": {
+      "value": 134200,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "US MSRP announced Nov 2015 for spring 2016 arrival, including $995 destination and handling."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "title": "BMW M4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwblog.com/2014/01/16/interview-florian-nissl-bmw-m3-m4-designer/",
+      "title": "Interview with Florian Nissl, BMW M3 and M4 Designer",
+      "publisher": "BMWBLOG",
+      "type": "press"
+    },
+    {
+      "url": "https://www.bmwblog.com/2015/11/17/bmw-m4-gts-msrp-set-at-134200/",
+      "title": "BMW M4 GTS MSRP set at $134,200",
+      "publisher": "BMWBLOG",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

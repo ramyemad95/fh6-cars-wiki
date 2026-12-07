@@ -1,0 +1,66 @@
+{
+  "id": 74,
+  "name": "BMW M4 Competition Coupé",
+  "designers": [
+    {
+      "name": "Anne Forschner",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "BMW Group newsroom introduces her as 'Exterior Designer BMW M4 Competition' (G82 generation, the body the game's 2021 car uses). Wikipedia infobox for the G82 also lists her."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW; the newsroom piece names a BMW Group Designworks director (Michael Scully) only as a participant in the video, not as the car's designer"
+  },
+  "design_note": "BMW's newsroom credits Anne Forschner as the exterior designer of the M4 Competition (G82). Other designers are not named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 74700,
+      "currency": "USD",
+      "year": 2021,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "M4 Competition Coupe base MSRP, excluding the $995 destination charge (press release: destination is in addition to all MSRP pricing). Base M4 Coupe was $71,800. "
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources. The car was still on sale in 2026 but no current BMW USA price page could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M4",
+      "title": "BMW M4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/global/bmw-m-design-talk-the-bmw-m4-meets-the-bmw-m4-gt3",
+      "title": "BMW M Design Talk: the BMW M4 meets the BMW M4 GT3",
+      "publisher": "BMW Group Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2021-bmw-m3-sedan-and-m4-coupe",
+      "title": "The new 2021 BMW M3 Sedan and M4 Coupe",
+      "publisher": "BMW of North America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

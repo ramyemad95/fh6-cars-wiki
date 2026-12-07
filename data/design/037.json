@@ -1,0 +1,61 @@
+{
+  "id": 37,
+  "name": "Aston Martin DB5",
+  "designers": [],
+  "design_house": {
+    "value": "Carrozzeria Touring Superleggera (Milan)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Wikipedia: 'designed by Italian coachbuilder Carrozzeria Touring Superleggera'; RM Sotheby's: body 'designed by Touring Superleggera of Milan'; evo: Carrozzeria Touring of Milan."
+  },
+  "design_note": "The DB5 body is credited to the Milan coachbuilder Touring, an update of its DB4 design, built at Aston Martin's Newport Pagnell works under licence using Touring's Superleggera method. evo says Harold Beach designed the chassis, not the body. No individual body stylist is named in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+      "title": "Aston Martin DB5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0090-1964-aston-martin-db5/",
+      "title": "1964 Aston Martin DB5 (Monterey 2025, lot 214)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/aston-martin/9656/birth-of-an-icon-1963-aston-martin-db5",
+      "title": "Birth of an icon: 1963 Aston Martin DB5",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 4175,
+      "currency": "GBP",
+      "year": 1963,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo: price when new was GBP 4,175 (roughly twice the Jaguar E-type); saloon, UK. Page gives no year for the figure; DB5 launched 1963. The 1964 Aston price list PDF cited by Wikipedia could not be opened."
+    },
+    "latest": {
+      "value": 830000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2025, lot 214, sold; 1964 left-hand-drive coupe, matching numbers, fitted with an electric power steering kit. The page does not state mileage, exact date or whether buyer's premium is included."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

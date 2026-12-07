@@ -1,0 +1,78 @@
+{
+  "id": 62,
+  "name": "Autozam AZ-1",
+  "designers": [
+    {
+      "name": "Toshihiko Hirai",
+      "role": "led Mazda's design team",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: 'Mazda's design team, led by Toshihiko Hirai, who was also responsible for the MX-5, took over the design project'. Japanese Nostalgic Car spells him 'Toshiko Hirai' and says he was put in charge of the project; Motorious: 'Development was led by Toshihiko Hirai'. Those two describe project leadership rather than styling, so the styling credit rests on Wikipedia."
+    }
+  ],
+  "design_house": {
+    "value": "Mazda (in-house; sold under the Autozam brand)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: Mazda's design team took over the project from Suzuki."
+  },
+  "design_note": "The concept began as Suzuki's RS/1 and the Tatsumi Fukunaga-designed RS/3 (Wikipedia); Mazda's team under Toshihiko Hirai took it over and showed three AZ-550 Sports bodies, and production followed the Type A.",
+  "price": {
+    "new": {
+      "value": 1498000,
+      "currency": "JPY",
+      "year": 1992,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia gives the launch price as '1,498 million yen' (an evident misprint for 1,498,000, about $12,400); Japanese Nostalgic Car says about 1.49 million yen. Year is the October 1992 start of production; trim and tax treatment not stated."
+    },
+    "latest": {
+      "value": 23500,
+      "currency": "USD",
+      "date": "2026-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Cars & Bids sale reported by Carscoops (article dated 13 June 2026, 'recently'), about 33,400 miles; whether the buyer's fee is included is not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_AZ-1",
+      "title": "Autozam AZ-1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://japanesenostalgiccar.com/25-year-club-mazda-autozam-az1/",
+      "title": "25 Year Club: Mazda Autozam AZ-1",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorious.com/articles/all/mazda-autozam-az-1-stands-as-a-bold-kei-car-experiment-from-japans-1990s-bubble-era",
+      "title": "Mazda Autozam AZ-1 Stands as a Bold Kei Car Experiment From Japan's 1990s Bubble Era",
+      "publisher": "Motorious",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/06/mazda-autozam-az1/",
+      "title": "Mazda's Kei Supercar Only Has 63 HP But Still Pulls Miata Money",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

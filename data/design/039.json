@@ -1,0 +1,70 @@
+{
+  "id": 39,
+  "name": "Audi RS e-tron GT",
+  "designers": [
+    {
+      "name": "Marc Lichte",
+      "role": "head of Audi Design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Audi interview: 'The most beautiful car I have ever drawn' about the e-tron GT concept (2018); Audi says it is the series e-tron GT. Credited as Head of Audi Design, not named as exterior designer of the RS version."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "Audi's head of design calls the 2018 e-tron GT concept the most beautiful car he has drawn; Wikipedia says the production car extensively recreated the concept's design. The RS e-tron GT shares the e-tron GT body.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://www.audi-mediacenter.com/en/press-releases/marc-lichte-aesthetics-arise-from-efficiency-13608",
+      "title": "Marc Lichte: Aesthetics arise from efficiency",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carbuzz.com/news/2022-audi-e-tron-gt-arrives-in-america",
+      "title": "2022 Audi e-tron GT arrives in America",
+      "publisher": "CarBuzz",
+      "type": "press"
+    },
+    {
+      "url": "https://insideevs.com/news/520125/audi-etrongt-us-sales-start/",
+      "title": "2022 Audi e-tron GT On Sale This Summer, Prepare At Least $100K",
+      "publisher": "InsideEVs",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_e-tron_GT",
+      "title": "Audi e-tron GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 139900,
+      "currency": "USD",
+      "year": 2021,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US starting price announced July 2021 for model-year 2022; CarBuzz adds 1,045 destination; InsideEVs: 'at least' 139,900, before charges."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 79,
+  "name": "BMW i8",
+  "designers": [
+    {
+      "name": "Benoit Jacob",
+      "role": "designer (head of BMW i design)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Dezeen calls him 'the designer of BMW's i8' and quotes him as responsible for BMW i design; Wikipedia: 'The production BMW i8 was designed by Benoit Jacob'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW (BMW i)"
+  },
+  "design_note": "Wikipedia says the earlier Vision EfficientDynamics concept had exterior design by Mario Majdandzic; the production car is credited to Benoit Jacob.",
+  "price": {
+    "new": {
+      "value": 135925,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "US price announced Sept 2013 at Frankfurt for 2014/15 arrival; the article does not say whether destination is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.dezeen.com/2015/05/14/bmw-i8-head-car-design-benoit-jacob-hybrids-constraints/",
+      "title": "Hybrids have changed the constraints of car design says head of BMW i",
+      "publisher": "Dezeen",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_i8",
+      "title": "BMW i8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cleantechnica.com/2013/09/12/2015-bmw-i8-phev-priced-at-135925/",
+      "title": "2015 BMW i8 PHEV Priced At $135,925",
+      "publisher": "CleanTechnica",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 77,
+  "name": "BMW Z4 Roadster",
+  "designers": [
+    {
+      "name": "Calvin Luk",
+      "role": "designer (per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Designed by Australian born Calvin Luk', based on the Z4 Concept (infobox cites a Motor1 piece that could not be opened)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "Wikipedia says the G29 Z4 is based on the Z4 Concept shown a year earlier, was developed alongside the Toyota Supra, and drew on the Z8 for its design.",
+  "price": {
+    "new": {
+      "value": 64695,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Z4 M40i launch price; Jalopnik's update quotes a BMW spokesperson that the figure includes the $995 destination charge (other outlets treated it as before destination)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_Z4_(G29)",
+      "title": "BMW Z4 (G29)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/the-2019-bmw-z4-is-going-to-start-at-an-eye-watering-6-1831008885",
+      "title": "The Six-Cylinder 2019 BMW Z4 Is Going To Start At An Eye-Watering $64,695",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

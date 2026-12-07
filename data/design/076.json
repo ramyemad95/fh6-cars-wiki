@@ -1,0 +1,58 @@
+{
+  "id": 76,
+  "name": "BMW M2 Competition Coupé",
+  "designers": [
+    {
+      "name": "Hussein Al-Attar",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "BMWBLOG (Jan 2016, NAIAS interview) calls him 'the BMW M2's exterior designer'; Wikipedia infobox for the F87 lists him too (its citation is this interview, so not independent). Interview covers the 2016 M2; the Competition (2018) keeps that body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "Al-Attar said the M2 started from the 2 Series, with the rear made about 100 mm wider and the front about 60 mm wider. The Competition's own design changes are not covered by the sources opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened page states the launch price: BMW's US launch release gave none, the Autoblog and Cars.com pages could not be opened, and search summaries are not sources."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M2",
+      "title": "BMW M2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bmwblog.com/2016/01/14/interview-hussein-al-attar-bmw-m2/",
+      "title": "Exclusive interview with BMW M2 Designer - Hussein Al-Attar",
+      "publisher": "BMWBLOG",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

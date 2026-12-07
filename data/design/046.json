@@ -1,0 +1,41 @@
+{
+  "id": 46,
+  "name": "Audi RS 6 Avant",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "No designer for the C7 RS 6 Avant is named in the sources opened.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/full-scope-of-audis-technological-expertise-the-new-a6-model-series-4156/the-new-audi-rs-6-avant-4170",
+      "title": "The new Audi RS 6 Avant",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 109200,
+      "currency": "EUR",
+      "year": "launch (page undated)",
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Audi: the 560 hp (412 kW) RS 6 Avant costs 109,200 euros in Germany. The page carries no date, so the year of the price is not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

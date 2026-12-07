@@ -1,0 +1,83 @@
+{
+  "id": 75,
+  "name": "BMW M8 Competition Coupé",
+  "designers": [
+    {
+      "name": "Marcus Syring",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the Wikipedia BMW M8 infobox 'Designer' field; no role word given; the cited primary page was not found to state it."
+    },
+    {
+      "name": "Jacek Pepłowski",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the same Wikipedia BMW M8 infobox field; no role word given."
+    },
+    {
+      "name": "John Buckingham",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's 8 Series (G15) infobox lists 'John Buckingham (G14, G15)'; that is the base 8 Series body the M8 is built on, not an M8-specific credit."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "Wikipedia's infoboxes credit Syring and Pepłowski for the M8 and Buckingham for the G14/G15 8 Series it is based on; no primary page confirming these credits was opened. BMW's US press release names no designer.",
+  "price": {
+    "new": {
+      "value": 146000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "M8 Competition Coupe base MSRP, excluding $995 destination (press release: pricing does not include destination). Standard M8 Coupe was $133,000."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M8",
+      "title": "BMW M8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_8_Series_(G15)",
+      "title": "BMW 8 Series (G15)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/the-new-2020-bmw-m8-coupe-and-convertible",
+      "title": "The new 2020 BMW M8 Coupe and Convertible",
+      "publisher": "BMW of North America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

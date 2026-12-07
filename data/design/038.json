@@ -1,0 +1,47 @@
+{
+  "id": 38,
+  "name": "Audi R8 Coupé V10 GT RWD",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Audi; no design house named"
+  },
+  "design_note": "Special edition of the facelifted second-generation R8, rear-wheel drive and limited to 333 cars. No designer is named in the sources opened; no source credits this edition's styling to an individual.",
+  "sources": [
+    {
+      "url": "https://www.carscoops.com/2022/10/2023-audi-r8-v10-gt-rwd-full-details/",
+      "title": "2023 Audi R8 Coupe GT RWD Is An Oversteering Last Hurrah For The V10",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/623987/2023-audi-r8-gt-rwd-price/",
+      "title": "2023 Audi R8 GT RWD price",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 249900,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 (28 Nov 2022): US starting price 249,900 before fees, plus 1,495 destination (251,395 total); 150 of 333 cars for the US. Carscoops: Germany from EUR 225,000. Model-year 2023."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

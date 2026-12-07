@@ -1,0 +1,63 @@
+{
+  "id": 64,
+  "name": "Bentley Continental GT Speed",
+  "designers": [
+    {
+      "name": "Robin Page",
+      "role": "design director (Bentley)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Good Morning America: Page returned to Bentley as design director and was given 'a familiar assignment: the Continental GT'. The article does not say what he personally drew; Wikipedia's page names no designer for the fourth generation, and Bentley's press release names none."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Bentley's own press pages refer only to 'Bentley's designers'; no outside design house is named in the sources found."
+  },
+  "design_note": "The fourth-generation Continental GT (2024) was a project for Bentley design director Robin Page, who had helped launch the first Continental GT more than 20 years earlier. No exterior designer is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 302100,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Jalopnik, 30 Sept 2024: GT Speed coupe 'starts at $302,100', not including destination or gas guzzler tax. Cars.com figure for the same price was seen only in a search summary and not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or recent sale of the 2025 GT Speed was found on a page that could be opened (Cars.com, Edmunds, Car and Driver were blocked); the Jalopnik launch price above is not repeated here."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://goodmorningamerica.com/news/story/veteran-auto-designer-robin-page-talks-pink-cars-114476509",
+      "title": "Veteran auto designer Robin Page talks pink cars, tiny screens and modernizing a 104-year-old brand",
+      "publisher": "Good Morning America",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Continental_GT",
+      "title": "Bentley Continental GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/2025-bentley-continental-gt-speed-may-be-obscenely-expe-1851659611",
+      "title": "2025 Bentley Continental GT Speed May Be Obscenely Expensive, But It's Also Obscenely Good",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

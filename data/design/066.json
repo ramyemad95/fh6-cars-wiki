@@ -1,0 +1,75 @@
+{
+  "id": 66,
+  "name": "Bentley Bentayga",
+  "designers": [
+    {
+      "name": "SangYup Lee",
+      "role": "exterior design director, Bentley",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox lists SangYup Lee as designer (its cited article calls him Bentley's Exterior Design Director); Motoring Research names Sangyup Lee as the designer, who joined Bentley in 2013 to deliver the Bentayga."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Bentley."
+  },
+  "design_note": "Motoring Research credits Sangyup Lee, who joined Bentley in 2013, with the Bentayga's design; Wikipedia's infobox agrees. Other names (such as the then design director) were not found credited in the sources opened.",
+  "price": {
+    "new": {
+      "value": 161355,
+      "currency": "GBP",
+      "year": 2016,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Motoring Research: 'Costing from £161,355'; Motor Sport (April 2016) rounds it to £160,000. W12 launch car, UK price."
+    },
+    "latest": {
+      "value": 55208,
+      "currency": "GBP",
+      "date": "2026-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Collecting Cars (UK) sale of a 2016 W12 with 35,257 miles on 26 Feb 2026 per The Classic Valuer; buyer's fee inclusion not stated. A search summary of another aggregator gave GBP 51,500 for the same sale, so the figure is uncertain."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bentley_Bentayga",
+      "title": "Bentley Bentayga",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motoringresearch.com/car-reviews/2016-bentley-bentayga-first-drive/",
+      "title": "2016 Bentley Bentayga first drive",
+      "publisher": "Motoring Research",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2016/52/bentley-bentayga",
+      "title": "Bentley Bentayga (April 2016)",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/collecting-cars-2026-02-26-bentley-bentayga-9ce21d",
+      "title": "2016 Bentley Bentayga W12 sale record",
+      "publisher": "The Classic Valuer (Collecting Cars result)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

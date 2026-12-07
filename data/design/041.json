@@ -1,0 +1,48 @@
+{
+  "id": 41,
+  "name": "Audi RS 6 Avant",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "No designer for the C8 RS 6 Avant is named in the sources opened; Carscoops credits Audi and Audi Sport only.",
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/403206/audi-rs6-avant-price/",
+      "title": "2021 Audi RS6 Avant price starts at $109,000 for US market",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carscoops.com/2020/03/2021-audi-rs6-avant-worlds-most-desired-super-wagon-yours-from-109995/",
+      "title": "2021 Audi RS6 Avant: yours from $109,995",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 109000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Starting MSRP of the 2021 RS 6 Avant, announced 9 March 2020; excludes 995 destination (Carscoops quotes 109,995 including it)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

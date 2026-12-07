@@ -1,0 +1,59 @@
+{
+  "id": 82,
+  "name": "BMW X5 M",
+  "designers": [
+    {
+      "name": "Pierre Leclercq",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia E70 X5 infobox: 'Pierre Leclercq (2003)', citing a Formtrends article that could not be opened. Credit is for the E70 X5 body; the X5 M page names no designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "The X5 M is the BMW M version of the E70 X5; only Wikipedia's infobox credit for the E70 body was found.",
+  "price": {
+    "new": {
+      "value": 86225,
+      "currency": "USD",
+      "year": 2009,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "X5 M US price per BMW's July 2009 release, including the $825 destination charge (2010 model year; the game car is 2011)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_X5_(E70)",
+      "title": "BMW X5 (E70)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/bmw-m-presents-two-ultra-high-performance-sports-activity-models-the-bmw-x5-m-and-x6-m",
+      "title": "BMW M presents two ultra-high performance sports activity models: the BMW X5 M and X6 M",
+      "publisher": "BMW of North America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

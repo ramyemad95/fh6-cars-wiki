@@ -1,0 +1,54 @@
+{
+  "id": 48,
+  "name": "Audi R8 Coupé V10 plus 5.2 FSI quattro",
+  "designers": [
+    {
+      "name": "Frank Lamberty",
+      "role": "exterior designer (first-gen R8)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Audi: 'exterior designer of the concept car and later the first R8' (Le Mans quattro). Wikipedia: Le Mans quattro 'designed by Frank Lamberty'. The source covers the first-generation R8; the facelift's own styling credit is not stated."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "The R8 grew out of the 2003 Le Mans quattro concept, which Audi's board approved for production soon after its Frankfurt show; Lamberty drew both the concept and the first R8.",
+  "sources": [
+    {
+      "url": "https://www.audi.com/en/highlights-from-40-years-of-audi-sport-gmbh-15337/a-sports-car-icon-is-born-15343",
+      "title": "A sports car icon is born",
+      "publisher": "Audi",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_42)",
+      "title": "Audi R8 (Type 42)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives the list price of the 2012-13 R8 V10 plus 5.2 FSI quattro coupe; an Audi press page opened was for the 2009 V10, not this version."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

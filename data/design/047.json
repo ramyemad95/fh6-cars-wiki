@@ -1,0 +1,63 @@
+{
+  "id": 47,
+  "name": "Audi S1",
+  "designers": [
+    {
+      "name": "Jürgen Löffler",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'Designer' field for the first-generation Audi A1 (8X), which the S1 is based on. Wikipedia text also calls him Audi AG Project Designer in Exterior Design of the A1 Project Quattro concept."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "The S1 is the performance version of the first-generation A1; Wikipedia credits that car's design to Jürgen Löffler.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A1",
+      "title": "Audi A1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/press-releases/the-audi-s1-and-the-audi-s1-sportback-656",
+      "title": "The Audi S1 and the Audi S1 Sportback",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.whatcar.com/news/2014-audi-s1-sportback-revealed/",
+      "title": "2014 Audi S1 Sportback revealed",
+      "publisher": "What Car?",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 29950,
+      "currency": "EUR",
+      "year": 2014,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: 3-door S1 from 29,950 euros in Germany (S1 Sportback 30,800), on sale Q2 2014. What Car? (11 Feb 2014): UK from GBP 24,900 for the 3-door."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

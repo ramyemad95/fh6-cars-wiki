@@ -1,0 +1,65 @@
+{
+  "id": 63,
+  "name": "BAC Mono",
+  "designers": [],
+  "design_house": {
+    "value": "Briggs Automotive Company (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: BAC was founded in 2009 by brothers Neill (Director of Product Development) and Ian Briggs (design director); first Mono produced 2011."
+  },
+  "design_note": "Wikipedia names Ian Briggs as BAC's design director and Neill Briggs as director of product development, but neither it nor BAC's own heritage page credits an individual with designing the Mono, so no designer is listed. BAC's page says the original Mono grew from a 'One of A Kind Mono' concept with a 2.3 L, 280 bhp engine.",
+  "price": {
+    "new": {
+      "value": 79950,
+      "currency": "GBP",
+      "year": 2011,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Launch UK price 'including taxes' per Autoesque's launch post (March 2011); original 2.3 L Mono. Pre-launch reports of GBP 66,625 plus taxes were not opened."
+    },
+    "latest": {
+      "value": 115000,
+      "currency": "GBP",
+      "date": "2025-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "The Market (Bring a Trailer UK) sale of a 2020 Mono with the later 2.5 L Mountune engine, 4,095 miles, 29 Sept 2025, price including buyer's fees. Not the 2.3 L car in the game; no sale of a 2.3 L car could be opened (Hagerty and Car & Classic pages blocked)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Briggs_Automotive_Company",
+      "title": "Briggs Automotive Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.bac-mono.com/model-heritage-evolution",
+      "title": "Model heritage and evolution",
+      "publisher": "BAC",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://autoesque.blogspot.com/2011/03/bac-mono-launched.html",
+      "title": "BAC Mono launched",
+      "publisher": "Autoesque",
+      "type": "other"
+    },
+    {
+      "url": "https://themarket.co.uk/en/listings/bac/mono/d988a1b4-15ed-42ac-b8f0-c1f2cb77eae0",
+      "title": "2020 BAC Mono sold listing",
+      "publisher": "The Market (BaT UK)",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

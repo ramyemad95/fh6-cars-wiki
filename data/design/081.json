@@ -1,0 +1,49 @@
+{
+  "id": 81,
+  "name": "BMW M5",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by BMW"
+  },
+  "design_note": "Wikipedia's infobox for the F10 M5 lists 'Ulf Weidhase, Jacek Fröhlich' with no citation and no role word; Weidhase is cited elsewhere on that page for older M5 generations, so the credit was not accepted without a primary source. No designer is confirmed.",
+  "price": {
+    "new": {
+      "value": 90695,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "BMW press release (Apr 2012): the 2013 M5's MSRP including destination and handling. The US skipped the 2012 model year, so this is the US launch price of the F10 M5, not a 2012 price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or price-guide page could be opened: Bring a Trailer, Cars & Bids and Hagerty refuse automated access, aggregator pages are not accepted, and search summaries are not sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "title": "BMW M5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.bmwgroup.com/americas/bmw-announces-pricing-for-new-m5-and-m6-models-at-the-new-york-international-auto-show",
+      "title": "BMW announces pricing for new M5 and M6 models at the New York International Auto Show",
+      "publisher": "BMW of North America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

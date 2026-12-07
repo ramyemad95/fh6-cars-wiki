@@ -1,0 +1,57 @@
+{
+  "id": 42,
+  "name": "Audi R8 V10 performance",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "Facelift of the second-generation R8. No designer is named in the sources opened: Designboom's launch coverage of the generation names none.",
+  "sources": [
+    {
+      "url": "https://www.designboom.com/technology/second-generation-audi-r8-geneva-motor-show-03-04-2015/",
+      "title": "Second generation Audi R8 debuts at Geneva 2015",
+      "publisher": "Designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/344369/audi-r8-v10-decennium-price/",
+      "title": "2020 Audi R8 V10 Decennium costs $214,995",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/default.asp?storyId=51669",
+      "title": "Audi R8 (Type 4S) V10 Performance, 2020, 15.4k miles - sold for GBP 88,976",
+      "publisher": "PistonHeads",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 195900,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1 (18 April 2019, quoting Audi's 11 April release): starting MSRP of the 2020 R8 V10 performance coupe; destination not stated."
+    },
+    "latest": {
+      "value": 88976,
+      "currency": "GBP",
+      "date": "2026-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "PistonHeads report (12 Sept 2026): 2020 R8 V10 Performance, 15.4k miles, sold for 88,976 including buyer's fee; exact sale date and auction house not stated."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

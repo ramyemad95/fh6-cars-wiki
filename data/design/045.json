@@ -1,0 +1,47 @@
+{
+  "id": 45,
+  "name": "Audi R8 V10 plus",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Audi Design"
+  },
+  "design_note": "Pre-facelift second-generation R8. No designer is named in the sources opened: Designboom's launch coverage names none.",
+  "sources": [
+    {
+      "url": "https://www.designboom.com/technology/second-generation-audi-r8-geneva-motor-show-03-04-2015/",
+      "title": "Second generation Audi R8 debuts at Geneva 2015",
+      "publisher": "Designboom",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.audi-mediacenter.com/en/the-fastest-production-audi-ever-the-new-audi-r8-4421/equipment-4435",
+      "title": "The fastest production Audi ever: the new R8 - equipment",
+      "publisher": "Audi MediaCenter (archived)",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 187400,
+      "currency": "EUR",
+      "year": 2015,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi: orders opened 13 May 2015; the R8 V10 costs 165,000 euros and the 'plus' 187,400 euros in Germany."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale, price guide or current list price for this exact car was opened in this session."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
