@@ -1,0 +1,63 @@
+{
+  "id": 402,
+  "name": "Mazda Mazdaspeed 3",
+  "designers": [
+    {
+      "name": "Kunihiko Kurisu",
+      "role": "base car chief designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "GoAuto names him chief designer of the second-generation Mazda3, on whose 5-door body the Mazdaspeed3 is based; the credit is not for the Mazdaspeed3 changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Mazda."
+  },
+  "design_note": "Mazda says the design is based on the all-new Mazda3 5-door, made sportier with its own front fenders and bumper, a large rear spoiler and a new air intake.",
+  "price": {
+    "new": {
+      "value": 23195,
+      "currency": "USD",
+      "year": 2010,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Mazdaspeed3 MSRP in Mazda's one-sheet."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent completed sale of this version was found on a page that could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://goauto.com.au/future-models/mazda/mazda3/mazda3-is-cheekier-by-design/2008-11-28/10846.html",
+      "title": "Mazda3 is cheekier by design",
+      "publisher": "GoAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://news.mazdausa.com/download/2010-MAZDASPEED3-one-sheet_FINAL.pdf",
+      "title": "2010 MAZDASPEED3 one-sheet",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.mazdausa.com/download/2010-MAZDASPEED3-Release_FINAL.pdf",
+      "title": "2010 MAZDASPEED3 press release",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

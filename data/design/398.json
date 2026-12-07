@@ -1,0 +1,64 @@
+{
+  "id": 398,
+  "name": "Mazda MX-5 Cup",
+  "designers": [
+    {
+      "name": "Masashi Nakayama",
+      "role": "base car chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the road-going fourth-generation (ND) MX-5 body, not the Cup race conversion."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Base car designed in-house at Mazda."
+  },
+  "design_note": "The Cup car is a spec racer built from the fourth-generation MX-5; no separate styling credit for the race version was found.",
+  "price": {
+    "new": {
+      "value": 58900,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Mazda's price effective September 7, 2016, covering the production run ahead of 2017; the first 108 cars were sold at $53,000."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an MX-5 Cup car was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2017/https://www.mazda.com/en/notification/20160921/",
+      "title": "In Pursuit of Alluring Retraction",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.mazdausa.com/2016-08-30-Mazda-MX-5-Cup-Pricing-Update",
+      "title": "Mazda MX-5 Cup Pricing Update",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

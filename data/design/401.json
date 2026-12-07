@@ -1,0 +1,73 @@
+{
+  "id": 401,
+  "name": "Mazda RX-8 R3",
+  "designers": [
+    {
+      "name": "Ikuo Maeda",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mazda UK says he was assigned to design the successor to the RX-7, the RX-8. Credit is for the original RX-8 body; the 2011 R3 is a facelifted version."
+    },
+    {
+      "name": "Wu-Huang Chin",
+      "role": "interior designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia infobox."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Mazda."
+  },
+  "design_note": "Ikuo Maeda's father, Matasaburo Maeda, was lead designer of the original RX-7. No separate designer for the R3 facelift was found.",
+  "price": {
+    "new": {
+      "value": 32290,
+      "currency": "USD",
+      "year": 2011,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Original MSRP listed for the RX-8 R3 6-speed manual."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent completed sale of this version was found on a page that could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.insidemazda.co.uk/2021/06/30/the-mazda-design-dynasty/",
+      "title": "The Mazda Design Dynasty",
+      "publisher": "Mazda UK (Inside Mazda)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-8",
+      "title": "Mazda RX-8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.velocityjournal.com/models/22564",
+      "title": "2011 Mazda RX-8",
+      "publisher": "Velocity Automotive Journal",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

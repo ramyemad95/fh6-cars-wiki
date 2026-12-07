@@ -1,0 +1,53 @@
+{
+  "id": 403,
+  "name": "Mazda Furai",
+  "designers": [
+    {
+      "name": "Franz von Holzhausen",
+      "role": "design director, team leader",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "The release reprint calls him Mazda North American Operations' Director of Design 'and the person who lead the team that created the Furai'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda design study; Swift Engineering worked with Mazda on refining the aerodynamics."
+  },
+  "design_note": "A Nagare design-language study built on a Courage C65 LMP2 tub. Wikipedia calls Laurens van den Acker its 'head designer' in passing and credits Swift Engineering with Mazda's Southern California studio.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Concept car; Mazda said it did not plan to build and sell it."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Never sold; the car was destroyed by fire in 2008."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.theautochannel.com/news/2008/01/13/074956.html",
+      "title": "Mazda Furai concept (release reprint)",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Furai",
+      "title": "Mazda Furai",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 404,
+  "name": "Mazda Mazdaspeed MX-5",
+  "designers": [
+    {
+      "name": "Tom Matano",
+      "role": "base car designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia credits the second-generation (NB) styling to him (1995); not a credit for the Mazdaspeed additions."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Base car designed in-house at Mazda."
+  },
+  "design_note": "The Mazdaspeed is a factory turbocharged version of the second-generation MX-5; no separate styling credit for it was found.",
+  "price": {
+    "new": {
+      "value": 25780,
+      "currency": "USD",
+      "year": 2005,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Mazda's release price with cloth interior; $26,580 with leather. Car and Driver and MotorWeek quote $26,020."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent completed sale of this version was found on a page that could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NB)",
+      "title": "Mazda MX-5 (NB)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.mazdausa.com/download/05-MS-MX-5-Miata-release-FINAL.pdf",
+      "title": "2005 MAZDASPEED MX-5 Miata release",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

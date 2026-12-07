@@ -1,0 +1,83 @@
+{
+  "id": 397,
+  "name": "Mazda MX-5 Miata RF",
+  "designers": [
+    {
+      "name": "Masashi Nakayama",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mazda calls him 'the chief designer' in its story on the RF roof; Wikipedia lists him as designer of the fourth-generation (ND) MX-5."
+    },
+    {
+      "name": "Minamisawa",
+      "role": "exterior design lead",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mazda says 'Minamisawa-san, who was in charge of exterior design' drew the fastback hardtop sketch for the RF. The page gives no first name."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Mazda."
+  },
+  "design_note": "Mazda's account says the fastback idea came from Nakayama asking whether the roof could be partly stowed, and from Minamisawa's sketch of a fastback hardtop.",
+  "price": {
+    "new": {
+      "value": 35000,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "MSRP of the RF Grand Touring 6-speed manual, the lowest-priced RF, before the $1,015 destination charge. RF Grand Touring automatic $35,550; RF Club with Brembo/BBS/Recaro package $38,200. Mazda raised 2022 MX-5 prices by $350 from April 2, 2022."
+    },
+    "latest": {
+      "value": 38450,
+      "currency": "USD",
+      "date": "2026-01",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        3
+      ],
+      "note": "2026 model year RF Grand Touring 6-speed manual, before $1,315 destination."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2017/https://www.mazda.com/en/notification/20160921/",
+      "title": "In Pursuit of Alluring Retraction",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.mazdausa.com/vehicles-2022-mx-5",
+      "title": "2022 Mazda MX-5 Miata",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://news.mazdausa.com/2026-01-27-2026-Mazda-MX-5-Miata-Pricing-and-Packaging",
+      "title": "2026 Mazda MX-5 Miata Pricing and Packaging",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

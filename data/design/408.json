@@ -1,0 +1,97 @@
+{
+  "id": 408,
+  "name": "Mazda RX-7 Type R",
+  "designers": [
+    {
+      "name": "Wu-Huang Chin",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese Nostalgic Car: the winning design from Mazda's Irvine studio 'was developed by' Chin. Esquire Japan names him as the car's designer."
+    },
+    {
+      "name": "Yoichi Sato",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese Nostalgic Car: proposals were made under chief designer Yoichi Sato; Esquire Japan says Chin's vision was refined for production under him."
+    },
+    {
+      "name": "Tom Matano",
+      "role": "design chief, Irvine studio",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Japanese Nostalgic Car says he chose to keep the long-hood, short-tail layout; Wikipedia says Chin had help from him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda in-house; the winning proposal came from the Irvine, California studio."
+  },
+  "design_note": "Mazda held an in-house competition between its studios; the Irvine proposal won and was then developed jointly by Hiroshima and Irvine. These credits are for the third-generation (FD) body.",
+  "price": {
+    "new": {
+      "value": 3850000,
+      "currency": "JPY",
+      "year": 1991,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "New price of the efini RX-7 Type R at the December 1991 launch; Gulliver's catalogue labels it tax-included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an early Type R could be opened; RM Sotheby's 1992 Type R lot was not sold."
+    }
+  },
+  "sources": [
+    {
+      "url": "http://japanesenostalgiccar.com/25-year-club-fd3s-mazda-rx-7/",
+      "title": "25 Year Club: FD3S Mazda RX-7",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    },
+    {
+      "url": "https://www.esquire.com/jp/car/a36746232/jaguar-e-type-and-mazda-rx-7-fd/",
+      "title": "Mazda RX-7 FD and the Jaguar E-Type",
+      "publisher": "Esquire Japan",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "title": "Mazda RX-7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/mazda/3824/",
+      "title": "efini RX-7 catalogue",
+      "publisher": "Kurumaerabi",
+      "type": "database"
+    },
+    {
+      "url": "https://221616.com/catalog/mazda/efinirx7/199112_199710/2501590/",
+      "title": "efini RX-7 Type R (1991-1993) catalogue",
+      "publisher": "Gulliver",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

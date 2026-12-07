@@ -1,0 +1,76 @@
+{
+  "id": 405,
+  "name": "Mazda MX-5 Miata",
+  "designers": [
+    {
+      "name": "Shunji Tanaka",
+      "role": "base car chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Japanese Nostalgic Car: 'chief designer of the original Mazda Roadster/Miata'."
+    },
+    {
+      "name": "Tom Matano",
+      "role": "base car designer",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "PistonHeads calls him 'the original MX-5 designer'; Petrolicious calls him a stylist on the car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Base car designed by Mazda; the Forza Edition is a game creation."
+  },
+  "design_note": "The Forza Edition is a Forza creation based on the 1994 MX-5; these credits are for the first-generation (NA) road car only.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only variant; no real car of this specification was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Game-only variant; no real car of this specification was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://japanesenostalgiccar.com/shunji-tanaka-original-mazda-miata-chief-designer-1946-2021/",
+      "title": "Shunji Tanaka, Mazda Miata chief designer, 1946-2021",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
+      "title": "Mazda MX-5 (NA)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/ph-features/tom-matano--ph-meets/41042",
+      "title": "Tom Matano | PH Meets",
+      "publisher": "PistonHeads",
+      "type": "press"
+    },
+    {
+      "url": "https://petrolicious.com/blogs/articles/mazda-mx-5-miata-na-buyers-guide",
+      "title": "Mazda MX-5 Miata NA buyer’s guide",
+      "publisher": "Petrolicious",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

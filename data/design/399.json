@@ -1,0 +1,64 @@
+{
+  "id": 399,
+  "name": "Mazda MX-5",
+  "designers": [
+    {
+      "name": "Masashi Nakayama",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mazda calls him 'the chief designer' of the fourth-generation MX-5 team; Wikipedia lists him as designer of the ND."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Mazda."
+  },
+  "design_note": "Mazda says the 2016 MX-5 is all-new and about 150 pounds lighter than the previous model.",
+  "price": {
+    "new": {
+      "value": 24915,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Mazda's starting MSRP for the 2016 MX-5 Miata (Sport soft top, 6-speed manual)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent completed sale of this version was found on a page that could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2017/https://www.mazda.com/en/notification/20160921/",
+      "title": "In Pursuit of Alluring Retraction",
+      "publisher": "Mazda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(ND)",
+      "title": "Mazda MX-5 (ND)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://news.mazdausa.com/2015-08-06-2016-mazda-lineup",
+      "title": "2016 Mazda Lineup: What’s New",
+      "publisher": "Mazda North American Operations",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
