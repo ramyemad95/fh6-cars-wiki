@@ -1,0 +1,78 @@
+{
+ "id": 519,
+ "name": "Noble M600",
+ "designers": [
+  {
+   "name": "Peter Boutwood",
+   "role": "took charge of final design",
+   "confidence": "conflicting",
+   "sources": [
+    0
+   ],
+   "note": "PistonHeads: Noble's managing director Peter Boutwood 'took charge of the final design of the M600 itself'. Wikipedia's infobox names Lee Noble instead."
+  },
+  {
+   "name": "Lee Noble",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "conflicting",
+   "sources": [
+    1
+   ],
+   "note": "Wikipedia infobox 'Designer' field only; PistonHeads credits the final design to Peter Boutwood."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "In-house at Noble; no outside design house named."
+ },
+ "design_note": "Boutwood told PistonHeads the car looks as it does because everything is shaped to do a job.",
+ "price": {
+  "new": {
+   "value": 225000,
+   "currency": "GBP",
+   "confidence": "single_source",
+   "sources": [
+    2
+   ],
+   "note": "PistonHeads, July 2011, at first deliveries: 'at a cost of £225k'; tax and options basis not stated. Announced in 2009 as an estimate of around £200k.",
+   "year": 2011,
+   "market": "UK"
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No usable completed-sale figure: RM Sotheby's London 2019 lot (2016 CarbonSport) did not sell; PistonHeads auction pages marked sold show no price; Iconic Auctioneers' page for a 2013 Carbon Sport sale could not be opened."
+  }
+ },
+ "sources": [
+  {
+   "url": "https://www.pistonheads.com/news/general-pistonheads/noble-m600-enters-production/21366",
+   "title": "Noble M600 enters production",
+   "publisher": "PistonHeads",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Noble_M600",
+   "title": "Noble M600",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.pistonheads.com/news/general-pistonheads/noble-m600--first-delivery-imminent/23959",
+   "title": "Noble M600 - First Delivery Imminent",
+   "publisher": "PistonHeads",
+   "type": "press"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/lf19/lots/r0090-2016-noble-m600-carbonsport/",
+   "title": "2016 Noble M600 CarbonSport",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

@@ -1,0 +1,43 @@
+{
+ "id": 517,
+ "name": "Nissan Patrol",
+ "designers": [],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "No design house or individual designer named in the sources opened."
+ },
+ "design_note": "Nissan's heritage page describes the 60-series Patrol's robust ladder-frame, leaf-sprung design as passed down from the first-generation 4W60; it names no designer.",
+ "price": {
+  "new": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No period list price for the 1972 short-body soft top found in the sources opened."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No sale confirmed as a short-wheelbase soft top found. RM Sotheby's Palm Beach 2020 sold a 1977 Patrol 4x4 (chassis LG6067351, with a matching hardtop) for USD 18,150; its wheelbase is not stated on the page and it is not confirmed as the game's version."
+  }
+ },
+ "sources": [
+  {
+   "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/nissan_patrol.html",
+   "title": "Nissan Patrol (1972: 60)",
+   "publisher": "Nissan",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://rmsothebys.com/en/auctions/fl20/palm-beach/lots/r0254-1977-nissan-patrol-4-4/860670",
+   "title": "1977 Nissan Patrol 4x4",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

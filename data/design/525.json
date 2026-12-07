@@ -1,0 +1,82 @@
+{
+ "id": 525,
+ "name": "Peel P50",
+ "designers": [
+  {
+   "name": "Cyril Cannell",
+   "role": "designer",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "Manx Radio: 'Cyril Cannell designed the Peel P50 which was manufactured by his company, Peel Engineering'."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Designed and built by Peel Engineering on the Isle of Man."
+ },
+ "design_note": "A single-seat three-wheeler built in the town of Peel on the Isle of Man by Cyril Cannell's company.",
+ "price": {
+  "new": {
+   "value": 199,
+   "currency": "GBP",
+   "confidence": "verified",
+   "sources": [
+    2,
+    1
+   ],
+   "note": "National Motor Museum: price new GBP 199; Wikipedia gives this for the 1963 model.",
+   "year": 1963,
+   "market": "UK"
+  },
+  "latest": {
+   "value": 85000,
+   "currency": "AUD",
+   "confidence": "single_source",
+   "sources": [
+    3,
+    4
+   ],
+   "note": "Donington Auctions (Australia), October 2025, 1964 factory-built car, repainted, non-operational and needing restoration; Just Cars calls it the hammer price.",
+   "date": "2025-10",
+   "kind": "auction sale"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://www.manxradio.com/news/isle-of-man-news/p50-inventor-will-be-remembered-today/",
+   "title": "P50 inventor will be remembered today",
+   "publisher": "Manx Radio",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Peel_P50",
+   "title": "Peel P50",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://nationalmotormuseum.org.uk/collections/vehicles/peel-p50",
+   "title": "Peel P50 (1964)",
+   "publisher": "National Motor Museum",
+   "type": "archive"
+  },
+  {
+   "url": "https://newshub.medianet.com.au/2025/10/new-australian-auction-record-set-for-worlds-smallest-car/124130",
+   "title": "New Australian Auction Record Set for World's Smallest Car",
+   "publisher": "Donington Auctions (via Medianet)",
+   "type": "auction"
+  },
+  {
+   "url": "https://www.justcars.com.au/news-and-reviews/donington-sets-australian-auction-record-for-microcar/1067168",
+   "title": "Donington sets Australian auction record for microcar",
+   "publisher": "Just Cars",
+   "type": "press"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

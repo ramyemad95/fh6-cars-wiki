@@ -1,0 +1,61 @@
+{
+ "id": 520,
+ "name": "Opel Manta 400",
+ "designers": [
+  {
+   "name": "Hideo Kodama",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    0
+   ],
+   "note": "Infobox 'Designer' field for the second-generation Manta (Manta B), whose body the 400 is based on."
+  }
+ ],
+ "design_house": {
+  "value": "Irmscher",
+  "confidence": "single_source",
+  "sources": [
+   0
+  ],
+  "note": "Wikipedia: German tuner Irmscher was to design the 400's exterior and interior (Cosworth did the engine head). Only 59 cars carried the Irmscher body kit."
+ },
+ "design_note": "The 400 was a Group B homologation project on the second-generation Manta, developed with Irmscher for the body and Cosworth for the cylinder head.",
+ "price": {
+  "new": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "The game car is the 275 hp rally version; no list price for a works or customer rally car found."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No completed sale of a rally-version car opened: RM Sotheby's Monaco 2012 offered a 1984 Group B rally car (chassis 068030), not sold. Motoring Research reports GBP 57,500 for a 1983 Manta 400 sold on Collecting Cars, a road homologation car, so not used."
+  }
+ },
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Opel_Manta",
+   "title": "Opel Manta",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/mc12/lots/r414-1984-opel-manta-400-group-b-rally-car",
+   "title": "1984 Opel Manta 400 Group B Rally Car",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://www.motoringresearch.com/features/opel-manta-400-group-b-rally/",
+   "title": "Opel Manta 400: the forgotten Group B road car",
+   "publisher": "Motoring Research",
+   "type": "press"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

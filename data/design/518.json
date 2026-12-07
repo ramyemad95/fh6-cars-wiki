@@ -1,0 +1,74 @@
+{
+ "id": 518,
+ "name": "Nissan Fairlady Z 432",
+ "designers": [
+  {
+   "name": "Yoshihiko Matsuo",
+   "role": "design team leader (S30 Fairlady Z)",
+   "confidence": "verified",
+   "sources": [
+    0,
+    1
+   ],
+   "note": "Japanese Nostalgic Car: Matsuo 'led the Nissan design team that penned the S30 Fairlady Z' and 'designed the Z'; Wikipedia: designed by a team led by him. Covers the S30 body the Z432 uses."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Designed in-house at Nissan (4th design studio, per Japanese Nostalgic Car and Japanese Wikipedia)."
+ },
+ "design_note": "The S30 shape came from Nissan's small 4th design studio under Yoshihiko Matsuo; the Z432 put the Skyline GT-R's S20 engine into that body.",
+ "price": {
+  "new": {
+   "value": 1850000,
+   "currency": "JPY",
+   "confidence": "verified",
+   "sources": [
+    2
+   ],
+   "note": "Nissan Heritage Collection: sticker price 1.85 million yen for the Z432.",
+   "year": 1969,
+   "market": "Japan"
+  },
+  "latest": {
+   "value": 16280000,
+   "currency": "JPY",
+   "confidence": "single_source",
+   "sources": [
+    3
+   ],
+   "note": "BH Auction TOKYO Terrada, January 2020, lot 14, 1970 Z432 (not the Z432R); includes 10% buyer's fee. A later Z432 offered by BH in November 2025 shows no sale price; an August 2025 UK sale reported elsewhere could not be opened on the auction house's page.",
+   "date": "2020-01",
+   "kind": "auction sale"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://japanesenostalgiccar.com/rip-yoshihiko-matsuo-nissan-fairladyz-240z-designer-1934-2020",
+   "title": "RIP Yoshihiko Matsuo, Nissan Fairlady Z and Datsun 240Z designer",
+   "publisher": "Japanese Nostalgic Car",
+   "type": "press"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nissan_Fairlady_Z_(S30)",
+   "title": "Nissan Fairlady Z (S30)",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/fairlady_z_432.html",
+   "title": "Fairlady Z432 (1969: PS30)",
+   "publisher": "Nissan",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://bhauction.com/data/img/news/7325/BH_20_0112.pdf",
+   "title": "TOKYO Terrada | January: final prices",
+   "publisher": "BH Auction",
+   "type": "auction"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

@@ -1,0 +1,82 @@
+{
+  "id": 526,
+  "name": "Peel P50 Trolli Edition",
+  "designers": [
+    {
+      "name": "Cyril Cannell",
+      "role": "base car designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Designed the Peel P50 itself (Manx Radio, Wikipedia). The Trolli livery is a Forza Horizon 6 promotional variant, not a real car, and no designer for it was found."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Base car designed and built by Peel Engineering on the Isle of Man."
+  },
+  "design_note": "The Trolli Edition is a game promotional variant; this record's design credit and prices are for the stock 1962-65 Peel P50.",
+  "price": {
+    "new": {
+      "value": 199,
+      "currency": "GBP",
+      "confidence": "verified",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "Price of the stock P50; the Trolli Edition does not exist as a real car.",
+      "year": 1963,
+      "market": "UK"
+    },
+    "latest": {
+      "value": 85000,
+      "currency": "AUD",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Stock-car price, not the Trolli Edition: Donington Auctions, October 2025, 1964 P50, repainted, non-operational, hammer price.",
+      "date": "2025-10",
+      "kind": "auction sale"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.manxradio.com/news/isle-of-man-news/p50-inventor-will-be-remembered-today/",
+      "title": "P50 inventor will be remembered today",
+      "publisher": "Manx Radio",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peel_P50",
+      "title": "Peel P50",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/peel-p50",
+      "title": "Peel P50 (1964)",
+      "publisher": "National Motor Museum",
+      "type": "archive"
+    },
+    {
+      "url": "https://newshub.medianet.com.au/2025/10/new-australian-auction-record-set-for-worlds-smallest-car/124130",
+      "title": "New Australian Auction Record Set for World's Smallest Car",
+      "publisher": "Donington Auctions (via Medianet)",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.justcars.com.au/news-and-reviews/donington-sets-australian-auction-record-for-microcar/1067168",
+      "title": "Donington sets Australian auction record for microcar",
+      "publisher": "Just Cars",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

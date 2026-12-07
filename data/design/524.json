@@ -1,0 +1,74 @@
+{
+ "id": 524,
+ "name": "Pagani Zonda R",
+ "designers": [
+  {
+   "name": "Horacio Pagani",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    0
+   ],
+   "note": "Infobox 'Designer' field of the Pagani Zonda R article."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "In-house at Pagani; no outside design house named."
+ },
+ "design_note": "evo reports the idea came from a Zonda owner who asked for the most extreme track-only version; every body panel is unique to the R.",
+ "price": {
+  "new": {
+   "value": 1365000,
+   "currency": "EUR",
+   "confidence": "single_source",
+   "sources": [
+    1
+   ],
+   "note": "evo, March 2009: 1.365 million euros plus taxes (its data panel gives an approximate UK basic price of GBP 1,423,000).",
+   "year": 2009,
+   "market": "Europe"
+  },
+  "latest": {
+   "value": 806400,
+   "currency": "GBP",
+   "confidence": "single_source",
+   "sources": [
+    2,
+    3
+   ],
+   "note": "RM Auctions Automobiles of London 2010, lot 178, car no. 05, sold before its 2014 Revolucion upgrade. Later result for the same car (Amelia Island 2023) is for the upgraded specification and not used.",
+   "date": "2010",
+   "kind": "auction sale"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pagani_Zonda_R",
+   "title": "Pagani Zonda R",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://www.evo.co.uk/features/9938/pagani-zonda-r",
+   "title": "Pagani Zonda R",
+   "publisher": "evo",
+   "type": "press"
+  },
+  {
+   "url": "https://rmsothebys.com/en/auctions/lf10/automobiles-of-london/lots/r223-2010-pagani-zonda-r/194844",
+   "title": "2010 Pagani Zonda R",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/am23/lots/r0093-2010-pagani-zonda-r-revolucion-specification/",
+   "title": "2010 Pagani Zonda R 'Revolucion Specification'",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

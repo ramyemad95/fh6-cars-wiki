@@ -1,0 +1,61 @@
+{
+ "id": 521,
+ "name": "Pagani Huayra R",
+ "designers": [
+  {
+   "name": "Horacio Pagani",
+   "role": "design team leader",
+   "confidence": "verified",
+   "sources": [
+    0
+   ],
+   "note": "Pagani's press release describes 'the team led by Horacio Pagani' seeking a more emotional aesthetic treatment for the Huayra R, after which the design team did further styling research."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Designed in-house by Pagani's own team at San Cesario sul Panaro."
+ },
+ "design_note": "Pagani says a first aerodynamic solution did not satisfy the team's wish for a more sinuous look, and that further styling work improved aerodynamic efficiency too.",
+ "price": {
+  "new": {
+   "value": 2600000,
+   "currency": "EUR",
+   "confidence": "verified",
+   "sources": [
+    0
+   ],
+   "note": "Pagani: base price EUR 2.6 million plus tax.",
+   "year": 2021,
+   "market": "worldwide"
+  },
+  "latest": {
+   "value": 2367500,
+   "currency": "CHF",
+   "confidence": "single_source",
+   "sources": [
+    1
+   ],
+   "note": "RM Sotheby's, The Tailored for Speed Collection, 11 October 2025, lot 132: car 11 of 30, 470 km.",
+   "date": "2025-10",
+   "kind": "auction sale"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://www.pagani.com/press/the-pagani-huayra-r/",
+   "title": "The Pagani Huayra R",
+   "publisher": "Pagani",
+   "type": "manufacturer"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/id25/lots/r0042-2022-pagani-huayra-r",
+   "title": "2022 Pagani Huayra R",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

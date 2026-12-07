@@ -1,0 +1,37 @@
+{
+ "id": 528,
+ "name": "Peugeot 207 Super 2000",
+ "designers": [],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "Rally car from Peugeot Sport; no design house named."
+ },
+ "design_note": "Wikipedia's infobox lists Bertrand Vallat (project manager) and Bruno Famin (technical manager, Peugeot Sport); these are management roles, so neither is credited as designer. No body designer is named.",
+ "price": {
+  "new": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No 2007 customer list price found; a search result price for the later 2011 Evolution was not opened and is a different version."
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "No completed auction sale of a 207 Super 2000 found."
+  }
+ },
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Peugeot_207_S2000",
+   "title": "Peugeot 207 S2000",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}

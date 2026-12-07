@@ -1,0 +1,63 @@
+{
+ "id": 522,
+ "name": "Pagani Huayra BC Coupe",
+ "designers": [
+  {
+   "name": "Horacio Pagani",
+   "role": "designer (per Wikipedia infobox)",
+   "confidence": "single_source",
+   "sources": [
+    0
+   ],
+   "note": "Infobox 'Designer' field of the Huayra article; covers the Huayra body on which the BC is based. No separate BC designer named."
+  }
+ ],
+ "design_house": {
+  "value": null,
+  "confidence": null,
+  "sources": [],
+  "note": "In-house at Pagani; no outside design house named."
+ },
+ "design_note": "The BC is a lighter, track-focused Huayra named after Benny Caiola, Pagani's first customer.",
+ "price": {
+  "new": {
+   "value": 2350000,
+   "currency": "EUR",
+   "confidence": "single_source",
+   "sources": [
+    2
+   ],
+   "note": "GTspirit at the 2016 Geneva show: EUR 2.35 million plus local taxes.",
+   "year": 2016,
+   "market": "Europe"
+  },
+  "latest": {
+   "value": null,
+   "currency": null,
+   "confidence": null,
+   "sources": [],
+   "note": "Only completed coupe sale found is a factory-upgraded car: RM Sotheby's Dubai (December 2024), 2017 Huayra BC Coupe upgraded to 'Pacchetto Tempesta' specification, USD 4,336,250; not a price for the standard BC, so left null."
+  }
+ },
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pagani_Huayra",
+   "title": "Pagani Huayra",
+   "publisher": "Wikipedia",
+   "type": "wikipedia"
+  },
+  {
+   "url": "https://rmsothebys.com/auctions/df24/lots/r0039-2017-pagani-huayra-bc-coupe/",
+   "title": "2017 Pagani Huayra BC Coupe",
+   "publisher": "RM Sotheby's",
+   "type": "auction"
+  },
+  {
+   "url": "https://gtspirit.com/2016/03/02/geneva-2016-pagani-huayra-bc/",
+   "title": "Geneva 2016: Pagani Huayra BC",
+   "publisher": "GTspirit",
+   "type": "press"
+  }
+ ],
+ "researched_on": "2026-12-07"
+}
