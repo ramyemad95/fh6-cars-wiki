@@ -1,0 +1,64 @@
+{
+  "id": 115,
+  "name": "Chevrolet Corvette ZR1",
+  "designers": [
+    {
+      "name": "Tom Peters",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the C6 generation (2001); the article gives no separate credit for the ZR1."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "The 2009 ZR1 is the top C6 Corvette. Wikipedia credits Tom Peters as designer of the C6 generation and names no separate designer for the ZR1.",
+  "price": {
+    "new": {
+      "value": 103300,
+      "currency": "USD",
+      "year": 2008,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Base MSRP announced 17 June 2008, including the 850 USD destination charge; a separate 1,700 USD gas guzzler tax is added on top (Corvette Blogger)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_C6_ZR1",
+      "title": "Chevrolet Corvette (C6) / ZR1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://jalopnik.com/396344/2009-corvette-zr1-pricing-released-638-hp-for-103300",
+      "title": "2009 Corvette ZR1 pricing released: 638 hp for $103,300",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.corvetteblogger.com/2008/06/17/Corvette-ZR1-GM-Releases-Official-Pricing/",
+      "title": "Corvette ZR1: GM Releases Official Pricing",
+      "publisher": "Corvette Blogger",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

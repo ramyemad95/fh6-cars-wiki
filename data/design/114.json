@@ -1,0 +1,66 @@
+{
+  "id": 114,
+  "name": "Chevrolet Camaro Z/28",
+  "designers": [
+    {
+      "name": "SangYup Lee",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the fifth-generation Camaro, dated 2005. No role word given."
+    },
+    {
+      "name": "Tom Peters",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the fifth-generation Camaro, dated 2007. No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "The Z/28 is the track-focused version of the fifth-generation Camaro; Wikipedia lists SangYup Lee (2005) and Tom Peters (2007) as designers of that generation and gives no separate credit for the Z/28's aero parts.",
+  "price": {
+    "new": {
+      "value": 75000,
+      "currency": "USD",
+      "year": 2014,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Price of the 2014 Z/28 as announced 6 Jan 2014, including 995 USD destination and gas guzzler tax. The game car is dated 2015; no separate 2015 price was found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fifth_generation)",
+      "title": "Chevrolet Camaro (fifth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.foxnews.com/auto/2014-chevy-camaro-z-28-priced-at-75000",
+      "title": "2014 Chevy Camaro Z/28 priced at $75,000",
+      "publisher": "Fox News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

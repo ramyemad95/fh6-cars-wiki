@@ -1,0 +1,79 @@
+{
+  "id": 110,
+  "name": "Chevrolet Corvette ZR1",
+  "designers": [
+    {
+      "name": "Tom Peters",
+      "role": "exterior design director",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Drive describes him as 'exterior design director' in a piece on the 2019 ZR1's aerodynamics."
+    },
+    {
+      "name": "Hwasup Lee",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the C7 generation (the ZR1 uses the C7 body with a unique aero package). No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors Design; no outside design house named"
+  },
+  "design_note": "The 2019 ZR1 is the top C7 Corvette; The Drive calls Tom Peters its exterior design director. Wikipedia lists Hwasup Lee as designer of the C7 generation, and Corvette Blogger calls Kirk Bennion the C7 Stingray's 'exterior design manager' (see record 113).",
+  "price": {
+    "new": {
+      "value": 119995,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Coupe base MSRP announced 29 Nov 2017 for model year 2019; Corvette Blogger (citing GM's 28 Nov 2017 release) says prices include destination charge but exclude tax, title and dealer fees."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)",
+      "title": "Chevrolet Corvette (C7)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thedrive.com/video/17088/diving-into-the-2019-chevrolet-corvette-zr1-aerodynamics-with-exterior-design-boss-tom-peters",
+      "title": "Diving Into the Chevy Corvette ZR1's Aerodynamics With Exterior Design Boss Tom Peters",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://jalopnik.com/the-755-horsepower-2019-corvette-zr1-starts-at-119-995-1820831132",
+      "title": "The 755 Horsepower 2019 Corvette ZR1 Starts At $119,995",
+      "publisher": "Jalopnik",
+      "type": "press"
+    },
+    {
+      "url": "https://www.corvetteblogger.com/2017/11/29/official-2019-corvette-zr1-msrp-starting-119995/",
+      "title": "Official 2019 Corvette ZR1 MSRP starting $119,995",
+      "publisher": "Corvette Blogger",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 117,
+  "name": "Chevrolet Impala Super Sport",
+  "designers": [
+    {
+      "name": "Jon Moss",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists 'Jon Moss (1992)'; the article text says the Impala SS badge returned at the 1992 Detroit show 'as a concept car designed by GM designer Jon Moss'. The article does not say Moss styled the 1994-96 production car's changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "The 1994-96 Impala SS is a performance version of the Caprice (B-body). Wikipedia says the Impala SS name was revived by a 1992 concept car designed by GM designer Jon Moss; no source opened credits the production car's styling to a named person.",
+  "price": {
+    "new": {
+      "value": 24995,
+      "currency": "USD",
+      "year": 1996,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "iSeeCars lists the 1996 Impala SS 4-door sedan at an MSRP of 24,995 USD (its invoice, destination and gas-guzzler columns read 0, so the page does not say what the figure includes). No period brochure opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The only sale found, a 34,100 USD result for a 1996 Impala SS in RM Sotheby's Astor Collection sale (lot 315), shows no sale date on its page, so it cannot be dated and is not used. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Impala",
+      "title": "Chevrolet Impala",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.iseecars.com/car/1996-chevrolet-impala-price",
+      "title": "1996 Chevrolet Impala price",
+      "publisher": "iSeeCars",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

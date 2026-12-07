@@ -1,0 +1,77 @@
+{
+  "id": 133,
+  "name": "Chevrolet Corvette",
+  "designers": [
+    {
+      "name": "Harley Earl",
+      "role": "design chief; led the Corvette project",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "note": "GM News: 'a secretive project led by GM's legendary design chief Harley Earl'; Wikipedia infobox lists Harley Earl as designer; RM Sotheby's and Kruse credit the project to him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at General Motors Styling Section (Harley Earl)"
+  },
+  "design_note": "GM News says the 1953 Corvette came from a secretive GM project led by design chief Harley Earl, begun in 1951 as an affordable two-seater inspired by imported European sports cars.",
+  "price": {
+    "new": {
+      "value": 3498,
+      "currency": "USD",
+      "year": 1953,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "GM News calls $3,498 'the original price'; Wikipedia's production table gives the same base price for 1953. Radio and heater were options per GM News."
+    },
+    "latest": {
+      "value": 235200,
+      "currency": "USD",
+      "date": "2026-04",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Kruse Auctions, Auburn Spring 2026, lot 385, 'Sold for' figure (page does not say whether it includes buyer's premium); VIN E53F001215, older comprehensive restoration. Earlier sale: RM Sotheby's Don Davis Collection, $346,500, restored car 45,750 miles."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/oct/1017-Retro-Rides-1953-Chevrolet-Corvette.html",
+      "title": "Retro Rides: The 1953 Chevrolet Corvette, the start of something big",
+      "publisher": "GM News",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)",
+      "title": "Chevrolet Corvette (C1)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/dd13/lots/r110-1953-chevrolet-corvette/",
+      "title": "1953 Chevrolet Corvette (Don Davis Collection)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://listings.kruseauctions.com/listings/AS26-000061",
+      "title": "1953 Chevrolet Corvette Roadster, Lot 385",
+      "publisher": "Kruse Auctions",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

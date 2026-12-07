@@ -1,0 +1,57 @@
+{
+  "id": 116,
+  "name": "Chevrolet Corvette Z06",
+  "designers": [
+    {
+      "name": "John Cafaro",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the C5 generation, dated 1993 (cites a book, not opened). No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "The 2002 Z06 uses the fixed-roof C5 body. Wikipedia credits John Cafaro as designer of the C5 generation and names no separate designer for the Z06.",
+  "price": {
+    "new": {
+      "value": 50150,
+      "currency": "USD",
+      "year": 2002,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CorvSport lists code 1YY37 'Base Corvette Z06 Hardtop' at 50,150 USD, 'without optional equipment'; the page does not say whether destination is included. Enthusiast site, no GM price sheet opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_C5_Z06",
+      "title": "Chevrolet Corvette C5 Z06",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.corvsport.com/?p=93636",
+      "title": "2002 Corvette ultimate guide",
+      "publisher": "CorvSport",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

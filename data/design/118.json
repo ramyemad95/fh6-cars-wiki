@@ -1,0 +1,76 @@
+{
+  "id": 118,
+  "name": "Chevrolet Corvette ZR-1",
+  "designers": [
+    {
+      "name": "Jerry Palmer",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists 'Jerry Palmer under Dave McLellan (1980) and Irv Rybicki' for the C4 generation (the 1980 body design); the ZR-1 (1990-95) wears that body with a widened rear."
+    },
+    {
+      "name": "Irv Rybicki",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia infobox field; the article text also says the C4 styling was 'under the design direction of Irv Rybicki'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "Wikipedia credits the C4 body to Jerry Palmer and Irv Rybicki (design direction), with Dave McLellan leading the team; CorvSport describes McLellan as the retired chief engineer, so he is not listed as a designer. The LT5 engine was engineered by Lotus and built by Mercury Marine (CorvSport).",
+  "price": {
+    "new": {
+      "value": 68043,
+      "currency": "USD",
+      "year": 1995,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CorvSport: ZR-1 at 68,043 USD including the 31,258 USD ZR-1 package, price unchanged from 1994, before options. The same page also cites a teaser '$72,000 price' it does not reconcile. Enthusiast site only."
+    },
+    "latest": {
+      "value": 47300,
+      "currency": "USD",
+      "date": "2019",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Fort Lauderdale 2019, lot 1018: Competition Yellow car sold new in Illinois, odometer under 1,000 miles, 448 ZR-1s built for 1995. The page does not say whether the figure includes buyer's premium or give the sale date."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4)",
+      "title": "Chevrolet Corvette (C4)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.corvsport.com/1995-c4-corvette/",
+      "title": "1995 C4 Corvette guide",
+      "publisher": "CorvSport",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/en/auctions/fl19/fort-lauderdale/lots/r0056-1995-chevrolet-corvette-zr1/733367",
+      "title": "1995 Chevrolet Corvette ZR1, Fort Lauderdale 2019, lot 1018",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

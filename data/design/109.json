@@ -1,0 +1,57 @@
+{
+  "id": 109,
+  "name": "Chevrolet Silverado LT Trail Boss",
+  "designers": [
+    {
+      "name": "Tyler Moffett",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the fourth-generation Silverado 1500 (dated 2015, citing a Wall Street Journal article that was not opened). No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named in the sources opened"
+  },
+  "design_note": "Wikipedia credits Tyler Moffett as designer of the fourth-generation (2019 on) Silverado 1500; the LT Trail Boss is a factory off-road trim of that truck with a gloss black front fascia and Trail Boss decals. No source opened credits the Trail Boss trim styling to a named person.",
+  "price": {
+    "new": {
+      "value": 48800,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MSRP of the 4x4 Crew Cab 5.8 ft LT Trail Boss (6.6 ft box listed at 49,100); a separate 1,595 USD destination charge is listed, so the figure excludes destination. Database listing, no Chevrolet price sheet opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Trim no longer sold as the LT Trail Boss; no auction result, price guide or current list price for this exact 2020 trim could be opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_(fourth_generation)",
+      "title": "Chevrolet Silverado (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.iseecars.com/car/2020-chevrolet-silverado_1500-price",
+      "title": "2020 Chevrolet Silverado 1500 price",
+      "publisher": "iSeeCars",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

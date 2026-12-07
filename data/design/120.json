@@ -1,0 +1,47 @@
+{
+  "id": 120,
+  "name": "Chevrolet Camaro Z28",
+  "designers": [
+    {
+      "name": "Henry Haga",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the second-generation Camaro (1970-81); the 1979 Z28 carries that body with 1977-on facelifts. No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "Wikipedia credits Henry Haga as designer of the second-generation Camaro, whose 1970 body the 1979 Z28 keeps with updated front and rear details; no source opened credits the 1979 changes to a named person.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the 1979 Z28 could be opened (Hagerty and similar pages were blocked; a ConceptCarz lot page gave none)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation)",
+      "title": "Chevrolet Camaro (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

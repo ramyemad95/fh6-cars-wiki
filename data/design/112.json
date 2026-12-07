@@ -1,0 +1,54 @@
+{
+  "id": 112,
+  "name": "Chevrolet Camaro ZL1",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "Wikipedia credits Hwasup Lee with the sixth-generation Camaro (2016 on), whose body the 2017 ZL1 uses. No press source opened names the design team for this body. Wikipedia names Hwasup Lee, but the credit is tagged 'citation needed', so it is not listed.",
+  "price": {
+    "new": {
+      "value": 62135,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Coupe MSRP announced Aug 2016 for model year 2017 (convertible 69,135); The Auto Channel says prices include destination charge but not tax, title and dealer fees."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "title": "Chevrolet Camaro (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://theautochannel.com/news/2016/08/30/276482-2017-camaro-zl1-and-1le-specs-prices-and-close-look.html",
+      "title": "2017 Camaro ZL1 and 1LE specs, prices and close look",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/4753/the-2017-chevrolet-camaro-zl1-will-start-at-a-mere-62-135",
+      "title": "The 2017 Chevrolet Camaro ZL1 Will Start at a Mere $62,135",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

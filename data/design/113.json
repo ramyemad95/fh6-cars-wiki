@@ -1,0 +1,79 @@
+{
+  "id": 113,
+  "name": "Chevrolet Corvette Z06",
+  "designers": [
+    {
+      "name": "Kirk Bennion",
+      "role": "exterior design manager",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Corvette Blogger calls him 'Corvette exterior design manager' in a piece on the C7 Stingray's design goals; the Z06 is the C7 body with wider fenders and aero."
+    },
+    {
+      "name": "Hwasup Lee",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the C7 generation. No role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors Design; no outside design house named"
+  },
+  "design_note": "The 2015 Z06 is the supercharged variant of the C7 Corvette. The sources credit the C7 design to Kirk Bennion (exterior design manager, per Corvette Blogger) and, per Wikipedia, Hwasup Lee; they do not say who styled the Z06-specific bodywork.",
+  "price": {
+    "new": {
+      "value": 78995,
+      "currency": "USD",
+      "year": 2014,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Coupe price announced 22 Aug 2014 for model year 2015; TFLcar says the price includes destination (Fox News does not say). Wikipedia gives the same figure."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide opened. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)",
+      "title": "Chevrolet Corvette (C7)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.corvetteblogger.com/2013/04/10/video-gms-kirk-bennion-and-the-five-goals-for-designing-the-new-c7-corvette-stingray/",
+      "title": "GM's Kirk Bennion and the Five Goals for Designing the New C7 Corvette Stingray",
+      "publisher": "Corvette Blogger",
+      "type": "other"
+    },
+    {
+      "url": "http://tflcar.com/2014/08/2015-chevrolet-corvette-z06-priced-at-78995/",
+      "title": "2015 Chevrolet Corvette Z06 Priced at $78,995",
+      "publisher": "TFLcar",
+      "type": "press"
+    },
+    {
+      "url": "https://www.foxnews.com/auto/2015-chevrolet-corvette-z06-priced-at-78995.amp",
+      "title": "2015 Chevrolet Corvette Z06 priced at $78,995",
+      "publisher": "Fox News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

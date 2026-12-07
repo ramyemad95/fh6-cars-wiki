@@ -1,0 +1,76 @@
+{
+  "id": 111,
+  "name": "Chevrolet Camaro ZL1 1LE",
+  "designers": [
+    {
+      "name": "Hwasup Lee",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' field for the sixth-generation Camaro (2012), tagged 'citation needed' on Wikipedia. Applies to the body the 1LE package is fitted to (pre-2019 facelift)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at General Motors; no outside design house named"
+  },
+  "design_note": "The ZL1 1LE (order code A1Z) is an Extreme Track Performance Package on the sixth-generation ZL1, so it keeps that body. Wikipedia names Hwasup Lee as designer and John Mack for the later refresh; MotorTrend (2018) calls Mack head of design for the 2019 Camaro facelift, which post-dates this 2018 car.",
+  "price": {
+    "new": {
+      "value": 69995,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Announced 17 May 2017 for model year 2018: manual ZL1 plus the 7,500 USD 1LE package; both articles say the figure includes destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The only sale opened was the first retail production car, sold for 250,000 USD at Barrett-Jackson Palm Beach in April 2017 for charity (The Drive); that is not a market price, so it is not used. No completed sale or price-guide figure could be opened: Bring a Trailer, Mecum, Barrett-Jackson and Hagerty pages were blocked to automated fetches or not reachable in this session, and aggregator pages are not valid sources."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)",
+      "title": "Chevrolet Camaro (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motortrend.com/reviews/2019-chevrolet-camaros-facts-designer-john-mack/",
+      "title": "Five Things We Learned From the 2019 Chevrolet Camaro's Designer",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://www.foxnews.com/auto/2018-chevrolet-camaro-zl1-1le-priced-from-69995.amp",
+      "title": "2018 Chevrolet Camaro ZL1 1LE priced from $69,995",
+      "publisher": "Fox News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.torquenews.com/106/2018-camaro-zl1-1le-outperforms-old-z28-and-costs-less",
+      "title": "2018 Camaro ZL1 1LE outperforms old Z/28 and costs less",
+      "publisher": "Torque News",
+      "type": "press"
+    },
+    {
+      "url": "https://thedrive.com/new-cars/9191/first-chevy-camaro-zl1-1le-sells-for-250000-at-auction",
+      "title": "First Chevy Camaro ZL1 1LE Sells for $250,000 at Auction",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
