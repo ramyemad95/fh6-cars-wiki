@@ -85,6 +85,15 @@ def position(v):
     if s.startswith('front'): return 'Front'
     return 'Unknown'
 
+IMAGES = json.load(open(os.path.join(ROOT, 'data', 'images.json')))
+RARITY = {'barn': 'Barn Find', 'treasure': 'Treasure Car'}
+def pi_class(pi):
+    pi = num(pi)
+    if pi is None: return None
+    for lim, c in [(400, 'D'), (500, 'C'), (600, 'B'), (700, 'A'), (800, 'S1'), (900, 'S2')]:
+        if pi <= lim: return c
+    return 'R'
+
 cars = []
 for b in base:
     r = recs.get(b['id']); ig = dict(b['ingame'])
@@ -94,7 +103,7 @@ for b in base:
     real_hp = num(val(r, 'power_hp')); ig_hp = num(ig.get('power_hp'))
     hp = real_hp if real_hp is not None else (None if r and not r['classification']['is_real'] else ig_hp)
     if r and not r['classification']['is_real']: hp = real_hp if real_hp is not None else ig_hp
-    kg = num(val(r, 'weight_kg'))
+    kg = num(val(r, 'weight_kg')); kg_is_real = kg is not None and bool(r and r['classification']['is_real'])
     if kg is None and ig.get('weight_lb'): kg = round(num(ig['weight_lb']) * 0.4536)
     et = engine_type(val(r, 'engine_layout') or val(r, 'engine'), val(r, 'fuel_or_energy'), ig)
     et_from_game = False
@@ -110,15 +119,19 @@ for b in base:
         gap = round((ig_hp - real_hp) / real_hp * 100)
     cars.append(dict(
         id=b['id'], name=b['name'], year=b['year'], country=COUNTRY.get(b['country'], b['country']),
-        rarity=b['rarity'], pi=b['fh6_stats']['pi'], value=b['value_cr'], wiki=b['wiki_url'], ingame=ig,
+        rarity=RARITY.get(b['rarity'], b['rarity']), pi=b['fh6_stats']['pi'], cls=pi_class(b['fh6_stats']['pi']),
+        value=b['value_cr'], wiki=b['wiki_url'], ingame=ig, unobtainable=b.get('unobtainable', False),
+        img=(IMAGES.get(str(b['id'])) or {}).get('thumb'), img_page=(IMAGES.get(str(b['id'])) or {}).get('page'),
+        stats={k: num(v) for k, v in b['fh6_stats'].items() if k != 'pi'},
         researched=bool(r), record=r,
         cats=dict(kind=(r['classification']['kind'].replace('_', ' ') if r else 'not researched yet'),
                   engine=et, aspiration=asp, power=power_band(hp), ptw=ptw_band(ptw), drivetrain=dt, position=pos,
                   decade=f"{(b['year'] // 10) * 10}s" if isinstance(b['year'], int) and b['year'] < 2100 else 'Future / fictional',
-                  country=COUNTRY.get(b['country'], b['country']),
+                  country=COUNTRY.get(b['country'], b['country']), cls=pi_class(b['fh6_stats']['pi']) or 'Unknown',
+                  rarity=RARITY.get(b['rarity'], b['rarity']),
                   gap=('n/a' if gap is None else 'Game matches real (±5%)' if abs(gap) <= 5 else
                        'Game stronger than real' if gap > 0 else 'Game weaker than real')),
-        hp=hp, hp_is_real=real_hp is not None, engine_from_game=et_from_game, kg=kg, ptw=ptw, gap_pct=gap))
+        hp=hp, hp_is_real=real_hp is not None and bool(r and r['classification']['is_real']), kg_is_real=kg_is_real, engine_from_game=et_from_game, kg=kg, ptw=ptw, gap_pct=gap))
 
 os.makedirs(os.path.join(ROOT, 'site'), exist_ok=True)
 tpl = open(os.path.join(ROOT, 'site', 'template.html')).read()

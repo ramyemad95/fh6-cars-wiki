@@ -3,146 +3,424 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FH6 Cars Wiki</title>
+<title>FH6 Garage Guide: every Forza Horizon 6 car, with real specs</title>
+<meta name="description" content="All 689 cars in Forza Horizon 6 with their real-world engines and specs, each figure linked to its source.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600;1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f5f2;--panel:#fff;--ink:#1b1b1f;--muted:#6b6b76;--line:#e3e1dc;--accent:#c2410c;--ok:#15803d;--warn:#b45309;--bad:#b91c1c;--chip:#f0eee9}
-@media (prefers-color-scheme:dark){:root{--bg:#121214;--panel:#1b1b1f;--ink:#ecebe8;--muted:#9a9aa3;--line:#2c2c32;--accent:#fb923c;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#26262b}}
-*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
-header{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-h1{font-size:20px;margin:0;letter-spacing:-.01em}h1 span{color:var(--accent)}
-.sub{color:var(--muted);font-size:13px}
-.wrap{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 60px)}
-aside{border-right:1px solid var(--line);padding:14px 16px;overflow:auto;max-height:calc(100vh - 60px);position:sticky;top:0}
-aside h3{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 6px}
-aside label{display:flex;justify-content:space-between;gap:8px;padding:2px 4px;border-radius:4px;cursor:pointer;font-size:13px}
-aside label:hover{background:var(--chip)}aside label.on{background:var(--chip);font-weight:600}
-aside label i{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
-main{padding:14px 20px;min-width:0}
-.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
-input[type=search]{flex:1;min-width:220px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:inherit}
-select,button{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer}
-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-tbody tr{cursor:pointer}tbody tr:hover{background:var(--chip)}
-.tag{display:inline-block;padding:1px 6px;border-radius:4px;font-size:11px;background:var(--chip);color:var(--muted)}
-.tag.fict{background:#7c3aed22;color:#8b5cf6}.tag.todo{background:#b4530922;color:var(--warn)}.tag.concept,.tag.prototype{background:#0891b222;color:#0891b2}.tag.race{background:#dc262622;color:var(--bad)}
-.ig{color:var(--muted);font-size:11px}
-#detail{position:fixed;inset:0 0 0 auto;width:min(680px,100%);background:var(--panel);border-left:1px solid var(--line);box-shadow:-10px 0 30px #0002;overflow:auto;padding:20px 24px;transform:translateX(100%);transition:transform .2s}
-#detail.open{transform:none}
-#detail h2{margin:0 0 4px;font-size:20px}#detail h4{margin:18px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-#detail table td{white-space:normal;vertical-align:top}
-.c{font-size:11px;padding:1px 5px;border-radius:4px;white-space:nowrap}
-.c.verified{color:var(--ok);background:#15803d18}.c.single_source{color:var(--warn);background:#b4530918}.c.conflicting{color:var(--bad);background:#b91c1c18}.c.ingame_only{color:#8b5cf6;background:#7c3aed18}.c.inferred{color:var(--muted);background:var(--chip)}
-.note{color:var(--muted);font-size:12px}
-sup a{color:var(--accent);text-decoration:none;font-size:10px}
-ol.src{padding-left:22px;font-size:12px}ol.src a{color:var(--accent);word-break:break-all}
-.close{float:right}
-.banner{padding:10px 12px;border-radius:6px;margin:10px 0;font-size:13px}
-.banner.fict{background:#7c3aed18;border:1px solid #7c3aed44}.banner.todo{background:#b4530918;border:1px solid #b4530944}
-@media (max-width:800px){.wrap{grid-template-columns:1fr}aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}}
+:root{
+  --night:#121530; --deck:#1b1f45; --raised:#262b5e; --line:#33397a;
+  --ink:#f2f3ff; --muted:#a3a8d6; --neon:#ff3d7f; --neon-soft:#ff3d7f33;
+  --r-common:#7acb49; --r-rare:#2dcdf9; --r-epic:#d247ed; --r-legendary:#fea71d; --r-fe:#ff3d7f; --r-barn:#c98b4f; --r-treasure:#2fd3a6;
+  --c-D:#3dbaea; --c-C:#f6bf31; --c-B:#ff6533; --c-A:#fc355a; --c-S1:#bd5ee4; --c-S2:#1567d6; --c-R:#d21995;
+  --display:'Barlow Condensed', 'Arial Narrow', sans-serif; --body:'Barlow', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.5 var(--body);
+  background-image:radial-gradient(1200px 500px at 85% -10%,#3a1f5e 0,transparent 60%),radial-gradient(900px 400px at -10% 0,#14365e 0,transparent 60%);
+  background-repeat:no-repeat}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--neon);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 24px}
+
+/* header + hero */
+.top{display:flex;align-items:center;gap:20px;padding:18px 0 6px;flex-wrap:wrap}
+.brand{font:italic 800 30px/1 var(--display);letter-spacing:.01em;margin:0}
+.brand span{display:inline-block;background:var(--neon);color:var(--night);padding:2px 8px 0;margin-right:8px;transform:skewX(-8deg)}
+.tag{color:var(--muted);margin:0;font-size:15px}
+.garage-meter{margin-left:auto;display:flex;align-items:center;gap:12px;font:600 18px/1 var(--display)}
+.meter{width:160px;height:8px;background:var(--raised);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--neon),#ffb26b);width:0;transition:width .4s}
+
+.feature{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;margin:18px 0 26px;
+  background:linear-gradient(110deg,var(--deck),#221a4d);border:1px solid var(--line);border-radius:22px;overflow:hidden;min-height:300px}
+.feature .shot{position:relative;height:100%;min-height:300px;background:#0d1030}
+.feature .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,#1f1a4b)}
+.feature .copy{padding:26px 30px 26px 0}
+.feature .kicker{color:var(--muted);margin:0 0 6px}
+.feature h2{font:italic 700 clamp(34px,4.2vw,58px)/.95 var(--display);margin:0 0 14px;text-wrap:balance}
+.feature .facts{color:var(--muted);margin:0 0 20px;max-width:46ch}
+.feature .nums{display:flex;gap:26px;margin:0 0 22px}
+.feature .nums b{display:block;font:italic 700 34px/1 var(--display);color:var(--ink)}
+.feature .nums span{color:var(--muted);font-size:14px}
+.btn{border:0;border-radius:12px;padding:11px 18px;font:600 17px/1 var(--display);letter-spacing:.02em;background:var(--raised);border:1px solid var(--line)}
+.btn:hover{background:var(--line)}
+.btn[aria-pressed=true]{background:var(--neon-soft);border-color:var(--neon)}
+.btn.hot{background:var(--neon);border-color:var(--neon);color:#fff}
+.btn.hot:hover{filter:brightness(1.1)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* filter bar */
+.bar{position:sticky;top:0;z-index:20;background:#121530ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;flex-direction:column;gap:10px}
+.bar .line1{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--deck);border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.search input{flex:1;background:none;border:0;color:var(--ink);font:inherit;padding:10px 0;min-width:0}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{outline:none}
+.search:focus-within{border-color:var(--neon)}
+select{background:var(--deck);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit}
+.pills{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.pills::-webkit-scrollbar{display:none}
+.pills .lbl{color:var(--muted);font-size:14px;margin-right:4px;white-space:nowrap}
+.pill{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--deck);border-radius:999px;padding:5px 11px 5px 6px;font-size:14px;white-space:nowrap}
+.pill .dot{width:22px;height:22px;border-radius:999px;display:grid;place-items:center;font:italic 700 13px/1 var(--display);color:#fff;background:var(--k)}
+.pill .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.pill[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
+.pill[aria-pressed=true] .n{color:#ffffffcc}
+.pill[aria-pressed=true] .dot{background:#0003}
+.pill.plain{padding:5px 12px}
+.pill:disabled{opacity:.35;cursor:default}
+.sep{width:1px;height:22px;background:var(--line);flex:none;margin:0 6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;min-height:0}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--neon-soft);border:1px solid var(--neon);border-radius:999px;padding:3px 6px 3px 11px;font-size:14px}
+.chip button{border:0;background:none;padding:0 4px;font-size:16px;line-height:1}
+.count{font:600 18px/1 var(--display);margin-right:6px}
+
+/* more filters panel */
+.panel{display:none;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;background:var(--deck);border:1px solid var(--line);border-radius:16px;padding:16px;max-height:52vh;overflow:auto}
+.panel.open{display:grid}
+.panel h3{font:600 18px/1.1 var(--display);margin:0 0 8px;color:var(--muted)}
+.panel .opts{display:flex;flex-wrap:wrap;gap:6px}
+.panel .pill{--k:var(--neon)}
+
+/* grid + cards */
+main{padding:22px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{position:relative;content-visibility:auto;contain-intrinsic-size:300px 330px}
+.card>.hit{display:block;width:100%;text-align:left;padding:0;border:0;background:var(--deck);border-radius:16px;overflow:hidden;
+  box-shadow:inset 0 0 0 1px var(--line);transition:transform .18s ease, box-shadow .18s ease}
+.card>.hit:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px var(--rk),0 10px 30px -12px var(--rk)}
+.shot{position:relative;aspect-ratio:16/10;background:radial-gradient(circle at 50% 70%,#2c3170,#151839);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--rk)}
+.card.legendary .shot::after,.card.fe .shot::after{height:5px;box-shadow:0 -6px 18px var(--rk)}
+.pi{position:absolute;left:10px;top:10px;display:flex;font:italic 700 16px/1 var(--display);border-radius:6px;overflow:hidden;box-shadow:0 2px 8px #0006}
+.pi b{background:var(--ck);color:#fff;padding:5px 7px 4px}
+.pi span{background:#fff;color:#151839;padding:5px 7px 4px;font-variant-numeric:tabular-nums}
+.ribbon{position:absolute;right:10px;bottom:12px;font:600 13px/1 var(--display);letter-spacing:.03em;background:#000a;padding:4px 7px;border-radius:5px}
+.card .body{padding:12px 14px 14px}
+.card h3{font:italic 700 21px/1.05 var(--display);margin:0 0 4px;min-height:2.1em;text-wrap:balance}
+.card .sub{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin:0 0 12px}
+.card .sub .rar{color:var(--rk);font-weight:600}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0}
+.readout div{background:var(--night);border-radius:8px;padding:6px 8px}
+.readout dt{color:var(--muted);font-size:12px}
+.readout dd{margin:0;font:700 19px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.readout .game dd{color:var(--muted);font-style:italic}
+.readout dd small{font-size:12px;color:var(--muted);font-weight:500}
+.fav{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:999px;border:0;background:#000a;display:grid;place-items:center;font-size:18px;line-height:1}
+.fav[aria-pressed=true]{background:var(--neon)}
+.empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted)}
+.empty b{display:block;font:italic 700 30px/1.1 var(--display);color:var(--ink);margin-bottom:8px}
+
+/* detail dialog */
+dialog{width:min(980px,96vw);max-height:92vh;padding:0;border:1px solid var(--line);border-radius:22px;background:var(--deck);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#070820cc;backdrop-filter:blur(4px)}
+.d-hero{position:relative;aspect-ratio:21/9;background:#0d1030}
+.d-hero img{width:100%;height:100%;object-fit:cover}
+.d-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,var(--deck))}
+.d-close{position:absolute;right:14px;top:14px;z-index:2}
+.d-head{position:relative;margin-top:-70px;padding:0 28px;z-index:1}
+.d-head h2{font:italic 700 clamp(32px,4vw,48px)/1 var(--display);margin:8px 0 6px}
+.d-head .meta{color:var(--muted);margin:0}
+.badges{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{font:600 14px/1 var(--display);letter-spacing:.03em;padding:5px 9px;border-radius:6px;background:var(--raised)}
+.d-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;padding:22px 28px 28px}
+.d-body h3{font:600 22px/1.1 var(--display);margin:0 0 12px}
+.d-body section+section{margin-top:26px}
+.bars{display:grid;gap:9px}
+.bars div{display:grid;grid-template-columns:96px 1fr 34px;gap:10px;align-items:center;font-size:14px}
+.bars .track{height:10px;background:var(--night);border-radius:5px;overflow:hidden}
+.bars .track i{display:block;height:100%;background:var(--ck);border-radius:5px}
+.bars b{font:700 17px/1 var(--display);text-align:right}
+.note-box{background:var(--night);border-radius:12px;padding:12px 14px;color:var(--muted);font-size:15px}
+.note-box.fict{border:1px solid var(--r-epic);color:var(--ink)}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0;font-size:15px}
+.spec dt{color:var(--muted);padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}
+.spec dd{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}
+.spec .n{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.conf{display:inline-block;width:9px;height:9px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.conf.verified{background:#4ade80}.conf.single_source{background:#fbbf24}.conf.conflicting{background:#f87171}.conf.inferred{background:#94a3b8}.conf.ingame_only{background:var(--r-epic)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:10px 0 0}
+sup a{color:var(--neon);text-decoration:none;font-size:11px;margin-left:1px}
+.facts-list{margin:0;padding-left:20px}
+.facts-list li{margin-bottom:8px}
+.src{margin:0;padding-left:22px;font-size:13px;color:var(--muted)}
+.src li{margin-bottom:5px}
+.src a{color:var(--ink);word-break:break-word}
+.missing{color:var(--muted);font-size:13px;margin-top:8px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:20px 0 30px}
+footer a{color:var(--ink)}
+
+@media (max-width:900px){
+  #rarityPills{display:none}
+  .bar .line1 .btn{padding:9px 12px;font-size:15px}
+  .bar{padding:8px 0}
+}
+@media (max-width:860px){
+  .feature{grid-template-columns:1fr}.feature .shot{min-height:200px}.feature .shot::after{background:linear-gradient(180deg,transparent 60%,#1f1a4b)}
+  .feature .copy{padding:0 20px 22px}
+  .d-body{grid-template-columns:1fr}
+  .garage-meter{margin-left:0}
+  .wrap{padding:0 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header><h1>FH6 <span>Cars Wiki</span></h1><div class="sub" id="stats"></div></header>
-<div class="wrap">
-<aside id="facets"></aside>
-<main>
+<header class="wrap top">
+  <h1 class="brand"><span>FH6</span>Garage Guide</h1>
+  <p class="tag">Every car in Forza Horizon 6, with real-world specs you can check.</p>
+  <div class="garage-meter" title="Cars you've added to your garage (saved in this browser)">
+    <span id="g-count">0 / 689 in your garage</span><div class="meter"><i id="g-bar"></i></div>
+  </div>
+</header>
+
+<div class="wrap"><section class="feature" id="feature" aria-live="polite"></section></div>
+
 <div class="bar">
-<input type="search" id="q" placeholder="Search make, model, engine…">
-<select id="sort">
-<option value="name">Sort: name</option><option value="hp">Power ↓</option><option value="ptw">Power-to-weight ↓</option>
-<option value="year">Year ↓</option><option value="yearAsc">Year ↑</option><option value="gap">Game vs real gap</option>
-</select>
-<button id="reset">Clear filters</button>
+  <div class="wrap">
+    <div class="line1">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Search a car, maker or engine (try “V12” or “Skyline”)" aria-label="Search"></label>
+      <select id="sort" aria-label="Sort">
+        <option value="pi">Sort by class (PI)</option><option value="hp">Most powerful</option><option value="ptw">Best power-to-weight</option>
+        <option value="year">Newest first</option><option value="yearAsc">Oldest first</option><option value="name">A to Z</option><option value="value">Most expensive</option>
+      </select>
+      <button class="btn" id="more" aria-expanded="false" aria-controls="panel">More filters</button>
+      <button class="btn" id="garageOnly" aria-pressed="false">My garage</button>
+      <button class="btn hot" id="spin">Random car</button>
+    </div>
+    <div class="pills" id="classPills" aria-label="Filter by performance class"></div>
+    <div class="pills" id="rarityPills" aria-label="Filter by rarity"></div>
+    <div class="panel" id="panel"></div>
+    <div class="chips" id="chips"></div>
+  </div>
 </div>
-<table><thead><tr><th>Car</th><th class="n">Year</th><th>Engine</th><th class="n">Power</th><th class="n">hp/tonne</th><th>Drive</th><th>Kind</th></tr></thead><tbody id="rows"></tbody></table>
-</main>
-</div>
-<footer style="padding:14px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:12px">
-Unofficial fan project — not affiliated with or endorsed by Microsoft, Xbox Game Studios, Playground Games or any car maker.
-Real-world figures link to their sources on each car; in-game data comes from the <a href="https://forza.fandom.com/wiki/Forza_Horizon_6/Cars" target="_blank" rel="noopener" style="color:var(--accent)">Forza Wiki</a> (CC BY-SA).
+
+<main class="wrap"><div class="grid" id="grid"></div></main>
+
+<footer class="wrap">
+  Unofficial fan project, not affiliated with or endorsed by Microsoft, Xbox Game Studios, Playground Games or any car maker.
+  Real-world figures link to their sources on each car. Car images and in-game data come from the
+  <a href="https://forza.fandom.com/wiki/Forza_Horizon_6/Cars" target="_blank" rel="noopener">Forza Wiki</a> (CC BY-SA); car images show the cars as they appear in the game.
+  Source code and data: <a href="https://github.com/ramyemad95/fh6-cars-wiki" target="_blank" rel="noopener">GitHub</a>.
 </footer>
-<div id="detail"></div>
+
+<dialog id="detail" aria-labelledby="d-title"></dialog>
+
 <script>
 const CARS = /*__DATA__*/null;
-const FACETS = [['kind','Kind'],['engine','Engine type'],['aspiration','Aspiration'],['power','Power'],['ptw','Power-to-weight'],
+const BY_ID = new Map(CARS.map(c => [c.id, c]));
+const CLASSES = ['D','C','B','A','S1','S2','R'];
+const RARITIES = [['Common','common'],['Rare','rare'],['Epic','epic'],['Legendary','legendary'],['Forza Edition','fe'],['Barn Find','barn'],['Treasure Car','treasure']];
+const RKEY = Object.fromEntries(RARITIES);
+const FACETS = [['rarity','Rarity'],['kind','Kind of car'],['engine','Engine'],['aspiration','Aspiration'],['power','Power'],['ptw','Power-to-weight'],
   ['drivetrain','Drivetrain'],['position','Engine position'],['gap','Game vs real power'],['decade','Decade'],['country','Country']];
 const ORDER = {power:['Under 100 hp','100–199 hp','200–299 hp','300–399 hp','400–499 hp','500–599 hp','600–799 hp','800–999 hp','1,000+ hp','Unknown'],
   ptw:['Under 100 hp/t','100–149 hp/t','150–199 hp/t','200–299 hp/t','300–399 hp/t','400–599 hp/t','600+ hp/t','Unknown']};
-const sel = {}; const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LABEL = {kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-US');
+const sel = {}; let garageOnly = false;
+const garage = new Set(JSON.parse(localStorage.getItem('fh6-garage') || '[]'));
+const saveGarage = () => { localStorage.setItem('fh6-garage', JSON.stringify([...garage])); meter(); };
+
+// Placeholder when an image is missing or fails: a drawn silhouette in the car's rarity colour.
+function placeholder(c){
+  const col = getComputedStyle(document.documentElement).getPropertyValue('--r-' + (RKEY[c.rarity] || 'common')).trim() || '#7acb49';
+  const make = esc(c.name.split(' ')[0]);
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#262b5e'/><stop offset='1' stop-color='#121530'/></linearGradient></defs><rect width='320' height='200' fill='url(#g)'/><path d='M40 138c6-22 20-30 44-34l40-26c10-6 22-9 34-9h52c14 0 26 6 36 15l22 20c22 3 34 10 38 34z' fill='none' stroke='${col}' stroke-width='4' stroke-linejoin='round'/><circle cx='98' cy='142' r='17' fill='#121530' stroke='${col}' stroke-width='4'/><circle cx='238' cy='142' r='17' fill='#121530' stroke='${col}' stroke-width='4'/><text x='160' y='184' text-anchor='middle' font-family='Arial Narrow,Arial' font-style='italic' font-weight='700' font-size='16' fill='${col}'>${make}</text></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+function img(c, cls=''){
+  return `<img ${cls} src="${esc(c.img || placeholder(c))}" alt="${esc(c.year + ' ' + c.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-id="${c.id}" onerror="this.onerror=null;this.src=placeholder(BY_ID.get(+this.dataset.id))">`;
+}
+const piBadge = c => c.cls ? `<span class="pi" style="--ck:var(--c-${c.cls})"><b>${c.cls}</b><span>${esc(c.pi)}</span></span>` : '';
+
 function matches(c, skip){
   const q = $('#q').value.trim().toLowerCase();
-  if (q && !(c.name + ' ' + c.cats.engine + ' ' + (c.record?.real_specs?.engine?.value || '') + ' ' + c.year).toLowerCase().includes(q)) return false;
-  for (const [k] of FACETS) if (k !== skip && sel[k]?.size && !sel[k].has(c.cats[k])) return false;
+  if (q){
+    const hay = (c.name + ' ' + c.year + ' ' + c.country + ' ' + c.cats.engine + ' ' + (c.record?.real_specs?.engine?.value || '')).toLowerCase();
+    if (!q.split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  if (garageOnly && !garage.has(c.id)) return false;
+  for (const k in sel) if (k !== skip && sel[k].size && !sel[k].has(c.cats[k])) return false;
   return true;
 }
-function renderFacets(){
-  $('#facets').innerHTML = FACETS.map(([k, label]) => {
-    const counts = {}; CARS.filter(c => matches(c, k)).forEach(c => counts[c.cats[k]] = (counts[c.cats[k]] || 0) + 1);
-    let keys = Object.keys(counts);
-    keys.sort(ORDER[k] ? (a, b) => ORDER[k].indexOf(a) - ORDER[k].indexOf(b) : k === 'decade' ? undefined : (a, b) => counts[b] - counts[a]);
-    return `<h3>${label}</h3>` + keys.map(v => `<label class="${sel[k]?.has(v) ? 'on' : ''}" data-k="${k}" data-v="${esc(v)}">${esc(v)}<i>${counts[v]}</i></label>`).join('');
+function counts(key){
+  const n = {}; for (const c of CARS) if (matches(c, key)) n[c.cats[key]] = (n[c.cats[key]] || 0) + 1; return n;
+}
+const pressed = (k, v) => !!sel[k]?.has(v);
+function toggle(k, v){ (sel[k] ||= new Set()).has(v) ? sel[k].delete(v) : sel[k].add(v); render(); }
+
+function renderPills(){
+  const cn = counts('cls'), rn = counts('rarity');
+  $('#classPills').innerHTML = '<span class="lbl">Class</span>' + CLASSES.map(k =>
+    `<button class="pill" style="--k:var(--c-${k})" data-k="cls" data-v="${k}" aria-pressed="${pressed('cls', k)}" ${cn[k] ? '' : 'disabled'}><span class="dot">${k}</span><span class="n">${cn[k] || 0}</span></button>`).join('');
+  $('#rarityPills').innerHTML = '<span class="lbl">Rarity</span>' + RARITIES.map(([r, key]) =>
+    `<button class="pill plain" style="--k:var(--r-${key})" data-k="rarity" data-v="${r}" aria-pressed="${pressed('rarity', r)}" ${rn[r] ? '' : 'disabled'}><span style="color:${pressed('rarity', r) ? '#fff' : `var(--r-${key})`}">${r}</span> <span class="n">${rn[r] || 0}</span></button>`).join('');
+  if ($('#panel').classList.contains('open')) renderPanel();
+}
+function renderPanel(){
+  $('#panel').innerHTML = FACETS.map(([k, label]) => {
+    const n = counts(k); let keys = Object.keys(n);
+    keys.sort(ORDER[k] ? (a, b) => ORDER[k].indexOf(a) - ORDER[k].indexOf(b) : k === 'decade' ? undefined : (a, b) => n[b] - n[a]);
+    return `<div><h3>${label}</h3><div class="opts">` + keys.map(v =>
+      `<button class="pill plain" data-k="${k}" data-v="${esc(v)}" aria-pressed="${pressed(k, v)}">${esc(v)} <span class="n">${n[v]}</span></button>`).join('') + '</div></div>';
   }).join('');
 }
+function renderChips(n){
+  const chips = [];
+  for (const k in sel) for (const v of sel[k]) chips.push(`<span class="chip">${esc((LABEL[k] || '') + v)}<button data-k="${k}" data-v="${esc(v)}" aria-label="Remove ${esc(v)}">×</button></span>`);
+  if (garageOnly) chips.push(`<span class="chip">In my garage<button data-garage aria-label="Show all cars">×</button></span>`);
+  $('#chips').innerHTML = `<span class="count">${n} ${n === 1 ? 'car' : 'cars'}</span>` + chips.join('') +
+    (chips.length ? ' <button class="pill plain" id="clear">Clear all</button>' : '');
+}
+function card(c){
+  const rk = RKEY[c.rarity] || 'common';
+  const kind = c.cats.kind;
+  const ribbon = kind === 'fictional' ? 'Fictional' : kind === 'concept' ? 'Concept' : kind === 'prototype' ? 'Prototype' : kind === 'race' ? 'Race car' : c.unobtainable ? 'Unobtainable' : '';
+  const drive = c.cats.drivetrain === 'AWD / 4WD' ? 'AWD' : c.cats.drivetrain === 'Unknown' ? '–' : c.cats.drivetrain;
+  return `<article class="card ${rk}" style="--rk:var(--r-${rk})">
+    <button class="hit" data-open="${c.id}" aria-label="Open ${esc(c.year + ' ' + c.name)}">
+      <div class="shot">${img(c)}${piBadge(c)}${ribbon ? `<span class="ribbon">${ribbon}</span>` : ''}</div>
+      <div class="body">
+        <h3>${esc(c.name)}</h3>
+        <p class="sub"><span>${c.year} ${esc(c.country)}</span><span class="rar">${esc(c.rarity)}</span></p>
+        <dl class="readout">
+          <div${c.hp && !c.hp_is_real ? ' class="game" title="Game figure: no sourced real-world value"' : ''}><dt>Power${c.hp && !c.hp_is_real ? ' (game)' : ''}</dt><dd>${fmt(c.hp)}${c.hp ? '<small> hp</small>' : ''}</dd></div>
+          <div${c.kg && !c.kg_is_real ? ' class="game" title="Game figure: no sourced real-world value"' : ''}><dt>Weight${c.kg && !c.kg_is_real ? ' (game)' : ''}</dt><dd>${fmt(c.kg)}${c.kg ? '<small> kg</small>' : ''}</dd></div>
+          <div><dt>Drive</dt><dd>${esc(drive)}</dd></div>
+        </dl>
+      </div>
+    </button>
+    <button class="fav" data-fav="${c.id}" aria-pressed="${garage.has(c.id)}" aria-label="${garage.has(c.id) ? 'Remove from' : 'Add to'} my garage" title="${garage.has(c.id) ? 'In your garage' : 'Add to your garage'}">${garage.has(c.id) ? '★' : '☆'}</button>
+  </article>`;
+}
+const SORTS = {
+  pi:(a,b)=>(+b.pi||0)-(+a.pi||0), hp:(a,b)=>(b.hp??-1)-(a.hp??-1), ptw:(a,b)=>(b.ptw??-1)-(a.ptw??-1),
+  year:(a,b)=>b.year-a.year, yearAsc:(a,b)=>a.year-b.year, name:(a,b)=>a.name.localeCompare(b.name),
+  value:(a,b)=>(+String(b.value).replace(/,/g,'')||0)-(+String(a.value).replace(/,/g,'')||0)};
+let current = [];
 function render(){
-  const s = $('#sort').value;
-  let list = CARS.filter(c => matches(c));
-  const by = {name:(a,b)=>a.name.localeCompare(b.name), hp:(a,b)=>(b.hp??-1)-(a.hp??-1), ptw:(a,b)=>(b.ptw??-1)-(a.ptw??-1),
-    year:(a,b)=>b.year-a.year, yearAsc:(a,b)=>a.year-b.year, gap:(a,b)=>Math.abs(b.gap_pct??0)-Math.abs(a.gap_pct??0)}[s];
-  list.sort(by);
-  $('#rows').innerHTML = list.map(c => {
-    const kindCls = c.cats.kind === 'fictional' ? 'fict' : c.cats.kind === 'not researched yet' ? 'todo' : c.cats.kind.split(' ')[0];
-    const eng = c.record?.real_specs?.engine?.value || [c.ingame.displacement_l && c.ingame.displacement_l + ' L', c.ingame.engine_layout, c.ingame.aspiration].filter(Boolean).join(' ');
-    return `<tr data-id="${c.id}"><td>${esc(c.name)}</td><td class="n">${c.year}</td><td>${esc(String(eng).slice(0, 48))}${!c.researched || c.engine_from_game ? ' <span class="ig">in-game</span>' : ''}</td>
-      <td class="n">${c.hp ? Math.round(c.hp) + ' hp' : '—'}${c.hp && !c.hp_is_real ? ' <span class="ig">in-game</span>' : ''}</td>
-      <td class="n">${c.ptw ?? '—'}</td><td>${c.cats.drivetrain}</td><td><span class="tag ${kindCls}">${esc(c.cats.kind)}</span></td></tr>`;
-  }).join('');
-  const done = CARS.filter(c => c.researched).length;
-  $('#stats').textContent = `${list.length} of ${CARS.length} cars shown · ${done} researched with sources`;
-  renderFacets();
+  current = CARS.filter(c => matches(c)).sort(SORTS[$('#sort').value]);
+  $('#grid').innerHTML = current.length ? current.map(card).join('') :
+    `<div class="empty"><b>No cars match</b>${garageOnly && !garage.size ? 'Your garage is empty. Tap the star on any car to add it.' : 'Remove a filter or try a shorter search.'}</div>`;
+  renderPills(); renderChips(current.length);
 }
-const FIELDS = [['engine','Engine'],['engine_layout','Layout'],['displacement_cc','Displacement (cc)'],['aspiration','Aspiration'],['fuel_or_energy','Fuel / energy'],
-  ['electric','Electric'],['power_hp','Power (hp)'],['power_kw','Power (kW)'],['power_rpm','Power at (rpm)'],['torque_nm','Torque (N·m)'],['torque_lbft','Torque (lb-ft)'],
+function meter(){
+  $('#g-count').textContent = `${garage.size} / ${CARS.length} in your garage`;
+  $('#g-bar').style.width = (garage.size / CARS.length * 100) + '%';
+}
+
+// Featured car
+function feature(c){
+  const fact = c.record?.unique_facts?.[0]?.fact || c.record?.classification?.real_world_note || '';
+  $('#feature').innerHTML = `<div class="shot">${img(c)}</div>
+    <div class="copy">
+      <p class="kicker">Featured car</p>
+      <h2>${esc(c.year + ' ' + c.name)}</h2>
+      <div class="nums">
+        <div><b>${fmt(c.hp)}</b><span>hp${c.hp && !c.hp_is_real ? ' (game figure)' : ''}</span></div>
+        <div><b>${fmt(c.kg)}</b><span>kg${c.kg && !c.kg_is_real ? ' (game figure)' : ''}</span></div>
+        <div><b style="color:var(--c-${c.cls})">${c.cls || '–'} ${esc(c.pi)}</b><span>class</span></div>
+      </div>
+      <p class="facts">${esc(fact)}</p>
+      <div class="row"><button class="btn hot" data-open="${c.id}">See the full spec sheet</button><button class="btn" id="nextFeature">Show another</button></div>
+    </div>`;
+}
+const pick = list => list[Math.floor(Math.random() * list.length)];
+const featurable = CARS.filter(c => c.record?.unique_facts?.length && c.img && ['Legendary','Epic'].includes(c.rarity));
+
+// Detail
+const FIELDS = [['engine','Engine'],['displacement_cc','Displacement (cc)'],['aspiration','Aspiration'],['fuel_or_energy','Fuel / energy'],['electric','Electric'],
+  ['power_hp','Power (hp)'],['power_kw','Power (kW)'],['power_rpm','Peak power at (rpm)'],['torque_nm','Torque (N·m)'],['torque_lbft','Torque (lb-ft)'],
   ['transmission','Transmission'],['drivetrain','Drivetrain'],['engine_position','Engine position'],['weight_kg','Weight (kg)'],['zero_100_kmh_s','0–100 km/h (s)'],
-  ['zero_60_mph_s','0–60 mph (s)'],['top_speed_kmh','Top speed (km/h)'],['production_years','Produced'],['units_built','Units built'],['body_style','Body']];
-function open(id){
-  const c = CARS.find(x => x.id === id), r = c.record, ig = c.ingame;
-  const cite = ids => (ids || []).map(i => `<sup><a href="#src${i}">[${i + 1}]</a></sup>`).join('');
-  let h = `<button class="close" onclick="document.getElementById('detail').classList.remove('open')">Close</button>
-    <h2>${esc(c.name)}</h2><div class="sub">${c.year} · ${esc(c.country)} · ${esc(c.rarity)} · PI ${c.pi} · ${c.value} CR</div>`;
-  if (!r) h += `<div class="banner todo">Not researched yet — figures below are the game's, from the Forza Wiki.</div>`;
-  else {
-    const k = r.classification;
-    if (!k.is_real) h += `<div class="banner fict"><b>Imaginary car.</b> ${esc(k.real_world_note)} Figures are the game's/franchise's, not real.</div>`;
-    else h += `<p><span class="tag ${k.kind}">${esc(k.kind.replace('_', ' '))}</span> ${esc(k.real_world_note)}</p>`;
-    h += `<h4>${k.is_real ? 'Real-world specs' : 'Published specs (fictional)'}</h4><table>` + FIELDS.map(([f, label]) => {
-      const v = r.real_specs[f]; if (!v || v.value === null) return '';
-      return `<tr><td>${label}</td><td>${esc(v.value)}${cite(v.sources)} ${v.confidence ? `<span class="c ${v.confidence}">${v.confidence.replace('_', ' ')}</span>` : ''}${v.note ? `<div class="note">${esc(v.note)}</div>` : ''}</td></tr>`;
-    }).join('') + `</table>`;
-    const missing = FIELDS.filter(([f]) => !r.real_specs[f] || r.real_specs[f].value === null).map(([, l]) => l);
-    if (missing.length) h += `<div class="note">No sourced figure found for: ${missing.join(', ')}.</div>`;
-    if (r.unique_facts?.length) h += `<h4>What makes it special</h4><ul>` + r.unique_facts.map(u => `<li>${esc(u.fact)}${cite(u.sources)}</li>`).join('') + `</ul>`;
-    h += `<h4>In game vs real</h4><p>${esc(r.ingame_vs_real)}</p>`;
-    if (r.notes) h += `<h4>Notes</h4><p class="note">${esc(r.notes)}</p>`;
-  }
-  h += `<h4>In-game (FH6)</h4><table>` + [['Engine', [ig.displacement_l && ig.displacement_l + ' L', ig.engine_layout, ig.aspiration].filter(Boolean).join(' ') || ig.electric],
+  ['zero_60_mph_s','0–60 mph (s)'],['top_speed_kmh','Top speed (km/h)'],['production_years','Built'],['units_built','Units built'],['body_style','Body']];
+const CONF = {verified:'Verified', single_source:'One source', conflicting:'Sources disagree', inferred:'Inferred', ingame_only:'Game figure'};
+function openCar(id){
+  const c = BY_ID.get(id); if (!c) return;
+  const r = c.record, ig = c.ingame, k = r?.classification;
+  const cite = ids => (ids || []).map(i => `<sup><a href="#s-${i}">[${i + 1}]</a></sup>`).join('');
+  const st = c.stats || {};
+  const bars = [['Speed', st.speed], ['Handling', st.handling], ['Acceleration', st.acceleration], ['Launch', st.launch], ['Braking', st.braking], ['Offroad', st.offroad]]
+    .map(([l, v]) => `<div><span>${l}</span><span class="track"><i style="width:${(v || 0) * 10}%"></i></span><b>${v ?? '–'}</b></div>`).join('');
+  const specs = r ? FIELDS.filter(([f]) => r.real_specs[f]?.value != null).map(([f, label]) => { const v = r.real_specs[f];
+    return `<dt>${label}</dt><dd>${esc(v.value)}${cite(v.sources)}${v.confidence ? `<span class="conf ${v.confidence}" title="${CONF[v.confidence]}"></span>` : ''}${v.note ? `<span class="n">${esc(v.note)}</span>` : ''}</dd>`; }).join('') : '';
+  const missing = r ? FIELDS.filter(([f]) => r.real_specs[f]?.value == null).map(([, l]) => l) : [];
+  const igRows = [['Engine', [ig.displacement_l && ig.displacement_l + ' L', ig.engine_layout, ig.aspiration].filter(Boolean).join(' ') || ig.electric],
     ['Power', ig.power_hp && ig.power_hp + ' hp'], ['Torque', ig.torque_lbft && ig.torque_lbft + ' lb-ft'], ['Weight', ig.weight_lb && ig.weight_lb + ' lb'],
-    ['Layout', [ig.engine_position, ig.drivetrain].filter(Boolean).join(', ')], ['0–60 mph', ig.zero_60_s && ig.zero_60_s + ' s'], ['Top speed', ig.top_speed_mph && ig.top_speed_mph + ' mph']]
-    .filter(x => x[1]).map(([a, b]) => `<tr><td>${a}</td><td>${esc(b)}</td></tr>`).join('') + `</table><div class="note">Source: <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Forza Wiki</a> (fan wiki, game data).</div>`;
-  if (r) h += `<h4>Sources</h4><ol class="src">` + r.sources.map((s, i) => `<li id="src${i}">${esc(s.publisher || '')} — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a> <span class="tag">${esc(s.type)}</span></li>`).join('') + `</ol>
-    <div class="note">Researched ${esc(r.researched_on)}.</div>`;
-  $('#detail').innerHTML = h; $('#detail').classList.add('open'); $('#detail').scrollTop = 0;
+    ['Layout', [ig.engine_position, ig.drivetrain].filter(Boolean).join(', ')], ['0–60 mph', ig.zero_60_s && ig.zero_60_s + ' s'],
+    ['Top speed', ig.top_speed_mph && ig.top_speed_mph + ' mph'], ['Price', c.value && c.value + ' CR']].filter(x => x[1]);
+  const rk = RKEY[c.rarity] || 'common';
+  $('#detail').innerHTML = `
+    <div class="d-hero">${img(c)}<button class="btn d-close" id="d-close">Close</button></div>
+    <div class="d-head">
+      <div class="badges">${piBadge(c).replace('class="pi"', 'class="pi" style="position:static;--ck:var(--c-' + c.cls + ')"')}
+        <span class="badge" style="background:var(--r-${rk});color:#151839">${esc(c.rarity)}</span>
+        ${k ? `<span class="badge">${esc(k.kind.replace('_', ' '))}</span>` : ''}${c.unobtainable ? '<span class="badge">Unobtainable in game</span>' : ''}</div>
+      <h2 id="d-title">${esc(c.name)}</h2>
+      <p class="meta">${c.year}, ${esc(c.country)}</p>
+    </div>
+    <div class="d-body">
+      <div>
+        <section><h3>In the game</h3><div class="bars" style="--ck:var(--c-${c.cls})">${bars}</div></section>
+        <section><dl class="spec">${igRows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+          <p class="missing">Game figures from the <a href="${esc(c.wiki)}" target="_blank" rel="noopener">Forza Wiki</a>.${c.img_page ? ` <a href="${esc(c.img_page)}" target="_blank" rel="noopener">Image source</a>.` : ''}</p></section>
+        ${r ? `<section><h3>Game vs real</h3><div class="note-box">${esc(r.ingame_vs_real)}</div></section>` : ''}
+      </div>
+      <div>
+        ${k && !k.is_real ? `<div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div>` :
+          k ? `<div class="note-box">${esc(k.real_world_note)}</div>` : ''}
+        ${r ? `<section><h3>${k.is_real ? 'Real-world specs' : 'Published specs'}</h3><dl class="spec">${specs}</dl>
+          <div class="legend"><span><span class="conf verified"></span> Verified</span><span><span class="conf single_source"></span> One source</span><span><span class="conf conflicting"></span> Sources disagree</span><span><span class="conf inferred"></span> Inferred</span></div>
+          ${missing.length ? `<p class="missing">No sourced figure found for: ${missing.join(', ')}.</p>` : ''}</section>` : ''}
+        ${r?.unique_facts?.length ? `<section><h3>What makes it special</h3><ul class="facts-list">${r.unique_facts.map(u => `<li>${esc(u.fact)}${cite(u.sources)}</li>`).join('')}</ul></section>` : ''}
+        ${r?.notes ? `<section><h3>Notes</h3><p class="missing" style="font-size:14px">${esc(r.notes)}</p></section>` : ''}
+        ${r ? `<section><h3>Sources</h3><ol class="src">${r.sources.map((s, i) => `<li id="s-${i}">${esc(s.publisher || '')}: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a></li>`).join('')}</ol>
+          <p class="missing">Researched ${esc(r.researched_on)}.</p></section>` : ''}
+        <div class="row" style="margin-top:22px"><button class="btn hot" data-fav="${c.id}">${garage.has(c.id) ? 'Remove from my garage' : 'Add to my garage'}</button></div>
+      </div>
+    </div>`;
+  const d = $('#detail'); if (!d.open) d.showModal(); d.scrollTop = 0;
+  history.replaceState(null, '', '#car-' + c.id);
 }
-$('#facets').addEventListener('click', e => { const l = e.target.closest('label'); if (!l) return;
-  const {k, v} = l.dataset; sel[k] = sel[k] || new Set(); sel[k].has(v) ? sel[k].delete(v) : sel[k].add(v); render(); });
-$('#rows').addEventListener('click', e => { const t = e.target.closest('tr'); if (t) open(+t.dataset.id); });
-$('#q').addEventListener('input', render); $('#sort').addEventListener('change', render);
-$('#reset').addEventListener('click', () => { for (const k in sel) delete sel[k]; $('#q').value = ''; render(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#detail').classList.remove('open'); });
-render();
+
+// Events
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-open],[data-fav],[data-k],#clear,[data-garage],#d-close,#nextFeature');
+  if (!t) return;
+  if (t.id === 'd-close') { $('#detail').close(); return; }
+  if (t.id === 'nextFeature') { feature(pick(featurable)); return; }
+  if (t.id === 'clear') { for (const k in sel) delete sel[k]; garageOnly = false; $('#garageOnly').setAttribute('aria-pressed', 'false'); $('#q').value = ''; render(); return; }
+  if (t.hasAttribute('data-garage')) { garageOnly = false; $('#garageOnly').setAttribute('aria-pressed', 'false'); render(); return; }
+  if (t.dataset.open) { openCar(+t.dataset.open); return; }
+  if (t.dataset.fav) {
+    const id = +t.dataset.fav; garage.has(id) ? garage.delete(id) : garage.add(id); saveGarage();
+    if ($('#detail').open) openCar(id);
+    const a = document.querySelector(`.fav[data-fav="${id}"]`);
+    if (a) { const on = garage.has(id); a.setAttribute('aria-pressed', on); a.textContent = on ? '★' : '☆'; a.setAttribute('aria-label', (on ? 'Remove from' : 'Add to') + ' my garage'); }
+    if (garageOnly) render();
+    return;
+  }
+  if (t.dataset.k) toggle(t.dataset.k, t.dataset.v);
+});
+$('#detail').addEventListener('close', () => history.replaceState(null, '', location.pathname));
+$('#detail').addEventListener('click', e => { if (e.target === $('#detail')) $('#detail').close(); });
+$('#q').addEventListener('input', render);
+$('#sort').addEventListener('change', render);
+$('#more').addEventListener('click', () => { const p = $('#panel'); const open = p.classList.toggle('open'); $('#more').setAttribute('aria-expanded', open); if (open) renderPanel(); });
+$('#garageOnly').addEventListener('click', () => { garageOnly = !garageOnly; $('#garageOnly').setAttribute('aria-pressed', garageOnly); render(); });
+$('#spin').addEventListener('click', () => { const list = current.length ? current : CARS; openCar(pick(list).id); });
+
+feature(pick(featurable)); meter(); render();
+const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
 </script>
 </body>
 </html>
