@@ -1,0 +1,83 @@
+{
+  "id": 446,
+  "name": "Mercedes-Benz C 63 AMG Coupé Black Series",
+  "designers": [
+    {
+      "name": "Karlheinz Bauer",
+      "role": "stylist (W204 C-Class)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the W204 sedan, wagon and coupé have 'styling by Karlheinz Bauer and Peter Pfeiffer'. Covers the base C-Class, not the Black Series bodywork."
+    },
+    {
+      "name": "Peter Pfeiffer",
+      "role": "stylist (W204 C-Class)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Wikipedia sentence; covers the base C-Class, not the Black Series bodywork."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house named in the sources found"
+  },
+  "design_note": "The styling credit is for the W204 C-Class; no source seen names who designed the Black Series' wider body and aerodynamic parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W204)",
+      "title": "Mercedes-Benz C-Class (W204)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://gtspirit.com/2012/02/23/2012-mercedes-benz-c63-amg-black-series-us-price/",
+      "title": "2012 Mercedes-Benz C63 AMG Black Series US Price",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/car-reviews/2012-mercedes-benz-c63-amg-black-series-review-features-price",
+      "title": "2012 Mercedes-Benz C63 AMG Black Series Review",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.bonhams.com/auction/28310/lot/121/2012-mercedes-benz-c63-amg-black-series-coupe-chassis-no-wdd2043771f873891/",
+      "title": "2012 Mercedes-Benz C63 AMG 'Black Series' Coupé, Lot 121, The Bonmont Sale",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 105000,
+      "currency": "USD",
+      "year": 2012,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "US price when new (GTspirit, 23 Feb 2012; The Drive 'price when new'), before destination charge per GTspirit's report."
+    },
+    "latest": {
+      "value": 97750,
+      "currency": "CHF",
+      "date": "2023-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Bonhams Bonmont Sale, 18 June 2023: 2012 coupé sold including premium; under 41,500 km per the catalogue."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

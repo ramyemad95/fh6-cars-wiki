@@ -1,0 +1,120 @@
+{
+  "id": 456,
+  "name": "MG Metro 6R4",
+  "designers": [
+    {
+      "name": "Patrick Head",
+      "role": "chief designer, Williams GPE",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "6R4.net (written by Williams engineer Brian O'Rourke) names Head as Williams' chief designer who took on the project; The Market: the mid-engined chassis was 'designed by Patrick Head'."
+    },
+    {
+      "name": "Brian O'Rourke",
+      "role": "structure and bodywork design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "6R4.net: engineer on the Williams design team responsible for structure and bodywork."
+    },
+    {
+      "name": "John Piper",
+      "role": "layout, transmission, suspension design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "6R4.net: engineer on the Williams design team."
+    },
+    {
+      "name": "David Bache",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia infobox and text: the production Metro design emerged under chief stylists David Bache and Harris Mann; the 6R4 only resembles it superficially."
+    },
+    {
+      "name": "Harris Mann",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Same Wikipedia credit for the production Metro."
+    }
+  ],
+  "design_house": {
+    "value": "Williams Grand Prix Engineering",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "engineering design contractor for the rally car, not a styling house"
+  },
+  "design_note": "Austin Rover Group Motorsport under John Davenport gave Williams the go-ahead for the design in February 1981. David Wood headed the engine development.",
+  "sources": [
+    {
+      "url": "https://www.6r4.net/site/6r4-history/williams-the-6r4",
+      "title": "Williams GPE and the Metro 6R4",
+      "publisher": "6R4.net",
+      "type": "other"
+    },
+    {
+      "url": "https://www.themarket.co.uk/en/listings/mg/metro-6r4/acfdaf35-9e2e-4c2a-ab94-aabe1188d4ef",
+      "title": "1989 MG Metro 6R4",
+      "publisher": "The Market",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austin_Metro",
+      "title": "Austin Metro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.raceretro.com/2025-iconic-auctioneers-lots/1987-mg-metro-6r4-clubman-3423-miles",
+      "title": "1987 MG Metro 6R4 'Clubman' - 3,423 Miles",
+      "publisher": "Race Retro",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/features/features/289690/mg_metro_6r4_clubman.html",
+      "title": "MG Metro 6R4 Clubman",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 40000,
+      "currency": "GBP",
+      "year": 1986,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        4
+      ],
+      "note": "Wikipedia: about 200 Clubman road cars were sold to the public for 40,000 GBP. evo's remark that 23,500 GBP was some 26,500 less than the advertised new price implies about 50,000 GBP."
+    },
+    "latest": {
+      "value": 200500,
+      "currency": "GBP",
+      "date": "2025-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Iconic Auctioneers sale at Race Retro, February 2025: road-registered 1987 Clubman with 3,423 miles, sold (figure from the Race Retro event's lot page; premium not stated)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

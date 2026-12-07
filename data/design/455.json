@@ -1,0 +1,68 @@
+{
+  "id": 455,
+  "name": "Meyers Manx",
+  "designers": [
+    {
+      "name": "Bruce F. Meyers",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: designed and marketed by Bruce F. Meyers; Sports Car Market: Meyers imagined the vehicle and built the first prototype in 1964."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed by Bruce Meyers and built by his own firm, B.F. Meyers & Co."
+  },
+  "design_note": "Bruce Meyers created a fibreglass body to go on Volkswagen underpinnings; the first prototype was finished in 1964 and the kit was offered through 1971.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Meyers_Manx",
+      "title": "Meyers Manx",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/profile/1967-68-con-ferr-meyers-manx",
+      "title": "1967-68 Con-Ferr Meyers Manx",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0002-1970-meyers-manx/",
+      "title": "1970 Meyers Manx, Miami 2026 Lot 120",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 985,
+      "currency": "USD",
+      "year": 1967,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sports Car Market 'Original List Price' in its profile of a 1967-68 Manx (kit; Volkswagen donor parts extra). Not specific to 1971."
+    },
+    "latest": {
+      "value": 61600,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Miami 2026, Lot 120, sold: authentic 1970 Manx tub on 1961 Beetle underpinnings, restored 2017 with a non-stock 1,914 cc engine."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

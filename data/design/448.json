@@ -1,0 +1,67 @@
+{
+  "id": 448,
+  "name": "Mercedes-Benz AMG CLK GTR",
+  "designers": [
+    {
+      "name": "Gerhard Ungar",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox 'Designer' field of the CLK GTR racing car; not a separate credit for the road-going Strassenversion's styling."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed and built by AMG; no outside design house named"
+  },
+  "design_note": "RM Sotheby's writes that AMG had only four months to design, build and test the race car and its road-going counterpart; it names no stylist.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK_GTR",
+      "title": "Mercedes-Benz CLK GTR",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/news/345166/mercedes-clk-gtr-rendering/",
+      "title": "Modern-Day CLK GTR Rendered As The One Supercar To Rule Them All",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo18/lots/r0144-1998-mercedesbenz-amg-clk-gtr/",
+      "title": "1998 Mercedes-Benz AMG CLK GTR, Monterey 2018 Lot 241",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 1547620,
+      "currency": "USD",
+      "year": 1998,
+      "market": "not stated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1: Mercedes-AMG listed the original CLK GTR at this figure, recorded by Guinness as the most expensive production car of its time; trim and taxes not stated."
+    },
+    "latest": {
+      "value": 4515000,
+      "currency": "USD",
+      "date": "2018-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2018, Lot 241: road coupé number 9 of 25, under 1,500 km, sold. No later published sale of a road coupé was found; a 2002 roadster (different body) sold in 2023."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

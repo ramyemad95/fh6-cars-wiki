@@ -1,0 +1,67 @@
+{
+  "id": 445,
+  "name": "Mercedes-Benz G 65 AMG",
+  "designers": [
+    {
+      "name": "Bruno Sacco",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox 'Designer' field for the W463 generation (model years 1991-2018), which the G 65 AMG belongs to. No source seen credits anyone for the AMG-specific parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house named in the sources found"
+  },
+  "design_note": "The G 65 AMG uses the W463 body; no source seen names a separate designer for this version.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class",
+      "title": "Mercedes-Benz G-Class",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autobild.de/artikel/mercedes-g-klasse-amg-2012--3400485.html",
+      "title": "Mercedes G-Klasse AMG (2012)",
+      "publisher": "Auto Bild",
+      "type": "press"
+    },
+    {
+      "url": "https://www.bonhams.com/auction/26261/lot/263/2013-mercedes-benz-g65-amg-4x4-chassis-no-wdcyc7ef9dx199881/",
+      "title": "2013 Mercedes-Benz G65 AMG 4x4, Lot 263, The Bonmont Sale",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 264180,
+      "currency": "EUR",
+      "year": 2012,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "German price quoted by Auto Bild (15 May 2012) at the model's announcement; the article does not say whether options or taxes are included."
+    },
+    "latest": {
+      "value": 131100,
+      "currency": "CHF",
+      "date": "2020-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams Bonmont Sale, 20 September 2020: 2013 G 65 AMG sold including premium."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

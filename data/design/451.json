@@ -1,0 +1,81 @@
+{
+  "id": 451,
+  "name": "Mercedes-Benz AMG Hammer Coupe",
+  "designers": [
+    {
+      "name": "Bruno Sacco",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the W124 lists 'Bruno Sacco (final design)'; covers the base Mercedes body, not AMG's body parts."
+    },
+    {
+      "name": "Peter Pfeiffer",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "W124 infobox: 'Joseph Gallitzendörfer and Peter Pfeiffer (initial design)'."
+    },
+    {
+      "name": "Joseph Gallitzendörfer",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "W124 infobox: 'Joseph Gallitzendörfer and Peter Pfeiffer (initial design)'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "AMG conversion of a Mercedes 300 CE; no individual designer of AMG's parts is named"
+  },
+  "design_note": "AMG converted the 300 CE with a 6.0-litre V8 and added its own bumpers, wheel-arch flares, sills and spoiler; no source seen names who designed those parts.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W124",
+      "title": "Mercedes-Benz W124",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/mercedes-amg-hammer-w124-achtzylinder-schaltgetriebe/",
+      "title": "Mercedes AMG 'Hammer' 6.0 V8: Die Million wurde nicht erreicht",
+      "publisher": "Auto Motor und Sport",
+      "type": "press"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/auktion-versteigerung-mercedes-6-0l-amg-hammer-coupe-heiliger-gral-preis/",
+      "title": "Auktion Mercedes 6.0L AMG Hammer: Der heilige Gral",
+      "publisher": "Auto Motor und Sport",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auto Motor und Sport says converting a 300 CE cost almost 100,000 marks, an approximate figure and not a list price."
+    },
+    "latest": {
+      "value": 665000,
+      "currency": "USD",
+      "date": "2025-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Gooding & Company, Amelia Island, early March 2025: a 6.0 Hammer coupé sold (reported by Auto Motor und Sport; the auction house page could not be opened). That car has the widebody kit and a five-speed manual, described as the only one known."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

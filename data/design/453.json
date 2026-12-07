@@ -1,0 +1,67 @@
+{
+  "id": 453,
+  "name": "Mercedes-Benz 300 SL Coupé",
+  "designers": [
+    {
+      "name": "Friedrich Geiger",
+      "role": "head of styling, developed body form",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "MBpassion: Friedrich Geiger, then head of the styling department, developed the coupé's form on the basis of the racing sports car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Mercedes-Benz"
+  },
+  "design_note": "MBpassion writes that the W194 racing car's body was developed by body engineers, and that Geiger based the road coupé's form on it while giving it a completely new face.",
+  "sources": [
+    {
+      "url": "https://mbpassion.de/2018/10/das-design-des-mercedes-benz-300-sl-ab-dem-jahr-1952/",
+      "title": "Das Design des Mercedes-Benz 300 SL ab dem Jahr 1952",
+      "publisher": "MBpassion",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autobild.de/klassik/artikel/mercedes-benz-300-sl-1199170.html",
+      "title": "Mercedes-Benz 300 SL",
+      "publisher": "Auto Bild Klassik",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0015-1955-mercedesbenz-300-sl-gullwing/",
+      "title": "1955 Mercedes-Benz 300 SL Gullwing, The Monterey Auction 2026 Lot 244",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 29000,
+      "currency": "DEM",
+      "year": 1954,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "German price per Auto Bild Klassik: the text gives it for the 1954 production car, its data box labels the same figure '1956'."
+    },
+    "latest": {
+      "value": 1820000,
+      "currency": "USD",
+      "date": "2026-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey Auction 2026, Lot 244, sold: 1955 Gullwing with matching numbers, restoration completed 2022, Rudge wheels."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

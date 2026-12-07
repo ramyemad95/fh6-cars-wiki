@@ -1,0 +1,53 @@
+{
+  "id": 454,
+  "name": "Meyers Manx 2.0",
+  "designers": [
+    {
+      "name": "Freeman Thomas",
+      "role": "designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Motor1: the new EV's body 'has been designed by Freeman Thomas'. The same article's remark that he also penned the original is not used; the original is Bruce Meyers' design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house named"
+  },
+  "design_note": "Trousdale Ventures acquired Meyers Manx from its founder in 2020, and the electric 2.0 revives the dune buggy with a new body designed by Freeman Thomas.",
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/603222/2023-meyers-manx-electric/",
+      "title": "2023 Meyers Manx 2.0 Electric Revealed As Dune Buggy With Zero Emissions",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://electrek.co/2023/08/18/we-now-have-pricing-for-the-meyers-manx-2-0-ev-and-its-not-cheap/",
+      "title": "We now have pricing for the Meyers Manx 2.0 EV, and it's not cheap",
+      "publisher": "Electrek",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Meyers announced a 74,000 USD base price in August 2023 for the 20 kWh version and gave no price for the 40 kWh version, which the game car's weight matches."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this model and no current list price for the 40 kWh version was found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

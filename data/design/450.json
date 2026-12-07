@@ -1,0 +1,82 @@
+{
+  "id": 450,
+  "name": "Mercedes-Benz 190E 2.5-16 Evolution II",
+  "designers": [
+    {
+      "name": "Bruno Sacco",
+      "role": "head of design (W201 190)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Mercedes-Benz lists the 190 (W 201) among vehicles 'created under Bruno Sacco as head of the design department'; covers the base saloon."
+    },
+    {
+      "name": "Richard Eppler",
+      "role": "aerodynamic bodykit creator",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "evo: the glassfibre bodykit was 'concocted by' Professor Richard Eppler of Stuttgart University."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "base saloon designed in-house at Mercedes-Benz"
+  },
+  "design_note": "The Evolution II adds a glassfibre aerodynamic kit, credited by evo to Professor Richard Eppler, to the W201 saloon created under Bruno Sacco.",
+  "sources": [
+    {
+      "url": "https://media.mercedes-benz.be/former-mercedes-benz-chief-designer-bruno-sacco-has-passed-away/",
+      "title": "Former Mercedes-Benz chief designer Bruno Sacco has passed away",
+      "publisher": "Mercedes-Benz",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/features/18091/the-mercedes-190e-25-16-evo-iis-bodykit-evo-art-of-speed",
+      "title": "The Mercedes 190E 2.5-16 Evo II's bodykit - art of speed",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autobild.de/klassik/artikel/mercedes-190-e-2.5-16-evolution-ii-1990-fahrbericht-5674218.html",
+      "title": "Mercedes 190 E 2.5-16 Evolution II (1990): Fahrbericht",
+      "publisher": "Auto Bild Klassik",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/tc26/lots/r0016-1990-mercedesbenz-190-e-2516-evolution-ii",
+      "title": "1990 Mercedes-Benz 190 E 2.5-16 Evolution II, The Tegernsee Auction Lot 116",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 115259,
+      "currency": "DEM",
+      "year": 1990,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Auto Bild Klassik: the 1990 list price asked by Mercedes (German market)."
+    },
+    "latest": {
+      "value": 275000,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Tegernsee Auction 2026, Lot 116, sold; 75,738 km at cataloguing."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
