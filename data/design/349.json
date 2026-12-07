@@ -1,0 +1,71 @@
+{
+  "id": 349,
+  "name": "Lamborghini Huracán EVO Spyder",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Wikipedia infobox lists Mitja Borkert for the 'LP 640-4, facelift' (the Huracán EVO update); the Spyder is the open-top EVO. No role word and no second source, so single_source."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Lamborghini Centro Stile; no source opened names a design house for this car"
+  },
+  "design_note": "Open-top version of the Huracán EVO facelift of the 2014 Huracán. Wikipedia credits Borkert for the EVO facelift; no press source opened says who drew the Spyder roof.",
+  "price": {
+    "new": {
+      "value": 287400,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Suggested retail price for the AWD Huracán EVO Spyder, taxes excluded, from the Geneva 2019 launch (Motor1 reprints Lamborghini's list: USD 287,400; EUR 202,437); The Drive says 'Starting at $287,400'. Destination charge not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an AWD EVO Spyder was opened on an auction house's own page. No completed auction sale or price-guide figure for this exact version was opened on the auction house's own page (Bring a Trailer could not be read; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/306976/lamborghinni-huracan-evo-spyder-debut/",
+      "title": "Lamborghini Huracan Evo Spyder Debuts Its Folding Roof In Geneva",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/news/26646/2019-lamborghini-huracn-evo-spyder-what-bedroom-posters-are-made-of",
+      "title": "2019 Lamborghini Huracán Evo Spyder: What Bedroom Posters Are Made Of",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carscoops.com/2019/04/2020-lamborghini-huracan-evo-arrives-in-usa-priced-from-261274/",
+      "title": "2020 Lamborghini Huracan EVO Arrives In USA, Priced From $261,274",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n",
+      "title": "Lamborghini Huracán",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,83 @@
+{
+  "id": 351,
+  "name": "Lamborghini Aventador LP 780-4 Ultimae",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "head of design, original Aventador",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Cool Hunting: 'Perini's first complete design of a brand new model' (the Aventador); Motor1 Italia: he led the design work as head of the style centre. This is the original 2011 body that the Ultimae keeps."
+    },
+    {
+      "name": "Mitja Borkert",
+      "role": "head of Centro Stile (Ultimae)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design: the Ultimae design was 'created by the style center led by Mitja Borkert'."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "In-house style centre."
+  },
+  "design_note": "Final Aventador (2021-22): a styling update by the Centro Stile under Borkert on the Perini-designed 2011 Aventador body.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "US/EU list price not found on an opened page (an Autoblog US figure could not be read)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The last Aventador coupe built sold at RM Sotheby's (2022) for $1,603,125, but in a package with a one-of-one NFT, custom spec and VIP perks, so it is not a plain car price and is not recorded."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2021/07/lamborghini-aventador-ultimae-celebrating-a-myth/",
+      "title": "Lamborghini Aventador Ultimae, celebrating a myth",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://coolhunting.com/design/interview-filippo-perini-lamborghinis-head-of-design/",
+      "title": "Interview: Filippo Perini, Lamborghini's Head of Design",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://it.motor1.com/news/192186/come-si-disegna-una-lamborghini-aventador/",
+      "title": "Come si disegna una Lamborghini Aventador",
+      "publisher": "Motor1 Italia",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/lamborghiniultimate",
+      "title": "Lamborghini 1:1 NFT and the last Aventador coupe ever produced",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.motor1.com/news/581326/last-lamborghini-aventador-coupe-sells-nft/",
+      "title": "Last Lamborghini Aventador Coupe Sells For $1.6M, Comes With NFT",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

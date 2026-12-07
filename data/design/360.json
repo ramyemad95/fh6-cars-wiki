@@ -1,0 +1,80 @@
+{
+  "id": 360,
+  "name": "Lamborghini Huracán LP 610-4",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "head of design / chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "GTspirit: 'Lamborghini design boss Filippo Perini'; SlashGear: 'Filippo Perini designed the Huracán's style', Lamborghini's head of design; AutoGuide: chief designer."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "In-house; the press pack says the Centro Stile designers worked with aerodynamic experts (PistonHeads press pack, opened)."
+  },
+  "design_note": "Perini's design uses Fibonacci-inspired proportions and carbon fibre and light alloys per SlashGear; he said its smoothness hides its size (AutoGuide).",
+  "price": {
+    "new": {
+      "value": 237250,
+      "currency": "USD",
+      "year": 2015,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Starting price of the 2015 model-year US car: Digital Trends 'At a starting price of $237,250' (Dec 2015), MotorWeek 'It starts at $237,250'. Destination not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure for this exact version was opened on the auction house's own page (Bring a Trailer could not be read; aggregator figures are not used)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://gtspirit.com/2014/03/13/lamborghini-discuses-design-of-new-huracan/",
+      "title": "Lamborghini Discusses Design of new Huracan",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/designing-the-lamborghini-huracan-inside-italys-supercar-16325406",
+      "title": "Designing The Lamborghini Huracan: Inside Italy's Supercar",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://autoguide.com/auto-news/2014/02/lamborghini-huracan-lp-610-4-everything-need-know.html",
+      "title": "Lamborghini Huracan LP 610-4: Absolutely Everything You Need to Know",
+      "publisher": "AutoGuide",
+      "type": "press"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cars/lamborghini-huracan-lp-610-4-first-drive/",
+      "title": "First drive: Lamborghini Huracán LP 610-4",
+      "publisher": "Digital Trends",
+      "type": "press"
+    },
+    {
+      "url": "https://motorweek.org/road_tests/2015_lamborghini_huracn_lp_610_4/",
+      "title": "2015 Lamborghini Huracán LP 610-4",
+      "publisher": "MotorWeek",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

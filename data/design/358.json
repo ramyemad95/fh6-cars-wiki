@@ -1,0 +1,62 @@
+{
+  "id": 358,
+  "name": "Lamborghini Aventador SVJ",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "head of design, original Aventador",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Cool Hunting: 'Perini's first complete design of a brand new model' (the Aventador); Motor1 Italia: he led the design work as head of the style centre. This is the original 2011 body the SVJ is based on; no source found credits anyone for the SVJ's own styling."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "In-house style centre."
+  },
+  "design_note": "The SVJ is the track-focused variant of the 2011 Aventador; the sources opened credit the base body, not the SVJ's aero changes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The US launch figure ($517,770) appeared only in a search snippet; the page could not be opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM Sotheby's sold a 2020 SVJ with 250 miles for $467,500 ('Driving into Summer' online sale, lot 225, MSRP $600,643 per the page), but the page gives no sale date or premium info, so it is not used; a Monaco 2026 lot did not sell."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://coolhunting.com/design/interview-filippo-perini-lamborghinis-head-of-design/",
+      "title": "Interview: Filippo Perini, Lamborghini's Head of Design",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://it.motor1.com/news/192186/come-si-disegna-una-lamborghini-aventador/",
+      "title": "Come si disegna una Lamborghini Aventador",
+      "publisher": "Motor1 Italia",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0120/lots/r0020-2020-lamborghini-aventador-svj/",
+      "title": "2020 Lamborghini Aventador SVJ",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

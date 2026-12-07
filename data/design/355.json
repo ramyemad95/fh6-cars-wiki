@@ -1,0 +1,59 @@
+{
+  "id": 355,
+  "name": "Lamborghini Huracán STO",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "directs the Style Centre that designed it",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design: 'The exterior design of the Huracán STO, by the Style Centre directed by Mitja Borkert, has been completely revamped.'"
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Style Centre in-house."
+  },
+  "design_note": "Exterior revamped by Lamborghini's Style Centre; the car is the result of R&D, the racing team (Squadra Corse) and the Style Centre working together.",
+  "price": {
+    "new": {
+      "value": 327838,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "'It starts off at $327,838 in the United States', November 2020 launch. Taxes/destination not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure for this exact version was opened on the auction house's own page (Bring a Trailer could not be read; aggregator figures are not used). A Gooding result (2021 STO) exists but its page did not load."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2020/11/lamborghini-huracan-sto-from-track-to-road-design-gallery/",
+      "title": "Lamborghini Huracán STO: from track to road, design gallery",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/455113/2021-lamborghini-huracan-sto-reveal/",
+      "title": "Lamborghini Huracan STO Revealed As $328,000 Race Car For The Road",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

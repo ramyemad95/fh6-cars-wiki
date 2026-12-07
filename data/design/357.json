@@ -1,0 +1,70 @@
+{
+  "id": 357,
+  "name": "Lamborghini Urus",
+  "designers": [
+    {
+      "name": "Walter de Silva",
+      "role": "head of group design, partial design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Borkert (quoted): the Urus was 'already partially designed by Walter de Silva and Filippo Perini'. Car Design News describes de Silva as head of group design when he recruited Borkert in 2015."
+    },
+    {
+      "name": "Filippo Perini",
+      "role": "partial design credit",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same quote; the article gives no role for Perini."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Borkert joined and was asked to 'help finish' the car; main body panels were already frozen."
+  },
+  "design_note": "Per Car Design News, the Urus was already partly designed by de Silva and Perini when Mitja Borkert joined; he was told 'you can help us finish this car' with about a year to design freeze. He is not credited as the original designer here.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The Drive: 'a starting price of about $200,000 in the United States' ('about' is not used); Supercars.net lists 'Base price: US$203,995' for '2018 - Present' without a year or market. Neither pins the 2019 US car."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a 2019 Urus was opened on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cardesignnews.com/cars/mitja-borkert-on-updating-lamborghinis-most-successful-car-the-urus/473173",
+      "title": "Mitja Borkert on updating Lamborghini's most successful car, the Urus",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/new-cars/16654/2019-lamborghini-urus-revealed-packing-641-hp-v-8-and-200000-base-price",
+      "title": "2019 Lamborghini Urus Revealed, Packing 641-HP V8 and $200,000 Base Price",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://www.supercars.net/blog/lamborghini-urus/",
+      "title": "Lamborghini Urus",
+      "publisher": "Supercars.net",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

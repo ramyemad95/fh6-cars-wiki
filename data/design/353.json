@@ -1,0 +1,59 @@
+{
+  "id": 353,
+  "name": "Lamborghini Essenza SCV12",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "head of Lamborghini Centro Stile",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto&Design: 'designed by Lamborghini Centro Stile, headed by Mitja Borkert'."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Developed by Squadra Corse, designed by Centro Stile."
+  },
+  "design_note": "Track-only hypercar: developed by Lamborghini Squadra Corse, with the design credited to Centro Stile under Borkert, who said the aim was a car 'different but at the same time unmistakably Lamborghini'.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lamborghini did not publish a price in the pages opened; press estimates seen only in search snippets."
+    },
+    "latest": {
+      "value": 1242500,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monaco Auction 2026, lot 172, 505 km, track-only, export/trade only. Page does not say if buyer's premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2020/07/lamborghini-essenza-scv12-form-and-function",
+      "title": "Lamborghini Essenza SCV12: form and function",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0035-2022-lamborghini-essenza-scv12/",
+      "title": "2022 Lamborghini Essenza SCV12",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

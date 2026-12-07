@@ -1,0 +1,63 @@
+{
+  "id": 359,
+  "name": "Lamborghini Centenario LP 770-4",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox: 'Filippo Perini (coupé)'; Mitja Borkert is listed for the roadster. No role word, one source."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house Centro Stile presumably; no opened source says so"
+  },
+  "design_note": "Auto&Design's Geneva report names no designer for the Centenario; Wikipedia credits Perini for the coupé and Borkert for the roadster.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Lamborghini's own page (1.75 million euros plus tax, per a search snippet) redirected and could not be opened; no other opened page gives a price."
+    },
+    "latest": {
+      "value": 2142500,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Dubai sale (code ds24), lot 135, coupé, 112 km, European spec. Page gives no date or premium info; the year 2024 comes from the auction code, so check it."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Centenario",
+      "title": "Lamborghini Centenario",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ds24/lots/r0005-2017-lamborghini-centenario-lp7704-coupe",
+      "title": "2017 Lamborghini Centenario LP770-4 Coupé",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://autodesignmagazine.com/en/2016/03/lamborghini-centenario-al-salone-dellauto-ginevra-2016/",
+      "title": "Lamborghini Centenario at the Geneva Motor Show 2016",
+      "publisher": "Auto&Design",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

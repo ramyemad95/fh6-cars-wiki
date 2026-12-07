@@ -1,0 +1,61 @@
+{
+  "id": 350,
+  "name": "Lamborghini Huracán Tecnica",
+  "designers": [
+    {
+      "name": "Mitja Borkert",
+      "role": "head of design",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Both pages name Borkert, Lamborghini's head (of) design, as the only design voice, quoting him: 'the biggest design update we have ever done on the Huracán'. Neither says 'designed by', so this is a lead credit, not an exclusive one; Robb Report is likely the origin of both pages."
+    }
+  ],
+  "design_house": {
+    "value": "Lamborghini Centro Stile",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Not stated on the pages as such; Borkert is described as Lamborghini's head of design."
+  },
+  "design_note": "Rear-drive Huracán introduced in April 2022; styling takes cues from the Terzo Millennio concept (front bumper) and Essenza SCV12 (side openings), per Robb Report Malaysia.",
+  "price": {
+    "new": {
+      "value": 239000,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'Starts at US$239,000' at the April 2022 launch; both pages carry the same figure and probably the same origin (Lamborghini release not readable). Taxes/destination not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale or price-guide figure for this exact version was opened on the auction house's own page (Bring a Trailer could not be read; aggregator figures are not used). A 60th Anniversary Edition sale is a different, numbered car and was not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.luxuo.com/motoring/automobile/huracan-tecnica-lamborghini-design-and-engineering-expertise.html",
+      "title": "Huracán Tecnica: Lamborghini design and engineering expertise",
+      "publisher": "Luxuo",
+      "type": "press"
+    },
+    {
+      "url": "https://robbreport.com.my/motors/lamborghini-huracan-tecnica-sto-makeover/",
+      "title": "Why Lamborghini's Huracán Tecnica Is A Motorsport-Inspired Wonder",
+      "publisher": "Robb Report Malaysia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
