@@ -28,15 +28,11 @@
       "note": "No stated list price for the 1974 US Celica GT was found. Ate Up With Motor gives a 1974 ST starting price of $3,249 and a $200 GT premium over the ST, but states no GT figure."
     },
     "latest": {
-      "value": 17500,
-      "currency": "USD",
-      "date": "2025-08",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "1974 Celica GT five-speed (RA21) with its 18R-C 2.0 L, fitted with a Weber carburettor; Bring a Trailer, no reserve, 28 August 2025."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -51,12 +47,6 @@
       "title": "Toyota Celica first generation",
       "publisher": "Ate Up With Motor",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1974-toyota-celica-16/",
-      "title": "1974 Toyota Celica GT 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Toyota_Celica",

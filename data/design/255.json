@@ -51,7 +51,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No sale of a GT-package coupe was opened. The closest result, a modified 1965 K-code coupe that sold on Bring a Trailer for $45,800 on 8 Oct 2026, is a different version, so it is not recorded."
+      "note": "No sale of a GT-package coupe was opened."
     }
   },
   "sources": [
@@ -66,12 +66,6 @@
       "title": "The Strange Journey That Led To The Original Ford Mustang",
       "publisher": "Jalopnik",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1965-ford-mustang-992/",
-      "title": "1965 Ford Mustang Coupe K-Code 289 4-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

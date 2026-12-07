@@ -45,7 +45,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No auction-house or price-guide result page for this car could be opened in this session (Bring a Trailer, Barrett-Jackson, Hagerty and Gooding pages were blocked or empty; aggregator figures are not used)."
+      "note": "aggregator figures are not used)."
     }
   },
   "sources": [

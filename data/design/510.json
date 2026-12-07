@@ -42,7 +42,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No recent sale of a standard-roof automatic could be opened. Bring a Trailer sold a 1987 five-speed, canvas-sunroof car with non-original wheels and shocks for 9,000 USD in December 2023."
+      "note": "No recent sale of a standard-roof automatic could be opened."
     }
   },
   "sources": [
@@ -81,12 +81,6 @@
       "title": "Nissan Be-1 feature (Japanese)",
       "publisher": "Best Car Web",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1987-nissan-be-1-6/",
-      "title": "1987 Nissan Be-1 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

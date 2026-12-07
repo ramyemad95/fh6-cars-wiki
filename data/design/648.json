@@ -43,12 +43,6 @@
       "title": "トヨタ MR2 (1988年08月～1989年09月)",
       "publisher": "Response",
       "type": "database"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1988-toyota-mr2-supercharged-60/",
-      "title": "No Reserve: 30-Years-Owned 1988 Toyota MR2 Supercharged 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -60,15 +54,11 @@
       "note": "Grade and market unknown. Japanese five-speed supercharged prices for August 1988 to September 1989 (Response catalogue): G 1,883,000 yen, G with T-bar roof 2,033,000, G-Limited 2,100,000, G-Limited with T-bar roof 2,250,000."
     },
     "latest": {
-      "value": 26000,
-      "currency": "USD",
-      "date": "2026-09",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer, 2 September 2026: US 1988 Supercharged five-speed with T-tops, 113,000 miles."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

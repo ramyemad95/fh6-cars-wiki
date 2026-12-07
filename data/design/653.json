@@ -21,12 +21,6 @@
       "title": "Toyota Corolla (E20)",
       "publisher": "Wikipedia",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1974-toyota-corolla-5/",
-      "title": "1974 Toyota Corolla SR-5 Coupe",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07",
@@ -39,15 +33,11 @@
       "note": "No period list price for the 1974 US Corolla SR-5 coupe was found in the sources searched."
     },
     "latest": {
-      "value": 35500,
-      "currency": "USD",
-      "date": "2022-05",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "1974 US SR-5 two-door coupe with 2T-C 1.6 L and five-speed, total mileage unknown; Bring a Trailer, 29 May 2022. The same car was offered again in August 2024 and did not sell."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   }
 }

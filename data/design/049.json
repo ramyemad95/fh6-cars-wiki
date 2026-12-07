@@ -44,12 +44,6 @@
       "title": "Audi Prices the 2014 RS 7",
       "publisher": "Autobytel",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2014-audi-rs7/",
-      "title": "One-Owner 2014 Audi RS7",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07",
@@ -67,15 +61,11 @@
       "note": "Base MSRP of the 2014 RS 7 before the $895 destination charge: SlashGear gives $104,900 and Autobytel (31 July 2013) gives $105,795 including $895 destination. US-market first model year; the in-game car is a 2013 model."
     },
     "latest": {
-      "value": 30750,
-      "currency": "USD",
-      "date": "2025-09",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. One-owner 2014 RS7 with 58k miles, sold 25 Sept 2025 on dealer consignment. Latest 2014 RS7 result found on BaT's Audi RS7 page (a later 2014 listing ended unsold)."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   }
 }

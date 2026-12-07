@@ -25,14 +25,14 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "1994 Si US list price not found on a page that could be opened; only search-result summaries and used-car price sites showed figures. No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+      "note": "1994 Si US list price not found on a page that could be opened; only search-result summaries and used-car price sites showed figures."
     },
     "latest": {
       "value": null,
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No completed sale or price-guide figure could be opened: Bring a Trailer, Hagerty and similar pages were blocked to automated fetches or not reached, and aggregator pages are not valid sources."
+      "note": "No usable result recorded."
     }
   },
   "sources": [

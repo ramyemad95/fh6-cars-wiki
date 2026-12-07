@@ -40,15 +40,11 @@
       "note": "Not found for this exact car. Muscle Car Facts lists an 'Original Base Price' of $3,458 under the 312ci/300 hp car (not the 270 hp E-code the game models), and Ate Up With Motor gives only 1955 ($2,695, quickly raised to $2,944) and 1956 ($3,163) base prices; no source opened gives the 1957 E-code price."
     },
     "latest": {
-      "value": 63300,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer, 1957 Thunderbird convertible with E-code 312 V8 (page says one of about 1,499 built with it), sold 6 November 2026; page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -75,12 +71,6 @@
       "title": "1957 Ford Thunderbird",
       "publisher": "Muscle Car Facts",
       "type": "other"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1957-ford-thunderbird-478/",
-      "title": "1957 Ford Thunderbird E-Code",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

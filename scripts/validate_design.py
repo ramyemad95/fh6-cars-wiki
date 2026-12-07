@@ -112,7 +112,7 @@ for a in sys.argv[1:]:
 bad = 0
 for p in paths:
     try: r = json.load(open(p))
-    except Exception as e: e = [f'bad JSON: {e}']
+    except Exception as ex: e = [f'bad JSON: {ex}']
     else: e = check_design(p, r) if 'designers' in r or 'id' in r else check_maker(p, r)
     if e: bad += 1; print(p); [print('  -', x) for x in e]
 print(f'{len(paths)} checked, {bad} with errors')

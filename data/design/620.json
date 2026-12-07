@@ -40,12 +40,6 @@
       "title": "2023 Toyota GR Corolla Pricing Revealed, Ranges From $35,900 To $49,900",
       "publisher": "Carscoops",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2023-toyota-gr-corolla-42/",
-      "title": "2023 Toyota GR Corolla Morizo Edition",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -61,15 +55,11 @@
       "note": "Morizo Edition MSRP before the $1,095 dealer processing and handling fee (the game's figures match the Morizo Edition)."
     },
     "latest": {
-      "value": 38222,
-      "currency": "USD",
-      "date": "2026-07",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer, sold 18 July 2026: a 2023 Morizo Edition with 28,000 miles, no accidents on Carfax. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

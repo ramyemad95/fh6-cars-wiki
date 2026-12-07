@@ -70,12 +70,6 @@
       "title": "2019 Toyota 4Runner TRD Pro",
       "publisher": "AAA Oregon/Idaho",
       "type": "other"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2024-toyota-4runner-10/",
-      "title": "18-Mile 2024 Toyota 4Runner TRD Pro",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -92,15 +86,11 @@
       "note": "TRD Pro price before the delivery fee."
     },
     "latest": {
-      "value": 65500,
-      "currency": "USD",
-      "date": "2026-12",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        5
-      ],
-      "note": "Bring a Trailer, sold 2 December 2026: a 2024 (same generation and 4.0 L V6) TRD Pro with only 18 miles, so well above a typical used example. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

@@ -35,15 +35,11 @@
       "note": "1996 SVX LSi original price (top trim); the 1992 base SVX-L was $24,445"
     },
     "latest": {
-      "value": 7200,
-      "currency": "USD",
-      "date": "2026-05",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Sold 20 May 2026: 1996 SVX LSi, all-wheel drive, 75k miles; winning bid as published; BaT charges the buyer a separate service fee"
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -58,12 +54,6 @@
       "title": "Subaru SVX",
       "publisher": "Wikipedia",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1997-subaru-svx-9/",
-      "title": "No Reserve: 1996 Subaru SVX LSi",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

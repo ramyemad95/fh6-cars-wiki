@@ -22,15 +22,11 @@
       "note": "WRX STI 4-door sedan base price before the $725 destination charge; the 5-door started at $35,995"
     },
     "latest": {
-      "value": 25000,
-      "currency": "USD",
-      "date": "2024-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "Sold 29 November 2024: sedan (GV chassis), 17k miles, modified intake, exhaust, fuel system and boost control; winning bid as published; BaT charges the buyer a separate service fee"
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -39,12 +35,6 @@
       "title": "Subaru announces pricing on 2011 Impreza WRX and WRX STI models",
       "publisher": "Subaru of America",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2011-subaru-impreza-wrx-sti-46/",
-      "title": "Original-Owner 2011 Subaru Impreza WRX STi",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

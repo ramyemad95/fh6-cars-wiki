@@ -39,15 +39,11 @@
       "note": "The game car's roof cannot be determined and the two were priced differently. Motor Fan gives 1,440,000 yen for the standard-roof 3-speed automatic and 100,000 yen more for the canvas top; Gulliver's catalogue lists the canvas-top automatic at 1,357,000 yen including tax, which conflicts. Sources: https://motor-fan.jp/article/292037/ https://www.caranddriver.co.jp/culture/87870/"
     },
     "latest": {
-      "value": 5700,
-      "currency": "USD",
-      "date": "2026-06",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        6
-      ],
-      "note": "Bring a Trailer, sold 11 June 2026: 1990 car, three-speed automatic, power fabric sunroof, about 122,000 km, located in Canada; winning bid."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -86,12 +82,6 @@
       "title": "Pao canvas top catalogue entry (Japanese)",
       "publisher": "Gulliver (221616.com)",
       "type": "database"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1990-nissan-pao-18/",
-      "title": "1990 Nissan Pao",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

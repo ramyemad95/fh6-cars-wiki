@@ -22,15 +22,11 @@
       "note": "base STI before the $645 destination charge; reprint of Subaru's pricing announcement"
     },
     "latest": {
-      "value": 24000,
-      "currency": "USD",
-      "date": "2026-05",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "13 May 2026: modified hatchback (intercooler, airbox, fuel rails, exhaust), 35k miles. Reserve not met at a $20,300 bid, then sold after the auction for $24,000."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -39,12 +35,6 @@
       "title": "Subaru announces pricing on the all-new 2008 Impreza WRX STI",
       "publisher": "The Auto Channel",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2008-subaru-impreza-wrx-sti-38/",
-      "title": "35k-Mile, Modified 2008 Subaru Impreza WRX STi",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

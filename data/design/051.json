@@ -47,12 +47,6 @@
       "title": "2011 Audi RS5 First Drive",
       "publisher": "Car and Driver",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2013-audi-rs5-58/",
-      "title": "2013 Audi RS5",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07",
@@ -69,15 +63,11 @@
       "note": "Car and Driver first drive (2010): 'the RS5's price list starts at EUR 77,700' on its home market, orders from May and deliveries from June. C&D only expected a US base around $70,000 (an estimate, not recorded)."
     },
     "latest": {
-      "value": 37750,
-      "currency": "USD",
-      "date": "2026-07",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        3
-      ],
-      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. 2013 RS5 coupe, 55k miles, sold 15 July 2026 (the first US model year; no 2011 car on BaT's list)."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   }
 }

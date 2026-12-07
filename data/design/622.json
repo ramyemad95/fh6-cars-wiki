@@ -49,12 +49,6 @@
       "title": "Toyota Announces Pricing on All-New 2022 GR86",
       "publisher": "Toyota USA Newsroom",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2023-toyota-gr86-4/",
-      "title": "2023 Toyota GR86 Premium 6-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -70,15 +64,11 @@
       "note": "Base-grade starting MSRP, excluding dealer processing and handling. The Premium grade cost more."
     },
     "latest": {
-      "value": 27300,
-      "currency": "USD",
-      "date": "2025-04",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer, no reserve, sold 18 April 2025: a 2023 GR86 Premium manual with 8,000 miles. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

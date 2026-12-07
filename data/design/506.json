@@ -26,7 +26,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No sale of an unmodified CA18DET K's coupe found; the 1989 K's sold on Bring a Trailer in May 2025 (12,000 USD) was an SR20DET-equipped project."
+      "note": "No sale of an unmodified CA18DET K's coupe found;"
     }
   },
   "sources": [
@@ -47,12 +47,6 @@
       "title": "Nissan Silvia",
       "publisher": "Wikipedia",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1989-nissan-silvia-8/",
-      "title": "SR20DET-Equipped 1989 Nissan Silvia K's Project",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

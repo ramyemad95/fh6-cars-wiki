@@ -22,15 +22,11 @@
       "note": "VR-4 5-speed manual, October 1990 to May 1992 model, list price including tax; the automatic was 2,876,000 yen."
     },
     "latest": {
-      "value": 19000,
-      "currency": "USD",
-      "date": "2022-08",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "US-market 1991 VR-4 (lower-powered than the Japanese car), 52,000 miles; the latest completed sale on BaT's Galant results page. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -39,12 +35,6 @@
       "title": "ギャランのモデル・グレード (1987年10月〜1992年5月)",
       "publisher": "221616.com (Gulliver)",
       "type": "database"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1991-mitsubishi-galant-vr-4-6/",
-      "title": "1991 Mitsubishi Galant VR-4, sold August 1, 2022",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

@@ -23,15 +23,11 @@
       "note": "Base price per Car and Driver's 1991 Syclone vs Ferrari 348ts test (as tested $26,120); The Autopian gives the same $25,970."
     },
     "latest": {
-      "value": 66599,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer sale on 27 Nov 2026 of a 13k-mile 1991 Syclone; BaT's buyer's fee is charged on top of the bid, so the figure excludes it."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -46,12 +42,6 @@
       "title": "GMC made a Syclone pickup truck for people with light wallets",
       "publisher": "The Autopian",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1991-gmc-syclone-137/",
-      "title": "13k-Mile 1991 GMC Syclone",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

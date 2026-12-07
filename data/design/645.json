@@ -27,12 +27,6 @@
       "title": "Toyota Celica GT-Four",
       "publisher": "Wikipedia",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1991-toyota-celica-gt-four-rc-2/",
-      "title": "1991 Toyota Celica GT-Four RC",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -53,7 +47,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No completed sale of a Japanese RC was found on a page that could be opened: a modified 1991 car on Bring a Trailer (November 2024) was bid to USD 11,750 without selling. European Carlos Sainz and Australian Group A Rallye sales are not used: no page opened shows the export engine matches, and Wikipedia says the Japanese GT-Four had its own more aggressive ignition advance and ceramic turbine."
+      "note": "European Carlos Sainz and Australian Group A Rallye sales are not used: no page opened shows the export engine matches, and Wikipedia says the Japanese GT-Four had its own more aggressive ignition advance and ceramic turbine."
     }
   },
   "researched_on": "2026-12-07"

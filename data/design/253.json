@@ -47,15 +47,11 @@
       "note": "Not found for this exact car. Sources opened give 1968 base prices and option prices that disagree (about $2,602 hardtop, $2,689 to $2,818 fastback; GT group about $147; 390 about $158 to $263), none a confirmed total for a GT 390 fastback, and none was opened on a primary page."
     },
     "latest": {
-      "value": 62500,
-      "currency": "USD",
-      "date": "2026-03",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer, 1968 Mustang GT fastback with S-code 390 and 4-speed, Marti Report documents the GT Equipment Group, about 1,800 miles on a rolled-over odometer, sold 30 March 2026; page does not say whether the figure includes the buyer's fee. Car has a failing repaint."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -70,12 +66,6 @@
       "title": "The Strange Journey That Led To The Original Ford Mustang",
       "publisher": "Jalopnik",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1968-ford-mustang-gt-43/",
-      "title": "25-Years-Owned 1968 Ford Mustang GT Fastback S-Code 390 4-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

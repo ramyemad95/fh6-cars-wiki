@@ -37,12 +37,6 @@
       "title": "2019 Toyota Tacoma TRD Pro review",
       "publisher": "Automoblog",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2019-toyota-tacoma-45/",
-      "title": "2019 Toyota Tacoma TRD Pro Double Cab 4x4 V6",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -58,15 +52,11 @@
       "note": "TRD Pro 4x4 Double Cab before destination and options; the tested truck was the six-speed automatic. The manual version's price was not found on an opened page, and the game's gearbox type is not established."
     },
     "latest": {
-      "value": 27501,
-      "currency": "USD",
-      "date": "2026-06",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        3
-      ],
-      "note": "Bring a Trailer, sold 18 June 2026: automatic, 116,000 miles, chipped windshield, some added accessories. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

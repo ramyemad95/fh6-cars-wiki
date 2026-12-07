@@ -37,12 +37,6 @@
       "title": "ＭＲ２ モデル・グレード一覧",
       "publisher": "Toyota (used-car catalogue)",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1993-toyota-mr2-79/",
-      "title": "No Reserve: JDM 1993 Toyota MR2 GT Turbo 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -58,7 +52,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No sale of a stock late-1993-on Japanese GT was found on a page that could be opened. A modified 1993 Japanese GT (USD 12,000, Bring a Trailer, December 2025) may predate the 245 PS engine, and US-market MR2 Turbos have a different engine rating."
+      "note": "No sale of a stock late-1993-on Japanese GT was found on a page that could be opened."
     }
   },
   "researched_on": "2026-12-07"

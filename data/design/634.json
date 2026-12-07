@@ -21,12 +21,6 @@
       "title": "セリカ SS-II (2002年8月発売)",
       "publisher": "Toyota (used-car catalogue)",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2004-toyota-celica-gt-s-3/",
-      "title": "10k-Mile 2004 Toyota Celica GT-S",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -42,15 +36,11 @@
       "note": "SS-II, August 2002 update (sold at the game's 2003 model year). The page does not say whether consumption tax is included."
     },
     "latest": {
-      "value": 16000,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer, sold 17 November 2026: the US-market 2004 GT-S (same 2ZZ-GE liftback), 10,000 miles, accident listed on its history report. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

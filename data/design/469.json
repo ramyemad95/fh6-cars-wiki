@@ -41,15 +41,11 @@
       "note": "List price including tax, 5-speed manual Evolution (Oct 1997 catalog); the 5-speed automatic was listed at 3,908,000 yen."
     },
     "latest": {
-      "value": 40250,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "1998 Pajero Evolution, automatic, 90,000 km. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -64,12 +60,6 @@
       "title": "パジェロ エボリューション V55W (1997年10月〜) 価格・スペック",
       "publisher": "221616.com (Gulliver)",
       "type": "database"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1998-mitsubishi-pajero-evolution-23/",
-      "title": "1998 Mitsubishi Pajero Evolution, sold November 2, 2026",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

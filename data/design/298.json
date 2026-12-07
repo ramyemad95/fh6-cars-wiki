@@ -18,24 +18,14 @@
       "note": "No US list price for the 2000 Type SH found on a page that could be opened (Edmunds, Cars.com and Autoblog refused access); the one price seen, 26,095 dollars from Consumer Guide, is a 1997 as-tested figure, not a list price for this year."
     },
     "latest": {
-      "value": 11600,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        0
-      ],
-      "note": "Bring a Trailer no-reserve sale, 23 Nov 2026: 2001 Prelude Type SH, 128k miles, fifth generation, aftermarket cam gears and gauges. Game car is 2000; buyer's fee inclusion not stated."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
-    {
-      "url": "https://bringatrailer.com/listing/2001-honda-prelude-type-sh-9/",
-      "title": "2001 Honda Prelude Type SH 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Honda_Prelude",
       "title": "Honda Prelude",

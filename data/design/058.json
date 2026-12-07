@@ -31,12 +31,6 @@
       "title": "Used cars: how to buy a second hand Audi RS4 Avant (2000-2001)",
       "publisher": "CAR Magazine",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2000-audi-rs4-7/",
-      "title": "2000 Audi RS4 Avant",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07",
@@ -53,15 +47,11 @@
       "note": "CAR magazine buying guide: 'Original UK price (2000) GBP 46,500'. No German list price found in a source opened."
     },
     "latest": {
-      "value": 62000,
-      "currency": "USD",
-      "date": "2026-08",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. 2000 RS4 Avant first delivered in Monaco, 134k km, sold 26 Aug 2026 (a 2001 car sold for $60,500 earlier in Aug 2026)."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   }
 }

@@ -5,12 +5,11 @@
     {
       "name": "Tomoyasu Nishi",
       "role": "lead designer",
-      "confidence": "verified",
+      "confidence": "single_source",
       "sources": [
-        0,
-        1
+        0
       ],
-      "note": "ClubLexus: 'Lead designer'; Bring a Trailer says he penned the RS200 design in the mid-1990s. First-generation (XE10) body."
+      "note": "ClubLexus: 'Lead designer';First-generation (XE10) body."
     }
   ],
   "design_house": {
@@ -28,12 +27,6 @@
       "type": "press"
     },
     {
-      "url": "https://bringatrailer.com/listing/1999-toyota-altezza/",
-      "title": "1999 Toyota Altezza RS200",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
-    },
-    {
       "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-ALTEZZA/",
       "title": "アルテッツァ グレード一覧",
       "publisher": "Toyota (used-car catalogue)",
@@ -44,12 +37,6 @@
       "title": "アルテッツァ 2.0 RS200 Zエディション (1998/10-2000/04)",
       "publisher": "Response",
       "type": "database"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2000-toyota-altezza/",
-      "title": "2000 Toyota Altezza RS200 Z Edition 6-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -60,21 +47,17 @@
       "market": "Japan",
       "confidence": "verified",
       "sources": [
-        2,
-        3
+        1,
+        2
       ],
       "note": "RS200 Z Edition six-speed manual, October 1998 release; Response marks it as excluding tax."
     },
     "latest": {
-      "value": 11600,
-      "currency": "USD",
-      "date": "2026-03",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer, sold 24 March 2026: a 2000 RS200 Z Edition six-speed imported to the US, with intake, exhaust, wheel and suspension modifications. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

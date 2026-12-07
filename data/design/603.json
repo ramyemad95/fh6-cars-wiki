@@ -22,15 +22,11 @@
       "note": "WRX STI 6MT base MSRP before destination ($35,290 with it)"
     },
     "latest": {
-      "value": 27000,
-      "currency": "USD",
-      "date": "2026-09",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "Sold 19 September 2026: one-owner WRX STI Limited trim (a higher trim than base), 25k miles; winning bid as published; BaT charges the buyer a separate service fee"
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -39,12 +35,6 @@
       "title": "Subaru announces pricing on all-new 2015 WRX and WRX STI sedans",
       "publisher": "Subaru of America",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2015-subaru-wrx-sti-49/",
-      "title": "One-Owner, 25k-Mile 2015 Subaru WRX STi Limited",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

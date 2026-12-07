@@ -33,15 +33,11 @@
       "note": "Honda release of 15 April 1999: S2000 6MT, 3,380,000 yen in Tokyo (page does not state tax treatment). The October 2003 release lists the base S2000 at 3,500,000 yen excluding consumption tax; no price release specific to early 2003 was opened."
     },
     "latest": {
-      "value": 38250,
-      "currency": "USD",
-      "date": "2026-10",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer no-reserve sale, 30 Oct 2026: 2003 S2000, about 7,000 miles, US-spec (240 hp), unlike the Japan-spec game car. Buyer's fee inclusion not stated."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -56,12 +52,6 @@
       "title": "S2000 launch release (15 Apr 1999)",
       "publisher": "Honda",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2003-honda-s2000-230/",
-      "title": "7k-Mile 2003 Honda S2000",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     },
     {
       "url": "https://global.honda/jp/news/2003/4031009-s2000.html",

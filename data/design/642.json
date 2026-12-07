@@ -44,12 +44,6 @@
       "title": "セリカ ＧＴ－ＦＯＵＲ ＷＲＣ仕様車 (1994年2月発売)",
       "publisher": "Toyota (used-car catalogue)",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1994-toyota-celica-gt-four-4/",
-      "title": "1994 Toyota Celica GT-Four",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -61,15 +55,11 @@
       "note": "Grade unknown: in February 1994 the Japanese GT-Four was 3,171,000 yen and the GT-Four WRC homologation version 3,271,000 yen (Toyota used-car catalogue)."
     },
     "latest": {
-      "value": 37250,
-      "currency": "USD",
-      "date": "2026-08",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer, 26 August 2026: right-hand-drive 1994 GT-Four from Japan, 119,000 km, repainted panels, aftermarket wheels and exhaust. The seller's listing calls it one of the 2,500 homologation cars."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

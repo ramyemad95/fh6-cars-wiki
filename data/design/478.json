@@ -32,15 +32,11 @@
       "note": "GT-R NISMO MSRP before destination, tax and fees."
     },
     "latest": {
-      "value": 208000,
-      "currency": "USD",
-      "date": "2026-10",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        3
-      ],
-      "note": "A 2018 NISMO (17,000 miles), same generation and engine but before the 2020 update to turbochargers, brakes and carbon bodywork. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -61,12 +57,6 @@
       "title": "2020 Nissan GT-R press kit",
       "publisher": "Nissan USA",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2018-nissan-gt-r-3/",
-      "title": "17k-Mile 2018 Nissan GT-R NISMO, sold October 15, 2026",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

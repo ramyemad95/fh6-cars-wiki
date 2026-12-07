@@ -18,15 +18,11 @@
       "note": "No page opened states a 1970 GMC Jimmy list price: Hagerty and carsforsale pages were blocked, and Sports Car Market's $3,225 is for a 1971 Chevrolet K5 Blazer only from a search summary, so not used."
     },
     "latest": {
-      "value": 36750,
-      "currency": "USD",
-      "date": "2026-10",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "Bring a Trailer sale on 8 Oct 2026 of a 1970 Jimmy 4x4 with three-speed manual, replacement 350ci V8 and removable hardtop; BaT's buyer's fee is charged on top of the bid, so the figure excludes it."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -35,12 +31,6 @@
       "title": "Chevrolet K5 Blazer",
       "publisher": "Wikipedia",
       "type": "wikipedia"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1970-gmc-jimmy-14/",
-      "title": "Single-Family-Owned 1970 GMC Jimmy 4x4 3-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

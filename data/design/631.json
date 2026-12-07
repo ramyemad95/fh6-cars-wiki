@@ -113,12 +113,6 @@
       "title": "新型トヨタ86新車情報",
       "publisher": "CORISM (livedoor News)",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2016-scion-fr-s-9/",
-      "title": "Original-Owner 2016 Scion FR-S",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -130,15 +124,11 @@
       "note": "The game's grade is not established and grades were priced differently at the 2012 Japanese launch (six-speed manual): RC 1,990,000, G 2,410,000, GT 2,790,000, GT Limited 2,970,000 yen."
     },
     "latest": {
-      "value": 11750,
-      "currency": "USD",
-      "date": "2025-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        4
-      ],
-      "note": "Bring a Trailer, sold 13 November 2025: the US-market sibling 2016 Scion FR-S, automatic, 55,000 miles. The page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

@@ -17,12 +17,6 @@
       "type": "manufacturer"
     },
     {
-      "url": "https://bringatrailer.com/listing/1997-toyota-chaser-4/",
-      "title": "No Reserve: 1997 Toyota Chaser Tourer V",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Toyota_Chaser",
       "title": "Toyota Chaser",
       "publisher": "Wikipedia",
@@ -50,7 +44,7 @@
       "confidence": "verified",
       "sources": [
         0,
-        4
+        3
       ],
       "note": "Tourer V five-speed manual, April 1997 release; the four-speed automatic was 3,290,000. The page does not say whether consumption tax is included."
     },
@@ -59,7 +53,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "The only sale found (Bring a Trailer, 6 August 2025, $30,000) was a four-speed automatic Tourer V; the game's car is the five-speed manual, so it is not recorded."
+      "note": "the game's car is the five-speed manual, so it is not recorded."
     }
   },
   "researched_on": "2026-12-07"

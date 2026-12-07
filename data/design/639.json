@@ -17,12 +17,6 @@
       "type": "manufacturer"
     },
     {
-      "url": "https://bringatrailer.com/listing/1998-toyota-starlet/",
-      "title": "No Reserve: 1998 Toyota Starlet Glanza V 5-Speed",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Toyota_Starlet",
       "title": "Toyota Starlet",
       "publisher": "Wikipedia",
@@ -42,15 +36,11 @@
       "note": "Glanza V five-speed manual, January 1996 release; the automatic and option packages cost more or less. The page does not say whether consumption tax is included."
     },
     "latest": {
-      "value": 10000,
-      "currency": "USD",
-      "date": "2024-03",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        1
-      ],
-      "note": "Bring a Trailer, 24 March 2024: 1998 Glanza V five-speed, 157,000 km, with aftermarket wheels, suspension, seats and exhaust."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "researched_on": "2026-12-07"

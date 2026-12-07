@@ -41,15 +41,11 @@
       "note": "Honda release of 29 March 2007: Civic Type R 2.0 L, 2,835,000 yen including consumption tax (2,700,000 yen before tax), on sale 30 March 2007."
     },
     "latest": {
-      "value": 15750,
-      "currency": "USD",
-      "date": "2025-12",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer sale, 11 Dec 2025: 2007 Japanese-market Civic Type R sedan, 102k km, imported to Canada. Page does not say whether the buyer's fee is included. Game car is the 2008 entry; same FD2 sedan."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   },
   "sources": [
@@ -64,12 +60,6 @@
       "title": "Honda Adds New Type R to Civic Lineup",
       "publisher": "Honda",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2007-honda-civic-25/",
-      "title": "2007 Honda Civic Type R",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07"

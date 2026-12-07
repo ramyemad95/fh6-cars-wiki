@@ -21,12 +21,6 @@
       "title": "スープラ RZ (1997年8月発売)",
       "publisher": "Toyota (used-car catalogue)",
       "type": "manufacturer"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/1993-toyota-supra-196/",
-      "title": "JDM 1993 Toyota Supra RZ Turbo",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "price": {
@@ -46,7 +40,7 @@
       "currency": null,
       "confidence": null,
       "sources": [],
-      "note": "No sale of a matching VVT-i six-speed RZ was found. The nearest read, a modified 1993 pre-VVT-i RZ automatic (USD 46,500, Bring a Trailer, October 2026), is a different engine version."
+      "note": "No sale of a matching VVT-i six-speed RZ was found."
     }
   },
   "researched_on": "2026-12-07"

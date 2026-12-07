@@ -31,12 +31,6 @@
       "title": "2007 Audi RS 4 Road Test",
       "publisher": "Car and Driver",
       "type": "press"
-    },
-    {
-      "url": "https://bringatrailer.com/listing/2008-audi-rs4-176/",
-      "title": "One-Family-Owned, 50k-Mile 2008 Audi RS4",
-      "publisher": "Bring a Trailer",
-      "type": "auction"
     }
   ],
   "researched_on": "2026-12-07",
@@ -53,15 +47,11 @@
       "note": "Car and Driver road test of the 2007 RS 4: 'priced at $68,820 for the U.S. market'. Saloon (the only body sold in the US besides the cabriolet); US arrival June 2006."
     },
     "latest": {
-      "value": 28500,
-      "currency": "USD",
-      "date": "2026-11",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. 2008 RS4 (B7, six-speed manual), 50k miles, sold 11 Nov 2026."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale or price guide figure was found on an auction house or guide that permits our reader."
     }
   }
 }
