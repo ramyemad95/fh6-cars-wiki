@@ -2,7 +2,12 @@
 
 Real-world specs for every car in Forza Horizon 6 (689 cars), each figure tied to a source.
 
-Open `site/index.html` in a browser: search, filter by engine type, aspiration, power band, power-to-weight,
+**Live:** https://ramyemad95.github.io/fh6-cars-wiki/ — redeployed automatically on every push to `main`
+(the workflow validates the records, rebuilds the page and publishes it).
+
+Unofficial fan project, not affiliated with Microsoft, Playground Games or any car maker.
+
+Or open `site/index.html` locally: search, filter by engine type, aspiration, power band, power-to-weight,
 drivetrain, engine position, game-vs-real power gap, decade, country and kind (production / race / concept /
 fictional…). Click a car for its specs, sources, confidence per figure, and what makes it special.
 
