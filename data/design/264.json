@@ -1,0 +1,47 @@
+{
+  "id": 264,
+  "name": "Formula Drift #777 Chevrolet Corvette",
+  "designers": [
+    {
+      "name": "Drift Cave Motorsports",
+      "role": "builder (chassis fabrication)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "PASMAG: 'The recipe put together for greatness by Field's Drift Cave fabrication shop'; spec list reads 'Drift Cave built chassis'. Matt Field's own shop; this is the build, not the Corvette's styling."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not a design house; the car uses an 'HGK C6 Z06 carbon kevlar body' kit (PASMAG), whose maker is HGK, listed here only as the body-kit supplier, not as designer."
+  },
+  "design_note": "PASMAG credits Drift Cave (Matt Field's fabrication shop) with the chassis, Texas Speed with the LS engine and lists an HGK carbon-kevlar C6 Z06 body kit. The base C6 Corvette's designer was not researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car built from a flood-damaged road car, not sold; no price in the source opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pasmag.com/features/vehicle-features/field-goal-matt-field-2013-chevrolet-corvette",
+      "title": "Field Goal: Matt Field's 2013 Chevrolet Corvette",
+      "publisher": "PASMAG",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

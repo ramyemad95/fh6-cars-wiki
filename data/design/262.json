@@ -1,0 +1,53 @@
+{
+  "id": 262,
+  "name": "Formula Drift #530 HSV Maloo Gen-F",
+  "designers": [
+    {
+      "name": "Black Spade Fabrication",
+      "role": "builder of tube chassis (front and rear)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "fullBOOST's spec list: 'Tube chassis front & rear by Black Spade Fabrication' and 'Black Spade Fabrication roll cage'. Chassis fabrication only; the body maker is not named."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not a design house; no source opened names who designed or made the custom carbon widebody."
+  },
+  "design_note": "Speedhunters says the entire body of Josh Robinson's 2016 HSV VF Maloo drift ute is carbon fibre with a custom wide-body and an HSV V8 Supercar front bumper; fullBOOST lists a 'bespoke carbon fibre widebody' with engine by HP-F Horsepower Factory. Neither names who designed the body (Bling Designs is credited for livery only, which does not count).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Custom competition car, not sold new; no price in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2017/05/bringing-straya-fd-josh-robinsons-drift-ute/",
+      "title": "Bringing 'Straya To FD: Josh Robinson's Drift Ute",
+      "publisher": "Speedhunters (archive copy)",
+      "type": "press"
+    },
+    {
+      "url": "https://www.fullboost.com.au/index.php/2016/12/14/josh-robinsons-holden-vf-carbon-drift-ute-2/",
+      "title": "Josh Robinson's Holden VF Carbon Drift Ute",
+      "publisher": "fullBOOST",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

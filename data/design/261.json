@@ -1,0 +1,63 @@
+{
+  "id": 261,
+  "name": "Formula Drift #411 Toyota Corolla Hatchback",
+  "designers": [
+    {
+      "name": "Papadakis Racing",
+      "role": "builder (team); body panels",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota: 'TRD teamed with Papadakis Racing' for the build, converting the car from front- to rear-wheel drive; the custom quarter panels, fender flares and side skirts 'were designed in-house at Papadakis Racing, then hand-molded in carbon fiber' by TRD. PASMAG lists Papadakis Racing as team/builder."
+    },
+    {
+      "name": "Jonsibal",
+      "role": "body panel design (per PASMAG)",
+      "confidence": "conflicting",
+      "sources": [
+        1
+      ],
+      "note": "PASMAG's spec list reads 'Body panels: Jonsibal (design) & TRD (manufacture)'; Toyota says the panels were designed in-house at Papadakis Racing, so the two sources disagree on who designed the body panels."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not a design house; see designers."
+  },
+  "design_note": "A 2019 Corolla Hatchback converted to rear-wheel drive for Formula Drift by Papadakis Racing with TRD (Toyota's release is for the 2018 SEMA show car; PASMAG shows Ryan Tuerck's #411 car). Sources disagree on who designed the custom body panels. The production Corolla Hatchback's designer was not researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car built by a race team, not sold; no price in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pressroom.toyota.com/toyota-builds-a-drift-demo-corolla-hatchback/",
+      "title": "Toyota Builds a Drift Demo Corolla Hatchback",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://pasmag.com/features/vehicle-features/for-the-first-time-in-forever-ryan-tuerck-2019-toyota-corolla-hatchback",
+      "title": "For The First Time In Forever: Ryan Tuerck's 2019 Toyota Corolla Hatchback",
+      "publisher": "PASMAG",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

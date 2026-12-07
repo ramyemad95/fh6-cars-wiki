@@ -4,13 +4,13 @@
   "designers": [
     {
       "name": "Justin Pawlak",
-      "role": "builder (built the 2016 S550 Roush Mustang drift car; does his own mechanical, fabrication and suspension design)",
+      "role": "builder",
       "confidence": "verified",
       "sources": [
         0,
         1
       ],
-      "note": "Formula D's release: 'Pawlak built a brand new S550-chassis Mustang' for 2016. FordMuscle: he developed the front suspension and steering geometry; Hometown Fabricating, Hot Line Performance and Anderson Composites made parts. Roush is credited as sponsor/parts supplier, not as builder."
+      "note": "Formula D's release: 'Pawlak built a brand new S550-chassis Mustang' for 2016. FordMuscle: he developed the front suspension and steering geometry; Hometown Fabricating, Hot Line Performance and Anderson Composites made parts. Roush is credited as sponsor/parts supplier, not as builder. Source: built the 2016 S550 Roush Mustang drift car and does his own mechanical, fabrication and suspension design."
     }
   ],
   "design_house": {
@@ -34,5 +34,21 @@
       "type": "press"
     }
   ],
-  "researched_on": "2026-12-07"
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Competition car built by Justin Pawlak, never sold new; no price in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  }
 }

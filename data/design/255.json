@@ -47,15 +47,11 @@
       "note": "Not found for this exact car. Wikipedia gives only the 1965 base hardtop price (US$2,368); a GT-package K-code hardtop total was not found on a page opened."
     },
     "latest": {
-      "value": 45800,
-      "currency": "USD",
-      "date": "2026-10",
-      "kind": "auction sale",
-      "confidence": "single_source",
-      "sources": [
-        2
-      ],
-      "note": "Bring a Trailer, 1965 Mustang coupe with K-code 289 Hi-Po and 4-speed, 66k miles, modified (aluminium intake, Shelby-style parts); sold 8 October 2026. A different car from a GT-package coupe, shown as the closest sale found; page does not say whether the figure includes the buyer's fee."
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a GT-package coupe was opened. The closest result, a modified 1965 K-code coupe that sold on Bring a Trailer for $45,800 on 8 Oct 2026, is a different version, so it is not recorded."
     }
   },
   "sources": [
