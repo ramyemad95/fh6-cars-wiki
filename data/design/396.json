@@ -1,0 +1,58 @@
+{
+  "id": 396,
+  "name": "Maserati Ghibli Cup",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Maserati lists 'Design: Marcello Gandini' for the Ghibli Cup; RM Sotheby's says the 1992 Ghibli was designed by Gandini."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named."
+  },
+  "design_note": "The Ghibli's basic shape came from the Biturbo; the Cup version debuted at the 1995 Bologna Motor Show.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found."
+    },
+    "latest": {
+      "value": 23650,
+      "currency": "USD",
+      "date": "2020",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's 'Driving into Summer' online sale, 1996 car imported to the US and federalized; price as shown on the sold lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20231129131149/https://www.maserati.com/us/en/brand/maserati-classic-cars/biturbo-and-derivates/ghibli-cup",
+      "title": "Ghibli Cup",
+      "publisher": "Maserati",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/0120/lots/r0001-1996-maserati-ghibli-cup/",
+      "title": "1996 Maserati Ghibli Cup",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

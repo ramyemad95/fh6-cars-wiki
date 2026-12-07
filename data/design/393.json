@@ -1,0 +1,74 @@
+{
+  "id": 393,
+  "name": "Maserati MC20",
+  "designers": [
+    {
+      "name": "Klaus Busse",
+      "role": "design chief (led design team)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car and Driver: the lines are the work of a team led by Maserati design boss Klaus Busse. Wikipedia cites the same article."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "In-house at Centro Stile Maserati."
+  },
+  "design_note": "Busse said the aim was a supercar without the large air intakes and wings common in this class.",
+  "price": {
+    "new": {
+      "value": 215995,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Base price of the 2022 coupe in Car and Driver's test specifications."
+    },
+    "latest": {
+      "value": 190400,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Miami 2025, a 2023 coupe with 68 miles and over $57,000 of options; price as shown on the sold lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.caranddriver.com/news/a33957090/2021-maserati-mc20-revealed/",
+      "title": "Maserati MC20 revealed",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC20",
+      "title": "Maserati MC20",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.caranddriver.com/maserati/mc20-2022",
+      "title": "2022 Maserati MC20",
+      "publisher": "Car and Driver",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi25/lots/r0080-2023-maserati-mc20/",
+      "title": "2023 Maserati MC20 (Miami 2025)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,93 @@
+{
+  "id": 389,
+  "name": "Lotus Esprit V8",
+  "designers": [
+    {
+      "name": "Peter Stevens",
+      "role": "exterior restyle (1987)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lotus: the Esprit was re-styled by Peter Stevens in 1987, reworking the basic shape; the V8 body derives from this."
+    },
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "original design (Ital Design)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Giugiaro's Ital Design showed the 1972 concept that became the Esprit; this covers the original shape, replaced by the 1987 restyle."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Original 1972 concept and first shape only; Lotus credits the 1987 restyle to Peter Stevens."
+  },
+  "design_note": "The 2002 facelift changed the rear panel and round tail lights and added the Sport 350 lip spoiler. Lotus design chief Russell Carr explained these changes; the page opened does not word it as a personal design credit.",
+  "price": {
+    "new": {
+      "value": 49995,
+      "currency": "GBP",
+      "year": 2001,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RRP for the 2002 facelift Esprit V8, on sale from December 2001."
+    },
+    "latest": {
+      "value": 97125,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "duPont REGISTRY Live, 2002 25th Anniversary Edition (US), 28,987 miles, including buyer's premium. The sale page shows no date; the listing was announced in March 2026."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.lotuscars.com/en/heritage-road-cars/lotus-esprit.html",
+      "title": "Lotus Esprit (heritage)",
+      "publisher": "Lotus Cars",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/lotus-elise-s1-sport-190",
+      "title": "Guide: Lotus Elise S1 Sport 190 (related Esprit summaries)",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://lotusespritworld.com/EModels/V802.html",
+      "title": "Lotus Esprit V8 2002",
+      "publisher": "Lotus Esprit World",
+      "type": "other"
+    },
+    {
+      "url": "https://live.dupontregistry.com/auction/2002-lotus-espritturbo25thanniversaryedition-1079",
+      "title": "2002 Lotus Esprit Turbo, 25th Anniversary Edition",
+      "publisher": "duPont REGISTRY Live",
+      "type": "auction"
+    },
+    {
+      "url": "https://news.dupontregistry.com/blogs/auctions/lotus-esprit-25th-anniversary-edition-listed-for-auction-on-dr-live",
+      "title": "Lotus Esprit 25th Anniversary Edition Listed For Auction On dR Live",
+      "publisher": "duPont REGISTRY News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 387,
+  "name": "Lotus Scura Motorsports Exige WTAC",
+  "designers": [
+    {
+      "name": "Scura Motorsport",
+      "role": "builder",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CarBuzz: the Exige was created by Scura Motorsport."
+    },
+    {
+      "name": "Andrew Brilliant",
+      "role": "aerodynamicist (AMB Aero Design)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "CarBuzz credits the aero to AMB Aero Design and, speaking of aerodynamicist Andrew Brilliant, says he designed the vehicle."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Private time attack build; no design house for the body."
+  },
+  "design_note": "A project more than a decade in the making, owned by Matt Plowman and entered in the 2023 World Time Attack Challenge Pro-Am class. The base Exige's body designer was not researched from a source.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off private build; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://carbuzz.com/news/k-swapped-lotus-exige-is-a-big-winged-time-attack-monster-with-1000-hp/",
+      "title": "K-Swapped Lotus Exige Is A Big-Winged Time Attack Monster With 1,000 HP",
+      "publisher": "CarBuzz",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

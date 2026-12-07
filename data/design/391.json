@@ -1,0 +1,60 @@
+{
+  "id": 391,
+  "name": "Lotus Elise GT1",
+  "designers": [
+    {
+      "name": "Julian Thomson",
+      "role": "body designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ultimatecarpage: 'a Julian Thomson designed carbon-fibre composite body'; Wikipedia infobox also lists him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house named."
+  },
+  "design_note": "The wider carbon-fibre body follows the silhouette of the Elise road car over a modified version of its bonded aluminium chassis.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race car with no list price; the single road car was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a GT1 chassis was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ultimatecarpage.com/car/283/Lotus-Elise-GT1.html",
+      "title": "Lotus Elise GT1",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Elise_GT1",
+      "title": "Lotus Elise GT1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/race/historic/lotus-elise-gt1--four-things-you-might-not-know/",
+      "title": "Lotus Elise GT1: four things you might not know",
+      "publisher": "Goodwood",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

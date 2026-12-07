@@ -1,0 +1,84 @@
+{
+  "id": 394,
+  "name": "Maserati MC12 Versione Corsa",
+  "designers": [
+    {
+      "name": "Frank Stephenson",
+      "role": "body designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's: Stephenson gave the MC12 its own bodywork over Enzo underpinnings; Wikipedia says he did the majority of the body styling. Credit is for the MC12 body that the track-only Versione Corse is derived from."
+    },
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "original design idea",
+      "confidence": "verified",
+      "sources": [
+        2,
+        1
+      ],
+      "note": "GoAuto: the shape was honed in a wind tunnel from an original Giugiaro design; Wikipedia says an idea presented by Giugiaro. Credit is for the MC12 body that the track-only Versione Corse is derived from."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house credited."
+  },
+  "design_note": "The road car and the race car were developed side by side, with the body shaped in the wind tunnel. The Versione Corse was developed from the MC12 GT1 for track use only.",
+  "price": {
+    "new": {
+      "value": 1000000,
+      "currency": "EUR",
+      "year": 2006,
+      "market": "customer sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: each of the twelve buyers paid €1 million; tax treatment not stated."
+    },
+    "latest": {
+      "value": 2480000,
+      "currency": "USD",
+      "date": "2023-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Gooding & Company, Pebble Beach 2023, a 2007 Versione Corsa; price as shown on the sold lot page (archived copy)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo15/lots/r165-2005-maserati-mc12/",
+      "title": "2005 Maserati MC12",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC12",
+      "title": "Maserati MC12",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://goauto.com.au/future-models/maserati/mc-12/stradale/2004-03-10/15928.html",
+      "title": "Maserati MC12 Stradale",
+      "publisher": "GoAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2024/https://www.goodingco.com/lot/2007-maserati-mc12-versione-corsa",
+      "title": "2007 Maserati MC12 Versione Corsa",
+      "publisher": "Gooding & Company",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

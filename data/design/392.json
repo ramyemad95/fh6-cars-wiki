@@ -1,0 +1,57 @@
+{
+  "id": 392,
+  "name": "Lucid Air Sapphire",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Lucid."
+  },
+  "design_note": "No source opened names an individual designer of the Sapphire. Derek Jenkins, who oversees all Lucid design, is quoted about it in the launch story.",
+  "price": {
+    "new": {
+      "value": 249000,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Fully equipped, before tax, title, registration and other fees."
+    },
+    "latest": {
+      "value": 249000,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Lucid's page for the model year 2027 Sapphire, fully equipped, before fees; a later model year than the game car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lucidmotors.com/stories/final-production-specs-sapphire",
+      "title": "Final production specs: Sapphire",
+      "publisher": "Lucid",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://lucidmotors.com/air-sapphire",
+      "title": "Lucid Air Sapphire",
+      "publisher": "Lucid",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://lucidmotors.com/company/leadership/derek-jenkins",
+      "title": "Derek Jenkins",
+      "publisher": "Lucid",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

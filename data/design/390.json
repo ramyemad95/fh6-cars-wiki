@@ -1,0 +1,64 @@
+{
+  "id": 390,
+  "name": "Lotus Elise Series 1 Sport 190",
+  "designers": [
+    {
+      "name": "Julian Thomson",
+      "role": "base car designer (Elise S1)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "evo calls him the designer of the Lotus Elise S1; he was head of Lotus Design. The credit is for the base S1 body, not the Sport 190 conversion."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Lotus."
+  },
+  "design_note": "The Sport 190 is a track conversion of the Elise S1; no separate styling credit for it was found.",
+  "price": {
+    "new": {
+      "value": 33500,
+      "currency": "GBP",
+      "year": 1998,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "'Price new' in PistonHeads' spec box for a 1998 Sport 190."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Recent Sport 190 auction pages could not be opened (access refused); asking prices are not prices."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.evo.co.uk/features/205084/my-life-cars-julian-thomson-automotive-designer",
+      "title": "My Life & Cars: Julian Thomson",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://petrolicious.com/articles/meet-julian-thomsons-dino-the-ferrari-that-inspired-the-original-lotus-elise",
+      "title": "Meet Julian Thomson's Dino, the Ferrari that inspired the original Lotus Elise",
+      "publisher": "Petrolicious",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/ph-spottedykywt/lotus-elise-s1-sport-190-spotted/47339",
+      "title": "Lotus Elise S1 Sport 190: Spotted",
+      "publisher": "PistonHeads",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
