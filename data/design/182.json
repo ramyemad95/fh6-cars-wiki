@@ -1,0 +1,67 @@
+{
+  "id": 182,
+  "name": "Ferrari 488 GTB",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "director of the Ferrari Styling Centre",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Red Dot: 'Designed by the Ferrari Styling Centre, directed by Flavio Manzoni'; Motorbox: Manzoni 'dirige il Centro Stile Ferrari in cui è nata la nuova 488 GTB'. Credited as head of the studio, not as sole designer."
+    }
+  ],
+  "design_house": {
+    "value": "Ferrari Styling Centre (Centro Stile Ferrari)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "in-house studio"
+  },
+  "design_note": "Red Dot credits the Ferrari Styling Centre, directed by Flavio Manzoni; The Drive's launch review says the intakes recall the 308/328 GTB but names no designer.",
+  "price": {
+    "new": {
+      "value": 242737,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "The Drive (10 Sep 2015) lists '2016 Ferrari 488 GTB price (base): $242,737'; whether destination is included is not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a standard 488 GTB found on an auction house page; the results found were 70th Anniversary and Spider special editions, which are different cars."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.red-dot.org/ko/project/ferrari-488-gtb-34543",
+      "title": "Ferrari 488 GTB (Red Dot Award)",
+      "publisher": "Red Dot",
+      "type": "other"
+    },
+    {
+      "url": "https://www.motorbox.com/auto/magazine/lifestyle-auto/ferrari-488-gtb-focus-sul-design",
+      "title": "Ferrari 488 GTB, focus sul design",
+      "publisher": "Motorbox",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/supercars/161/heavy-breathing-in-the-ferrari-488-gtb",
+      "title": "Heavy Breathing in the Ferrari 488 GTB",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

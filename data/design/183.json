@@ -1,0 +1,53 @@
+{
+  "id": 183,
+  "name": "Ferrari FXX K",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house stated in the sources opened"
+  },
+  "design_note": "No designer or design house is named on the RM Sotheby's lot page or Ultimatecarpage's FXX K page (no 'Designed by' field there). RM says the FXX K is 194 mm longer and 59 mm wider than the LaFerrari it is derived from.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated by Ferrari or any page opened as an official price; GTspirit (5 Dec 2014) only says unnamed 'sources indicate' EUR 2.2 million each, and other outlets reported different figures (not opened)."
+    },
+    "latest": {
+      "value": 4281250,
+      "currency": "USD",
+      "date": "2019",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's Abu Dhabi 2019, Lot 130 (sale held Nov 2019; date not on lot page); single-owner car, just under 250 km, standard (non-Evo) specification; premium inclusion not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/ad19/lots/r0027-2015-ferrari-fxx-k/",
+      "title": "2015 Ferrari FXX K",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/6046/Ferrari-FXX-K.html",
+      "title": "2015 Ferrari FXX K",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://gtspirit.com/2014/12/05/laferrari-fxx-k-reportedly-limited-to-32-units-costing-e2-2-million-each/",
+      "title": "LaFerrari FXX K reportedly limited to 32 units costing EUR 2.2 million each",
+      "publisher": "GTspirit",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

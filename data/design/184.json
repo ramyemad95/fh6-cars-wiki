@@ -1,0 +1,67 @@
+{
+  "id": 184,
+  "name": "Ferrari LaFerrari",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "design chief, Centro Stile Ferrari",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto&Design: 'design chief' who directed the Centro Stile Ferrari studio; RM Sotheby's: 'Ferrari's in-house designer Flavio Manzoni penned the coachwork'."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Ferrari (in-house)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Auto&Design: 'the first car designed entirely by Centro Stile Ferrari'; Wikipedia: no Pininfarina input."
+  },
+  "design_note": "Wikipedia: five full proposals were prepared in 2011, three from Ferrari Centro Stile and two from Pininfarina; the Centro Stile Manta and Tensostruttura models were chosen as the basis, and Pininfarina had no input to the final car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari announced no list price; the figures reported at launch were estimates and varied (about EUR 1 to 1.3 million), and none came from a page opened."
+    },
+    "latest": {
+      "value": 6880000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2015 LaFerrari, 554 miles, RM Sotheby's Miami 2026, Lot 183; premium inclusion not stated. RM Arizona, 26 Jan 2026 sold another LaFerrari for $5,477,500 (RM press release)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2013/06/laferrari-pura-metafisica/",
+      "title": "LaFerrari: pura metafisica",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0095-2015-ferrari-laferrari",
+      "title": "2015 Ferrari LaFerrari",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/LaFerrari",
+      "title": "LaFerrari",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

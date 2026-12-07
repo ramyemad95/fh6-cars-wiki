@@ -1,0 +1,68 @@
+{
+  "id": 188,
+  "name": "Ferrari 458 Italia",
+  "designers": [
+    {
+      "name": "Donato Coco",
+      "role": "design director (led the Pininfarina body)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: body 'designed by Pininfarina under the leadership of Donato Coco, the Ferrari design director during 2009'."
+    },
+    {
+      "name": "Bertrand Rapatel",
+      "role": "director of Ferrari Interior Design (interior)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia: 'The interior design of the Ferrari 458 Italia was done by Bertrand Rapatel (Director of Ferrari Interior Design)'."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia: 'In keeping with Ferrari tradition, the body was designed by Pininfarina'."
+  },
+  "design_note": "Wikipedia credits the body to Pininfarina under Ferrari design director Donato Coco and the interior to Bertrand Rapatel; it adds Autocar's view that the design drew on the Enzo and the Millechili concept.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states the 458 Italia's list price (Autoblog and Edmunds returned 403)."
+    },
+    "latest": {
+      "value": 162150,
+      "currency": "GBP",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2010 458 Italia, right-hand drive, about 1,300 miles, Bonhams 'The Bond Street Sale', London, 11 Dec 2025, Lot 119, including buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cars.bonhams.com/auction/30973/lot/119/2010-ferrari-458-italia-coupe-chassis-no-zff67nhc000177330/",
+      "title": "2010 Ferrari 458 Italia Coupe",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "title": "Ferrari 458",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

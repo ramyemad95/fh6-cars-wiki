@@ -1,0 +1,96 @@
+{
+  "id": 193,
+  "name": "Ferrari F50",
+  "designers": [
+    {
+      "name": "Pietro Camardella",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Listed as designer, with no role word, in the Wikipedia infobox and in the Supercars.net specs list ('Designer: Pietro Camardella and Lorenzo Ramaciotti'); Wikipedia places both at Pininfarina."
+    },
+    {
+      "name": "Lorenzo Ramaciotti",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Same listing as Camardella; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "Wikipedia, Supercars.net, evo ('styled by Pininfarina'), SCM and RM Sotheby's all credit Pininfarina."
+  },
+  "design_note": "Pininfarina is credited with the body. Wikipedia names Pietro Camardella and Lorenzo Ramaciotti in its infobox without roles, and says the design evolved from the 1989 Ferrari Mythos concept. SCM names no individual designers.",
+  "price": {
+    "new": {
+      "value": 342700,
+      "currency": "GBP",
+      "year": 1996,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo specs list 'Price new: GBP 342,700 (1996)'; evo also says 'nigh on 350k' at launch. SCM gives an original list price of USD 475,000 for the US with no year, not used because no year is stated."
+    },
+    "latest": {
+      "value": 12105000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's Monterey 2026, lot 349, 1995 car with 6,196 miles, listed as Sold; the lot page does not say whether the figure includes the buyer's premium and gives no exact date."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F50",
+      "title": "Ferrari F50",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercars.net/blog/all-brands/ferrari/ferrari-f50/",
+      "title": "Ferrari F50",
+      "publisher": "Supercars.net",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/ferrari/f50",
+      "title": "Ferrari F50",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.sportscarmarket.com/?p=596035",
+      "title": "SCM Analysis: Ferrari F50",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0050-1995-ferrari-f50/",
+      "title": "1995 Ferrari F50",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

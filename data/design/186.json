@@ -1,0 +1,56 @@
+{
+  "id": 186,
+  "name": "Ferrari 599XX Evolution",
+  "designers": [],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Ultimatecarpage 'Designed by: Pininfarina' field (database; no designer named)."
+  },
+  "design_note": "Ultimatecarpage lists Pininfarina as designer of the 599XX Evoluzione (introduced at the 2011 Bologna Motor Show, built 2012); no individual designer is named in the pages opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "XX Programme cars were sold to selected clients; no list price appears in the pages opened."
+    },
+    "latest": {
+      "value": 2761250,
+      "currency": "CHF",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "2012 599XX Evo, 10,806 km, RM Sotheby's 'The Tailored for Speed Collection' sale at Zurich's Dolder Grand Hotel, Lot 137 (lot code id25; the pages opened give no calendar date, year taken from the sale code and the car's 2025 service record); premium inclusion not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/id25/lots/r0038-2012-ferrari-599xx-evo/",
+      "title": "2012 Ferrari 599XX Evo",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/car/5024/Ferrari-599XX-Evoluzione.html",
+      "title": "2012 Ferrari 599XX Evoluzione",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/media-center/press-releases/tailored-for-speed-rm-sotheby-s-achieves-record-chf-70-million-with-100-sell-through-making-the-collection-rm-sotheby-s-highest-ever-grossing-european-sale/",
+      "title": "Tailored for Speed: RM Sotheby's achieves record CHF 70 million",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

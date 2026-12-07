@@ -1,0 +1,69 @@
+{
+  "id": 185,
+  "name": "Ferrari 458 Speciale",
+  "designers": [
+    {
+      "name": "Donato Coco",
+      "role": "design director (458 Italia body)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia (458 article): body of the 458 'designed by Pininfarina under the leadership of Donato Coco, the Ferrari design director during 2009'. This is the base 458 Italia body that the Speciale keeps."
+    },
+    {
+      "name": "Bertrand Rapatel",
+      "role": "director of Ferrari Interior Design (458 Italia interior)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia (458 article): 'The interior design of the Ferrari 458 Italia was done by Bertrand Rapatel (Director of Ferrari Interior Design)'."
+    }
+  ],
+  "design_house": {
+    "value": "Ferrari Styling Centre with Pininfarina",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "RM: 'Ferrari's in-house Styling Centre studio collaborated with Pininfarina to shape the body panels for improved aerodynamics'; Wikipedia says the same for the Speciale's active aero and bumpers."
+  },
+  "design_note": "The Speciale reworked the 458 Italia's body panels (vented bonnet, finned sills, new bumpers with active aero) at the Ferrari Styling Centre together with Pininfarina; the persons above are credited for the underlying 458 Italia.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states the 458 Speciale's list price (Autoblog and Cars.com pages returned 403)."
+    },
+    "latest": {
+      "value": 1490000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2015 458 Speciale (Bianco Avus), RM Sotheby's Monterey Auction 2026, Lot 309, low mileage; premium inclusion not stated. Same-year RM Monaco sold one for EUR 702,500."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0073-2015-ferrari-458-speciale/",
+      "title": "2015 Ferrari 458 Speciale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "title": "Ferrari 458",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

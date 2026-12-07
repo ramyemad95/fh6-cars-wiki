@@ -1,0 +1,57 @@
+{
+  "id": 181,
+  "name": "Ferrari F12tdf",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house stated in the sources opened"
+  },
+  "design_note": "Automoto.it presents the F12tdf as a Ferrari Design creation, a division directed by Flavio Manzoni; none of the pages opened credits an individual designer for this car specifically.",
+  "price": {
+    "new": {
+      "value": 490000,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Forza magazine: 'started at a base price of $490,000 when it hit the U.S. market in 2016'; destination/taxes not stated."
+    },
+    "latest": {
+      "value": 1096250,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2016 F12tdf, RM Sotheby's Abu Dhabi 2025, Lot 412, Prancing Icons Collection; buyer's premium inclusion not stated on the lot page (sale date not on the page). RM Zurich 2025 (Tailored for Speed) sold another 2016 car for CHF 1,355,000; RM Miami 2024 sold a 2017 car for $1,242,500; a Miami 2026 'Atelier' car did not sell (estimate $1.8-2.2M)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.forza-mag.com/issues/213/articles/power-trip",
+      "title": "Power Trip (Forza issue 213, 7 March 2024)",
+      "publisher": "Forza",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0016-2016-ferrari-f12tdf/",
+      "title": "2016 Ferrari F12tdf",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.automoto.it/news/ferrari-f12tdf-l-essenza-del-design-made-in-maranello.html",
+      "title": "Ferrari F12tdf, l'essenza del Design Made in Maranello",
+      "publisher": "Automoto.it",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

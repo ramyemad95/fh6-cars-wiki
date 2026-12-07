@@ -1,0 +1,84 @@
+{
+  "id": 194,
+  "name": "Ferrari F355 Berlinetta",
+  "designers": [
+    {
+      "name": "Maurizio Corbi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox: 'Maurizio Corbi at Pininfarina' (citing his own website, which was not opened); Supercars.net lists him as 'Designer' in its specs. Neither gives a role word."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia infobox; Supercars.net: 'was once again designed by Pininfarina'."
+  },
+  "design_note": "Wikipedia and Supercars.net credit Maurizio Corbi at Pininfarina, with no role stated. The Forza magazine article names no designer.",
+  "price": {
+    "new": {
+      "value": 129500,
+      "currency": "USD",
+      "year": 1995,
+      "market": "US (assumed from the dollar figure)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Forza magazine: 'When introduced in 1995, the F355 berlinetta was priced at $129,500'; the article does not name the market."
+    },
+    "latest": {
+      "value": 166750,
+      "currency": "EUR",
+      "date": "2025-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "RM Sotheby's Milan, 22 May 2025, lot 133, 1995 F355 Berlinetta delivered new to Michele Alboreto, 47,696 km; the lot page does not say whether the figure includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "title": "Ferrari F355",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercars.net/blog/all-brands/ferrari/ferrari-f355/",
+      "title": "Ferrari F355",
+      "publisher": "Supercars.net",
+      "type": "other"
+    },
+    {
+      "url": "https://forza-mag.com/issues/199/articles/savior",
+      "title": "Savior",
+      "publisher": "Forza magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ml25/lots/r0011-1995-ferrari-f355-berlinetta/",
+      "title": "1995 Ferrari F355 Berlinetta",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ml25/",
+      "title": "RM Sotheby's Milan 2025",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

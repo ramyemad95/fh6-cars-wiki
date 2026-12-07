@@ -1,0 +1,37 @@
+{
+  "id": 192,
+  "name": "Ferrari F50 GT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house stated in the sources opened"
+  },
+  "design_note": "Supercars.net does not say who designed the F50 GT body; it says Ferrari commissioned Michelotto to modify the F50 body (integrated rear wing replaced by a much larger adjustable one) and sold all three cars to selected clients.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not stated in the page opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of an F50 GT found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.supercars.net/blog/1996-ferrari-f50-gt/",
+      "title": "1996 Ferrari F50 GT",
+      "publisher": "Supercars.net",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

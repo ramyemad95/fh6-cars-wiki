@@ -1,0 +1,49 @@
+{
+  "id": 189,
+  "name": "Ferrari 430 Scuderia",
+  "designers": [],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Ultimatecarpage 'Designed by: Pininfarina' field (database); the page says the exterior was reworked for more downforce."
+  },
+  "design_note": "Ultimatecarpage lists Pininfarina as designer and notes the 430 Scuderia's exterior and interior styling was redesigned to give it its own character and more downforce; no individual designer is named in the pages opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No page opened states the 430 Scuderia's list price."
+    },
+    "latest": {
+      "value": 359375,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2008 430 Scuderia, Dutch papers, RM Sotheby's Monaco Auction 2026, Lot 131; premium inclusion not stated. RM Arizona 2025 sold a 2008 car for $434,000 and RM Monterey 2024 a 2009 car for $478,000 (search results only, not opened)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ultimatecarpage.com/car/3285/Ferrari-430-Scuderia.html",
+      "title": "Ferrari 430 Scuderia",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0044-2008-ferrari-430-scuderia/",
+      "title": "2008 Ferrari 430 Scuderia",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,39 @@
+{
+  "id": 190,
+  "name": "Ferrari FXX",
+  "designers": [],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Ultimatecarpage 'Designed by: Pininfarina' field (database; no designer named)."
+  },
+  "design_note": "Ultimatecarpage lists Pininfarina as designer of the FXX (introduced at the 2005 Bologna Motor Show, 29 built); no individual designer is named in the page opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "FXX cars were sold to selected clients; no list price appears in the pages opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only sales of FXX Evoluzione-upgraded cars were found (not the original 2005 specification); none opened as a matching version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ultimatecarpage.com/car/2347/Ferrari-FXX.html",
+      "title": "2005-2006 Ferrari FXX",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

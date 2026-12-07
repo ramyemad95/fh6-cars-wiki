@@ -1,0 +1,71 @@
+{
+  "id": 195,
+  "name": "Ferrari 512 TR",
+  "designers": [
+    {
+      "name": "Pietro Camardella",
+      "role": "body redesign at Pininfarina",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia, 512 TR section: Camardella 'at Pininfarina was tasked with redesigning the body of the car' for the new spoilers and engine cover; the infobox lists him for the 512 TR. Its cited source (obdesigner.net, dead link) was not opened."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia and the RM Sotheby's lot page ('Pininfarina designed the body') agree."
+  },
+  "design_note": "The 512 TR is a 1992 revision of the Testarossa. Wikipedia credits the original Testarossa body to a Pininfarina team (Ian Cameron, Guido Campoli, Diego Ottina, Emanuele Nicosia) led by Leonardo Fioravanti, and the 512 TR body update to Pietro Camardella; the original team is not listed as designers of the 512 TR here.",
+  "price": {
+    "new": {
+      "value": 195600,
+      "currency": "USD",
+      "year": 1992,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's lot page quotes the window sticker's '$195,600 suggested retail price' for its 1992 US-delivery car."
+    },
+    "latest": {
+      "value": 775000,
+      "currency": "USD",
+      "date": "2025-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2025 (15-16 August), lot 212, single-owner 1992 car with fewer than 7,810 miles; the page does not say whether the figure includes buyer's premium. A 1992 car with about 10,000 miles made $268,800 at RM Miami in February 2025."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
+      "title": "Ferrari Testarossa (includes the 512 TR section)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0023-1992-ferrari-512-tr/",
+      "title": "1992 Ferrari 512 TR",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/",
+      "title": "RM Sotheby's Monterey 2025",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

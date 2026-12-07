@@ -1,0 +1,63 @@
+{
+  "id": 191,
+  "name": "Ferrari Enzo Ferrari",
+  "designers": [
+    {
+      "name": "Ken Okuyama",
+      "role": "designer of the shape, at Pininfarina",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sports Car Market: Okuyama 'is credited with the shape'; he worked at Pininfarina, where he was assigned the Enzo project."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Sports Car Market: Okuyama was working at Pininfarina when assigned the Enzo project."
+  },
+  "design_note": "Sports Car Market credits the Enzo's shape to Ken Okuyama of Pininfarina. Ferrari's own magazine and Autocar pages that might corroborate this could not be opened (blocked or empty).",
+  "price": {
+    "new": {
+      "value": 643330,
+      "currency": "USD",
+      "year": 2003,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Sports Car Market profile (2018) lists 'original list price' $643,330 for the 2003 Enzo; taxes/destination not stated."
+    },
+    "latest": {
+      "value": 9300000,
+      "currency": "USD",
+      "date": "2026-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2003 Enzo, 746 miles, RM Sotheby's Arizona, 26 Jan 2026 (RM press release); premium inclusion not stated. A later RM Monaco 2026 sale of a 2004 Enzo reportedly made EUR 6.53M (search result only, not opened)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.sportscarmarket.com/?p=709130",
+      "title": "SCM Analysis: 2003 Ferrari Enzo",
+      "publisher": "Sports Car Market",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-opens-the-2026-auction-season-with-63-million-arizona-sale-led-by-ferrari-enzo-f50-and-laferrari/",
+      "title": "RM Sotheby's Opens the 2026 Auction Season with $63 Million Arizona Sale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
