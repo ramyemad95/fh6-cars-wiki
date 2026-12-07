@@ -1,0 +1,68 @@
+{
+  "id": 374,
+  "name": "Lancia Stratos HF Stradale",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "designer at Bertone",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia infobox: 'Marcello Gandini at Bertone'; RM Sotheby's Monaco 2024 lot text credits the Stratos to Gandini. Another RM lot says the prototype was clothed in coachwork 'penned by Marcello Gandini'."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Bertone built the bodies; Lancia did final assembly (RM Sotheby's, Wikipedia)."
+  },
+  "design_note": "Wikipedia says Lancia developed the car based on the ideas of Bertone's designer Marcello Gandini, and that it grew out of the 1970 Stratos Zero concept.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the Stradale's list price when new."
+    },
+    "latest": {
+      "value": 590000,
+      "currency": "EUR",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monaco 2024, lot 236, 1975 Stratos HF Stradale by Bertone; page does not give the date or say whether the figure includes buyer's premium. A later RM Woodcote Park 2026 lot shows 'Sold' with no figure."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_Stratos",
+      "title": "Lancia Stratos",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc24/lots/r0081-1975-lancia-stratos-hf-stradale-by-bertone",
+      "title": "1975 Lancia Stratos HF Stradale by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/wp26/lots/r0043-1975-lancia-stratos-hf-stradale-by-bertone/",
+      "title": "1975 Lancia Stratos HF Stradale by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

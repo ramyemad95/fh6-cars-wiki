@@ -1,0 +1,72 @@
+{
+  "id": 380,
+  "name": "Lexus RC F",
+  "designers": [
+    {
+      "name": "Yasuo Kajino",
+      "role": "designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lexus Enthusiast: 'Designer Yasuo Kajino is the subject in the latest installment of the Lexus RC F Key Person Interview video series.' Page opened does not say which parts he designed."
+    },
+    {
+      "name": "Pansoo Kwon",
+      "role": "designer of RC proposal",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia (Lexus RC): RC 'was designed as a proposal by Pansoo Kwon from 2010 to early 2012'; infobox 'Pansoo Kwon (2012)'. That is the base RC coupe the RC F builds on; the article's cited sources for it were not opened."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Lexus/Toyota."
+  },
+  "design_note": "Wikipedia says the RC design was approved by supervising designers Yasuo Kajino and Tatsuya Takei, but that sentence has no citation in the article, so it is not recorded as a credit.",
+  "price": {
+    "new": {
+      "value": 63325,
+      "currency": "USD",
+      "year": 2014,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Automotive Addicts (6 Sept 2014): RC F 'will start at price of $63,325 including a $925 destination charge' (so $62,400 before destination)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or sale result opened; the RC F was discontinued in 2025 per the specs record."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://lexusenthusiast.com/2014/07/02/video-focus-lexus-rc-f-design/",
+      "title": "Video focus: Lexus RC F design",
+      "publisher": "Lexus Enthusiast",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus_RC",
+      "title": "Lexus RC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.automotiveaddicts.com/46865/2015-lexus-rc-f-467-horsepower-63325-starting-price",
+      "title": "2015 Lexus RC F: 467 horsepower, $63,325 starting price",
+      "publisher": "Automotive Addicts",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

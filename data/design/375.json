@@ -1,0 +1,59 @@
+{
+  "id": 375,
+  "name": "Land Rover Defender 110 X",
+  "designers": [
+    {
+      "name": "Gerry McGovern",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's L663 Defender infobox lists him as designer; no role word. Not confirmed by a second source I could open (Autocar and Top Gear pages were blocked)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Land Rover; no outside design house named in the sources opened."
+  },
+  "design_note": "Wikipedia's infobox credits Gerry McGovern for the 2020 (L663) Defender. Auto Express and SlashGear name no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "SlashGear: top-spec US Defender X P400 'will be from $80,000', excluding a $1,025 destination fee. A 'from' figure is not used as a price; UK: Auto Express quotes 79,655 GBP for a P400 in SE trim, not the X."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or sale result for this version opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender_(L663)",
+      "title": "Land Rover Defender (L663)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.slashgear.com/2020-land-rover-defender-is-an-all-new-icon-us-price-and-specs-10590851/",
+      "title": "2020 Land Rover Defender is an all-new icon: US price and specs",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://autoexpress.co.uk/land-rover/defender/352281/new-land-rover-defender-p400-2020-review",
+      "title": "New Land Rover Defender P400 2020 review",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

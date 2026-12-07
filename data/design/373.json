@@ -1,0 +1,65 @@
+{
+  "id": 373,
+  "name": "Lancia 037 Stradale",
+  "designers": [
+    {
+      "name": "Enrico Fumia",
+      "role": "styling at Pininfarina",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's Lancia 037 article lists 'Enrico Fumia at Pininfarina (styling)' among its key people. The article covers the whole 037 family; the Stradale is the road version of the same body."
+    }
+  ],
+  "design_house": {
+    "value": "Pininfarina",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia credits Pininfarina styling; the RM Sotheby's Monaco 2016 lot text says only that Pininfarina and Dallara were called upon for their input."
+  },
+  "design_note": "Wikipedia names Enrico Fumia of Pininfarina for the styling, Sergio Limone as project leader and Pier Paolo Messori as technical director, with bodywork supplied by CBC of Turin. RM Sotheby's Monterey 2023 lot names no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the Stradale's list price when new."
+    },
+    "latest": {
+      "value": 654000,
+      "currency": "USD",
+      "date": "2023",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monterey 2023, lot 263, 1982 Lancia Rally 037 Stradale, about 3,300 km at cataloguing; page does not say whether the figure includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_037",
+      "title": "Lancia 037",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo23/lots/r0193-1982-lancia-rally-037-stradale/",
+      "title": "1982 Lancia Rally 037 Stradale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc16/lots/r229-1982-lancia-rally-037-stradale/",
+      "title": "1982 Lancia Rally 037 Stradale (Monaco 2016, not sold)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

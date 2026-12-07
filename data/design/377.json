@@ -1,0 +1,84 @@
+{
+  "id": 377,
+  "name": "Land Rover Range Rover",
+  "designers": [
+    {
+      "name": "Spen King",
+      "role": "initial conception",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bonhams: 'Spen King and Gordon Bashford were responsible for the initial conception, with final detailing entrusted to David Bache.' Wikipedia infobox lists King as designer and says he led Rover's 1967 '100-inch Station Wagon' programme."
+    },
+    {
+      "name": "Gordon Bashford",
+      "role": "initial conception",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bonhams wording as above; Wikipedia infobox lists him as designer."
+    },
+    {
+      "name": "David Bache",
+      "role": "final detailing / stylist",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Bonhams: final detailing entrusted to Bache; Wikipedia calls him Rover's stylist and says the final bodywork was largely done by the engineering team."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Rover."
+  },
+  "design_note": "Per Bonhams, King and Bashford conceived the Range Rover and David Bache did the final detailing. The game car is a 1973 model of the 1970 original.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auto Express gives only 'from 1,500 GBP' for the original; a 'from' figure is not used."
+    },
+    "latest": {
+      "value": 36225,
+      "currency": "GBP",
+      "date": "2018-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Bonhams Goodwood Festival of Speed Sale, 13 July 2018, 1972 Range Rover 4x4 estate (earlier year than the game's 1973), sold inc. premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Range_Rover_Classic",
+      "title": "Range Rover Classic",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/24876/lot/311/1972-range-rover-4x4-estate-chassis-no-355-05144a",
+      "title": "1972 Range Rover 4x4 Estate",
+      "publisher": "Bonhams",
+      "type": "auction"
+    },
+    {
+      "url": "https://autoexpress.co.uk/land-rover/range-rover/361308/range-rover-mk1-1970-1994-icon-drive-britains-first-luxury-suv",
+      "title": "Range Rover Mk1 1970-1994 icon drive",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

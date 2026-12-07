@@ -1,0 +1,81 @@
+{
+  "id": 384,
+  "name": "Lotus Emira",
+  "designers": [
+    {
+      "name": "Daniel Durrant",
+      "role": "lead exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Conceptcarz reprint of Lotus's 6 July 2021 release: 'lead exterior designer Daniel Durrant'. Wikipedia's infobox ('Daniel Durrant under Russell Carr (exterior)') cites the same Lotus release, so it is not independent."
+    },
+    {
+      "name": "Jon Statham",
+      "role": "lead interior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same Lotus release reprint; Wikipedia infobox lists him for the interior."
+    },
+    {
+      "name": "Russell Carr",
+      "role": "Design Director, Lotus",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Release gives his title as 'Design Director, Lotus'; Wikipedia says Durrant worked under Carr. He led the design team; the release does not call him the exterior designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Lotus."
+  },
+  "design_note": "Per the Lotus release (reprinted by Conceptcarz), Durrant and Statham led exterior and interior design under Design Director Russell Carr.",
+  "price": {
+    "new": {
+      "value": 105400,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Motor1, 14 July 2023: Emira V6 US starting price $105,400 before destination. Lotus's first US figure in October 2021 was $93,900 for the V6 First Edition (seen only in search results). Not stated which trim or model year the game car is; V6 manual assumed."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current Lotus US list price or sale result opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.conceptcarz.com/u42551/lotus-emira-exotic-supercar-sports-car-segment.aspx",
+      "title": "Lotus Emira: delivering exotic supercar appeal in the sports car segment (Lotus release reprint)",
+      "publisher": "Conceptcarz",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/676887/lotus-emira-20-us-pricing-announced/",
+      "title": "Lotus Emira 2.0 US pricing announced",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lotus_Emira",
+      "title": "Lotus Emira",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

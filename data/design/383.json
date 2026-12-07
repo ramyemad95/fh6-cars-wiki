@@ -1,0 +1,87 @@
+{
+  "id": 383,
+  "name": "Lincoln Continental",
+  "designers": [
+    {
+      "name": "Elwood Engel",
+      "role": "styled by Ford design vice president",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: fourth generation 'styled by Ford design vice president Elwood Engel'; RM Sotheby's: 'created under the leadership of Elwood Engel'; Conceptcarz: grew from a Thunderbird styling exercise by Engel. TopSpeed spells him 'Engle'."
+    },
+    {
+      "name": "John Najjar",
+      "role": "member of Engel's 'stiletto studio' team",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Conceptcarz: 'Engel, John Najjar, and the stiletto studio team' created the design; the team was led by George Walker, Ford's vice president of styling."
+    }
+  ],
+  "design_house": {
+    "value": "Ford styling department",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Conceptcarz: design team led by George Walker, Ford's Vice President of Styling."
+  },
+  "design_note": "Per Conceptcarz the Continental grew from a Thunderbird styling exercise by Elwood Engel; Wikipedia calls him Ford design vice president.",
+  "price": {
+    "new": {
+      "value": 6067,
+      "currency": "USD",
+      "year": 1961,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        3
+      ],
+      "note": "1961 four-door sedan price when new (convertible $6,713), per Wikipedia and TopSpeed; no 1962-specific figure found (Conceptcarz gives a 1962 range of 6,070-6,721, not used)."
+    },
+    "latest": {
+      "value": 33000,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Hershey 2024, 1962 Continental sedan, 26,434 miles at cataloguing; proceeds to a foundation; page does not say whether buyer's premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lincoln_Continental",
+      "title": "Lincoln Continental",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.conceptcarz.com/vehicle/z13478/view/eras.aspx?c=181",
+      "title": "Lincoln Continental 1961-1969 era",
+      "publisher": "Conceptcarz",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/hf24/lots/r0141-1962-lincoln-continental-sedan/",
+      "title": "1962 Lincoln Continental Sedan",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/lincoln/1961-lincoln-continental-ar15800.html",
+      "title": "1961 Lincoln Continental",
+      "publisher": "TopSpeed",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 379,
+  "name": "Lexus LC 500",
+  "designers": [
+    {
+      "name": "Tadao Mori",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Lexus NAIAS 2016 release quotes 'the chief designer of the LC 500' (Mori); Wikipedia's infobox also lists him as chief designer. Covers the production LC coupe."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia says the LF-LC concept was designed at Calty Design Research (Newport Beach) and design work moved to Toyota's Aichi centre in January 2013; the Lexus release names no design house."
+  },
+  "design_note": "Lexus's release names Tadao Mori as chief designer of the LC 500. Wikipedia's infobox also lists Edward Lee (LF-LC concept) and Pansoo Kwon (production exterior), but its cited sources do not clearly support those credits, so they are not recorded as designers.",
+  "price": {
+    "new": {
+      "value": 92950,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "TFLcar: 2021 LC 500 coupe starts at $92,950 before the $1,025 destination fee."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or sale result opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pressroom.lexus.com/lexus-2016-naias-lc500-global-debut/",
+      "title": "Global debut of all-new Lexus LC 500 at the 2016 NAIAS",
+      "publisher": "Lexus",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus_LC",
+      "title": "Lexus LC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://tflcar.com/2020/07/2021-lexus-lc-500-convertible-pricing/",
+      "title": "The 2021 Lexus LC 500 Convertible starts at $101,000",
+      "publisher": "TFLcar",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
