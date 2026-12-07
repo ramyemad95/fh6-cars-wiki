@@ -1,0 +1,47 @@
+{
+  "id": 260,
+  "name": "Formula Drift #91 BMW M2",
+  "designers": [
+    {
+      "name": "HGK Motorsport",
+      "role": "builder (team)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Top Gear: the car is 'the work of Latvian drift merchant HGK Motorsport, who upon buying the car immediately stripped it back to bare metal'; mostly Kevlar/carbon bodywork, Mast Motorsports V8. Top Gear describes the car as the HGK Eurofighter; the Formula Drift entry as #91 (Drift Force, 2020) was not confirmed in this source."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not a design house; built by Latvian tuner HGK Motorsport per Top Gear."
+  },
+  "design_note": "Top Gear describes a mostly Kevlar-bodied BMW 2 Series (called M2 in the headline) rebuilt by HGK Motorsport with an 820 bhp V8. No designer of the car is credited; the production 2 Series designer was not researched.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Custom competition car, not sold new; no price in the source opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.topgear.com/car-news/motorsport/look-kevlar-bodied-820bhp-bmw-2-series-drift-car",
+      "title": "Look at this Kevlar-bodied, 820bhp BMW 2 Series drift car",
+      "publisher": "Top Gear",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

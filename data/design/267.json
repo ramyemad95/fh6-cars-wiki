@@ -3,15 +3,6 @@
   "name": "Formula Drift #43 Dodge Viper SRT10",
   "designers": [
     {
-      "name": "Dean Kearney",
-      "role": "driver and owner (Bridges Racing car)",
-      "confidence": "single_source",
-      "sources": [
-        0
-      ],
-      "note": "PASMAG says of the earlier 2013 car that Kearney 'purchased a Viper road race chassis and started transforming the car into a drift monster'. The source opened does not cover the newer 2018 twin-turbo car, so he is not credited as its builder."
-    },
-    {
       "name": "Osamu Shikado",
       "role": "base car exterior design",
       "confidence": "single_source",
@@ -27,7 +18,7 @@
     "sources": [],
     "note": "no design house named in the sources found"
   },
-  "design_note": "A Formula Drift car run by Dean Kearney; PASMAG documents his 2013 conversion of a Viper road-race chassis. No source opened names who built the later twin-turbo car or designed its modifications.",
+  "design_note": "A Formula Drift car run by Dean Kearney; PASMAG documents his 2013 conversion of a Viper road-race chassis. No source opened names who built the later twin-turbo car or designed its modifications. Sources name Dean Kearney as driver and owner (Bridges Racing car), not as the car's designer.",
   "price": {
     "new": {
       "value": null,

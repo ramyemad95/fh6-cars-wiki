@@ -1,24 +1,14 @@
 {
   "id": 269,
   "name": "Formula Drift #34 Toyota Supra MkIV",
-  "designers": [
-    {
-      "name": "Dan Burkett",
-      "role": "builder (engine, built in his own shop)",
-      "confidence": "single_source",
-      "sources": [
-        0
-      ],
-      "note": "D Sport: 'All built by Dan in his shop, RAD Industries, the 2JZGTE...' with machining by Engine Supply."
-    }
-  ],
+  "designers": [],
   "design_house": {
     "value": null,
     "confidence": null,
     "sources": [],
     "note": "no design house named in the sources found"
   },
-  "design_note": "D Sport says Dan Burkett bought a naturally aspirated five-speed JZA80 Supra for $13,000 and built the twin-turbo 3,314 cc 2JZ-GTE himself at RAD Industries. No styling credit for the Supra body was researched.",
+  "design_note": "D Sport says Dan Burkett bought a naturally aspirated five-speed JZA80 Supra for $13,000 and built the twin-turbo 3,314 cc 2JZ-GTE himself at RAD Industries. No styling credit for the Supra body was researched. Sources name Dan Burkett as builder (engine, built in his own shop), not as the car's designer.",
   "price": {
     "new": {
       "value": null,

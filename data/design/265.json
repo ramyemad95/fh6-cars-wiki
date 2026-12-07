@@ -1,24 +1,14 @@
 {
   "id": 265,
   "name": "Formula Drift #99 Mazda RX-8",
-  "designers": [
-    {
-      "name": "Kyle Mohan Racing (Kyle Mohan)",
-      "role": "engine builder (turbo 20B)",
-      "confidence": "single_source",
-      "sources": [
-        0
-      ],
-      "note": "Engine Swap Depot: 'a turbocharged 20B three-rotor built by Kyle's company Kyle Mohan Racing' for the 2020 Formula Drift season. HotCars also says Kyle Mohan of Kyle Mohan Racing plans to compete with this RX-8 build in 2020. No source opened credits a body or car designer."
-    }
-  ],
+  "designers": [],
   "design_house": {
     "value": null,
     "confidence": null,
     "sources": [],
     "note": "no design house named in the sources found"
   },
-  "design_note": "A Formula Drift race build, not a production design: Engine Swap Depot credits the turbo 20B three-rotor to Kyle Mohan Racing. The PASMAG feature on Mohan's earlier RX-8 says KMR fabricated interior panels; that article covers the 13B-era car. The RX-8 body's own designer was not researched in the sources opened.",
+  "design_note": "A Formula Drift race build, not a production design: Engine Swap Depot credits the turbo 20B three-rotor to Kyle Mohan Racing. The PASMAG feature on Mohan's earlier RX-8 says KMR fabricated interior panels; that article covers the 13B-era car. The RX-8 body's own designer was not researched in the sources opened. Sources name Kyle Mohan Racing (Kyle Mohan) as engine builder (turbo 20B), not as the car's designer.",
   "price": {
     "new": {
       "value": null,
