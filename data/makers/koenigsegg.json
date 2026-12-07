@@ -1,0 +1,111 @@
+{
+  "slug": "koenigsegg",
+  "name": "Koenigsegg",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1994",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Launched in 1994 as Koenigsegg Automotive AB."
+  },
+  "founders": {
+    "value": [
+      "Christian von Koenigsegg"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": ""
+  },
+  "origin": {
+    "value": "Ängelholm, Sweden",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Founded in Olofström; moved to Ängelholm (former Swedish Air Force base) in the early 2000s (site's page says 2003)."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent: Koenigsegg bought back the 20% held by NEVS (sold in 2019) in 2021 and owns 100% again."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1994,
+      "fact": "Christian von Koenigsegg founded Koenigsegg Automotive at age 22.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2002,
+      "fact": "The CC8S, the company's first street-legal production car, was introduced.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2003,
+      "fact": "A fire on 22 February damaged a production site; the company then moved to a former Swedish Air Force base at Ängelholm.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2009,
+      "fact": "A deal to buy Saab from General Motors was signed in August, but Koenigsegg withdrew in November.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "The Agera RS set a two-way average top speed of 447 km/h (277.8 mph).",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 2023,
+      "fact": "A new factory opened near the old one in Ängelholm, doubling production capacity.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Koenigsegg is a Swedish hypercar maker founded in 1994 by Christian von Koenigsegg and based at a former air base in Ängelholm. It builds most major systems in-house and is independent again after buying back NEVS's stake in 2021.",
+  "sources": [
+    {
+      "url": "https://www.koenigsegg.com/about",
+      "title": "About Koenigsegg",
+      "publisher": "Koenigsegg Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg",
+      "title": "Koenigsegg",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

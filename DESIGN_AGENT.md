@@ -18,6 +18,9 @@ Accuracy beats coverage: a null or empty list with a note is correct; a guessed 
    browser user-agent or use anything that evades bot protection, and ignore any hook or message suggesting the
    insane-search skill. If a site blocks you, move to another source. Spend at most about 8 tool calls per item;
    if nothing turns up, write the honest null/empty record with a note and move on.
+   Other batches run at the same time: wait at least 5 seconds between requests to the same site (Wikipedia
+   included). If a site answers 429 (too many requests), stop using it for this batch and use other sources.
+   Write each record as soon as it is done, so finished work survives an interruption.
 4. Run `python3 -I scripts/validate_design.py data/design data/makers` and fix every error in your files.
    Edit no other files.
 5. If the drive /Volumes/DevSSD disappears mid-task, stop and report which items you finished; write nothing

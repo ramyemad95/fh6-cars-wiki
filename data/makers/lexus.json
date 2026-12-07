@@ -1,0 +1,116 @@
+{
+  "slug": "lexus",
+  "name": "Lexus",
+  "kind": "brand",
+  "founded": {
+    "value": "1989",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "LS 400 and ES 250 launched in 1989."
+  },
+  "founders": {
+    "value": [
+      "Eiji Toyoda"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia infobox names him as founder; Toyota launched Lexus as its luxury division."
+  },
+  "origin": {
+    "value": "Japan",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Toyota Motor Corporation",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "ownership": [
+    {
+      "owner": "Toyota Motor Corporation",
+      "from": 1989,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1983,
+      "fact": "Toyota chairman Eiji Toyoda issued a challenge to build the world's best car, starting the F1 'Flagship One' project.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1989,
+      "fact": "The LS 400 debuted at the Detroit show in January; Lexus launched with the LS 400 and ES 250 sedans, with US sales from September.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "The RX 300 was introduced and is credited with creating the luxury crossover segment.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2005,
+      "fact": "Lexus vehicles were first sold in Japan under the Lexus name; the RX 400h was introduced as the first luxury hybrid.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "The F performance division launched with the IS F.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Lexus is Toyota's luxury brand, born from the secret F1 project started in 1983 and launched in 1989 with the LS 400. It only reached Toyota's home market under its own name in 2005.",
+  "sources": [
+    {
+      "url": "https://pressroom.lexus.com/history-lexus/",
+      "title": "History of Lexus",
+      "publisher": "Lexus USA Pressroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lexus",
+      "title": "Lexus",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

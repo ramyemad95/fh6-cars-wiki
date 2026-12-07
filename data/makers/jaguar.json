@@ -1,0 +1,171 @@
+{
+  "slug": "jaguar",
+  "name": "Jaguar",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1922",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded as the Swallow Sidecar Company; renamed Jaguar Cars on 23 March 1945."
+  },
+  "founders": {
+    "value": [
+      "William Lyons",
+      "William Walmsley"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Walmsley sold out in 1934 and Lyons formed SS Cars."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia extract read gives no founding town; engineering centres are at Whitley, Coventry and Gaydon."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Announced in 2021 that all Jaguar cars would be fully electric by 2025."
+  },
+  "parent_now": {
+    "value": "Jaguar Land Rover (subsidiary of Tata Motors)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Tata completed its purchase from Ford on 2 June 2008."
+  },
+  "ownership": [
+    {
+      "owner": "William Lyons (Swallow Sidecar / SS Cars / Jaguar Cars)",
+      "from": 1922,
+      "to": 1966,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Lyons became sole owner of the business in 1934; BMC merger announced 1965."
+    },
+    {
+      "owner": "British Motor Holdings",
+      "from": 1966,
+      "to": 1968,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "British Leyland",
+      "from": 1968,
+      "to": 1984,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Effectively nationalised in 1975."
+    },
+    {
+      "owner": "Independent (London Stock Exchange listing)",
+      "from": 1984,
+      "to": 1990,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Ford",
+      "from": 1990,
+      "to": 2008,
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Sold to Tata Motors, completed 2 June 2008."
+    },
+    {
+      "owner": "Tata Motors (Jaguar Land Rover)",
+      "from": 2008,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar Cars merged with Land Rover in 2013."
+    }
+  ],
+  "history": [
+    {
+      "year": 1922,
+      "fact": "William Lyons and William Walmsley founded the Swallow Sidecar Company, first building motorcycle sidecars.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1935,
+      "fact": "The Jaguar name first appeared as a model name on the SS 2.5-litre saloon and the SS Jaguar 100.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1948,
+      "fact": "The XK120 launched with the twin-cam XK six-cylinder engine, which stayed in use in the XJ6 until 1992.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1951,
+      "fact": "Jaguar won the Le Mans 24 Hours for the first time; it won again in 1953.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1990,
+      "fact": "Ford acquired Jaguar after its 1984 return to independence.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2008,
+      "fact": "Tata Motors bought Jaguar and Land Rover from Ford for US$2.3 billion net, completed on 2 June.",
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "summary": "Jaguar began as a sidecar maker in 1922 and took the Jaguar name in 1945. It passed through British Leyland and Ford before Tata Motors bought it, with Land Rover, in 2008.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_Cars",
+      "title": "Jaguar Cars",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://media.jlr.com/corporate/en-us/news/2008/06/tata-motors-completes-acquisition-jaguar-land-rover",
+      "title": "Tata Motors completes acquisition of Jaguar Land Rover",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

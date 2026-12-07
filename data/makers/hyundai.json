@@ -1,0 +1,104 @@
+{
+  "slug": "hyundai",
+  "name": "Hyundai",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1967",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Incorporated 1967 (Hyundai timeline)."
+  },
+  "founders": {
+    "value": [
+      "Chung Ju-yung",
+      "Chung Se-yung"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia: founded by Chung Ju-yung with his brother Chung Se-yung."
+  },
+  "origin": {
+    "value": "Seoul, South Korea",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Largest plant is at Ulsan."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Hyundai Motor Company is the core of Hyundai Motor Group; no outside parent is named in the sources."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1967,
+      "fact": "Hyundai Motor Company was incorporated.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1968,
+      "fact": "Mass production of the Ford Cortina began at the new Ulsan assembly plant.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1976,
+      "fact": "Hyundai's timeline lists the launch of the Pony, the first Korean passenger car, with the first export to Ecuador; Wikipedia dates the Pony's release to 1975 and credits its styling to Giorgetto Giugiaro of Italdesign.",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "Hyundai began selling cars in the United States.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1998,
+      "fact": "Hyundai acquired Kia Motors.",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  ],
+  "summary": "Hyundai was incorporated in 1967 and started by assembling the Ford Cortina. Its own Pony followed in the mid-1970s, and it took over Kia in 1998.",
+  "sources": [
+    {
+      "url": "https://www.hyundai.com/worldwide/en/footer/corporate/history/1967-2000",
+      "title": "History 1967-2000",
+      "publisher": "Hyundai Motor Company",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+      "title": "Hyundai Motor Company",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

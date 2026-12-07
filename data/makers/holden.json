@@ -1,0 +1,116 @@
+{
+  "slug": "holden",
+  "name": "Holden",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1856",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "J. A. Holden & Co. saddlery business founded in Adelaide in 1856; moved into the automotive field in 1898."
+  },
+  "founders": {
+    "value": [
+      "James Alexander Holden"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Emigrated to South Australia in 1852."
+  },
+  "origin": {
+    "value": "Adelaide, Australia",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Later headquartered in Port Melbourne."
+  },
+  "status": {
+    "value": "brand retired (2020)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Ceased trading at the end of 2020; GM announced on 17 Feb 2020 that the marque would be retired by 2021."
+  },
+  "parent_now": {
+    "value": "General Motors (owner until the marque was retired)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Holden was a GM subsidiary from 1931; GMSV now imports Chevrolet Silverado and Corvette."
+  },
+  "ownership": [
+    {
+      "owner": "Holden family (J. A. Holden & Co. / Holden's Motor Body Builders)",
+      "from": 1856,
+      "to": 1931,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Holden's Motor Body Builders registered in 1919."
+    },
+    {
+      "owner": "General Motors",
+      "from": 1931,
+      "to": 2020,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Renamed General Motors-Holden's Ltd in 1931."
+    }
+  ],
+  "history": [
+    {
+      "year": 1856,
+      "fact": "James Alexander Holden founded a saddlery business in Adelaide.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1931,
+      "fact": "General Motors bought Holden's Motor Body Builders and merged it with GM Australia, forming General Motors-Holden's.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1948,
+      "fact": "The first Holden car, officially the 48-215, was launched and created long waiting lists.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2017,
+      "fact": "The last Australian-built Holden Commodore was produced on 20 October 2017 and the Elizabeth plant closed.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2020,
+      "fact": "GM announced the Holden marque would be retired; the company ceased trading at the end of 2020.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Holden began as an Adelaide saddlery in 1856 and became Australia's own car brand after General Motors bought it in 1931. Local manufacturing ended in 2017 and the brand was retired in 2020.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holden",
+      "title": "Holden",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "lancia",
+  "name": "Lancia",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1906",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Lancia & C. Fabbrica Automobili founded 27 November 1906."
+  },
+  "founders": {
+    "value": [
+      "Vincenzo Lancia",
+      "Claudio Fogolin"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Both were Fiat racing drivers."
+  },
+  "origin": {
+    "value": "Turin, Italy",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Only the Ypsilon is sold; Stellantis has said it will try to revive the brand."
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Subsidiary of Stellantis Europe."
+  },
+  "ownership": [
+    {
+      "owner": "Lancia family (Vincenzo, then Adele and Gianni Lancia)",
+      "from": 1906,
+      "to": 1956,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Vincenzo died in 1937; Gianni Lancia was president 1947-1955."
+    },
+    {
+      "owner": "Pesenti family",
+      "from": 1956,
+      "to": 1969,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Carlo Pesenti in charge."
+    },
+    {
+      "owner": "Fiat",
+      "from": 1969,
+      "to": 2014,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Takeover bid accepted from October 1969; Lancia Automobiles S.p.A. formed in 2007 as part of Fiat Group Automobiles."
+    },
+    {
+      "owner": "Fiat Chrysler Automobiles",
+      "from": 2014,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1906,
+      "fact": "Vincenzo Lancia and Claudio Fogolin founded Lancia in Turin.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1922,
+      "fact": "The Lambda introduced the unibody chassis, produced until 1931.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1950,
+      "fact": "The Aurelia was the first full-production V6 car.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1969,
+      "fact": "Fiat took over Lancia, which was losing money.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1992,
+      "fact": "Lancia's last year in the World Rally Championship; it still holds more Manufacturers' titles than any other brand.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Lancia was founded in Turin in 1906 and is known for engineering firsts like the Lambda unibody and Aurelia V6, and for rallying. Fiat took it over in 1969 and it now belongs to Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia",
+      "title": "Lancia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

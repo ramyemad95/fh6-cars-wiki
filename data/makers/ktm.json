@@ -1,0 +1,143 @@
+{
+  "slug": "ktm",
+  "name": "KTM",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1934",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Johann (Hans) Trunkenpolz set up a repair shop in Mattighofen in 1934; the firm became Kronreif & Trunkenpolz Mattighofen in 1953."
+  },
+  "founders": {
+    "value": [
+      "Hans Trunkenpolz"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Ernst Kronreif became a major shareholder in 1953."
+  },
+  "origin": {
+    "value": "Mattighofen, Austria",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Bajaj Auto (controlling stake of about 75%, announced November 2025)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Bajaj Mobility AG (formerly Pierer Mobility AG) operates the motorcycle business."
+  },
+  "ownership": [
+    {
+      "owner": "Kronreif & Trunkenpolz (Trunkenpolz family)",
+      "from": 1953,
+      "to": 1991,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "A 51% stake went to GIT Trust Holding in 1989."
+    },
+    {
+      "owner": "Consortium of creditor banks",
+      "from": 1991,
+      "to": 1992,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Management transferred in 1991; company split into four entities."
+    },
+    {
+      "owner": "Stefan Pierer (Pierer Mobility)",
+      "from": 1992,
+      "to": 2025,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Bajaj Auto held a growing minority stake from 2007."
+    },
+    {
+      "owner": "Bajaj Auto",
+      "from": 2025,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Completed acquisition of a controlling stake for EUR 800 million."
+    }
+  ],
+  "history": [
+    {
+      "year": 1934,
+      "fact": "Hans Trunkenpolz set up a fitter and car repair workshop in Mattighofen, Austria.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1953,
+      "fact": "Serial production of the R100 motorcycle began and Ernst Kronreif became a major shareholder.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1991,
+      "fact": "Management passed to creditor banks and the company was split into four entities.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1996,
+      "fact": "KTM motocross machines were first painted in the signature orange.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2007,
+      "fact": "KTM debuted the X-Bow sports car; Bajaj Auto bought a 14.5% stake the same year.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2025,
+      "fact": "Bajaj Auto completed the acquisition of a controlling stake in KTM for EUR 800 million.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "KTM started as a repair shop in Mattighofen, Austria, in 1934 and became known for off-road motorcycles. After a debt restructuring in 1991 it was run by Stefan Pierer until Bajaj Auto took control in 2025; the X-Bow sports car appeared in 2007.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/KTM",
+      "title": "KTM",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

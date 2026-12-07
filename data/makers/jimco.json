@@ -1,0 +1,96 @@
+{
+  "slug": "jimco",
+  "name": "Jimco",
+  "kind": "race_builder",
+  "founded": {
+    "value": "1975",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Stated on Jimco's own history page."
+  },
+  "founders": {
+    "value": [
+      "Jim Julson"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Described as a Navy engineer."
+  },
+  "origin": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Jimco's history page does not state where it is based; Racer coverage reportedly places it in El Cajon, California, but that page was not read."
+  },
+  "status": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Not stated on the page that was read."
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "The page read says Robbie Pierce bought Jimco in 2018; any later change was not confirmed from a page that could be opened."
+  },
+  "ownership": [
+    {
+      "owner": "Julson family",
+      "from": 1975,
+      "to": 2018,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Founded and owned by the Julson family until 2018."
+    },
+    {
+      "owner": "Robbie Pierce",
+      "from": 2018,
+      "to": null,
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Bought from the Julson family in 2018; 'to' left open because later ownership was not confirmed."
+    }
+  ],
+  "history": [
+    {
+      "year": 1975,
+      "fact": "Navy engineer Jim Julson founded Jimco, growing from hobby-level one-off race cars into a one-stop shop for professional racing teams.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1975,
+      "fact": "The first Jimco chassis was a Class 9, 1200cc single-seat car that a father and son raced together.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2018,
+      "fact": "Robbie Pierce bought Jimco from the Julson family.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Jimco is an off-road race car builder founded in 1975 by Navy engineer Jim Julson. The Julson family owned it until Robbie Pierce bought it in 2018.",
+  "sources": [
+    {
+      "url": "https://www.jimcoracing.com/pages/history",
+      "title": "Jimco Racing history",
+      "publisher": "Jimco Racing",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

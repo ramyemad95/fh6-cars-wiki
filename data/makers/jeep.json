@@ -1,0 +1,172 @@
+{
+  "slug": "jeep",
+  "name": "Jeep",
+  "kind": "brand",
+  "founded": {
+    "value": "1945",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Willys-Overland filed the Jeep trademark in February 1943; first Jeep-branded product launched in 1945. The military jeep went into production in 1941."
+  },
+  "founders": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Wikipedia credits American Bantam with the first jeep prototype; Willys-Overland and Ford built it for the US Army and Willys built the civilian Jeep."
+  },
+  "origin": {
+    "value": "Toledo, Ohio, United States",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Headquartered in Toledo since Willys-Overland began production there in 1945."
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": "Stellantis",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Owner since 2021."
+  },
+  "ownership": [
+    {
+      "owner": "Willys-Overland",
+      "from": 1945,
+      "to": 1953,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's chronology gives 1944."
+    },
+    {
+      "owner": "Kaiser Jeep",
+      "from": 1953,
+      "to": 1970,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "American Motors (AMC)",
+      "from": 1970,
+      "to": 1987,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Renault began investing in AMC in 1979."
+    },
+    {
+      "owner": "Chrysler Corporation",
+      "from": 1987,
+      "to": 1998,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jeep was the only AMC brand Chrysler kept."
+    },
+    {
+      "owner": "DaimlerChrysler",
+      "from": 1998,
+      "to": 2007,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Chrysler LLC / Chrysler Group LLC (Fiat from 2009)",
+      "from": 2007,
+      "to": 2013,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Fiat Chrysler Automobiles",
+      "from": 2014,
+      "to": 2021,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    },
+    {
+      "owner": "Stellantis",
+      "from": 2021,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": ""
+    }
+  ],
+  "history": [
+    {
+      "year": 1941,
+      "fact": "The military jeep went into production for the US Army in the Second World War; American Bantam made the first prototype and Willys and Ford built the production design.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1945,
+      "fact": "The first civilian Jeep-branded vehicles, the CJ models, were launched.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1950,
+      "fact": "Willys-Overland was granted Jeep as a registered trademark in June.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1987,
+      "fact": "Chrysler bought American Motors, and Jeep was the only AMC brand it kept.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 2021,
+      "fact": "Stellantis became Jeep's owner.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Jeep grew out of the Second World War military jeep and became a civilian brand in 1945 under Willys-Overland. It has passed through Kaiser, AMC, Chrysler and Fiat Chrysler and is now owned by Stellantis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeep",
+      "title": "Jeep",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

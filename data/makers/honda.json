@@ -1,0 +1,107 @@
+{
+  "slug": "honda",
+  "name": "Honda",
+  "kind": "manufacturer",
+  "founded": {
+    "value": "1948",
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Honda Motor Co., Ltd. was founded 24 September 1948 (Honda's heritage page). Wikipedia dates the Honda Technical Research Institute, its predecessor, to October 1946."
+  },
+  "founders": {
+    "value": [
+      "Soichiro Honda"
+    ],
+    "confidence": "verified",
+    "sources": [
+      0,
+      2
+    ],
+    "note": "Takeo Fujisawa joined as business partner; both retired in 1973 (Wikipedia)."
+  },
+  "origin": {
+    "value": "Japan (headquartered in Tokyo)",
+    "confidence": "single_source",
+    "sources": [
+      2
+    ],
+    "note": ""
+  },
+  "status": {
+    "value": "active",
+    "confidence": "single_source",
+    "sources": [
+      2
+    ],
+    "note": ""
+  },
+  "parent_now": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Independent public company; no parent named in the sources."
+  },
+  "ownership": [],
+  "history": [
+    {
+      "year": 1948,
+      "fact": "Honda Motor Co., Ltd. was founded on 24 September 1948 with 1 million yen of capital and 34 employees, including president Soichiro Honda.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1962,
+      "fact": "Honda showed the S360 sports car prototype in June and the T360 at the October Tokyo show; the S360 never reached the market and became the S500.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1963,
+      "fact": "The T360 mini truck went on sale in August and the S500 sports car in October, Honda's first cars.",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": 1959,
+      "fact": "Honda became the world's largest motorcycle manufacturer.",
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": 1986,
+      "fact": "Honda launched Acura, the first dedicated luxury brand from a Japanese maker.",
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "summary": "Honda was founded in 1948 by Soichiro Honda after starting as a small motorised-bicycle workshop. It began building cars in 1963 with the T360 truck and S500 sports car and launched Acura in 1986.",
+  "sources": [
+    {
+      "url": "https://global.honda/en/heritage/episodes/1948doyouremember.html",
+      "title": "Honda heritage: Do you remember 1948?",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://global.honda/en/heritage/episodes/1962autoproduction.html",
+      "title": "Honda heritage: entering automobile production (1962)",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda",
+      "title": "Honda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

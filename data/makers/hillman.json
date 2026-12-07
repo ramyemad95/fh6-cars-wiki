@@ -1,0 +1,136 @@
+{
+  "slug": "hillman",
+  "name": "Hillman",
+  "kind": "brand",
+  "founded": {
+    "value": "1907",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Hillman-Coatalen Company founded 1907; renamed Hillman Motor Car Company in 1910."
+  },
+  "founders": {
+    "value": [
+      "William Hillman"
+    ],
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Founded with Louis Coatalen as designer and chief engineer; Coatalen left in 1909."
+  },
+  "origin": {
+    "value": "Coventry area, England",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Based at Ryton-on-Dunsmore, near Coventry."
+  },
+  "status": {
+    "value": "brand retired (1976)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: the marque was used under Chrysler until 1976; its model list gives the Avenger to 1981, but the Avenger was badged Talbot from 1979."
+  },
+  "parent_now": {
+    "value": "Peugeot (owns the rights to the Hillman name)",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "The brand itself is no longer used."
+  },
+  "ownership": [
+    {
+      "owner": "Hillman-Coatalen / Hillman Motor Car Company (William Hillman)",
+      "from": 1907,
+      "to": 1928,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Acquired by Humber in 1928 under Rootes control."
+    },
+    {
+      "owner": "Rootes Group (via Humber)",
+      "from": 1928,
+      "to": 1967,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Rootes brothers reached 60% of Humber in 1932; held until 1967."
+    },
+    {
+      "owner": "Chrysler",
+      "from": 1967,
+      "to": 1979,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Chrysler sold its European division to Peugeot in 1979."
+    },
+    {
+      "owner": "Peugeot",
+      "from": 1979,
+      "to": null,
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Rights to the name still held by the French company per Wikipedia."
+    }
+  ],
+  "history": [
+    {
+      "year": 1907,
+      "fact": "William Hillman, a former bicycle maker, founded Hillman-Coatalen with Louis Coatalen as designer and chief engineer.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1928,
+      "fact": "The company fell under the control of the Rootes brothers and was acquired by Humber.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1932,
+      "fact": "The first car to carry the Minx name appeared, inspired by the Rootes brothers.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1963,
+      "fact": "The rear-engined Hillman Imp launched, built in a new factory at Linwood, Scotland.",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "year": 1970,
+      "fact": "The Avenger, the first new Hillman funded by Chrysler, arrived.",
+      "sources": [
+        0
+      ]
+    }
+  ],
+  "summary": "Hillman was a British marque founded in 1907 by William Hillman near Coventry. It became part of the Rootes Group in 1928, then Chrysler in 1967, and the name was last used under Chrysler in the 1970s; Peugeot now holds the rights.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hillman",
+      "title": "Hillman",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
