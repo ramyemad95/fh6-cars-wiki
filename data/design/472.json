@@ -1,0 +1,75 @@
+{
+  "id": 472,
+  "name": "Mitsubishi Montero Exceed 2800 TD",
+  "designers": [
+    {
+      "name": "Taketoshi Abe",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "His own account: he and Ken Yamamoto were in charge of the second-generation Pajero's exterior; their Okazaki proposal was selected."
+    },
+    {
+      "name": "Ken Yamamoto",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Co-exterior designer per Abe's account."
+    },
+    {
+      "name": "Hiroyoshi Kawano",
+      "role": "interior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Masashi Iwata's section of the same page: Kawano's interior proposal A was selected."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house; a US (Cypress) studio proposal by Jeff Teague competed and was not selected"
+  },
+  "design_note": "The second generation was developed under Chief Designer Oshima, with Masashi Iwata leading the interior team; its aim was to evolve the first Pajero's design with lower, wider proportions.",
+  "price": {
+    "new": {
+      "value": 3640000,
+      "currency": "JPY",
+      "year": 1995,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Mid-roof wide Exceed (V46WG), August 1995 to May 1996, list price including tax."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction-house sale of this V46WG 2.8 turbo-diesel Exceed found; dealer and classified listings are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mit-cardesign-t.com/en/front/design-stories-en/de-pajero-2nd-en/",
+      "title": "Pajero 2nd (1991)",
+      "publisher": "Mitsubishi Car Design Trails (designers' own accounts)",
+      "type": "other"
+    },
+    {
+      "url": "https://221616.com/catalog/mitsubishi/pajero/199101_199909/4004297/",
+      "title": "パジェロ ミッドルーフワイド エクシード V46WG 価格・スペック",
+      "publisher": "221616.com (Gulliver)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 475,
+  "name": "Mitsubishi Starion ESI-R",
+  "designers": [
+    {
+      "name": "Hidetoshi Aoki",
+      "role": "exterior designer, team lead",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "His own account: put in charge of a new design team in April 1978. Covers the original 1982 Starion body; no designer is named for the later ESI-R widebody."
+    },
+    {
+      "name": "Toshihiro Ito",
+      "role": "interior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "His section of the same page describes designing the 1982 Starion interior."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Mitsubishi, after Chrysler sent a full-size proposal model"
+  },
+  "design_note": "The car began as a Lancer EX-based successor to the Celeste, took cues from a Chrysler proposal with retractable headlights, and moved to the second-generation Galant Sigma base.",
+  "price": {
+    "new": {
+      "value": 20014,
+      "currency": "USD",
+      "year": 1988,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "MSRP listed for the 1988 ESI-R 2+2 Turbo hatchback; destination not stated."
+    },
+    "latest": {
+      "value": 19850,
+      "currency": "USD",
+      "date": "2025-06",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1987 ESI-R, 5-speed, 83,000 miles. Later 2025-26 ESI-R sales on BaT were of modified or engine-swapped cars. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mit-cardesign-t.com/en/front/design-stories-en/starion1982/",
+      "title": "Starion (1982)",
+      "publisher": "Mitsubishi Car Design Trails (designers' own accounts)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.iseecars.com/car/1988-mitsubishi-starion-price",
+      "title": "1988 Mitsubishi Starion price",
+      "publisher": "iSeeCars",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1987-mitsubishi-starion-10/",
+      "title": "1987 Mitsubishi Starion ESI-R 5-Speed, sold June 6, 2025",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

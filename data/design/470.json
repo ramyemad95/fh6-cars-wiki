@@ -1,0 +1,41 @@
+{
+  "id": 470,
+  "name": "Mitsubishi Lancer Evolution III GSR",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no design house or individual designer named in the sources found"
+  },
+  "design_note": "No source found names a designer for the Evolution III or its aerodynamic parts.",
+  "price": {
+    "new": {
+      "value": 2968000,
+      "currency": "JPY",
+      "year": 1995,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "2.0 GSR III 4WD, February 1995 catalog list price; the page does not say whether tax is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent sale of an unmodified Evolution III GSR could be opened at an auction house. The one found, a heavily modified 1995 GSR (larger turbo, rebuilt engine) at 25,000 USD on Bring a Trailer in July 2026, is not the stock version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.kurumaerabi.com/catalog/mitsubishi/1218/fmc001/",
+      "title": "ランサーエボリューション 1992年10月モデルのカタログ",
+      "publisher": "車選びドットコム",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

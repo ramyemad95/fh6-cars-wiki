@@ -1,0 +1,73 @@
+{
+  "id": 478,
+  "name": "Nissan GT-R NISMO (R35)",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "product chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan's profile: as Product Chief Designer he developed the GT-R Concept (2001) and GT-R Proto (2005) and handled development of the Nissan GT-R (R35). Covers the R35 body in general, not later facelifts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Nissan"
+  },
+  "design_note": "Nissan Design America also worked on the R35, limited to the early design phase. No source found names a designer for the 2020 NISMO's revised parts.",
+  "price": {
+    "new": {
+      "value": 210740,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "GT-R NISMO MSRP before destination, tax and fees."
+    },
+    "latest": {
+      "value": 208000,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "A 2018 NISMO (17,000 miles), same generation and engine but before the 2020 update to turbochargers, brakes and carbon bodywork. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2019/11/nissan-has-been-designing-cars-in-america-for-40-years-take-a-look-at-their-greatest-hits/",
+      "title": "Nissan Has Been Designing Cars In America For 40 Years",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-gt-r-press-kit",
+      "title": "2020 Nissan GT-R press kit",
+      "publisher": "Nissan USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2018-nissan-gt-r-3/",
+      "title": "17k-Mile 2018 Nissan GT-R NISMO, sold October 15, 2026",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

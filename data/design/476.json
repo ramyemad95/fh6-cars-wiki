@@ -1,0 +1,73 @@
+{
+  "id": 476,
+  "name": "Nissan GT-R NISMO",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "product chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan's profile: as Product Chief Designer he developed the GT-R Concept (2001) and GT-R Proto (2005) and handled development of the Nissan GT-R (R35). Covers the R35 body in general, not later facelifts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Nissan"
+  },
+  "design_note": "Nissan Design America also worked on the R35, limited to the early design phase. No source found names a designer for the 2024 NISMO changes.",
+  "price": {
+    "new": {
+      "value": 221090,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "GT-R NISMO MSRP before destination, tax and fees."
+    },
+    "latest": {
+      "value": 346000,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Gooding Pebble Beach 2024, lot 45, sold without reserve (chassis JN1AR5DF6RM220256); the page does not say whether buyer's premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2019/11/nissan-has-been-designing-cars-in-america-for-40-years-take-a-look-at-their-greatest-hits/",
+      "title": "Nissan Has Been Designing Cars In America For 40 Years",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/2024-nissan-gt-r-press-kit",
+      "title": "2024 Nissan GT-R press kit (pricing)",
+      "publisher": "Nissan USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://web.archive.org/web/2025/https://www.goodingco.com/lot/2024-nissan-gt-r-nismo",
+      "title": "2024 Nissan GT-R Nismo, Pebble Beach Auctions 2024, lot 45",
+      "publisher": "Gooding & Company",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,73 @@
+{
+  "id": 479,
+  "name": "Nissan 370Z Nismo",
+  "designers": [
+    {
+      "name": "Randy Rodriguez",
+      "role": "lead exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "ZCON guest biography: lead exterior designer at Nissan Design America, portfolio includes the original 2009 370Z. Covers the base body, not the NISMO parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Nissan; Nissan Design America worked on it"
+  },
+  "design_note": "Diane Allen of Nissan Design America is described as having managed the 350Z and 370Z coupes. No source found names a designer for the NISMO bodywork.",
+  "price": {
+    "new": {
+      "value": 45790,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "370Z NISMO coupe 6-speed manual, before destination (7-speed automatic: 47,190)."
+    },
+    "latest": {
+      "value": 32750,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2016 370Z NISMO Tech, 6-speed, 24,000 miles. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://zcon.org/conventions/2026/special-guests/",
+      "title": "ZCON 2026 Special Guests",
+      "publisher": "ZCON (Z Car Club Association convention)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.idsa.org/profile/diane-allen/",
+      "title": "Diane Allen",
+      "publisher": "Industrial Designers Society of America",
+      "type": "other"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-370z-coupe-press-kit",
+      "title": "2019 Nissan 370Z Coupe press kit (pricing)",
+      "publisher": "Nissan USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2016-nissan-370z-9/",
+      "title": "24k-Mile 2016 Nissan 370Z NISMO Tech 6-Speed, sold November 27, 2026",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

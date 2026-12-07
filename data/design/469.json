@@ -1,0 +1,76 @@
+{
+  "id": 469,
+  "name": "Mitsubishi Montero Evolution",
+  "designers": [
+    {
+      "name": "Taketoshi Abe",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "His own account: he and Ken Yamamoto were initially the two in charge of the second-generation Pajero's exterior. Covers the base 1991 Pajero, not the Evolution's added bodywork."
+    },
+    {
+      "name": "Ken Yamamoto",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Co-exterior designer of the second-generation Pajero per Taketoshi Abe's account. Base car only."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house; a US (Cypress) studio proposal competed but the Okazaki proposal was selected for the base Pajero"
+  },
+  "design_note": "The base second-generation Pajero came from an internal design competition under Chief Designer Oshima. No source found names a designer for the Evolution's own body.",
+  "price": {
+    "new": {
+      "value": 3740000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "List price including tax, 5-speed manual Evolution (Oct 1997 catalog); the 5-speed automatic was listed at 3,908,000 yen."
+    },
+    "latest": {
+      "value": 40250,
+      "currency": "USD",
+      "date": "2026-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1998 Pajero Evolution, automatic, 90,000 km. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://mit-cardesign-t.com/en/front/design-stories-en/de-pajero-2nd-en/",
+      "title": "Pajero 2nd (1991)",
+      "publisher": "Mitsubishi Car Design Trails (designers' own accounts)",
+      "type": "other"
+    },
+    {
+      "url": "https://221616.com/catalog/mitsubishi/pajero/199101_199909/4004226/",
+      "title": "パジェロ エボリューション V55W (1997年10月〜) 価格・スペック",
+      "publisher": "221616.com (Gulliver)",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1998-mitsubishi-pajero-evolution-23/",
+      "title": "1998 Mitsubishi Pajero Evolution, sold November 2, 2026",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

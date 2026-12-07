@@ -1,0 +1,73 @@
+{
+  "id": 480,
+  "name": "Nissan GT-R (R35)",
+  "designers": [
+    {
+      "name": "Hiroshi Hasegawa",
+      "role": "product chief designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan's profile: as Product Chief Designer he developed the GT-R Concept (2001) and GT-R Proto (2005) and handled development of the Nissan GT-R (R35). Covers the R35 body in general, not later facelifts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Nissan"
+  },
+  "design_note": "Nissan Design America also worked on the R35, limited to the early design phase. For the 2017 update Nissan quotes executive design director Mamoru Aoki on the new grille and interior, without naming him as its designer.",
+  "price": {
+    "new": {
+      "value": 109990,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "GT-R Premium suggested list price before destination."
+    },
+    "latest": {
+      "value": 165000,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2017 GT-R Premium with only 683 miles (very low mileage). BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.nissannews.com/en/releases/gt-r-executive-profile-hiroshi-hasegawa",
+      "title": "GT-R Executive Profile: Hiroshi Hasegawa",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2019/11/nissan-has-been-designing-cars-in-america-for-40-years-take-a-look-at-their-greatest-hits/",
+      "title": "Nissan Has Been Designing Cars In America For 40 Years",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-gt-r-press-kit",
+      "title": "2017 Nissan GT-R press kit (pricing)",
+      "publisher": "Nissan USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2017-nissan-gt-r-17/",
+      "title": "683-Mile 2017 Nissan GT-R Premium, sold December 2, 2026",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

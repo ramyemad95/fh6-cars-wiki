@@ -1,0 +1,83 @@
+{
+  "id": 471,
+  "name": "Mitsubishi Eclipse GSX",
+  "designers": [
+    {
+      "name": "Dragan Vukadinovic",
+      "role": "designer (1995-99 Eclipse)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Kitsap Sun (1994) names him on the winning Mitsubishi Motors America design team; Business Journal (2005) calls the 1995-1999 Eclipse one of his designs."
+    },
+    {
+      "name": "Amy Hiroshige",
+      "role": "design team member",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Named with Vukadinovic as the winning MMA design team (the article also misspells her name once as Horoshige)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house by the Mitsubishi Motors America design studio in Southern California"
+  },
+  "design_note": "The 1995 Eclipse came out of a design competition between the Mitsubishi Motors America studio in Southern California and a team in Japan; the American entry won.",
+  "price": {
+    "new": {
+      "value": 23349,
+      "currency": "USD",
+      "year": 1995,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "MSRP listed for the AWD GSX Turbo hatchback; the database does not say when in the model year it applied or whether destination is included."
+    },
+    "latest": {
+      "value": 33500,
+      "currency": "USD",
+      "date": "2026-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Facelifted 1998 GSX (same generation and engine), 5-speed, 44,000 miles; a 1995 GSX offered in August 2026 did not sell. BaT's published sold price; the page figure is not stated to include a buyer's fee."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20210526082533/https://products.kitsapsun.com/archive/1994/07-01/297309_mitsubishi_eclipse__aerodynamic.html",
+      "title": "Mitsubishi Eclipse: Aerodynamic and joy to drive",
+      "publisher": "Kitsap Sun",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/20210526082539/http://archive.businessjournaldaily.com/dragan-vukadinovic-lecture-mount-union-college-2005-3-15",
+      "title": "Dragan Vukadinovic to Lecture at Mount Union College",
+      "publisher": "Business Journal Daily",
+      "type": "press"
+    },
+    {
+      "url": "https://www.iseecars.com/car/1995-mitsubishi-eclipse-price",
+      "title": "1995 Mitsubishi Eclipse price",
+      "publisher": "iSeeCars",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1998-mitsubishi-eclipse-20/",
+      "title": "44k-Mile 1998 Mitsubishi Eclipse GSX 5-Speed, sold July 29, 2026",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

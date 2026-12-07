@@ -1,0 +1,82 @@
+{
+  "id": 477,
+  "name": "Nissan Z NISMO",
+  "designers": [
+    {
+      "name": "Naoyuki Ohkoshi",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan names him exterior designer of the all-new (RZ34) Z; covers the base body, not the NISMO parts."
+    },
+    {
+      "name": "Takuya Yamashita",
+      "role": "interior designer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Nissan names him interior designer of the all-new Z."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Nissan"
+  },
+  "design_note": "A global competition drew about 100 sketches and the Japan team's entry won. Nissan also says Satoru Tai and Alfonso Albaisa designed the earlier Z Proto show car.",
+  "price": {
+    "new": {
+      "value": 64990,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Z NISMO starting MSRP before destination."
+    },
+    "latest": {
+      "value": 67260,
+      "currency": "USD",
+      "date": "2026-07",
+      "kind": "current list price",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "2027 model-year Z NISMO MSRP; that year is facelifted and adds a manual gearbox, unlike the 2024 game car. No completed auction sale of a Z NISMO found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/STORIES/RELEASES/the-essence-of-z-ness-4/",
+      "title": "Meet the all-new Nissan Z exterior designer Naoyuki Ohkoshi and interior designer Takuya Yamashita",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://canada.nissannews.com/en-CA/releases/the-design-story-behind-the-nissan-z-proto",
+      "title": "The design story behind the Nissan Z Proto",
+      "publisher": "Nissan Canada",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/new-2024-nissan-z-nismo-delivers-thrilling-performance-from-64990",
+      "title": "New 2024 Nissan Z NISMO delivers thrilling performance from $64,990",
+      "publisher": "Nissan USA",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/07/2027-nissan-z-pricing/",
+      "title": "Every Facelifted 2027 Nissan Z Costs More, But The Nismo's New Manual Is Free",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

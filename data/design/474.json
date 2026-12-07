@@ -1,0 +1,62 @@
+{
+  "id": 474,
+  "name": "Mitsubishi #269 Attacking the Clock Racing Minicab Time Attack",
+  "designers": [
+    {
+      "name": "Shawn Bassett",
+      "role": "builder",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Top Gear Philippines: built by Shawn Bassett, owner of Attacking The Clock Racing, Florida."
+    },
+    {
+      "name": "Kiyoshi Honda",
+      "role": "base car designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "His own account of designing the fourth-generation (1984) Minicab. Base vehicle only, not the time-attack build."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "build by Attacking The Clock Racing (a modifying shop, not a design house)"
+  },
+  "design_note": "A time-attack build on a fourth-generation Minicab. Its designer says the base body's stepped-down front side windows were inspired by the Ford Cargo truck.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off build; never sold as a new car."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this build found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.topgear.com.ph/features/feature-articles/mitsubishi-minicab-modification-tguk-a2620-20250517",
+      "title": "Mitsubishi Minicab modification",
+      "publisher": "Top Gear Philippines",
+      "type": "press"
+    },
+    {
+      "url": "https://mit-cardesign-t.com/en/front/design-stories-en/ds-minicab-4th-en/",
+      "title": "Minicab 4th (1984)",
+      "publisher": "Mitsubishi Car Design Trails (designers' own accounts)",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
