@@ -1,0 +1,83 @@
+{
+  "id": 361,
+  "name": "Lamborghini Veneno",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "designer (per lambocars.com)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "lambocars.com: 'Filippo Perini, working within Centro Stile Lamborghini, penned the design'; also in the Wikipedia infobox. Source is a fan site."
+    },
+    {
+      "name": "Michele Tinazzo",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Named only in the Wikipedia infobox Designer field; body text gives no role."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Lamborghini (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "lambocars.com says Perini worked within Centro Stile Lamborghini."
+  },
+  "design_note": "Wikipedia says the design departs from earlier Lamborghinis and is inspired by sports prototypes and racing cars, with Aventador Y-shaped elements kept. Perini is credited by a fan-site article and the Wikipedia infobox; no manufacturer or press page opened names a designer.",
+  "price": {
+    "new": {
+      "value": 3000000,
+      "currency": "EUR",
+      "year": 2013,
+      "market": "Europe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "evo: 'three million euros plus local taxes' for the Veneno coupe at its 2013 Geneva reveal; Wikipedia instead quotes US$4,000,000 at introduction."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a Veneno coupe (the game car; 3 built) found. The only sales found are of the different Veneno Roadster: evo reports a roadster at Bonhams for GBP 6.8m (Sept 2019, buyer's premium not stated), so left null."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Veneno",
+      "title": "Lamborghini Veneno",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://lambocars.com/lamborghini-veneno-rarest-v12-hypercar/",
+      "title": "Lamborghini Veneno: rarest V12 hypercar",
+      "publisher": "lambocars.com",
+      "type": "other"
+    },
+    {
+      "url": "https://www.evo.co.uk/lamborghini/murcielago/13063/lamborghini-veneno-show-pictures-and-video",
+      "title": "Lamborghini Veneno show pictures and video",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.evo.co.uk/lamborghini/201800/bonhams-bonmont-sale-auction-highlights-lamborghini-veneno-sells-for-ps68m",
+      "title": "Bonhams Bonmont sale: Lamborghini Veneno sells for GBP 6.8m",
+      "publisher": "evo",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,74 @@
+{
+  "id": 363,
+  "name": "Lamborghini Gallardo LP570-4 Spyder Performante",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer of original Gallardo shape (Italdesign)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini: 'The shape of the Gallardo started from a one-off design created by Giorgetto Giugiaro for Italdesign, the Calà project.' Credit is for the original Gallardo shape, which this variant keeps."
+    },
+    {
+      "name": "Luc Donckerwolke",
+      "role": "head of Centro Stile, final shape",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Lamborghini: the Calà design 'was then delivered to Lamborghini's Centro Stile under Luc Donckerwolke' to 'develop the project and define the final shape'. Original 2003 Gallardo."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign (original Calà design); finished at Centro Stile Lamborghini",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Per Lamborghini's history page."
+  },
+  "design_note": "Lamborghini says the Gallardo grew out of Giugiaro's Calà one-off for Italdesign, finalised by its in-house Centro Stile under Donckerwolke. The same page says later versions such as the Superleggera and LP 560-4 reflect Filippo Perini's styling (he had taken over as head of the Centro Stile); it does not name Perini for the Spyder Performante itself.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "evo quotes 'from GBP 186,000' and Exotic Car Trader 'around $253,000'; 'from' and 'around' are not list prices under the rules, so left null."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide opened; Exotic Car Trader's 'around $215,000 to $250,000' is a range, not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.lamborghini.com/en-en/history/gallardo",
+      "title": "Gallardo",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.evo.co.uk/carreviews/evocarreviews/260953/lamborghini_gallardo_lp5704_spyder_performante_review.html",
+      "title": "Lamborghini Gallardo LP570-4 Spyder Performante review",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.exoticcartrader.com/blog/lamborghini-gallardo-lp570-4-performante-spyder-review",
+      "title": "Lamborghini Gallardo LP570-4 Performante Spyder review",
+      "publisher": "Exotic Car Trader",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

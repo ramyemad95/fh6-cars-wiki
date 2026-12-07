@@ -1,0 +1,68 @@
+{
+  "id": 362,
+  "name": "Lamborghini Aventador LP700-4",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "lead designer (head of Lamborghini design)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motor1 Italia calls Perini 'il responsabile del design' and 'direttore dello stile' of Lamborghini; Wikipedia: 'designed by Filippo Perini'. Team members named by Motor1: Alessandro Serra, Alessandro Salvagnin."
+    }
+  ],
+  "design_house": {
+    "value": "Centro Stile Lamborghini (in-house)",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Perini heads the Lamborghini style centre per Motor1 Italia."
+  },
+  "design_note": "Motor1 Italia describes Perini leading a small in-house team, with the finished design presented to Walter De' Silva. Later Aventador S exterior update was by Mitja Borkert (Wikipedia), not this car.",
+  "price": {
+    "new": {
+      "value": 255000,
+      "currency": "EUR",
+      "year": 2011,
+      "market": "Europe",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "GTspirit's reproduction of the launch release: suggested retail price, taxes excluded. Same page: GBP 201,900 (UK, taxes excluded), USD 379,700 (US, gas guzzler tax included)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Auction/price-guide pages (Bring a Trailer, Hagerty) were blocked or unopened; no figure read on a page, so null."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Aventador",
+      "title": "Lamborghini Aventador",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://it.motor1.com/news/192186/come-si-disegna-una-lamborghini-aventador/",
+      "title": "\"Come\" si disegna una Lamborghini Aventador",
+      "publisher": "Motor1 Italia",
+      "type": "press"
+    },
+    {
+      "url": "https://gtspirit.com/2011/02/28/official-lamborghini-aventador-lp700-4-2/",
+      "title": "Official: Lamborghini Aventador LP700-4",
+      "publisher": "GTspirit",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

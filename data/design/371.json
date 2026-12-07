@@ -1,0 +1,69 @@
+{
+  "id": 371,
+  "name": "Lancia Delta HF Integrale Evo",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer of the Delta (at Italdesign)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: first Delta 'designed by Giorgetto Giugiaro' and infobox 'Giorgetto Giugiaro at Italdesign'; The Truth About Cars: Lancia 'turned... to Italdesign to pen the shape of the Delta, tasking legend Giorgetto Giugiaro'. Credit is for the original 1979 Delta shape; the Integrale Evoluzione is a widened, vented development of it."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Both sources name Italdesign."
+  },
+  "design_note": "The Integrale's body is the Giugiaro-designed 1979 Delta with wider arches and more vents; no source opened names a separate designer for the Integrale or Evoluzione changes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price for the Evoluzione read on an opened page."
+    },
+    "latest": {
+      "value": 117600,
+      "currency": "USD",
+      "date": "2023-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monterey 2023, lot 111: 1992 Evoluzione 'Martini 6' (one of 310 special editions, mechanically identical to the first-generation Evoluzione), '$117,600 USD | Sold'. Page does not say if buyer's premium is included; month is the Monterey sale month, not read on the page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_Delta",
+      "title": "Lancia Delta",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.thetruthaboutcars.com/2019/10/rare-rides-a-lancia-delta-hf-integrale-from-1990-part-i/?print=1",
+      "title": "Rare Rides: A Lancia Delta HF Integrale From 1990 (Part I)",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo23/lots/r0036-1992-lancia-delta-hf-integrale-evoluzione-martini-6",
+      "title": "1992 Lancia Delta HF Integrale Evoluzione 'Martini 6'",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

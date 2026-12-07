@@ -1,0 +1,63 @@
+{
+  "id": 368,
+  "name": "Lamborghini Countach LP5000 QV",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "stylist at Bertone (Countach designer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'styled by Marcello Gandini of the Bertone design studio'; RM Sotheby's lot text: 'Marcello Gandini's wonderful work'. Credit is for the original Countach body (LP400); the 5000 QV is the fourth evolution of it."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: Gandini 'and his team at Bertone'; RM lot titled 'by Bertone'."
+  },
+  "design_note": "Lamborghini commissioned Gandini and his Bertone team to develop the body of the LP112 prototype that became the Countach (Wikipedia). The QV keeps that shape with later modifications; no source opened credits a different designer for the QV changes.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price read on an opened page."
+    },
+    "latest": {
+      "value": 623750,
+      "currency": "GBP",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's London 2025, lot 138: 'GBP 623,750 | Sold', 1988 5000 Quattrovalvole (a right-hand-drive 88.5 car per search listing, not read on page); the page does not say if the figure includes buyer's premium and gives no day."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach",
+      "title": "Lamborghini Countach",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf25/lots/r0024-1988-lamborghini-countach-5000-quattrovalvole-by-bertone/",
+      "title": "1988 Lamborghini Countach 5000 Quattrovalvole by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

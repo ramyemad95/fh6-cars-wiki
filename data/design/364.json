@@ -1,0 +1,67 @@
+{
+  "id": 364,
+  "name": "Lamborghini Sesto Elemento",
+  "designers": [
+    {
+      "name": "Filippo Perini",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox Designer field only; body text names no designer. Motor1 Italia quotes Perini on the car's buyers but the summary opened does not credit him in so many words."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Wikipedia gives the Designer as Filippo Perini; no manufacturer or press page opened states the design credit in words. Shown as a concept at Paris 2010, then built in a run of 20 for track use only.",
+  "price": {
+    "new": {
+      "value": 2200000,
+      "currency": "USD",
+      "year": 2012,
+      "market": "US/international",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        0,
+        2
+      ],
+      "note": "GTspirit (Aug 2012): 'The confirmed staggering price tag is $2.2 million', taxes not stated. Wikipedia says US$2.92 million announced in mid-2011; Motor1 Italia says 'quasi 2 milioni di euro' (almost, so not used). Track-only car, 20 built."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale found; only dealer listings and asking prices, which are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Sesto_Elemento",
+      "title": "Lamborghini Sesto Elemento",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://gtspirit.com/2012/08/18/lamborghini-sesto-elemento-gets-2-2-million-price-tag/",
+      "title": "Lamborghini Sesto Elemento Gets $2.2 million Price Tag",
+      "publisher": "GTspirit",
+      "type": "press"
+    },
+    {
+      "url": "https://it.motor1.com/news/201626/lamborghini-sesto-elemento-la-concept-e-di-serie/",
+      "title": "Lamborghini Sesto Elemento: la concept e' di serie",
+      "publisher": "Motor1 Italia",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,91 @@
+{
+  "id": 366,
+  "name": "Lamborghini Diablo GTR",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "designer of the original Diablo (contracted)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'The design of the car was contracted to Marcello Gandini'; Top Speed says the same; The Truth About Cars credits him with a Diablo prototype. Credit is for the original 1990 Diablo shape that the Diablo GTR race car derives from."
+    },
+    {
+      "name": "Tom Gale",
+      "role": "finalised the production design (Chrysler)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Truth About Cars: 'The Diablo design was ultimately finalized by Tom Gale at Chrysler'. Wikipedia says Chrysler's Detroit design team did a third redesign smoothing Gandini's edges (no name); Top Speed says the Chrysler team was led by Tom Gale."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Design was contracted to Gandini (freelance); Chrysler's Detroit team revised it. No design house named."
+  },
+  "design_note": "Gandini's original Diablo was smoothed by Chrysler's design team after Chrysler bought Lamborghini in 1987 (Wikipedia). Lamborghini credits its own Centro Stile under Luc Donckerwolke with the 1998 road-car restyling (VT 6.0); no source opened credits a designer for the GTR race car's own bodywork.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No new price for the GTR (track-only, 30 built) found on an opened page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "RM Sotheby's lot of a 2000 Diablo GTR (chassis 12492; estimate $580,000-$780,000) is marked Not Sold; unsold lots are not prices."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Diablo",
+      "title": "Lamborghini Diablo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://TheTruthAboutCars.com/cars/features/in-memoriam-marcello-gandini-an-automotive-design-master-44505694",
+      "title": "In Memoriam: Marcello Gandini, an Automotive Design Master",
+      "publisher": "The Truth About Cars",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/lamborghini/1990-2001-lamborghini-diablo-ar1186.html",
+      "title": "1990-2001 Lamborghini Diablo",
+      "publisher": "Top Speed",
+      "type": "press"
+    },
+    {
+      "url": "https://www.lamborghini.com/en-en/history/diablo",
+      "title": "Diablo",
+      "publisher": "Lamborghini",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo17/lots/r181-2000-lamborghini-diablo-gtr/",
+      "title": "2000 Lamborghini Diablo GTR",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf25/lots/r0031-1997-lamborghini-diablo-sv/",
+      "title": "1997 Lamborghini Diablo SV",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 369,
+  "name": "Lamborghini Espada 400 GT",
+  "designers": [
+    {
+      "name": "Marcello Gandini",
+      "role": "designer of the body at Bertone",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'designed by Marcello Gandini at Bertone'; RM Sotheby's: 'The body, a four-seater coupe, was designed by Bertone's Marcello Gandini'. Credit covers the Espada body that Series III (the 1973 game car) keeps."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1,
+      2
+    ],
+    "note": "Bonhams lot title: 'Design by Bertone'."
+  },
+  "design_note": "The Espada's body drew on Gandini's 1967 Bertone show cars, the Lamborghini Marzal and Bertone Pirana (Wikipedia). Series III (1972-1978) changed interior and some exterior details; no source opened credits a different designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price read on an opened page."
+    },
+    "latest": {
+      "value": 91840,
+      "currency": "USD",
+      "date": "2025-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, The Quail Auction, 15 Aug 2025: 1973 Espada Series III, chassis 8984, 'Sold for US$91,840 inc. premium', no reserve, fewer than 10,000 miles believed from new. A Bonhams Paris sale (6 Feb 2025) of a 1973 Series 3 made EUR 138,000 incl. premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Espada",
+      "title": "Lamborghini Espada",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az15/lots/r217-1973-lamborghini-espada-series-iii-by-bertone",
+      "title": "1973 Lamborghini Espada Series III by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/30559/lot/115/1973-lamborghini-espada-series-iii-coupe-chassis-no-8984-engine-no-40940/",
+      "title": "1973 Lamborghini Espada Series III Coupe, chassis 8984",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

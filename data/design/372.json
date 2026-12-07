@@ -1,0 +1,83 @@
+{
+  "id": 372,
+  "name": "Lancia Delta S4",
+  "designers": [
+    {
+      "name": "Renato Sconfienza",
+      "role": "designer of the basic body shape (per Radical Mag)",
+      "confidence": "verified",
+      "sources": [
+        1,
+        0
+      ],
+      "note": "Radical Mag: the body's 'basic shape of which had been designed by Renato Sconfienza'; also listed in the Wikipedia infobox (designers field, no role given there)."
+    },
+    {
+      "name": "Bruno Giardino",
+      "role": "architect who finished the shape in the wind tunnel",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Radical Mag: the work was 'finished in the wind tunnel and by architect Bruno Giardino'; Wikipedia infobox also lists him without a role."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Wikipedia's infobox lists Pier Paolo Messori (technical director), Sergio Limone, Renato Sconfienza and Bruno Giardino. Stellantis Heritage does not name a body designer for the Stradale; it says Limone had conceived composite bodywork and that the body architecture followed the Lancia Rally. Wikipedia says the Stradale was built by coachbuilder Savio (construction, not design).",
+  "price": {
+    "new": {
+      "value": 110782000,
+      "currency": "ITL",
+      "year": 1985,
+      "market": "Italy",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Stellantis Heritage: 'sale price' of the Stradale 110,782,000 lire, more than a Ferrari 328 GTB (about 94 million lire). The page gives no year; 1985 is the road-car launch year per the specs record, not stated by this source. Radical Mag says 110,700,000 lire; Wikipedia 'about 100 million' (not used)."
+    },
+    "latest": {
+      "value": 1040000,
+      "currency": "EUR",
+      "date": "2019",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Essen 2019, lot 257: 1985 Stradale '1,040,000 EUR | Sold'; page does not say if buyer's premium is included or give the day. Most recent sale found, not guaranteed to be the latest that exists."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lancia_Delta_S4",
+      "title": "Lancia Delta S4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://radical-mag.com/en/2022/10/02/lancia-delta-s4-2/",
+      "title": "Lancia Delta S4",
+      "publisher": "Radical Mag",
+      "type": "press"
+    },
+    {
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-delta-s4-e-s4-stradale",
+      "title": "Lancia Delta S4 e S4 Stradale",
+      "publisher": "Stellantis Heritage (Heritage Hub)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/es19/lots/r0124-1985-lancia-delta-s4-stradale/",
+      "title": "1985 Lancia Delta S4 Stradale",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

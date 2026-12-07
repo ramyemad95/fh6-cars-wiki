@@ -41,7 +41,43 @@
       "title": "Lamborghini Miura",
       "publisher": "Wikipedia",
       "type": "wikipedia"
+    },
+    {
+      "url": "https://sportscardigest.com/?p=539986",
+      "title": "Lamborghini Miura - World's First Supercar",
+      "publisher": "Sports Car Digest",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0001-1967-lamborghini-miura-p400-by-bertone/",
+      "title": "1967 Lamborghini Miura P400 by Bertone",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
     }
   ],
-  "researched_on": "2026-12-07"
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 7700000,
+      "currency": "ITL",
+      "year": 1966,
+      "market": "Italy",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "Sports Car Digest lists 'Price: 7,700,000 lire' for the P400 (1966-1969); secondary source, no period price list opened. Wikipedia's US$20,000 is a dollar figure and not used."
+    },
+    "latest": {
+      "value": 3030000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's, The Monterey Auction 2026, lot 337: 1967 P400, chassis 01024, 'just the third production example built, and the eighth Miura overall', '$3,030,000 USD | Sold'. Page does not say whether buyer's premium is included and gives no day."
+    }
+  }
 }
