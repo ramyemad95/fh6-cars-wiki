@@ -1,0 +1,76 @@
+{
+  "id": 533,
+  "name": "Plymouth Fury",
+  "designers": [
+    {
+      "name": "Virgil Exner",
+      "role": "'Forward Look' styling",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "RM Sotheby's: 'Virgil Exner Forward Look styling' for the 1958 Fury; Mac's Motor City Garage says the 1958 Plymouth exemplified Exner's Forward Look design theme. A corporate design theme under Exner, not a sole-stylist credit."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Chrysler's Forward Look began with the 1955 models and took off in 1957; Plymouth's 1958 cars were a minor facelift of the 1957 shape, adding quad headlamps.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Old Cars Weekly gives a US$3,032 base MSRP for the 1958 Fury hardtop with the standard 290 hp 318; the game car has the optional 350 Golden Commando (listed at US$324), and option figures are not added."
+    },
+    "latest": {
+      "value": 42350,
+      "currency": "USD",
+      "date": "2014",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Fort Lauderdale 2014, lot 459: 1958 Fury with the 305 hp 350 Golden Commando and automatic. Later RM sales (US$50,600 in 2020; US$57,200 in 2021, a Christine tribute) did not state which dual-quad V8 was fitted."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/af20/lots/r0061-1958-plymouth-fury-coupe/",
+      "title": "1958 Plymouth Fury Coupe, lot 6094",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://macsmotorcitygarage.com/star-of-the-forward-look-1958-plymouth/",
+      "title": "Star of the Forward Look: 1958 Plymouth",
+      "publisher": "Mac's Motor City Garage",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fl14/lots/r0101-1958-plymouth-fury",
+      "title": "1958 Plymouth Fury, lot 459",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.oldcarsweekly.com/features/car-of-the-week-1958-plymouth-fury",
+      "title": "Car of the Week: 1958 Plymouth Fury",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af21/lots/b0007-1958-plymouth-fury-twodoor-hardtop",
+      "title": "1958 Plymouth Fury Two-Door Hardtop, lot 6125",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

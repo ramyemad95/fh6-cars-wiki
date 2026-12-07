@@ -1,0 +1,57 @@
+{
+  "id": 538,
+  "name": "Porsche Macan GTS",
+  "designers": [
+    {
+      "name": "Michael Mauer",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "First-generation Macan infobox; Mauer is Porsche's head of design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source found names an individual exterior designer for the first-generation Macan beyond the Wikipedia infobox; the credit covers the original body, not the 2022 GTS update.",
+  "price": {
+    "new": {
+      "value": 79900,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Porsche starting MSRP for the 434 hp petrol Macan GTS at its 2022 model-year introduction, excluding the US$1,350 delivery fee; the game car is 2025, when the price may differ."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent auction result or opened price-guide value found; petrol Macan production has ended, so there is no current list price used here."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_Macan",
+      "title": "Porsche Macan",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/dam/jcr:a0f28ba8-66cf-45c5-9b60-93d162ddeffb/59%20-%20The%20new%202022%20Porsche%20Macan.pdf",
+      "title": "The new 2022 Porsche Macan",
+      "publisher": "Porsche Cars North America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

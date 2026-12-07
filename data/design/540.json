@@ -1,0 +1,72 @@
+{
+  "id": 540,
+  "name": "Porsche 911 GT3 RS",
+  "designers": [
+    {
+      "name": "Peter Varga",
+      "role": "exterior designer (992 base body)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche's 992 launch interview presents him as exterior designer of the eighth-generation 911; it does not cover the GT3 RS aerodynamic parts."
+    },
+    {
+      "name": "Ben Baum",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "992 infobox (base body): Ben Baum 'under Michael Mauer'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "The sources found name no individual for the GT3 RS aerodynamic package; Porsche describes the car as designed for maximum performance, drawing on motorsport technology.",
+  "price": {
+    "new": {
+      "value": 229517,
+      "currency": "EUR",
+      "year": 2022,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Porsche launch price in Germany for the 992 GT3 RS, August 2022 ('starts at'), recommended retail price with country-specific equipment, including 19% VAT."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result for a standard 992 GT3 RS could be opened on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/products/porsche-911-new-eighth-generation-992-timeless-machine-design-interview-peter-varga-ivo-van-hulten-16507.html",
+      "title": "911 design interview: Peter Varga and Ivo van Hulten",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(992)",
+      "title": "Porsche 911 (992)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/2022/products/porsche-911-gt3-rs-world-premiere-29177.html",
+      "title": "Porsche presents the new 911 GT3 RS",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

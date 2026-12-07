@@ -1,0 +1,81 @@
+{
+  "id": 537,
+  "name": "Pontiac Firebird Trans Am",
+  "designers": [
+    {
+      "name": "Bill Porter",
+      "role": "studio chief (second-generation Firebird)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porter says in a 2000 interview that he threw himself into the 1970 1/2 second-generation Firebird and put his best designers on it; Wikipedia's infobox names him designer. The 1977 car is a later restyle of that body."
+    },
+    {
+      "name": "Bill Mitchell",
+      "role": "created the black-and-gold edition",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Motorious: the special edition was 'created by GM design boss Bill Mitchell' for Pontiac's 50th anniversary in 1976; the 1977 car carries that look on."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "SlashGear says John Schinella took over the Firebird studio from Porter in late 1971 and was aggressive in updating the car's looks; no opened source credits him specifically for the 1977 front end.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No 1977 list price for a confirmed engine, gearbox and roof version was opened; the game car's exact version is not established."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's engine, gearbox and roof version are not established. For reference, RM Sotheby's sold a repainted black 1977 car (W72 400, 4-speed) for US$16,775 at Auburn Fall 2016."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20130530002033/http://www.deansgarage.com/2012/an-interview-in-2000-with-bill-porter-about-pontiac-design-in-the-60s/",
+      "title": "An interview in 2000 with Bill Porter about Pontiac design in the '60s",
+      "publisher": "Dean's Garage (archived)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)",
+      "title": "Pontiac Firebird (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motorious.com/articles/handpicked/pontiacs-trans-am-y82/",
+      "title": "The Real Story Behind Pontiac's Black-And-Gold Trans Am",
+      "publisher": "Motorious",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/1914630/what-bird-pontiac-firebird-logo-history/",
+      "title": "What Kind Of Bird Is Pontiac's Famous Firebird Logo Supposed To Be?",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af16/lots/r0970-1977-pontiac-firebird/",
+      "title": "1977 Pontiac Firebird, lot 1018",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 531,
+  "name": "Plymouth Cuda 426 HEMI",
+  "designers": [
+    {
+      "name": "John Herlitz",
+      "role": "principal designer (1970 E-body)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ate Up With Motor calls him 'principal designer of the third-generation car'; Old Cars Weekly calls the 1970 Plymouth Barracuda design his most significant contribution. The 1971 'Cuda is the same body with model-year changes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Ate Up With Motor says Herlitz applied the long-hood, short-deck theme to the E-body Barracuda, dropping the fastback roof that had marked earlier Barracudas.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for a Hemi-equipped 1971 'Cuda was found on an opened page; the Hemi was an option and option figures are not added to a base price."
+    },
+    "latest": {
+      "value": 417500,
+      "currency": "USD",
+      "date": "2023-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams Scottsdale: 1971 Hemi 'Cuda hardtop, factory 4-speed, restored, ex-Denmark export car with period racing history; includes premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ateupwithmotor.com/model-histories/plymouth-barracuda-history-part-two/",
+      "title": "Fish Story: The Plymouth Barracuda (Part Two)",
+      "publisher": "Ate Up With Motor",
+      "type": "press"
+    },
+    {
+      "url": "https://www.oldcarsweekly.com/news/john-herlitz-barracuda-designer",
+      "title": "Plymouth Barracuda Designer Dies",
+      "publisher": "Old Cars Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/28009/lot/148/1971-plymouth-hemi-cuda-hard-top-chassis-no-bs23r1b388308/",
+      "title": "1971 Plymouth Hemi 'Cuda Hard Top, lot 148",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,88 @@
+{
+  "id": 530,
+  "name": "Peugeot 205 Turbo 16",
+  "designers": [
+    {
+      "name": "Gérard Welter",
+      "role": "creator (205 and T16)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Stellantis calls him the 'Creator of the PEUGEOT 205 and its sporty versions, the legendary Peugeot 205 T16 and Peugeot 205 GTi'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "L'Automobile Sportive credits the 205 Turbo 16 to an engineering team led by André de Cortanze (chassis) and Jean-Pierre Boudy (engine); they are engineers, not listed here as stylists.",
+  "price": {
+    "new": {
+      "value": 290000,
+      "currency": "FRF",
+      "year": 1984,
+      "market": "France",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Road-going 200-series homologation car. Motor1 France quotes 290,000 francs (dating first sales to 1985); L'Automobile Sportive gives 290,000 FF as the 1984 new price."
+    },
+    "latest": {
+      "value": 368000,
+      "currency": "USD",
+      "date": "2025-08",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        4,
+        5
+      ],
+      "note": "Bonhams, The Quail, Carmel: 1984 road car, which had received nearly US$200,000 of recent work; figure as reported by Motor1 France and Ultimatecarpage."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.media.stellantis.com/em-en/peugeot/press/death-of-mr-gerard-welter",
+      "title": "Death of Mr.Gérard Welter",
+      "publisher": "Peugeot (Stellantis Media)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.automobile-sportive.com/guide/peugeot/205t16.php",
+      "title": "Guide Peugeot 205 Turbo 16 série 200",
+      "publisher": "L'Automobile Sportive",
+      "type": "other"
+    },
+    {
+      "url": "https://fr.motor1.com/news/723589/peugeot-205-turbo-prix-vente/",
+      "title": "Vous avez dit 300 000 € pour une Peugeot 205 ?",
+      "publisher": "Motor1 France",
+      "type": "press"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/peugeot-205-t16",
+      "title": "Guide: Peugeot 205 T16",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://fr.motor1.com/news/769426/peugeot-205-t16-1984-enchere-bonhams-monterey/",
+      "title": "Cette Peugeot 205 T16 de 1984 a été vendue près de 320'000 euros",
+      "publisher": "Motor1 France",
+      "type": "press"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/spec/1953/Peugeot-205-T16.html",
+      "title": "Peugeot 205 T16",
+      "publisher": "Ultimatecarpage",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

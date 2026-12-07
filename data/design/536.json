@@ -1,0 +1,83 @@
+{
+  "id": 536,
+  "name": "Pontiac Firebird Trans Am GTA",
+  "designers": [
+    {
+      "name": "Roger Hughet",
+      "role": "major contributor (1982 Firebird)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "The Henry Ford: Hughet 'made major contributions to the 1982 Pontiac Firebird'; third-generation body."
+    },
+    {
+      "name": "Jerry Palmer",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Third-generation Firebird infobox."
+    },
+    {
+      "name": "Bill Porter",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Third-generation Firebird infobox."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source found credits a designer for the 1987 GTA package itself; the credits cover the third-generation (1982) body, whose shape Wikipedia says was formed using wind tunnels. HowStuffWorks credits the 1982 look to stylists under John Schinella, without naming him as the designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No reliable full list price found. Only option-package figures and an unsourced enthusiast-site MSRP surfaced; neither is used."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No recent sale with a confirmed 5.7 L engine could be opened. RM Sotheby's sold a 16,000-mile 1987 GTA (V8, automatic; engine size not stated) for US$9,075 at Fall Carlisle 2013."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://auto.howstuffworks.com/1982-1991-pontiac-firebird.htm",
+      "title": "The 1982-1992 Pontiac Firebird",
+      "publisher": "HowStuffWorks",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thehenryford.org/collections/explore/artifact/79458",
+      "title": "Rendering of Proposed 1982 Pontiac Firebird Design by Roger Hughet",
+      "publisher": "The Henry Ford",
+      "type": "archive"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(third_generation)",
+      "title": "Pontiac Firebird (third generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/fc13/lots/r240-1987-pontiac-firebird-gta",
+      "title": "1987 Pontiac Firebird GTA, lot 127",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

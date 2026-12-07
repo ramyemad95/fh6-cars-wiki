@@ -1,0 +1,91 @@
+{
+  "id": 532,
+  "name": "Plymouth Barracuda Formula S",
+  "designers": [
+    {
+      "name": "Milt Antonick",
+      "role": "principal designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ate Up With Motor: 'principal designer of the first- and second-generation Barracuda'; also in Wikipedia's second-generation infobox."
+    },
+    {
+      "name": "John Herlitz",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Second generation. Wikipedia's Herlitz article says his Barracuda SX show car greatly influenced the 1967 car."
+    },
+    {
+      "name": "John Samsen",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Second generation."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "The second-generation Barracuda (1967-1969) got its own sheet metal while still sharing many components with the Valiant, and came as fastback, notchback hardtop and convertible.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's body style is not established and bodies were priced differently. Over-Drive lists the 383 Formula S package as $251 added to the body-style price (not a car price)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game car's body style is not established. One 383 Formula S fastback (automatic, restored) sold for US$45,100 at RM Sotheby's Auburn Fall 2015."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ateupwithmotor.com/model-histories/plymouth-barracuda-history-part-two/",
+      "title": "Fish Story: The Plymouth Barracuda (Part Two)",
+      "publisher": "Ate Up With Motor",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Barracuda",
+      "title": "Plymouth Barracuda",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_E._Herlitz",
+      "title": "John E. Herlitz",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://over-drive-magazine.com/2024/09/10/1968-plymouth-barracuda-fact-sheet/",
+      "title": "1968 Plymouth Barracuda fact sheet",
+      "publisher": "Over-Drive Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/af15/lots/r0080-1968-plymouth-barracuda/",
+      "title": "1968 Plymouth Barracuda, lot 3080",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

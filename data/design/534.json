@@ -1,0 +1,37 @@
+{
+  "id": 534,
+  "name": "Polaris RZR Pro XP Ultimate",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No individual designer or outside design studio for the RZR Pro XP is named in the sources found. Polaris's 2021 release quotes RZR vice president Steve Kemp saying RZR is designed, engineered and built for enthusiasts (not a design credit).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the 2021 two-seat Ultimate trim found on an opened page. Polaris's 2021 line-up release gives 'RZR Pro XP - starting at US$22,999', which is the range entry price, not the Ultimate."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or opened price-guide value for this model found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://www.polaris.com/en-us/news/product/2021-orv-release/",
+      "title": "Polaris Announces 2021 Off-Road Lineup",
+      "publisher": "Polaris (archived)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

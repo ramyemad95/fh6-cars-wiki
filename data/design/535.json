@@ -1,0 +1,37 @@
+{
+  "id": 535,
+  "name": "Polaris RZR Pro XP Factory Racing Limited Edition",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Polaris names no individual designer. Its release says the race car uses an FIA-homologated chassis customised by Jimco Racing and based on the RZR Pro XP platform; Troy Lee Designs designed the equipment and vehicle liveries.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Dakar race vehicle; no list price. 'Limited Edition' is the in-game name."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the race vehicle found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2021/https://www.polaris.com/en-us/off-road/rzr-racing/news/press-releases/polaris-rzr-factory-racing-unveils-rzr-pro-xp-for-dakar/",
+      "title": "Polaris RZR Factory Racing Unveils RZR Pro XP for Dakar",
+      "publisher": "Polaris (archived)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
