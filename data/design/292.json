@@ -1,0 +1,64 @@
+{
+  "id": 292,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "Toshiyuki Okumoto",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the infobox of Wikipedia's article on the eighth-generation Civic (the generation as a whole, not specifically the 3-door FN2 hatchback; no role word given)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no design house named."
+  },
+  "design_note": "No designer is named in the evo or PistonHeads pages opened; the only credit found is the Wikipedia infobox for the eighth-generation Civic.",
+  "price": {
+    "new": {
+      "value": 17627,
+      "currency": "GBP",
+      "year": 2007,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UK launch price of the FN2 Civic Type R: evo lists 'Price new' 17,627 pounds (2007); PistonHeads lists 18,619 pounds. Best-supported figure shown is evo's; difference not explained on either page."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "UK auction results for FN2s (e.g. Collecting Cars Apr 2022, H&H Jun 2022) appeared only in search summaries; the lot pages could not be opened, so no price is recorded."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(eighth_generation)",
+      "title": "Honda Civic (eighth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/honda/civic-type-r/15879/honda-civic-type-r-fn2-review-history-prices-and-specs",
+      "title": "Honda Civic Type R FN2 review, history, prices and specs",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/general/honda-civic-type-r-fn2--ph-used-review/40880",
+      "title": "Honda Civic Type R FN2: PH used review",
+      "publisher": "PistonHeads",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

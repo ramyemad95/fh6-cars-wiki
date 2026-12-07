@@ -1,0 +1,57 @@
+{
+  "id": 296,
+  "name": "Honda Civic Type R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no design house named."
+  },
+  "design_note": "Honda's October 2001 Japanese fact book gives the exterior concept of the hot hatch but names no designer; no designer found in the sources opened.",
+  "price": {
+    "new": {
+      "value": 2220000,
+      "currency": "JPY",
+      "year": 2004,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda release for the January 2004 minor change: Civic Type R 2.0 L 6MT 2,220,000 yen excluding consumption tax, on sale 23 Jan 2004 (Japan-spec K20A car made in Swindon)."
+    },
+    "latest": {
+      "value": 9200,
+      "currency": "GBP",
+      "date": "2025-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Mathewsons Classic Vehicles auction, 7 Feb 2025: 2005 Civic Type R (EP3), UK registration, estimate 8,000-9,000 pounds. Page does not say if buyer's premium is included or whether it is UK-spec (200 PS) rather than the Japan-spec of the game car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.honda.co.jp/factbook/auto/civic-r/200110/03.html",
+      "title": "CIVIC TYPE R 2001.10 fact book (design)",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://global.honda/jp/news/2004/4040122-civic.html",
+      "title": "シビック TYPE R 一部改良 (Jan 2004)",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.mathewsons.co.uk/auction/lot/892-2005-honda-civic-type-r/?lot=41885",
+      "title": "Lot 892, 2005 Honda Civic Type R",
+      "publisher": "Mathewsons",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

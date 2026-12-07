@@ -1,0 +1,76 @@
+{
+  "id": 299,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "Masakazu Udagawa",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox for the sixth-generation Civic lists 'Masakazu Udagawa; Yoshi Kigoyoshi (1993)' without role words; it is for the generation, not the EK9 specifically."
+    },
+    {
+      "name": "Yoshi Kigoyoshi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Same infobox entry as above."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no design house named."
+  },
+  "design_note": "Only credit found is the Wikipedia infobox for the sixth-generation Civic (the base of the EK9). If this entry is the Forza-only 'Forza Edition', the real base car is still the EK9.",
+  "price": {
+    "new": {
+      "value": 1998000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda release: Civic Type R 3-door in Tokyo, 1,998,000 yen excluding consumption tax (Nagoya 1,993,000 to Okinawa 2,055,000); race-base version 1,698,000 yen; on sale 22 Aug 1997."
+    },
+    "latest": {
+      "value": 22000,
+      "currency": "USD",
+      "date": "2026-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer sale, 18 Sep 2026: 1998 Japanese-market (right-hand-drive) EK9 Type R, 157k km, repainted with aftermarket parts; buyer's fee inclusion not stated."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Honda_Civic_(sixth_generation)",
+      "title": "Honda Civic (sixth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.honda/jp/news/1997/4970822.html",
+      "title": "シビック TYPE R 発売 (22 Aug 1997)",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1998-honda-civic-type-r-12/",
+      "title": "1998 Honda Civic Type R",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

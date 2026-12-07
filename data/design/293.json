@@ -1,0 +1,47 @@
+{
+  "id": 293,
+  "name": "Honda NSX-R GT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no design house named."
+  },
+  "design_note": "Honda's NSX-R release (May 2002) describes the aero parts of the NSX-R but names no designer, and Kuruma News (about the NSX-R GT) names none either. Five NSX-R GT cars were built for homologation (per Kuruma News: five offered, one sold).",
+  "price": {
+    "new": {
+      "value": 50000000,
+      "currency": "JPY",
+      "year": 2005,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Kuruma News states the NSX-R GT was priced at 50 million yen with only five offered and one sold. Honda's own 2005 price release not opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an NSX-R GT found on an auction page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.honda/en/newsroom/news/2002/4020523-nsx-eng.html",
+      "title": "Honda Announces the New NSX-R",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://kuruma-news.jp/post/847935",
+      "title": "ホンダ最強スポーツカー NSX-R GTとは",
+      "publisher": "Kuruma News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 295,
+  "name": "Honda #52 Evasive Motorsports S2000 WTAC",
+  "designers": [
+    {
+      "name": "Evasive Motorsports",
+      "role": "builder",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "ENEOS page credits Evasive Motorsports as the builder, using components from its R&D division and Japanese Honda tuning shops; Voltex gave aero assistance (Circuit Version 3 aero kit) and KW worked on the dampers. No individual designer named."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Modified build; no design house."
+  },
+  "design_note": "A time-attack S2000 built by Evasive Motorsports (shown May 2023 and driven at Pikes Peak by Dai Yoshihara). The page opened covers the 2023 build; the 2024 revision and World Time Attack Challenge entry are not covered by it. The base S2000's body designer is not credited by this source.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off modified time-attack car; no price published on the page opened (only the street S2000R was to get pricing later)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.eneos.us/?p=43566",
+      "title": "Evasive Motorsports Introduces Its Honda S2000R and Pikes Peak S2000RS",
+      "publisher": "ENEOS USA",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

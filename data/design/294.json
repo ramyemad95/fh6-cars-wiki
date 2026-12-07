@@ -1,0 +1,65 @@
+{
+  "id": 294,
+  "name": "Honda NSX-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no design house named."
+  },
+  "design_note": "Honda's release for the 2002 NSX-R lists its carbon bonnet with outlet duct, finned under-cover, rear diffuser and one-piece rear spoiler but names no designer; none of the auction articles opened credits one.",
+  "price": {
+    "new": {
+      "value": 11957000,
+      "currency": "JPY",
+      "year": 2002,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda release of 23 May 2002: NSX-R price in Tokyo, excluding consumption tax (other cities 11,961,000 to 12,018,000 yen); on sale 24 May 2002. The NSX-R was sold 2002 to 2005; the game car is dated 2005."
+    },
+    "latest": {
+      "value": 934375,
+      "currency": "EUR",
+      "date": "2025-05",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "note": "Broad Arrow Concorso d'Eleganza Villa d'Este auction, 25 May 2025: a 2003 NA2 NSX-R, about 15,800-16,000 km, described as a record for the model. None of the articles says whether buyer's premium is included; the Broad Arrow result page itself was not opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.honda/en/newsroom/news/2002/4020523-nsx-eng.html",
+      "title": "Honda Announces the New NSX-R",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/sportwagen/gebrauchtwagen/seltener-honda-nsx-r-in-der-auktion-der-kann-die-million-euro-knacken/",
+      "title": "Seltener Honda NSX-R fuer fast eine Million Euro verkauft",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/760826/honda-nsx-r-million-dollars/",
+      "title": "Sheesh: Someone Paid $1 Million for an NSX-R",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.octane-magazine.com/news/ferrari-166-spyder-leads-broad-arrows-e31-1-villa-deste-debut/",
+      "title": "Ferrari 166 Spyder leads Broad Arrow's Villa d'Este debut",
+      "publisher": "Octane",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

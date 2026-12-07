@@ -1,0 +1,39 @@
+{
+  "id": 290,
+  "name": "Honda Ridgeline Baja Trophy Truck",
+  "designers": [],
+  "design_house": {
+    "value": "Honda R&D Americas Los Angeles Design Studio",
+    "confidence": "verified",
+    "sources": [
+      0
+    ],
+    "note": "Honda's release: the truck 'features a body designed by Honda R&D Americas' Los Angeles Design Studio'. No individual named."
+  },
+  "design_note": "Race truck developed by Honda Performance Development with Proctor Racing Group; Honda credits the body design to its Los Angeles design studio. No individual designer or chassis designer is named on the page opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race truck built for Honda Performance Development; never offered for sale, no price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this truck found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://global.honda/en/newsroom/news/2015/4151104aeng.html",
+      "title": "Honda Ridgeline Baja Race Truck (Honda newsroom, Nov 2015)",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

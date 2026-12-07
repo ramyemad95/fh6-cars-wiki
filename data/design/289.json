@@ -1,0 +1,65 @@
+{
+  "id": 289,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "Masaru Hasegawa",
+      "role": "senior project designer (Type R concept)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto Express (4 Mar 2015) names him 'senior project designer' of the Civic Type R concept; alVolante (4 Mar 2014) calls him the author of the concept from which the production Type R derives and quotes him expecting the production car to be 80-90% like it. Neither source explicitly says he styled the production FK2, so the credit is for the concept."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named; Honda in-house."
+  },
+  "design_note": "The production Civic Type R grew out of the 2013 Geneva Type R concept; Auto Express names Yagi-san as project lead (not a designer).",
+  "price": {
+    "new": {
+      "value": 29995,
+      "currency": "GBP",
+      "year": 2015,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Base Civic Type R, on the road, announced March 2015; the GT was 2,300 pounds more (32,295 pounds). Auto Express words it 'priced from'; British Built Cars states 29,995 pounds on the road for the entry model."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an FK2 (2015-2017 UK/Japan car) found on an auction house or auction-platform page opened for this batch; the one FK2-era result seen (a charity sale of the first US-bound FK8) is a charity auction and a different car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.autoexpress.co.uk/honda/civic/85978/honda-civic-type-r-2015-goes-on-sale-details-and-specs",
+      "title": "Honda Civic Type R 2015 goes on sale: details and specs",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.alvolante.it/news/honda-civic-type-r-concept-333983",
+      "title": "La Honda Civic Type-R Concept spiegata dal designer",
+      "publisher": "alVolante",
+      "type": "press"
+    },
+    {
+      "url": "https://www.britishbuiltcars.co.uk/News/article/426/March 2015/Civic Type R prices to start at less than £30K",
+      "title": "Civic Type R prices to start at less than 30K",
+      "publisher": "British Built Cars",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

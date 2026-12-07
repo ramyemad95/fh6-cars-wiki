@@ -1,0 +1,76 @@
+{
+  "id": 291,
+  "name": "Honda Civic Type R",
+  "designers": [
+    {
+      "name": "山口潤一 (Yamaguchi Junichi)",
+      "role": "exterior design lead",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Honda's archived 'R Spirit' page for the 2007 Civic Type R (FD2) is headed 'エクステリアデザイン担当 山口潤一' and the index says 'エクステリアデザイン開発担当'. He describes aiming for a low, wide, aggressive look. Romanisation of the name is not given on the page."
+    },
+    {
+      "name": "矢島喜義",
+      "role": "interior design development lead",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the same page's index as 'インテリアデザイン開発担当 矢島喜義'; reading of the given name is not stated on the page."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Honda in-house; no outside design house named."
+  },
+  "design_note": "Honda's own R Spirit page credits the exterior of the Japan-only FD2 Type R to Yamaguchi, who says he wanted a low, wide and fierce design with new front fenders and hood. The page also names the chief developers (not designers).",
+  "price": {
+    "new": {
+      "value": 2835000,
+      "currency": "JPY",
+      "year": 2007,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Honda release of 29 March 2007: Civic Type R 2.0 L, 2,835,000 yen including consumption tax (2,700,000 yen before tax), on sale 30 March 2007."
+    },
+    "latest": {
+      "value": 15750,
+      "currency": "USD",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer sale, 11 Dec 2025: 2007 Japanese-market Civic Type R sedan, 102k km, imported to Canada. Page does not say whether the buyer's fee is included. Game car is the 2008 entry; same FD2 sedan."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.honda.co.jp/auto-archive/civic/type-r/2011/spirit/exterior/",
+      "title": "シビック TYPE R R Spirit・エクステリアデザイン担当 山口潤一",
+      "publisher": "Honda (archived model site, 2007-2011)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://global.honda/en/newsroom/news/2007/4070329-civic-eng.html",
+      "title": "Honda Adds New Type R to Civic Lineup",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2007-honda-civic-25/",
+      "title": "2007 Honda Civic Type R",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
