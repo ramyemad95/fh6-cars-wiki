@@ -1,0 +1,67 @@
+{
+  "id": 427,
+  "name": "McLaren 12C Coupé",
+  "designers": [
+    {
+      "name": "Frank Stephenson",
+      "role": "design director (late changes)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists him as designer, but the article says he took over late in development and made mainly small changes (headlights, front bumper, interior elements) to an already established design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "No source found names who drew the original shape of the MP4-12C.",
+  "price": {
+    "new": {
+      "value": 168500,
+      "currency": "GBP",
+      "year": 2010,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UK price announced November 2010 for 2011 cars; includes 20% VAT, excludes registration fee and road tax."
+    },
+    "latest": {
+      "value": 103040,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Dare to Dream online sale (2024), lot 350; 2012 coupé with 6,673 km."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "title": "McLaren 12C",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercar/mclaren-mp4-12c-news-mclaren-announce-prices-mp4-12c-2010",
+      "title": "McLaren announce prices for the MP4-12C",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mn24/lots/r0078-2012-mclaren-mp412c-coupe/",
+      "title": "2012 McLaren MP4-12C Coupe, Dare to Dream online",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

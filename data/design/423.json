@@ -1,0 +1,81 @@
+{
+  "id": 423,
+  "name": "McLaren 600LT Coupé",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "base 570S body design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the 570S body this variant is based on: Wikipedia's 570S infobox lists him as designer, and Cool Hunting (April 2015) says he oversaw the 570S design. No source found names a separate designer for the variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "The 600LT is a 'Longtail' derivative of the 570S. No source found names a designer for its own changes.",
+  "price": {
+    "new": {
+      "value": 185500,
+      "currency": "GBP",
+      "year": 2018,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "UK launch price for the 600LT Coupé including taxes, before options."
+    },
+    "latest": {
+      "value": 195500,
+      "currency": "EUR",
+      "date": "2024-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bonhams Zoute Sale, 6 October 2024; 2020 coupé with 13 km from new; includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "title": "McLaren 570S",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://coolhunting.com/design/interview-mclaren-automotive-chief-designer-robert-melville",
+      "title": "Interview: McLaren Automotive Chief Designer Robert Melville",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://carbuzz.com/news/mclaren-600lt-arrives-even-more-extreme-than-the-675",
+      "title": "McLaren 600LT arrives",
+      "publisher": "CarBuzz",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/252033/mclaren-600lt-goodwood-debut-price/",
+      "title": "Goodwood-bound McLaren Orange 600LT",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/29935/lot/137/2020-mclaren-600lt-coupe-chassis-no-sbm13rab7kw007602/",
+      "title": "2020 McLaren 600LT Coupé, The Zoute Sale",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

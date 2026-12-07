@@ -1,0 +1,82 @@
+{
+  "id": 422,
+  "name": "McLaren Speedtail",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "McLaren's own release and Top Gear quote him as design director / design chief about the Speedtail."
+    },
+    {
+      "name": "Alex Alexiev",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed alongside Melville in the infobox with no role word."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "McLaren's design director Rob Melville described the shape to Top Gear as a comet, with the mass at the front followed by a long tail.",
+  "price": {
+    "new": {
+      "value": 1750000,
+      "currency": "GBP",
+      "year": 2018,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "McLaren's price of 1.75 million pounds plus taxes; all 106 cars were already reserved."
+    },
+    "latest": {
+      "value": 2260000,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2026, lot 369, car 072/106 with 231 miles at cataloguing; sold price as published on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+      "title": "McLaren Speedtail",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20190412200111/http://media.mclarenautomotive.com/releases/625",
+      "title": "McLaren Speedtail press release",
+      "publisher": "McLaren Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercars/250mph-mclaren-speedtail",
+      "title": "250mph McLaren Speedtail",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0086-2020-mclaren-speedtail/",
+      "title": "2020 McLaren Speedtail, The Monterey Auction 2026",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

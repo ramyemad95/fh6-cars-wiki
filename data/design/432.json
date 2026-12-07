@@ -1,0 +1,117 @@
+{
+  "id": 432,
+  "name": "Mercedes-AMG GT Black Series",
+  "designers": [
+    {
+      "name": "Mark Fetherston",
+      "role": "base car exterior design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body that the Black Series is based on. Wikipedia calls him exterior lead designer; CarAdvice (2014) calls him the GT's designer."
+    },
+    {
+      "name": "Robert Lešnik",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body that the Black Series is based on. Wikipedia infobox."
+    },
+    {
+      "name": "Gabriel Nemeth",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body that the Black Series is based on. Wikipedia infobox."
+    },
+    {
+      "name": "Huey Lee",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body that the Black Series is based on. Wikipedia infobox."
+    },
+    {
+      "name": "Jan Kaul",
+      "role": "base car interior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Credit is for the first-generation (C190) AMG GT body that the Black Series is based on. Wikipedia."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes-Benz / Mercedes-AMG car; no outside design house is named in the sources found."
+  },
+  "design_note": "The Black Series adds a larger grille based on the AMG GT3, bigger air outlets, an adjustable front splitter and an upgraded rear wing; no source found names who designed these changes.",
+  "price": {
+    "new": {
+      "value": 325000,
+      "currency": "USD",
+      "year": 2020,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "US base MSRP for model year 2021, excluding the $1,050 destination charge."
+    },
+    "latest": {
+      "value": 263750,
+      "currency": "CHF",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's Zurich 2026, lot 111; 2022 car, one Swiss owner, 2,320 km; sold price as published on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20151117030120/http://www.caradvice.com.au/320652/mercedes-amg-gt-designer-says-similarities-with-porsche-911-unavoidable/",
+      "title": "Mercedes-AMG GT designer says similarities with Porsche 911 unavoidable",
+      "publisher": "CarAdvice",
+      "type": "press"
+    },
+    {
+      "url": "https://tflcar.com/2020/12/2021-mercedes-amg-gt-black-series-pricing/",
+      "title": "The 2021 Mercedes-AMG GT Black Series starts at $326,050",
+      "publisher": "TFLcar",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/2021-mercedes-amg-gt-black-series-starts-at-325000-01649292",
+      "title": "2021 Mercedes-AMG GT Black Series starts at $325,000",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/zu26/lots/r0011-2022-mercedesamg-gt-black-series/",
+      "title": "2022 Mercedes-AMG GT Black Series, The Zurich Auction",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

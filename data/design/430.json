@@ -1,0 +1,67 @@
+{
+  "id": 430,
+  "name": "Mercedes-AMG GT 63 4MATIC+",
+  "designers": [
+    {
+      "name": "Slavche Tanevski",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox for the second-generation (C192) AMG GT; its cited design-sketch page could not be opened."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes-Benz / Mercedes-AMG car; no outside design house is named in the sources found."
+  },
+  "design_note": "The only individual credit found for the second-generation body is Wikipedia's infobox.",
+  "price": {
+    "new": {
+      "value": 175900,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Base price of the 2024 GT 63 coupé; $177,050 including destination."
+    },
+    "latest": {
+      "value": 184000,
+      "currency": "USD",
+      "date": "2026-12",
+      "kind": "current list price",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Mercedes-Benz USA MSRP for the 2027 AMG GT 63 Coupe, as shown on the day of research."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT",
+      "title": "Mercedes-AMG GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/724664/2024-mercedes-amg-gt63-review/",
+      "title": "2024 Mercedes-AMG GT63 review",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.mbusa.com/en/vehicles/model/gt/coupe/amggt63",
+      "title": "AMG GT 63 Coupe",
+      "publisher": "Mercedes-Benz USA",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

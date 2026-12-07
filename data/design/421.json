@@ -1,0 +1,71 @@
+{
+  "id": 421,
+  "name": "McLaren 620R",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "base 570S body design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the 570S body this variant is based on: Wikipedia's 570S infobox lists him as designer, and Cool Hunting (April 2015) says he oversaw the 570S design. No source found names a separate designer for the variant."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "The 620R is a road-legal version of the 570S GT4 race car. No source found names a designer for the 620R's own changes.",
+  "price": {
+    "new": {
+      "value": 250000,
+      "currency": "GBP",
+      "year": 2020,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "UK price before options; the optional MSO R Pack was extra. Motor1 at launch also gave a US starting price of $299,000."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale could be opened on an auction house's own page (the Mecum lot page found refused access); asking prices and aggregator figures are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "title": "McLaren 570S",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://coolhunting.com/design/interview-mclaren-automotive-chief-designer-robert-melville",
+      "title": "Interview: McLaren Automotive Chief Designer Robert Melville",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://www.goodwood.com/grr/car-reviews/mclaren/620r/",
+      "title": "McLaren 620R review",
+      "publisher": "Goodwood Road & Racing",
+      "type": "press"
+    },
+    {
+      "url": "https://www.cityam.com/mclaren-620r-review/",
+      "title": "McLaren 620R review",
+      "publisher": "City AM",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

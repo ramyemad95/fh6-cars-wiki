@@ -1,0 +1,92 @@
+{
+  "id": 426,
+  "name": "McLaren P1",
+  "designers": [
+    {
+      "name": "Frank Stephenson",
+      "role": "exterior stylist",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Styled by' Frank Stephenson."
+    },
+    {
+      "name": "Rob Melville",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia infobox lists him; Cool Hunting says his pen is behind the P1."
+    },
+    {
+      "name": "Paul Howse",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed in the infobox with no role word."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "Wikipedia says Stephenson drew inspiration for parts of the car from a sailfish he saw on holiday in Miami.",
+  "price": {
+    "new": {
+      "value": 1150000,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "McLaren's announced US base price."
+    },
+    "latest": {
+      "value": 2095000,
+      "currency": "USD",
+      "date": "2024",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Dare to Dream Collection (2024), lot 329; US-spec car, 1,913 miles, with over $100,000 of MSO equipment in a Gulf-style livery. Later P1 results seen in search could not be opened or were for converted variants."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "title": "McLaren P1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/mclaren-automotive-announces-performance-figures-for-the-mclaren-p1-193258031.html",
+      "title": "McLaren Automotive announces performance figures for the McLaren P1",
+      "publisher": "McLaren Automotive (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://coolhunting.com/design/interview-mclaren-automotive-chief-designer-robert-melville",
+      "title": "Interview: McLaren Automotive Chief Designer Robert Melville",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/dd24/lots/r0079-2015-mclaren-p1/",
+      "title": "2015 McLaren P1, Dare to Dream Collection",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 431,
+  "name": "Mercedes-AMG Mercedes-AMG ONE",
+  "designers": [
+    {
+      "name": "Gorden Wagener",
+      "role": "head of design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox lists him as designer with the label Head of Design."
+    },
+    {
+      "name": "Hartmut Sinkwitz",
+      "role": "interior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mercedes-Benz / Mercedes-AMG car; no outside design house is named in the sources found."
+  },
+  "design_note": "No source found names an individual exterior designer.",
+  "price": {
+    "new": {
+      "value": 2720000,
+      "currency": "USD",
+      "year": 2022,
+      "market": "not stated",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Price per car quoted by Carscoops at the production car's debut; all 275 were already sold. Market and tax basis not stated."
+    },
+    "latest": {
+      "value": 2817500,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Monaco 2026, lot 168; 2024 car with 89 km; sold price as published on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_ONE",
+      "title": "Mercedes-AMG One",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2022/05/mercedes-amg-one-debuts-with-1049-hp-f1-derived-hybrid-powertrain/",
+      "title": "Mercedes-AMG One debuts",
+      "publisher": "Carscoops",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0049-2024-mercedesamg-one/",
+      "title": "2024 Mercedes-AMG ONE, The Monaco Auction 2026",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

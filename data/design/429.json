@@ -1,0 +1,91 @@
+{
+  "id": 429,
+  "name": "McLaren F1",
+  "designers": [
+    {
+      "name": "Gordon Murray",
+      "role": "original concept and design lead",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: original concept by technical designer Gordon Murray; RM Sotheby's credits Murray and his team of designers at McLaren."
+    },
+    {
+      "name": "Peter Stevens",
+      "role": "exterior and interior stylist",
+      "confidence": "verified",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: hired to do the exterior and interior styling; CAR (June 1994) names designer Peter Stevens as shaping the car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "Wikipedia says Murray sketched a three-seat sports car while waiting for a flight home from the 1988 Italian Grand Prix and proposed it to Ron Dennis.",
+  "price": {
+    "new": {
+      "value": 540000,
+      "currency": "GBP",
+      "year": 1994,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Price quoted by CAR in 1994; Top Gear gives the same figure for 1992. VAT basis not stated there; Motor Sport (July 1993) gave 530,000 pounds ex-factory plus VAT."
+    },
+    "latest": {
+      "value": 25317500,
+      "currency": "USD",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Abu Dhabi, chassis 014, 13,711 miles; ex-Brunei car later fitted by McLaren with the High-Downforce Kit and LM-style interior, so above a standard car's specification."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "title": "McLaren F1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0004-1994-mclaren-f1/",
+      "title": "1994 McLaren F1, Abu Dhabi",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/magazine-reviews/the-first-mclaren-f1-review-car-magazine-june-1994-supercar-test",
+      "title": "McLaren F1 review: our original 1994 road test",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/supercars/mclaren-f1s-are-now-worth-ps16million",
+      "title": "McLaren F1s are now worth £16million",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/page/july-1993/45",
+      "title": "Art for the heart's sake (July 1993)",
+      "publisher": "Motor Sport",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

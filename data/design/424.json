@@ -1,0 +1,81 @@
+{
+  "id": 424,
+  "name": "McLaren 570S Coupé",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "chief designer, oversaw 570S design",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Cool Hunting (April 2015): Melville, McLaren's chief designer, oversaw the 570S design; Wikipedia infobox lists him as designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren car; no outside design house is named in the sources found."
+  },
+  "design_note": "McLaren's Sports Series entry model; Wikipedia says its rear takes slim LED tail lights and diffuser styling from the P1.",
+  "price": {
+    "new": {
+      "value": 143250,
+      "currency": "GBP",
+      "year": 2015,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "UK launch price of the 570S Coupé, before options."
+    },
+    "latest": {
+      "value": 125440,
+      "currency": "USD",
+      "date": "2025-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bonhams Quail Auction, 15 August 2025; 2016 570S, offered without reserve; includes buyer's premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "title": "McLaren 570S",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://coolhunting.com/design/interview-mclaren-automotive-chief-designer-robert-melville",
+      "title": "Interview: McLaren Automotive Chief Designer Robert Melville",
+      "publisher": "Cool Hunting",
+      "type": "press"
+    },
+    {
+      "url": "https://www.carsuk.net/mclaren-570s-costs-143250-and-theres-a-540c-thatll-cost-126000/",
+      "title": "McLaren 570S costs £143,250",
+      "publisher": "Cars UK",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/mclaren/570s/91014/new-mclaren-570s-price-revealed-at-new-york-show",
+      "title": "New McLaren 570S price revealed at New York show",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/30559/lot/154/2016-mclaren-570s-vin-sbm13daa7gw000764/",
+      "title": "2016 McLaren 570S, The Quail Auction",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
