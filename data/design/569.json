@@ -1,0 +1,83 @@
+{
+  "id": 569,
+  "name": "Porsche 911 Turbo 3.3",
+  "designers": [
+    {
+      "name": "Ferdinand Alexander Porsche",
+      "role": "designer of original 911",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Porsche says he created the original 911; this is the base body, not the later variant's additions."
+    },
+    {
+      "name": "Erwin Komenda",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Listed for the original 911."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house; no outside design house is named."
+  },
+  "design_note": "The credits are for the original 911 body that the 930 Turbo derives from; no designer of the Turbo's wider arches or rear wing is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 92800,
+      "currency": "DEM",
+      "year": 1982,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Base price for the 1982 model year 911 Turbo 3.3 as listed by turbosition."
+    },
+    "latest": {
+      "value": 143750,
+      "currency": "EUR",
+      "date": "2026-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's The Willy Michiels Collection (8-15 September 2026), lot 113: a 1983 German-market 911 Turbo coupé, 3.3 L, four-speed, sold."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2025/history/porsche-ferdinand-alexander-90-years-41290.html",
+      "title": "Ferdinand Alexander Porsche: Visionary and Originator",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_911_(classic)",
+      "title": "Porsche 911 (classic)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.turbosition.com/en/porsche-930/features-1982",
+      "title": "Porsche 911 turbo (930) - Features 1982",
+      "publisher": "turbosition",
+      "type": "database"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/wm26/lots/r0026-1983-porsche-911-turbo-coupe/",
+      "title": "1983 Porsche 911 Turbo Coupé",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

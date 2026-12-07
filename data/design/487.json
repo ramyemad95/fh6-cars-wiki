@@ -1,0 +1,59 @@
+{
+  "id": 487,
+  "name": "Nissan Skyline GT-R V·Spec II",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Nissan (no outside design house named)."
+  },
+  "design_note": "No individual R34 designer is named in the sources: Hidetoshi Nishiizumi, an R33 GT-R designer, says the R34 design 'was done by a young designer'. Wikipedia's infobox lists Kozo Watanabe, whom its biography of him describes as the engineer and chief engineer responsible for the R34, so he is not counted as a designer.",
+  "price": {
+    "new": {
+      "value": 5748000,
+      "currency": "JPY",
+      "year": 2000,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "GT-R V-spec II suggested retail price for Tokyo/Nagoya/Osaka, excluding consumption tax (Fukuoka 5,777,000); on sale 30 October 2000."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of an unmodified V-spec II found. The one opened, RM Sotheby's Auburn Spring 2017 lot 3099 (68,200 USD), had a Precision turbocharger, so it is not the stock version."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sabukaru.online/articles/hidetoshi-nishiizumi-designing-the-nissan-gtr",
+      "title": "Hidetoshi Nishiizumi: Designing the Nissan GT-R",
+      "publisher": "Sabukaru",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.nissannews.com/en/releases/skyline-and-skyline-gt-r-undergo-minor-model-change",
+      "title": "Skyline and Skyline GT-R undergo minor model change",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kozo_Watanabe_(engineer)",
+      "title": "Kozo Watanabe (engineer)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

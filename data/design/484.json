@@ -1,0 +1,72 @@
+{
+  "id": 484,
+  "name": "Nissan Fairlady Z",
+  "designers": [
+    {
+      "name": "Ajay Panchal",
+      "role": "designer at Nissan Design America",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: the 350Z (Z33) was 'primarily designed by Ajay Panchal' in 2000."
+    },
+    {
+      "name": "Diane Allen",
+      "role": "design team lead",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: Panchal was 'part of a design team led by Diane Allen of Nissan Design America' in San Diego."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Nissan's own studio in California (Nissan Design America)."
+  },
+  "design_note": "Wikipedia says a 240Z concept shown in 1999 was based primarily on a design sketch by Manny Baker of Nissan's California studio; that concept is not the production car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Nissan's launch release (global.nissannews.com/en/releases/020730-01): Japanese launch prices (July 2002, excluding consumption tax) differ by grade and the game's grade is not known: Fairlady Z 6MT 3,000,000 yen, 5AT 3,100,000; Version T 3,300,000 (6MT) / 3,400,000 (5AT); Version S 3,300,000; Version ST 3,600,000."
+    },
+    "latest": {
+      "value": 15950,
+      "currency": "USD",
+      "date": "2018",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Fort Lauderdale 2018, lot 1004: a US-market 2003 350Z Touring (not a Japanese Fairlady Z). The page gives no mileage, body style or premium basis; Wikipedia says only the coupe was sold for the first model year."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_350Z",
+      "title": "Nissan 350Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.nissannews.com/en/releases/020730-01",
+      "title": "Nissan launches new Fairlady Z",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/en/auctions/fl18/fort-lauderdale/lots/r0130-2003-nissan-350z-touring/647580",
+      "title": "2003 Nissan 350Z Touring",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

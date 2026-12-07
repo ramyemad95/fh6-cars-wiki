@@ -1,0 +1,73 @@
+{
+  "id": 573,
+  "name": "Radical RXC Turbo",
+  "designers": [
+    {
+      "name": "Nick Walford",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed for the Radical RXC range."
+    },
+    {
+      "name": "Vincent Rassat",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed for the Radical RXC range."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The RXC Turbo is the twin-turbo Ford V6 version of the road-legal Radical RXC.",
+  "price": {
+    "new": {
+      "value": 129000,
+      "currency": "GBP",
+      "year": 2014,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UK launch-era price including VAT (TopSpeed: £107,500 plus VAT)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an RXC Turbo found; sales located were of other versions (non-turbo, 600R) and are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Radical_RXC",
+      "title": "Radical RXC",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.evo.co.uk/ford/13636/ford-ecoboost-powered-radical-rxc-turbo-launched",
+      "title": "Ford EcoBoost-powered Radical RXC Turbo launched",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/radical-sportscars/2015-radical-rxc-turbo-ar162001.html",
+      "title": "2015 Radical RXC Turbo",
+      "publisher": "TopSpeed",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

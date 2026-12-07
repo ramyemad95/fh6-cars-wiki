@@ -1,0 +1,47 @@
+{
+  "id": 575,
+  "name": "Reliant Supervan III",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is credited for the Supervan III in the sources opened."
+  },
+  "design_note": "No designer is named in the sources found. The Supervan grew out of the Regal 3/25 van, restyled in 1966 after the Regal 3/25 Super.",
+  "price": {
+    "new": {
+      "value": 437,
+      "currency": "GBP",
+      "year": 1971,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "'Price new' given by the National Motor Museum for its 1971 Supervan III."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction house result page for a Supervan III could be opened (the pages tried refused automated access)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/reliant-regal-supervan-iii",
+      "title": "Reliant Regal Supervan III",
+      "publisher": "National Motor Museum",
+      "type": "archive"
+    },
+    {
+      "url": "https://www.reliant.website/supervan.shtml",
+      "title": "Reliant Supervan",
+      "publisher": "reliant.website",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

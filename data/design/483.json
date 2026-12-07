@@ -1,0 +1,80 @@
+{
+  "id": 483,
+  "name": "Nissan 370Z",
+  "designers": [
+    {
+      "name": "Randy Rodriguez",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Electrek says he 'was credited with the original 2009 production exterior design' of the 370Z; Wikipedia's infobox also lists him. The US 2010 coupe has that body."
+    },
+    {
+      "name": "Diane Allen",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox lists 'Diane Allen (2005)' with no role word and no citation of its own."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Nissan."
+  },
+  "design_note": "",
+  "price": {
+    "new": {
+      "value": 29990,
+      "currency": "USD",
+      "year": 2010,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Starting MSRP of the base 370Z coupe with 6-speed manual (7-speed automatic $31,460); the pages opened do not say whether destination is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide page for a 2010 base coupe could be opened (KBB and Hagerty refused the fetch)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+      "title": "Nissan 370Z",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://electrek.co/2016/09/05/tesla-hires-designer-randy-rodriguez-nissan-370z-icon-a5-aircraft-nissan-titan/",
+      "title": "Tesla hires top designer Randy Rodriguez",
+      "publisher": "Electrek",
+      "type": "press"
+    },
+    {
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-370z-coupe-receives-a-2010-best-resale-value-award-from-kelley-blue-book-s-kbb-com",
+      "title": "Nissan 370Z Coupe Receives a 2010 Best Resale Value Award",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.topspeed.com/cars/car-news/2010-nissan-370z-coupe-prices-announced-ar81873.html",
+      "title": "2010 Nissan 370Z Coupe prices announced",
+      "publisher": "TopSpeed",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

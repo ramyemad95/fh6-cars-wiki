@@ -1,0 +1,63 @@
+{
+  "id": 566,
+  "name": "Porsche 959",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "No exterior stylist is named in the sources found. Wikipedia's infobox lists Helmuth Bott, whom its text calls Porsche's chief engineer, so he is not listed here as a designer (the evo page it cites no longer opens).",
+  "price": {
+    "new": {
+      "value": 431500,
+      "currency": "DEM",
+      "year": 1987,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "List price as given by Supercar Nostalgia; Komfort/Sport not distinguished. RM Sotheby's separately says Porsche asked $225,000 when new, although the car was not certified for US sale."
+    },
+    "latest": {
+      "value": 2865000,
+      "currency": "USD",
+      "date": "2026-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Broad Arrow, The Quail, 13-14 August 2026: a 1988 959 Komfort, reported as a record for an unmodified Komfort. The report does not say whether buyer's premium is included."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_959",
+      "title": "Porsche 959",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://supercarnostalgia.com/blog/porsche-959",
+      "title": "Guide: Porsche 959 - a Historical & Technical Appraisal",
+      "publisher": "Supercar Nostalgia",
+      "type": "other"
+    },
+    {
+      "url": "https://www.motorious.com/articles/news/broad-arrow-quail-auction-97-million-nine-records/",
+      "title": "Broad Arrow's First Quail Auction Delivers $97.4 Million and Nine World Records",
+      "publisher": "Motorious",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0153-1987-porsche-959-komfort/",
+      "title": "1987 Porsche 959 'Komfort'",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

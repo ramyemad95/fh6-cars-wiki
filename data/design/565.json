@@ -1,0 +1,43 @@
+{
+  "id": 565,
+  "name": "Porsche #203 Porsche AG 961",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The 961 was the race track version of the 959; no individual designer is named in the sources found, and Wikipedia's infobox leaves the designer field empty. Wikipedia says the car is on display in the Porsche Museum.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A one-off factory race car; it had no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the car found; Wikipedia says it is in the Porsche Museum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_961",
+      "title": "Porsche 961",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://newsroom.porsche.com/en/press-kits/Exhibition-Kit-2025/40Y-959.html",
+      "title": "A pioneer that influenced series production",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

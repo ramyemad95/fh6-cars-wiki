@@ -1,0 +1,83 @@
+{
+  "id": 572,
+  "name": "Porsche #3 917 LH",
+  "designers": [
+    {
+      "name": "Charles Deutsch",
+      "role": "aerodynamicist",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Porsche says the aerodynamics of the 917 were developed by Charles Deutsch from the outset; covers the 917 programme."
+    },
+    {
+      "name": "Helmuth Bott",
+      "role": "chassis designer",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia: the 917 chassis was designed by Helmuth Bott (917 in general)."
+    }
+  ],
+  "design_house": {
+    "value": "SERA (Société d'études et de réalisations automobiles)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "French aerodynamics firm, not a coachbuilder: Porsche says Deutsch worked with SERA, and Motor Sport says SERA worked on the new 1970 long tail."
+  },
+  "design_note": "Hans Mezger designed the engine. Stuttcars says the #3 car's 'hippie' livery was designed by Porsche head designer Anatole 'Tony' Lapine.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A works race car with no list price. Wikipedia's DM 140,000 is the 1969 price of the original 917, not the 1970 long tail."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the #3 car (917-043) found since the factory sold it to Vasek Polak in 1975 (no price given); it is now in the Simeone museum."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/pdf/02b4337f-a031-44a6-b482-de5f9db95f42",
+      "title": "A stroke of luck!",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2011/52/pretty-pink",
+      "title": "Pretty in pink",
+      "publisher": "Motor Sport Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porsche_917",
+      "title": "Porsche 917",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.stuttcars.com/1970-porsche-917-lh/",
+      "title": "Porsche 917 LH-70 (1970)",
+      "publisher": "Stuttcars",
+      "type": "database"
+    },
+    {
+      "url": "https://simeonemuseum.org/collection/1970-porsche-917-lh/",
+      "title": "1970 Porsche 917 LH",
+      "publisher": "Simeone Foundation Automotive Museum",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

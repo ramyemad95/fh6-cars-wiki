@@ -1,0 +1,54 @@
+{
+  "id": 490,
+  "name": "Nissan Skyline GT-R 40th Anniversary",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by Autech Japan; no styling house or individual designer is named."
+  },
+  "design_note": "Nissan says the car, released by Autech Japan in 1998, is based on the four-door R33 with rear doors and rear fenders redesigned to recreate the two-door GT-R's blister fenders, plus a smaller front spoiler and no rear spoiler.",
+  "price": {
+    "new": {
+      "value": 4985000,
+      "currency": "JPY",
+      "year": 1998,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Launch price of the Autech Version 40th Anniversary 5-speed manual; the catalogue lists it tax included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No auction result or price guide for this version was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/342_skyline_gt-r_autech.html",
+      "title": "Skyline GT-R Autech Version 40th Anniversary",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://kuruma-news.jp/post/1108119",
+      "title": "日産「スカイラインGT-R “4ドア仕様”」 40thアニバーサリー",
+      "publisher": "Kuruma News",
+      "type": "press"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/skyline/199308_199901/",
+      "title": "Skyline (August 1993 to January 1999) grade list",
+      "publisher": "221616.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

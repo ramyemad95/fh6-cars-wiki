@@ -1,0 +1,83 @@
+{
+  "id": 489,
+  "name": "Nissan R390 (GT1)",
+  "designers": [
+    {
+      "name": "Ian Callum",
+      "role": "stylist, at TWR",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Wikipedia: the styling group was led by Ian Callum of TWR; Supercars.net gives him the styling and Motor1 credits him with the road car's design."
+    },
+    {
+      "name": "Tony Southgate",
+      "role": "mechanical and aerodynamic design lead",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Of TWR. Wikipedia says he led mechanical and aerodynamic design together with Yutaka Hagiwara."
+    },
+    {
+      "name": "Yutaka Hagiwara",
+      "role": "mechanical and aerodynamic co-lead",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Of Nismo."
+    }
+  ],
+  "design_house": {
+    "value": "TWR (Tom Walkinshaw Racing)",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Tom Walkinshaw Racing (TWR), hired by Nissan to design and build the car."
+  },
+  "design_note": "Wikipedia says the car was built for Le Mans, which required a homologated road version, and that its cockpit used the same tooling as the Jaguar XJR-15, another TWR project.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The single road car was never sold; Supercars.net mentions only a rough 'million-dollar' figure, which is not a price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale: Wikipedia says the only road car is stored at Nissan's Zama facility."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_R390_GT1",
+      "title": "Nissan R390 GT1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/frankenstein-in-carbon-fiber-how-nissan-built-the-r390-gt1-for-le-mans/",
+      "title": "How Nissan built the R390 GT1 for Le Mans",
+      "publisher": "Supercars.net",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motor1.com/news/263184/nissan-r390-gt1-concept-we-forgot/",
+      "title": "Nissan R390 GT1: concept we forgot",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

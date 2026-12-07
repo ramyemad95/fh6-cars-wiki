@@ -1,0 +1,78 @@
+{
+  "id": 486,
+  "name": "Nissan #36 Dream Project S15 Silvia WTAC",
+  "designers": [
+    {
+      "name": "Barry Lock",
+      "role": "aero kit designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Speedhunters (archive copy): the body kit and aero began as hand-drawn designs by Barry Lock, then were refined. Covers the time-attack aero, not the S15 base body."
+    },
+    {
+      "name": "Charles Warland",
+      "role": "builder",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "HPAcademy calls him the owner and builder of the Dream Projects S15; Speedhunters says the body plugs and moulds were made in his home garage."
+    },
+    {
+      "name": "Ryōji Ōtake",
+      "role": "base car designer (Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Infobox for the production S15 Silvia lists 'Ryōji Ōtake'; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house; private time-attack build in Queensland, Australia."
+  },
+  "design_note": "HPAcademy says Barry Lock worked with Warland on the build and planned the chassis and aero setup, and that GT Auto Garage prepped the car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Private time-attack build; no price or sale found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hpacademy.com/blog/flawless-900hp-2-2l-nissan-sr20-s15-time-attack-dreamboat-tech-tour/",
+      "title": "Flawless 900hp 2.2L Nissan SR20 S15 time attack tech tour",
+      "publisher": "HPAcademy",
+      "type": "press"
+    },
+    {
+      "url": "http://web.archive.org/web/20250805010412/https://www.speedhunters.com/2022/04/two-wtac-standouts/",
+      "title": "Two WTAC standouts",
+      "publisher": "Speedhunters (archive copy)",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

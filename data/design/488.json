@@ -1,0 +1,37 @@
+{
+  "id": 488,
+  "name": "Nissan #23 Pennzoil NISMO Skyline GT-R",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "NISMO works car; no outside design house named."
+  },
+  "design_note": "Nissan's heritage page records that Erik Comas and Masami Kageyama ran the car as the 'Pennzoil NISMO GT-R' in the 1998 All Japan GT Championship; it names no designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works race car, not sold new."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/skyline_gt-r_1998.html",
+      "title": "Skyline GT-R (1998 JGTC)",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "id": 568,
+  "name": "Porsche #185 959 Prodrive Rally Raid",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "No designer of the rally car is named in the sources found. Porsche names Roland Kussmaul as project manager (he also drove the third car in 1986) and says the Porsche Museum keeps all three 1986 Dakar 959s.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A works rally car; it had no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Porsche says the Museum keeps all three 1986 cars, so there is no sale. Sales of earlier Dakar-programme cars are a different version and are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://newsroom.porsche.com/en/2023/history/porsche-959-paris-dakar-recommissioning-restoration-fair-retro-classics-31125.html",
+      "title": "Porsche 959 Paris-Dakar recommissioning",
+      "publisher": "Porsche Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

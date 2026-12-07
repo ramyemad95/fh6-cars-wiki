@@ -1,0 +1,71 @@
+{
+  "id": 574,
+  "name": "Ram 1500 TRX",
+  "designers": [
+    {
+      "name": "Mike Gilliam",
+      "role": "lead exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "CarBuzz, citing a MotorTrend interview: TRX lead exterior designer, who also designed the concept. Covers the 2021-2024 truck."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Ram; no outside design house is named."
+  },
+  "design_note": "The production TRX followed the 2016 Rebel TRX concept, which Gilliam also designed.",
+  "price": {
+    "new": {
+      "value": 95490,
+      "currency": "USD",
+      "year": 2024,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "2024 TRX base price before the $1,995 destination charge, from a window sticker reported by 5thGenRams; MotorBiscuit gives $97,485 with destination. Not the Final Edition."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No openable result for a standard 2024 TRX sale: auction and valuation pages tried refused automated access."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://carbuzz.com/news/ram-1500-trx-designer-reveals-more-cool-details",
+      "title": "Ram 1500 TRX Designer Reveals More Cool Details",
+      "publisher": "CarBuzz",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ram_1500_TRX",
+      "title": "Ram 1500 TRX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://5thgenrams.com/2024-ram-1500-trx-will-get-a-hefty-price-increase",
+      "title": "2024 Ram 1500 TRX Will Get A Hefty Price Increase",
+      "publisher": "5thGenRams",
+      "type": "press"
+    },
+    {
+      "url": "https://www.motorbiscuit.com/theres-good-reason-2024-ram-1500-trx-is-10000-dollars-more-expensive-than-last-year",
+      "title": "There's a Good Reason the 2024 Ram 1500 TRX Is $10,000 More Expensive Than Last Year",
+      "publisher": "MotorBiscuit",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

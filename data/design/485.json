@@ -1,0 +1,63 @@
+{
+  "id": 485,
+  "name": "Nissan Silvia Spec-R",
+  "designers": [
+    {
+      "name": "Ryōji Ōtake",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox for the S15 Silvia lists 'Ryōji Ōtake', citing a Motor-Fan article that could not be opened; no role word given."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Nissan (no outside design house named)."
+  },
+  "design_note": "Nissan's launch release describes a low, slanted nose, a wedge-shaped body with two character lines and strongly projecting rear fenders, but names no designer.",
+  "price": {
+    "new": {
+      "value": 2390000,
+      "currency": "JPY",
+      "year": 1999,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "spec-R 6-speed manual, tax included, as listed for January 1999 launch; grade packages cost more."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a stock spec-R could be opened: auction pages found (Broad Arrow, Collecting Cars) refused the fetch, and a BH Auction 2021 S15 lot does not state its grade."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Silvia",
+      "title": "Nissan Silvia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://global.nissannews.com/en/releases/19990119-e_presskit",
+      "title": "New Silvia press kit",
+      "publisher": "Nissan",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/silvia/199901_200211/1502079/",
+      "title": "Silvia spec-R catalogue entry",
+      "publisher": "221616.com",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

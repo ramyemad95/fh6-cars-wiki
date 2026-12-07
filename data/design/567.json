@@ -1,0 +1,50 @@
+{
+  "id": 567,
+  "name": "Porsche 911 Carrera Coupe 'Luftauto 002'",
+  "designers": [],
+  "design_house": {
+    "value": "LuftAuto / E-Motion Engineering",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "The auction house says LuftAuto transformed the car at the E-Motion Engineering facility; Speedhunters calls it a collaboration of the Luftgekühlt organisers, E-Motion Engineering and others."
+  },
+  "design_note": "Built from a 1987 911 Carrera 3.2 with input from Joey Seely, Rod Emory, Jeff Zwart and Patrick Long; no single build designer is credited. Speedhunters says Jim Edwards commissioned it.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A commissioned build with no list price. RM Sotheby's gives a build cost 'approaching $300,000', which is not a price."
+    },
+    "latest": {
+      "value": 291000,
+      "currency": "USD",
+      "date": "2026-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's Arizona 2026, lot 182: this car (LuftAuto 002), sold. Figure as shown on the lot page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/az26/lots/r0090-1987-porsche-911-safari-by-luftauto/",
+      "title": "1987 Porsche 911 'Safari' by LuftAuto",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2018/01/driving-with-e-motion-luftauto-002/",
+      "title": "Driving With E-Motion: LuftAuto #002",
+      "publisher": "Speedhunters (archive copy)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

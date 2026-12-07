@@ -1,0 +1,69 @@
+{
+  "id": 492,
+  "name": "Nissan Skyline GT-R V-Spec",
+  "designers": [
+    {
+      "name": "Hidetoshi Nishiizumi",
+      "role": "R33 GT-R designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "In an interview he says he did not work on the R33 at first but handled 'the GT-R and minor changes for the 33', redesigning it after a motor show version was poorly received."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Nissan (no outside design house named)."
+  },
+  "design_note": "Wikipedia's Skyline GT-R infobox lists Kozo Watanabe as designer, but its biography of him describes him as the R33's chief engineer, so he is not counted here.",
+  "price": {
+    "new": {
+      "value": 5390000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "GT-R V-spec 5-speed manual, tax included, grade sold February 1997 to January 1999 (the N1 version was 5,998,000)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a stock R33 V-spec could be opened (Iconic Auctioneers refused the fetch; other results found were N1 or tuned cars)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sabukaru.online/articles/hidetoshi-nishiizumi-designing-the-nissan-gtr",
+      "title": "Hidetoshi Nishiizumi: Designing the Nissan GT-R",
+      "publisher": "Sabukaru",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kozo_Watanabe_(engineer)",
+      "title": "Kozo Watanabe (engineer)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/nissan/skyline/199308_199901/",
+      "title": "Skyline (August 1993 to January 1999) grade list",
+      "publisher": "221616.com",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nissan_Skyline_GT-R",
+      "title": "Nissan Skyline GT-R",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
