@@ -1,0 +1,73 @@
+{
+  "id": 667,
+  "name": "Volkswagen Scirocco R",
+  "designers": [
+    {
+      "name": "Walter de Silva",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Third-generation Scirocco body."
+    },
+    {
+      "name": "Marc Lichte",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Third-generation Scirocco body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened names a designer for the R's own bumpers and trim.",
+  "price": {
+    "new": {
+      "value": 26945,
+      "currency": "GBP",
+      "year": 2010,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UK launch price of the manual Scirocco R, announced late 2009 for early 2010 arrival; DSG cost £1,300 more."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 265 PS Scirocco R could be read on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Scirocco",
+      "title": "Volkswagen Scirocco",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carenthusiast.com/news/article/4040/Vo/2010-Volkswagen-Scirocco+R/New+VW+R+models.html",
+      "title": "VW announces Golf and Scirocco R prices",
+      "publisher": "Car Enthusiast",
+      "type": "press"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/hot-hatch/volkswagen-golf-r-scirocco-r-news-golf-r-vs-scirocco-r-cheaper-or-faster-2009",
+      "title": "Golf R vs Scirocco R: cheaper or faster?",
+      "publisher": "Top Gear",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

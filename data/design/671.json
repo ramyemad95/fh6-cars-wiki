@@ -1,0 +1,74 @@
+{
+  "id": 671,
+  "name": "Volkswagen Rallye Golf",
+  "designers": [
+    {
+      "name": "Herbert Schäfer",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Volkswagen Classic lists the Golf II (1983) among his models as chief designer; Wikipedia says the exterior was developed in-house by VW design director Schäfer. Credit is for the base Mk2 body, not the Rallye's own wider bodywork."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no source opened names who styled the Rallye body changes"
+  },
+  "design_note": "A homologation special on the Mk2 Golf, whose body kept the general lines of the Giugiaro-designed first Golf; no designer of the Rallye's own bodywork is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": 46500,
+      "currency": "DEM",
+      "year": 1989,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "List price in 1989 according to Auto Bild."
+    },
+    "latest": {
+      "value": 75500,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "1989 Rallye Golf originally delivered in Belgium; Bring a Trailer, no reserve, sold 9 October 2026, figure as shown on the listing."
+    }
+  },
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20170705231615/http://www.volkswagen-classic.de/magazin/design/portrait/herbert-schaefer",
+      "title": "Volkswagen Designer im Portrait: Herbert Schäfer (archived)",
+      "publisher": "Volkswagen Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+      "title": "Volkswagen Golf Mk2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autobild.de/artikel/vw-golf-rallye-1990-gebrauchtwagen-27756625.html",
+      "title": "VW Golf Rallye: Gebrauchtwagen",
+      "publisher": "Auto Bild",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1989-volkswagen-rallye-golf-6/",
+      "title": "1989 Volkswagen Rallye Golf G60",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

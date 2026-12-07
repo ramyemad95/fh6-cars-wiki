@@ -1,0 +1,91 @@
+{
+  "id": 666,
+  "name": "Volkswagen Golf R",
+  "designers": [
+    {
+      "name": "Klaus Bischoff",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the pre-facelift 2014 R. Wikipedia links this name to its Klaus Zyciora article."
+    },
+    {
+      "name": "Marc Lichte",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the pre-facelift 2014 R."
+    },
+    {
+      "name": "Andreas J. Mindt",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the pre-facelift 2014 R."
+    },
+    {
+      "name": "Philipp Römers",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the pre-facelift 2014 R."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened names a designer for the R's own styling parts.",
+  "price": {
+    "new": {
+      "value": 29900,
+      "currency": "GBP",
+      "year": 2014,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Launch price of the three-door 6-speed manual (orders opened November 2013)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a standard manual 2014-2016 Golf R could be read on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "title": "Volkswagen Golf Mk7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carenthusiast.com/news/article/8886/-/2014-Volkswagen-Golf+R/Top+of+the+range+300hp+Volkswagen+Golf+R+is+available+to+order+now+with+prices+starting+at+%A329%2C900..html",
+      "title": "Volkswagen Golf R ready to order",
+      "publisher": "Car Enthusiast",
+      "type": "press"
+    },
+    {
+      "url": "https://motorward.com/2013/11/2014-golf-r-priced-29900-uk",
+      "title": "2014 Golf R Priced at £29,900 in the UK",
+      "publisher": "Motorward",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

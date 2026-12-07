@@ -1,0 +1,62 @@
+{
+  "id": 665,
+  "name": "Volkswagen #34 Volkswagen Andretti Rally Cross Beetle",
+  "designers": [
+    {
+      "name": "Walter de Silva",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' for the road-going Beetle (A5), not the rallycross build."
+    },
+    {
+      "name": "Marc Lichte",
+      "role": "base car exterior design",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia infobox 'designer' for the road-going Beetle (A5), not the rallycross build."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "Volkswagen's 2014 release presents the GRC Beetle as the car of the Volkswagen Andretti Rallycross Team; no individual designer of the rallycross build is named in the sources opened.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works rallycross race car; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle_(A5)",
+      "title": "Volkswagen Beetle (A5)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/world-premiere-of-rallycross-beetle-in-chicago-1467",
+      "title": "World Premiere of Rallycross-Beetle in Chicago",
+      "publisher": "Volkswagen Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

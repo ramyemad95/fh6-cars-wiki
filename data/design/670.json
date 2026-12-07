@@ -1,0 +1,74 @@
+{
+  "id": 670,
+  "name": "Volkswagen Golf Gti 16v Mk2",
+  "designers": [
+    {
+      "name": "Herbert Schäfer",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Volkswagen Classic lists the Golf II (1983) among his models as chief designer; Wikipedia says the exterior was developed in-house by VW design director Schäfer. Covers the Mk2 body the GTI 16V uses."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "developed in-house at Volkswagen"
+  },
+  "design_note": "The Mk2 kept the general lines of the Giugiaro-designed first Golf but was slightly more rounded.",
+  "price": {
+    "new": {
+      "value": 25595,
+      "currency": "DEM",
+      "year": 1986,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "GTI 16V (139 PS) list price quoted by auto motor und sport; the year is read from context (the 16V arrived in 1986, and the article quotes the 1987 catalyst version separately at DM 28,070). By 1991 a four-door GTI 16V was DM 32,000."
+    },
+    "latest": {
+      "value": 10840,
+      "currency": "GBP",
+      "date": "2025-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "1987 right-hand-drive GTI 16V, 1,781 cc, 106,555 miles; Bonhams|Cars Online, including buyer's fees."
+    }
+  },
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20170705231615/http://www.volkswagen-classic.de/magazin/design/portrait/herbert-schaefer",
+      "title": "Volkswagen Designer im Portrait: Herbert Schäfer (archived)",
+      "publisher": "Volkswagen Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk2",
+      "title": "Volkswagen Golf Mk2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.auto-motor-und-sport.de/oldtimer/vw-golf-gti-1984-1991-preise-schwaechen-modellpflege-historie-sondermodelle/",
+      "title": "VW Golf II GTI 16V: Kaufberatung, Preise",
+      "publisher": "auto motor und sport",
+      "type": "press"
+    },
+    {
+      "url": "https://carsonline.bonhams.com/en/listings/volkswagen/golf-gti-16v-type-19/75759030-c71f-49aa-83bd-c105bad8e264",
+      "title": "1987 Volkswagen Golf GTi 16V Type 19",
+      "publisher": "Bonhams|Cars Online",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

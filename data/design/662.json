@@ -1,0 +1,73 @@
+{
+  "id": 662,
+  "name": "Volkswagen Electric Buzz",
+  "designers": [
+    {
+      "name": "Einar Castillo Aranda",
+      "role": "exterior designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Volkswagen's release presents him among 'the designers of the ID. Buzz' as exterior designer; the Wikipedia infobox names Einar Castillo. The release covers the short-wheelbase car; the game's long-wheelbase US version shares the design."
+    },
+    {
+      "name": "Klaus Zyciora",
+      "role": "head of group design",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia text calls him the designer of the ID. Buzz and Head of Volkswagen Group Design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "designed in-house at Volkswagen"
+  },
+  "design_note": "Volkswagen's release also quotes Jozef Kabaň (Head of Volkswagen Design), who says the ID. Buzz carries the first VW Bus's genes into the electric age, along with the heads of exterior and interior design.",
+  "price": {
+    "new": {
+      "value": 65495,
+      "currency": "USD",
+      "year": 2025,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1st Edition rear-wheel drive MSRP, excluding the $1,550 destination and handling fee."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a rear-wheel-drive 1st Edition was found; the auction results turned up were for the all-wheel-drive 4Motion, a different powertrain."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/the-new-id-buzz-and-the-id-buzz-cargo-clean-design-along-classic-lines-for-modern-day-mobility-7919",
+      "title": "The new ID. Buzz and the ID. Buzz Cargo: clean design along classic lines",
+      "publisher": "Volkswagen Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz",
+      "title": "Volkswagen ID. Buzz",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carscoops.com/2024/08/the-id-buzz-is-americas-most-expensive-vw-at-60000/",
+      "title": "ID.Buzz Is America's Most Expensive VW At $60,000",
+      "publisher": "Carscoops",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,67 @@
+{
+  "id": 672,
+  "name": "Volkswagen Golf GTI",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer at Italdesign",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Mk1 Golf body, which the GTI uses."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Giorgetto Giugiaro's studio"
+  },
+  "design_note": "Volkswagen invited Giugiaro to Wolfsburg in January 1970 and set the dimensions and powertrain options; he drew a folded-paper style two-box body. Wikipedia says GTI interior features were created by Gunhild Liljequist under chief designer Herbert Schäfer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No standard list price for the 1983 1.8 L GTI was confirmed. Motor Sport (March 1983) gives only 'a whisker under £6,500' for the UK 1800; Motoring Research says the first owner of a 1983 Campaign special edition paid £6,949; Auto Bild's DM 13,850 is the 1976 1.6 L car."
+    },
+    "latest": {
+      "value": 18428,
+      "currency": "GBP",
+      "date": "2025-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1983 right-hand-drive GTi Campaign Edition (run-out special, 1,780 cc), 135,810 miles; Bonhams|Cars Online, including buyer's fees."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1",
+      "title": "Volkswagen Golf Mk1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.formtrends.com/volkswagen-mk1-golf-giugiaro/",
+      "title": "Design Icons: Volkswagen Mk1 Golf by Italdesign Giugiaro",
+      "publisher": "Form Trends",
+      "type": "press"
+    },
+    {
+      "url": "https://carsonline.bonhams.com/en/listings/volkswagen/golf-gti-campaign-edition/39ffcf78-76ab-4c65-b8cf-1e4ef6b376ae",
+      "title": "1983 Volkswagen Golf GTi Campaign Edition",
+      "publisher": "Bonhams|Cars Online",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

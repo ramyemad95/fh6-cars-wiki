@@ -1,0 +1,57 @@
+{
+  "id": 668,
+  "name": "Volkswagen Golf R",
+  "designers": [
+    {
+      "name": "Walter de Silva",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk6 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened names a designer for the R's own styling parts.",
+  "price": {
+    "new": {
+      "value": 28930,
+      "currency": "GBP",
+      "year": 2010,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UK starting price announced late 2009 for the Golf R (manual; DSG was a £1,300 option)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale price of a Mk6 Golf R could be read on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6",
+      "title": "Volkswagen Golf Mk6",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carenthusiast.com/news/article/4040/Vo/2010-Volkswagen-Scirocco+R/New+VW+R+models.html",
+      "title": "VW announces Golf and Scirocco R prices",
+      "publisher": "Car Enthusiast",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

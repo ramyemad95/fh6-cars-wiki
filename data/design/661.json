@@ -1,0 +1,57 @@
+{
+  "id": 661,
+  "name": "Vauxhall Astra VXR",
+  "designers": [
+    {
+      "name": "Friedhelm Engler",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Infobox for the Astra H generation, which includes the 3-door Sport Hatch the VXR is built on."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "The Wikipedia infobox names Friedhelm Engler for the Astra H generation; no source opened credits anyone for the VXR's own body parts.",
+  "price": {
+    "new": {
+      "value": 19120,
+      "currency": "GBP",
+      "year": 2006,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "On-the-road price in Car Enthusiast's September 2006 road test, without the test car's options."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a standard Mk5 Astra VXR could be read on an auction house's own page: Iconic Auctioneers, Brightwells and Mathewsons did not serve their lot pages."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Opel_Astra",
+      "title": "Opel Astra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.carenthusiast.com/reviews/article/1489/-/2006-Vauxhall-Astra/Road+test+-+Mk5+VXR.html",
+      "title": "Road test: Mk5 Vauxhall Astra VXR",
+      "publisher": "Car Enthusiast",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

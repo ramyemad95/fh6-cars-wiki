@@ -1,0 +1,66 @@
+{
+  "id": 663,
+  "name": "Volkswagen Golf R",
+  "designers": [
+    {
+      "name": "Klaus Zyciora",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk8 hatchback body; the infobox cites US design patents D904932 and D937121, which were not opened here."
+    },
+    {
+      "name": "Felipe Montoya Bueloni",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk8 hatchback body; the infobox cites US design patents D904932 and D937121, which were not opened here."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened credits a designer for the Golf R's own bumpers and trim.",
+  "price": {
+    "new": {
+      "value": 43645,
+      "currency": "USD",
+      "year": 2022,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Volkswagen's starting MSRP for the 6-speed manual, before destination."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 2022 Golf R could be read on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+      "title": "Volkswagen Golf Mk8",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.vw.com/en/newsroom/discover-vw/keeping-driving-fun-alive-in-the-2022-volkswagen-golf-gti-and-golf-r.html",
+      "title": "Keeping driving fun alive in the 2022 Volkswagen Golf GTI and Golf R",
+      "publisher": "Volkswagen of America",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

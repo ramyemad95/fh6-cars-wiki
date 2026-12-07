@@ -1,0 +1,74 @@
+{
+  "id": 669,
+  "name": "Volkswagen Corrado VR6",
+  "designers": [
+    {
+      "name": "Herbert Schäfer",
+      "role": "chief designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Volkswagen Classic's portrait lists the Corrado (1988) among his models as Volkswagen chief designer (1972-1993); Wikipedia says the car was designed by him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house at Volkswagen; Karmann built the car"
+  },
+  "design_note": "Volkswagen Classic says the Corrado is a compact coupé with a dynamic shape that quotes some details of the first Scirocco.",
+  "price": {
+    "new": {
+      "value": 23250,
+      "currency": "USD",
+      "year": 1993,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "1993 Corrado SLC (2.8 L VR6) starting price; the game labels the car 1995, but US sales ended after 1994."
+    },
+    "latest": {
+      "value": 38000,
+      "currency": "USD",
+      "date": "2025-12",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "1993 Corrado SLC, 2.8 L VR6, five-speed, 21k miles, with a limited-slip differential; Bring a Trailer, sold 21 December 2025, figure as shown on the listing."
+    }
+  },
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20170705231615/http://www.volkswagen-classic.de/magazin/design/portrait/herbert-schaefer",
+      "title": "Volkswagen Designer im Portrait: Herbert Schäfer (archived)",
+      "publisher": "Volkswagen Classic",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Corrado",
+      "title": "Volkswagen Corrado",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://blog.consumerguide.com/review-flashback-1993-volkswagen-corrado/",
+      "title": "Review Flashback: 1993 Volkswagen Corrado",
+      "publisher": "Consumer Guide",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1993-volkswagen-corrado-slc-32/",
+      "title": "21k-Mile 1993 Volkswagen Corrado SLC VR6 5-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

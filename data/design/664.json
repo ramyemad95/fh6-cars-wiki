@@ -1,0 +1,84 @@
+{
+  "id": 664,
+  "name": "Volkswagen Golf R",
+  "designers": [
+    {
+      "name": "Klaus Bischoff",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the later US 2019 facelift version. Wikipedia links this name to its Klaus Zyciora article."
+    },
+    {
+      "name": "Marc Lichte",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the later US 2019 facelift version."
+    },
+    {
+      "name": "Andreas J. Mindt",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the later US 2019 facelift version."
+    },
+    {
+      "name": "Philipp Römers",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Golf Mk7 body; the infobox cites US design patent D690231, which was not opened here. The game car is the later US 2019 facelift version."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": ""
+  },
+  "design_note": "No source opened names a designer for the facelift or for the R's own styling parts.",
+  "price": {
+    "new": {
+      "value": 40395,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2019 Golf R base price (the US car the game's figures match); the review does not say whether destination is included. The reviewed manual car was $41,290."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 2018-2019 US Golf R could be read on an auction house's own page."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+      "title": "Volkswagen Golf Mk7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://roadtestreviews.com/2019-golf-r-manual-review/",
+      "title": "2019 Golf R manual review",
+      "publisher": "Road Test Reviews",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
