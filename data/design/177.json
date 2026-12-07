@@ -1,0 +1,53 @@
+{
+  "id": 177,
+  "name": "Ferrari Portofino",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Auto&Design reports Manzoni saying the California's proportions were kept, the windscreen was pushed back, and the aim was a roof that looks like a real fastback when closed. Ferrari's head of design Flavio Manzoni is quoted on this car's design (head of the Ferrari Design Centre (quoted on the design)), but the sources found do not credit him or anyone else as its designer.",
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2017/11/ferrari-portofino-fastback-70-anni",
+      "title": "Ferrari Portofino, a 70th birthday fastback",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/ferrari-portofino-2018-review",
+      "title": "Ferrari Portofino (2018) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www-backend.pcarmarket.com/auction/2019-ferrari-portofino",
+      "title": "3k-Mile 2019 Ferrari Portofino",
+      "publisher": "PCarMarket",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 166180,
+      "currency": "GBP",
+      "year": 2018,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UK 'Price when new' in CAR's spec box for the original Portofino (not the Portofino M); tax treatment not stated."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale opened: the PCarMarket pages found ended with bids below reserve (175,500 USD in Feb 2025), and the aggregator-reported sales were not on an auction house's own page."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,73 @@
+{
+  "id": 170,
+  "name": "Ferrari SF90 Stradale",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "designer, Ferrari Styling Centre (with his team)",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: the architecture 'provided Flavio Manzoni and his team of designers at the Ferrari Styling Centre, with the ideal platform on which to craft a genuine supercar'. Wikipedia calls him 'lead designer'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Ferrari says the cabin-ahead-of-engine architecture of the SF90 Stradale gave its Styling Centre designers a platform for proportions of a supercar; the page names Manzoni and his team and no other individual.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2023/https://www.ferrari.com/en-EN/auto/sf90-stradale",
+      "title": "SF90 Stradale (archived Ferrari page)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/performance-cars/352773/new-2020-ferrari-sf90-stradale-review",
+      "title": "New 2020 Ferrari SF90 Stradale review",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0014-2022-ferrari-sf90-stradale/",
+      "title": "2022 Ferrari SF90 Stradale, RM Sotheby's Abu Dhabi",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi25/lots/r0079-2021-ferrari-sf90-stradale/",
+      "title": "2021 Ferrari SF90 Stradale, RM Sotheby's Miami 2025",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 376048,
+      "currency": "GBP",
+      "year": 2020,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "UK price line of Auto Express's 2020 review of the SF90 Stradale (the text also says 'a 375,000 pound car'); tax treatment not stated; the Fiorano pack is a separate extra."
+    },
+    "latest": {
+      "value": 300000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Abu Dhabi 2025, lot 416, 2022 car with 2,245 km, Kuwait-registered, 'Prancing Icons Collection'; the page does not say whether buyer's premium is included. Same house sold a US-title 2021 car with 667 miles for 423,000 USD at Miami 2025 (earlier in 2025)."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

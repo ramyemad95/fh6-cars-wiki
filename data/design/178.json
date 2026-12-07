@@ -1,0 +1,59 @@
+{
+  "id": 178,
+  "name": "Ferrari J50 Preorder Car",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "Styling Centre head (per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia's 488 article says the J50 'was designed by Ferrari Styling Centre under Flavio Manzoni'. Openers quotes Manzoni (then Senior Vice President of Ferrari's Design department) on the theme ('futuristic') and says the design was created from a blank slate; it does not say 'designed by'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder; built by Ferrari Special Projects"
+  },
+  "design_note": "Auto Express says the J50's styling was crafted by the team at Ferrari's Styling Centre in Maranello for the Special Projects department; it is based on the 488 Spider, with 10 built for Japan. The 'Preorder Car' livery and tune are Forza creations; the design credit is for the real J50.",
+  "sources": [
+    {
+      "url": "https://openers.jp/en/car/car_news/1521109",
+      "title": "Ferrari Announces the Special Edition 'J50' to Mark 50 Years in Japan",
+      "publisher": "Openers",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ferrari/98017/ferrari-j50-special-projects-supercar-marks-ferraris-50-years-in-japan",
+      "title": "Ferrari J50 special projects supercar marks 50 years in Japan",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "title": "Ferrari 488",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari published no price. Openers says the price 'starts at' 2.35 million EUR (a from-price, not used); Auto Express says no pricing details were given."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale found. A 2021 Tokyo listing at 398,000,000 yen was a dealer asking price, which is not a price under the rules."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

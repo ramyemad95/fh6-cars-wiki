@@ -1,0 +1,47 @@
+{
+  "id": 174,
+  "name": "Ferrari Monza SP2",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Ferrari's press release credits 'the Ferrari Styling Centre's designers' with giving the 1950s-barchetta idea a modern form 'described in a single pencil stroke', and names no individual; no other source naming a designer was opened.",
+  "sources": [
+    {
+      "url": "https://cdn.ferrari.com/cms/network/media/pdf/cs_ferrari_monza_sp1_sp2_gbr_0.pdf",
+      "title": "Ferrari Monza SP1 and SP2 press release",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ad25/lots/r0031-2022-ferrari-monza-sp2/",
+      "title": "2022 Ferrari Monza SP2, RM Sotheby's Abu Dhabi",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari's release gives no price; a figure of about 1.6 million EUR appears on forum and secondary pages only, none opened as a proper source."
+    },
+    "latest": {
+      "value": 2536250,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Abu Dhabi 2025, lot 409, 2022 Monza SP2 with 812 km, Kuwait-registered; the page does not say whether buyer's premium is included."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

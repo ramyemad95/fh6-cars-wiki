@@ -1,0 +1,61 @@
+{
+  "id": 171,
+  "name": "Ferrari Roma",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "Ferrari Chief Design Officer",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Ferrari: 'Ferrari Chief Design Officer Flavio Manzoni, who designed the Roma in collaboration with his creative team'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Ferrari says the Roma was conceived at the Centro Stile in Maranello; Manzoni describes it as a pure Ferrari tourer with an exterior that is 'almost a single pencil stroke'. Matteo De Petris, head of Advanced Design, is quoted on the shark-nose front but is not credited as the car's designer.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://www.ferrari.com/en-EN/magazine/articles/a-new-design-tradition-the-ferrari-roma",
+      "title": "A new design tradition: the Ferrari Roma (archived copy)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/ff20/lots/r0001-2021-ferrari-roma/",
+      "title": "2021 Ferrari Roma, A Ferrari to Benefit Save the Children",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.pistonheads.com/news/ph-buying-guides/ferrari-roma--ph-used-buying-guide/49190",
+      "title": "Ferrari Roma used buying guide",
+      "publisher": "PistonHeads",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "PistonHeads says UK cars started 'at just over' 171,000 pounds, which is not an exact price; no exact launch list price opened (CAR page had none)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The only sale found was a charity auction (600,000 USD), which does not reflect a market price, so it is not used."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

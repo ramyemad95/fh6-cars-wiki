@@ -1,0 +1,92 @@
+{
+  "id": 179,
+  "name": "Ferrari 812 Superfast",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "head of the Ferrari Styling Centre",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto&Design: 'Designed by the Ferrari Styling Centre, headed by Flavio Manzoni'; the 2018 article quotes him as head of Maranello's styling since 2010."
+    },
+    {
+      "name": "Andrea Militello",
+      "role": "Lead Exterior Designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto&Design 2018 quotes him as 'Lead Exterior Designer' on the 812's brief to make the F12's elegance 'nastier'."
+    },
+    {
+      "name": "Alberto Agnari",
+      "role": "Exterior Designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Auto&Design 2018 quotes him as 'Exterior Designer' on the 812's redesigned nose and air intakes."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Auto&Design says the 812 Superfast redefines the formal language of front-engined V12 Ferraris with sporty lines and a fastback silhouette; Militello says management wanted the F12's peaks of elegance toned down.",
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2017/02/ferrari-812-superfast-a-new-supercar-for-geneva-2017/",
+      "title": "Ferrari 812 Superfast, a new supercar for Geneva 2017",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://autodesignmagazine.com/en/2018/07/ferrari-488-pista-812-superfast-lalchimia-della-prestazione/",
+      "title": "Ferrari 488 Pista & 812 Superfast, the alchemy of performance",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/ferrari-812-superfast-2017-review",
+      "title": "Ferrari 812 Superfast (2017) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo21/lots/r0107-2018-ferrari-812-superfast/",
+      "title": "2018 Ferrari 812 Superfast, RM Sotheby's Monterey 2021",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 257331,
+      "currency": "GBP",
+      "year": 2017,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UK 'Price when new' in CAR's 2017 review spec box; tax treatment not stated."
+    },
+    "latest": {
+      "value": 368000,
+      "currency": "USD",
+      "date": "2021",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2021, lot 251, 2018 car with fewer than 575 miles, US title; the page does not say whether buyer's premium is included. Later Bring a Trailer sales appear only on aggregator pages, which were not opened."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

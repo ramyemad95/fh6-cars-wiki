@@ -1,0 +1,57 @@
+{
+  "id": 176,
+  "name": "Ferrari FXX-K Evo",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "in-house designer (Red Dot credit)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Red Dot's FXX-K Evo entry lists 'In-house design: Ferrari Design, Flavio Manzoni'. That is the only credit opened; it covers the FXX-K Evo project."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "Red Dot describes the FXX-K Evo as a track-only supercar developed with Ferrari's Formula 1 experience; it credits Ferrari's in-house design with Manzoni. ",
+  "sources": [
+    {
+      "url": "https://red-dot.org/zh/project/ferrari-fxx-k-evo-24433-24433",
+      "title": "Ferrari FXX-K Evo (Red Dot Award)",
+      "publisher": "Red Dot",
+      "type": "other"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0036-2018-ferrari-fxxk-evo/",
+      "title": "2018 Ferrari FXX-K Evo, The Monaco Auction 2026",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Ferrari does not publish a price for XX Programme cars and none was found in an opened source."
+    },
+    "latest": {
+      "value": 5180000,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Monaco 2026, lot 154, FXX-K Evo with 4,244 km, one of about 20 delivered new with the Evo package; page says the lot is subject to VAT on the full purchase price and does not say whether buyer's premium is included."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

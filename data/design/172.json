@@ -1,0 +1,80 @@
+{
+  "id": 172,
+  "name": "Ferrari 488 Pista",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's 488 infobox: 'Ferrari Styling Centre under Flavio Manzoni'. Auto&Design (July 2018) quotes Manzoni as head of Maranello's styling since 2010 speaking about the Pista and 812, but does not credit him for the Pista specifically."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "The 488 Pista is the track-focused version of the 488 GTB; Wikipedia credits the 488 range to the Ferrari Styling Centre under Manzoni. No Pista-specific designer was found.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ferrari_488",
+      "title": "Ferrari 488",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://autodesignmagazine.com/en/2018/07/ferrari-488-pista-812-superfast-lalchimia-della-prestazione/",
+      "title": "Ferrari 488 Pista & 812 Superfast, the alchemy of performance",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/ferrari-488-pista-2018-review",
+      "title": "Ferrari 488 Pista (2018) review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://theweek.com/91780/ferrari-488-pista-reviews-price-specs-uk-release-rivals",
+      "title": "Ferrari 488 Pista: reviews, specs and prices",
+      "publisher": "The Week",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc26/lots/r0009-2019-ferrari-488-pista/",
+      "title": "2019 Ferrari 488 Pista, The Monaco Auction 2026",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 260000,
+      "currency": "GBP",
+      "year": 2018,
+      "market": "UK",
+      "confidence": "conflicting",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "CAR's spec box says 'Price when new: 260,000 pounds' (a round figure); The Week says orders were open 'with prices kicking off at' 251,590 pounds. Value is CAR's; tax treatment not stated."
+    },
+    "latest": {
+      "value": 612500,
+      "currency": "EUR",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "RM Sotheby's Monaco 2026, lot 135, 2019 car, 108 km, Swiss papers, from 'The Untouched Collection'; the page does not say whether buyer's premium is included."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 169,
+  "name": "Ferrari 296 GTB",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder"
+  },
+  "design_note": "In Ferrari's interview, Manzoni says the 296 GTB's wheelbase was shortened to underscore the car's agility, which let the designers give it a light, sleek shape. No other individual designer is named in the sources found. Ferrari's head of design Flavio Manzoni is quoted on this car's design (Ferrari Chief Design Officer (interviewed on the design)), but the sources found do not credit him or anyone else as its designer.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2024/https://www.ferrari.com/en-EN/magazine/articles/designing-the-296-gtb-with-flavio-manzoni",
+      "title": "Designing the 296 GTB with Flavio Manzoni (archived copy)",
+      "publisher": "Ferrari",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/296-gtb",
+      "title": "Ferrari 296 GTB review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autoexpress.co.uk/ferrari/296/357491/new-ferrari-296-gtb-2022-review",
+      "title": "New Ferrari 296 GTB 2022 review",
+      "publisher": "Auto Express",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 241550,
+      "currency": "GBP",
+      "year": 2022,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "UK price printed in the CAR spec box ('Price when new', on sale March 2022) and in Auto Express's review price line; both agree. Base 296 GTB (not Assetto Fiorano); tax treatment not stated. At the June 2021 launch Auto Express quoted mainland Europe prices 'from' 269,000 EUR, not used."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result for a 296 GTB could be opened on an auction house's own page (aggregator pages and Bring a Trailer were not usable); no current Ferrari list price found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

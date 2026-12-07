@@ -1,0 +1,80 @@
+{
+  "id": 173,
+  "name": "Ferrari F8 Tributo",
+  "designers": [
+    {
+      "name": "Flavio Manzoni",
+      "role": "head of the Ferrari Styling Centre (credited as in-house designer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto&Design: 'Designed by the Ferrari Styling Centre, headed by Flavio Manzoni'. Red Dot lists 'In-house design: Ferrari Design, Flavio Manzoni'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "styled in-house by the Ferrari Styling Centre (Centro Stile), Maranello; not a coachbuilder; Car and Driver notes Pininfarina was not involved in recent in-house Ferraris"
+  },
+  "design_note": "Auto&Design (quoting Ferrari's release) calls the F8 Tributo a bridge to a new design language that keeps high performance and aerodynamic efficiency; Car and Driver says Pininfarina was cut out of the process for recent Ferraris and the F8 was not deeply shaped by it.",
+  "sources": [
+    {
+      "url": "https://autodesignmagazine.com/en/2019/02/ferrari-f8-tributo-distinctive-design",
+      "title": "Ferrari F8 Tributo, distinctive design",
+      "publisher": "Auto&Design",
+      "type": "press"
+    },
+    {
+      "url": "https://red-dot.org/project/ferrari-f8-tributo-45975",
+      "title": "Ferrari F8 Tributo (Red Dot Award)",
+      "publisher": "Red Dot",
+      "type": "other"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-reviews/ferrari/f8-tributo",
+      "title": "Ferrari F8 Tributo review",
+      "publisher": "CAR magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://www-backend.pcarmarket.com/auction/2020-ferrari-f8-tributo-1",
+      "title": "2k-Mile 2020 Ferrari F8 Tributo",
+      "publisher": "PCarMarket",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.caranddriver.com/news/a26571313/ferrari-f8-tributo-photos-info/",
+      "title": "Ferrari F8 Tributo: photos and info",
+      "publisher": "Car and Driver",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 203476,
+      "currency": "GBP",
+      "year": 2020,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "UK 'Price when new' in CAR's spec box (first deliveries Q1 2020); tax treatment not stated."
+    },
+    "latest": {
+      "value": 330000,
+      "currency": "USD",
+      "date": "2023-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "PCarMarket, ended 3 Oct 2023, 2020 car with about 2,000 miles, reserve auction, dealer fee 0; sold at the final bid of 330,000 USD. Later sales listed on aggregator pages were not opened."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
