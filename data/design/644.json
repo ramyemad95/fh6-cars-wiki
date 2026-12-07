@@ -1,0 +1,49 @@
+{
+  "id": 644,
+  "name": "Toyota Supra 2.0 GT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "No stylist is credited in the sources opened. Wikipedia's infobox names Yukihiko Yaguchi for the A70, but its article on him describes an automotive engineer who worked on the Supra, so he is not listed as a designer.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "title": "Toyota Supra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yukihiko_Yaguchi",
+      "title": "Yukihiko Yaguchi",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SUPRA/",
+      "title": "スープラ モデル・グレード一覧",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body version unknown. August 1991 2.0GT Twin Turbo five-speed prices: standard body 2,643,000 yen, wide body 2,692,000, wide Aerotop 2,846,000, electronics versions up to 3,008,000 (Toyota used-car catalogue)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 1G-GTE 2.0 GT Twin Turbo was found on a page that could be opened."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

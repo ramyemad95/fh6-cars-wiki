@@ -1,0 +1,43 @@
+{
+  "id": 643,
+  "name": "Toyota #1 T100 Baja Truck",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named."
+  },
+  "design_note": "No designer of this race truck is named in the sources found. Wikipedia says Toyota chose Cal Wells and his PPI team to lead its truck racing in America; an AutoGuide article about a later (1994) PPI truck describes a centre seat and an aluminium chassis.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cal_Wells",
+      "title": "Cal Wells",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.autoguide.com/auto-news/2012/05/ivan-ironman-stewarts-toyota-baja-1000-trophy-truck-for-sale.html",
+      "title": "Ivan 'Ironman' Stewart's Toyota Baja 1000 Trophy Truck For Sale",
+      "publisher": "AutoGuide",
+      "type": "press"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory race truck; never sold with a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of this chassis was found. The 1994 PPI truck offered in 2012 had an asking price only and is a different truck."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

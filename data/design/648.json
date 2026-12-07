@@ -1,0 +1,75 @@
+{
+  "id": 648,
+  "name": "Toyota MR2 SC",
+  "designers": [
+    {
+      "name": "Seiichi Yamauchi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "First-generation (W10) infobox: 'Seiichi Yamauchi (1981)'. The enthusiast MR2 Wiki it cites says he managed Toyota's design department and was given the project."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "The first-generation MR2 was designed at Toyota, with Lotus engineer Roger Becker helping on suspension and handling. The supercharged version arrived in the summer 1986 update.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_MR2",
+      "title": "Toyota MR2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "http://mr2wiki.com/MKI/History",
+      "title": "MKI: History",
+      "publisher": "MR2 Wiki",
+      "type": "other"
+    },
+    {
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000661/index.html",
+      "title": "Vehicle Lineage: MR2 (1st)",
+      "publisher": "Toyota",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://response.jp/assistance/catalog/model/TO/S028/F001/M005/",
+      "title": "トヨタ MR2 (1988年08月～1989年09月)",
+      "publisher": "Response",
+      "type": "database"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1988-toyota-mr2-supercharged-60/",
+      "title": "No Reserve: 30-Years-Owned 1988 Toyota MR2 Supercharged 5-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Grade and market unknown. Japanese five-speed supercharged prices for August 1988 to September 1989 (Response catalogue): G 1,883,000 yen, G with T-bar roof 2,033,000, G-Limited 2,100,000, G-Limited with T-bar roof 2,250,000."
+    },
+    "latest": {
+      "value": 26000,
+      "currency": "USD",
+      "date": "2026-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer, 2 September 2026: US 1988 Supercharged five-speed with T-tops, 113,000 miles."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

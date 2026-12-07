@@ -1,0 +1,49 @@
+{
+  "id": 640,
+  "name": "Toyota J&J Motorsport Supra WTAC",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named for the build."
+  },
+  "design_note": "No individual build designer is named. Royal Purple Australia describes J&J Motorsports of Richmond's 1995 Supra with custom aero parts. For the base A80 body, Wikipedia says design, planning and engineering teams were led by Isao Tsuzuki, and Toyota says a Calty advanced concept influenced it.",
+  "sources": [
+    {
+      "url": "https://www.royalpurple.com.au/blogs/jampj-motorsport-95-toyota-supra",
+      "title": "J&J Motorsport '95 Toyota Supra",
+      "publisher": "Royal Purple Australia",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Supra",
+      "title": "Toyota Supra",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://pressroom.toyota.com/?p=91080",
+      "title": "The CALTY Time Traveler: Four Toyota Vehicles That Defined Their Time",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "One-off modified build; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car was found."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

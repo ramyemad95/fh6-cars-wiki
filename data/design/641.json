@@ -1,0 +1,65 @@
+{
+  "id": 641,
+  "name": "Toyota MR2 GT",
+  "designers": [
+    {
+      "name": "Kunihiro Uchida",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's second-generation (W20) infobox gives 'Kunihiro Uchida (1987)', citing a book by Long (2002) that was not opened."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "Toyota says its Calty studio proposed several designs for the second-generation MR2, released in 1989.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_MR2",
+      "title": "Toyota MR2",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://pressroom.toyota.com/?p=91432",
+      "title": "Full Speed Ahead: Evolution of CALTY's Sports Cars",
+      "publisher": "Toyota USA Newsroom",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-MR2/",
+      "title": "ＭＲ２ モデル・グレード一覧",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1993-toyota-mr2-79/",
+      "title": "No Reserve: JDM 1993 Toyota MR2 GT Turbo 5-Speed",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Body version unknown: in the October 1993 Japanese range (245 PS turbo) the GT was 2,829,000 yen and the GT with T-bar roof 2,969,000 yen (GT-S: 2,590,000 and 2,730,000), per Toyota's used-car catalogue."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a stock late-1993-on Japanese GT was found on a page that could be opened. A modified 1993 Japanese GT (USD 12,000, Bring a Trailer, December 2025) may predate the 245 PS engine, and US-market MR2 Turbos have a different engine rating."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

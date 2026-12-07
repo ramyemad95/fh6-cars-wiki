@@ -1,0 +1,89 @@
+{
+  "id": 638,
+  "name": "Toyota Soarer 2.5 GT-T",
+  "designers": [
+    {
+      "name": "Erwin Lui",
+      "role": "Calty exterior designer (Z30)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Credited for the Z30 Soarer / Lexus SC body. Wikipedia's infobox names him for 1988-1989; Ate Up With Motor says Calty assigned the coupe to Campbell and Lui, and Japanese Nostalgic Car says the task was given to Lui."
+    },
+    {
+      "name": "Dennis Campbell",
+      "role": "Calty designer (Z30)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Co-credited with Lui. Japanese Nostalgic Car calls him senior chief designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed at Calty, Toyota's California studio."
+  },
+  "design_note": "Calty began the coupe project in 1987. Its first studies were made with plaster-filled balloons instead of drawings, and the Z30 Soarer shares its body with the Lexus SC.",
+  "sources": [
+    {
+      "url": "https://ateupwithmotor.com/model-histories/lexus-sc-coupe/",
+      "title": "Soaring High: The Lexus SC and Toyota Soarer Coupes",
+      "publisher": "Ate Up With Motor",
+      "type": "press"
+    },
+    {
+      "url": "https://japanesenostalgiccar.com/25-year-club-lexus-sc/",
+      "title": "25 Year Club: Lexus SC",
+      "publisher": "Japanese Nostalgic Car",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Soarer",
+      "title": "Toyota Soarer",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SOARER/199708/1000855/",
+      "title": "ソアラ ２．５ＧＴ－Ｔ (1997年8月発売)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SOARER/",
+      "title": "ソアラ モデル・グレード一覧",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 3610000,
+      "currency": "JPY",
+      "year": 1997,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "2.5GT-T four-speed automatic, August 1997 release (the game's car has four gears). The five-speed manual was 3,500,000 and the L package version 4,130,000. The page does not say whether consumption tax is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a 1996-on single-turbo JZZ30 was found on a page that could be opened. Dealer sales and unsold auction lots are not counted."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

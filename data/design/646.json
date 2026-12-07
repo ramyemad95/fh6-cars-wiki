@@ -1,0 +1,47 @@
+{
+  "id": 646,
+  "name": "Toyota Chaser GT Twin Turbo",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "No individual designer is named in the sources found for the X80 Chaser.",
+  "sources": [
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CHASER/199008/1001290/",
+      "title": "チェイサー ＧＴツインターボ (1990年8月発売)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Chaser",
+      "title": "Toyota Chaser",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 3097000,
+      "currency": "JPY",
+      "year": 1990,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "GT Twin Turbo (JZX81, four-speed automatic), August 1990 release, the version covering the game's 1991 car. The page does not say whether consumption tax is included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction sale of a JZX81 Chaser GT Twin Turbo was found. Sales of the sister Mark II and dealer sales are not counted."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

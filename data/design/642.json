@@ -1,0 +1,76 @@
+{
+  "id": 642,
+  "name": "Toyota Celica GT-Four ST205",
+  "designers": [
+    {
+      "name": "Takashi Okuda",
+      "role": "design chief",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Toyota GB's 1994 press pack calls him 'design chief of the new Celica' (sixth generation); not specific to the GT-Four's added parts."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "Toyota GB's launch material says Okuda's main aim was a design in which the tyres widely straddled the road, starting from the shape of the wings.",
+  "sources": [
+    {
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Celica-gen6-UK-launch-pack-1994.pdf",
+      "title": "Toyota Celica Press Pack (1994)",
+      "publisher": "Toyota (GB)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Celica",
+      "title": "Toyota Celica",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199402/1002193/",
+      "title": "セリカ ＧＴ－ＦＯＵＲ (1994年2月発売)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-CELICA/199402/1007857/",
+      "title": "セリカ ＧＴ－ＦＯＵＲ ＷＲＣ仕様車 (1994年2月発売)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1994-toyota-celica-gt-four-4/",
+      "title": "1994 Toyota Celica GT-Four",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Grade unknown: in February 1994 the Japanese GT-Four was 3,171,000 yen and the GT-Four WRC homologation version 3,271,000 yen (Toyota used-car catalogue)."
+    },
+    "latest": {
+      "value": 37250,
+      "currency": "USD",
+      "date": "2026-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer, 26 August 2026: right-hand-drive 1994 GT-Four from Japan, 119,000 km, repainted panels, aftermarket wheels and exhaust. The seller's listing calls it one of the 2,500 homologation cars."
+    }
+  },
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,94 @@
+{
+  "id": 647,
+  "name": "Toyota Sera",
+  "designers": [
+    {
+      "name": "Stewart Reed",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1,
+        2
+      ],
+      "note": "Petersen Automotive Museum: 'designed by American Stewart Reed'; ArtCenter, where he is an alumnus and former department chair, says the same."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources found."
+  },
+  "design_note": "The production Sera followed the AXV-II concept that Toyota showed at the 1987 Tokyo Motor Show. Wikipedia says Reed developed the idea at Calty and a Japanese team softened it, but marks that as needing a citation.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/2025/https://www.petersen.org/vehicle-spotlights/toyota-sera-9d5r4-ttnff-yw2fg-29axl",
+      "title": "1990 Toyota Sera",
+      "publisher": "Petersen Automotive Museum",
+      "type": "press"
+    },
+    {
+      "url": "https://www.artcenter.edu/gallery/detail/666784fafc31767bff8b4567/22672",
+      "title": "1990 Toyota Sera, designed by alum Stewart Reed",
+      "publisher": "ArtCenter College of Design",
+      "type": "other"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_Sera",
+      "title": "Toyota Sera",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://mag.toyota.co.uk/history-of-the-toyota-sera/",
+      "title": "History of the Toyota Sera",
+      "publisher": "Toyota UK Magazine",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SERA/199105/1010283/",
+      "title": "セラ (1991年5月発売, 4AT)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1994-toyota-sera/",
+      "title": "No Reserve: 1994 Toyota Sera",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    },
+    {
+      "url": "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-SERA/199105/1010282/",
+      "title": "セラ (1991年5月発売, 5MT)",
+      "publisher": "Toyota (used-car catalogue)",
+      "type": "manufacturer"
+    }
+  ],
+  "price": {
+    "new": {
+      "value": 1675000,
+      "currency": "JPY",
+      "year": 1991,
+      "market": "Japan",
+      "confidence": "verified",
+      "sources": [
+        4,
+        6
+      ],
+      "note": "Four-speed automatic, May 1991 (the game's car has four gears); the five-speed manual was 1,600,000. The page does not say whether consumption tax is included."
+    },
+    "latest": {
+      "value": 10500,
+      "currency": "USD",
+      "date": "2024-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "Bring a Trailer, 29 May 2024: 1994 four-speed automatic, 128,000 km. A later 2025 sale was a five-speed car and is not used."
+    }
+  },
+  "researched_on": "2026-12-07"
+}
