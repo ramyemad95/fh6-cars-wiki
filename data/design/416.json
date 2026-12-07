@@ -1,0 +1,68 @@
+{
+  "id": 416,
+  "name": "Mazda Cosmo 110S Series II",
+  "designers": [
+    {
+      "name": "Heiji Kobayashi",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "English and Japanese Wikipedia name him in the designer field; the Japanese article calls him Mazda's first designer and says he aimed for a shape only the compact rotary engine allowed."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda (Toyo Kogyo) in-house."
+  },
+  "design_note": "The low body was meant to make use of the small, light rotary engine. The Japanese article says an interior team led by Ryoichi Soma did the cabin; Kenichi Yamamoto, also in the English infobox, is an engineer and is not listed as a designer.",
+  "price": {
+    "new": {
+      "value": 1580000,
+      "currency": "JPY",
+      "year": 1968,
+      "market": "Japan",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Japanese Wikipedia: price of the later L10B (Series II) model."
+    },
+    "latest": {
+      "value": 103500,
+      "currency": "EUR",
+      "date": "2024-02",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bonhams, Paris, 1 February 2024, lot 190: 1970 Series II chassis L10B-10769, 73,500 km, price including premium."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Cosmo",
+      "title": "Mazda Cosmo",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://ja.wikipedia.org/wiki/マツダ・コスモスポーツ",
+      "title": "マツダ・コスモスポーツ",
+      "publisher": "Japanese Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://cars.bonhams.com/auction/29216/lot/190/1970-mazda-cosmo-sport-110s-coupe-chassis-no-l10b-10769-engine-no-10a-1865/",
+      "title": "1970 Mazda Cosmo Sport 110S Coupé, chassis L10B-10769",
+      "publisher": "Bonhams",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

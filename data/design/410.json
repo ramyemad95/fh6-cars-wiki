@@ -1,0 +1,43 @@
+{
+  "id": 410,
+  "name": "Mazda Savanna RX-7",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda in-house; no outside design house is named."
+  },
+  "design_note": "No individual stylist of the second-generation (FC) RX-7 is named in the sources found. Wikipedia names Akio Uchiyama as chief project engineer of the development team, which focused on the American market; its infobox calls him 'lead designer', but the article text gives his role as engineering, so he is not listed as designer.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "The game's grade is not known and Japanese coupe grades were priced differently. Gulliver's catalogue, tax included, manual, June 1990 - October 1992: GT-R 2,098,000 yen, GT-X 2,486,000 yen, GT Limited 2,920,000 yen."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 1990 Japanese-market Savanna RX-7 coupe could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "title": "Mazda RX-7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/mazda/savannarx7/198708_199212/",
+      "title": "Savanna RX-7 (1987-1992) catalogue",
+      "publisher": "Gulliver",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

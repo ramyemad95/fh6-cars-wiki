@@ -1,0 +1,89 @@
+{
+  "id": 417,
+  "name": "McLaren W1",
+  "designers": [
+    {
+      "name": "Tobias Sühlmann",
+      "role": "chief design officer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wallpaper: he oversaw the W1's design. Wikipedia's designer field lists him as Chief Design Officer."
+    },
+    {
+      "name": "João Dias",
+      "role": "principal exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car Design News says he worked on the W1; the role title for this car is from Wikipedia's infobox, which cites that article."
+    },
+    {
+      "name": "Patrick Carton",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        1,
+        2
+      ],
+      "note": "Car Design News says he worked on the W1; the role title is from Wikipedia's infobox."
+    },
+    {
+      "name": "Alex Alexiev",
+      "role": "principal interior designer",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Wikipedia's designer field, citing McLaren's launch release (which could not be opened)."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren in-house."
+  },
+  "design_note": "McLaren's successor to the F1 and P1; Sühlmann describes its shoulder line, wheel arches, sunken cabin and short rear overhang as pure McLaren design characteristics.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only rounded starting figures were found: Wallpaper says it 'starts at £2m before options' and The Drive 'about $2.1 million'."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a W1 was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://wallpaper.com/transportation/the-mclaren-w1-is-the-latest-in-the-sports-car-makers-tech-saturated-ultimate-series",
+      "title": "The McLaren W1 is the latest in the sports car maker's tech-saturated Ultimate Series",
+      "publisher": "Wallpaper",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_W1",
+      "title": "McLaren W1",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.cardesignnews.com/designers/mclaren-designers-put-supercar-skills-to-use-with-new-solo-venture/473760",
+      "title": "McLaren designers put supercar skills to use with new solo venture",
+      "publisher": "Car Design News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

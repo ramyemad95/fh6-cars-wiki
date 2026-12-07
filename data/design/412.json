@@ -1,0 +1,68 @@
+{
+  "id": 412,
+  "name": "Mazda RX-7 GSL-SE",
+  "designers": [
+    {
+      "name": "Matasaburo Maeda",
+      "role": "lead designer (first-generation RX-7)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 'The lead designer at Mazda was Matasaburo Maeda'. Mazda UK's Inside Mazda calls the 1978 RX-7 the crowning achievement of the first Maeda design era and says he designed it. Credit is for the first-generation body; the GSL-SE is a later version of it."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda in-house."
+  },
+  "design_note": "Maeda said three aims shaped the car: expressing the character of the rotary engine, reducing drag, and a front-mid engine layout.",
+  "price": {
+    "new": {
+      "value": 16125,
+      "currency": "USD",
+      "year": 1985,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Eighties Cars gives $16,125 as the price of the 1985 GSL-SE package; destination and options treatment not stated."
+    },
+    "latest": {
+      "value": 11900,
+      "currency": "USD",
+      "date": "2017-05",
+      "kind": "price guide",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Hagerty valuation for a #3 (good) condition 1985 GSL-SE, as quoted by Eighties Cars in May 2017; the same article gives $53,400 for #1 (concours). No newer auction result or guide page could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.insidemazda.co.uk/2021/06/30/the-mazda-design-dynasty/",
+      "title": "The Mazda Design Dynasty",
+      "publisher": "Inside Mazda (Mazda UK)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_RX-7",
+      "title": "Mazda RX-7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://eightiescars.com/2017/05/11/1985-mazda-rx-7-gsl-se/",
+      "title": "1985 Mazda RX-7 GSL-SE hatchback coupe",
+      "publisher": "Eighties Cars",
+      "type": "other"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

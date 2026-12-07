@@ -1,0 +1,54 @@
+{
+  "id": 409,
+  "name": "Mazda #55 Mazda 787B",
+  "designers": [
+    {
+      "name": "Nigel Stroud",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Ultimatecarpage: 'Designed by: Nigel Stroud for Mazdaspeed'. Wikipedia says Stroud designed the 787, carrying over much of the 767, and that the monocoque was his design."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed for Mazdaspeed, Mazda's competition arm."
+  },
+  "design_note": "The 787 evolved from Mazda's 767 and 767B; Stroud's carbon and kevlar monocoque was built by Advanced Composite Technology in the UK.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A works Group C race car; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of chassis 787B-002 (the Le Mans winner) or another 787B was found; nothing that could be used as a price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ultimatecarpage.com/spec/304/Mazda-787B.html",
+      "title": "Mazda 787B specifications",
+      "publisher": "Ultimatecarpage",
+      "type": "racing"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_787B",
+      "title": "Mazda 787B",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

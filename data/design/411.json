@@ -1,0 +1,37 @@
+{
+  "id": 411,
+  "name": "Mazda TRMNL Racing RX-7",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house is named."
+  },
+  "design_note": "Traxion describes the TRMNL Racing RX-7 as a drift car that exists in the real world and names only TRMNL Racing as the team behind it; no designer or builder is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A team build, not a car sold with a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of this car was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://traxion.gg/forza-horizon-6-series-8-update-includes-five-new-cars-and-festive-stadium/",
+      "title": "Forza Horizon 6 Series 8 update includes five new cars and festive stadium",
+      "publisher": "Traxion",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

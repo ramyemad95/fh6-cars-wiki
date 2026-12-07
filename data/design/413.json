@@ -1,0 +1,47 @@
+{
+  "id": 413,
+  "name": "Mazda #123 Mad Mike 808 Wagon 'FURSTY'",
+  "designers": [
+    {
+      "name": "Taisuke Kawato (TCP Magic)",
+      "role": "builder (2024 build)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Speedhunters: Kawato and his team at Total Car Produce Magic in Kobe took on the build, and he was finishing the wagon before its first D1GP outing."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by TCP Magic (Japan); a builder rather than a styling house."
+  },
+  "design_note": "Mike Whiddett's own drift wagon, rebuilt for the 2024 D1 Grand Prix. Kei Miura fitted the Katayama Racing-inspired Rocket Bunny overfenders, front chin spoiler and rear wing. Ryan Johnson of IMR Fabrication did the chassis work and 3D-scanned the car for the custom body kit. No designer of the original Mazda 808 wagon body is named in the source.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A one-off drift build; no list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of the completed build was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://automayt.github.io/speedhunters-archive/2024/05/the-return-of-mad-mikes-fursty/",
+      "title": "The Return Of Mad Mike's FURSTY",
+      "publisher": "Speedhunters (archive mirror)",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

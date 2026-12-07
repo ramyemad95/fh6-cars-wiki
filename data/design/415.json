@@ -1,0 +1,37 @@
+{
+  "id": 415,
+  "name": "Mazda RX-3",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Mazda in-house; no design house is named."
+  },
+  "design_note": "No individual designer of the RX-3 / Savanna body is named in the sources found. Wikipedia describes the RX-3 as the rotary-powered Savanna, largely identical to the piston-engined Grand Familia.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No list price for the US-market 12A coupe the game appears to model was found; prices differed by market, engine and body."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a stock 1973 US-spec 12A coupe could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Grand_Familia",
+      "title": "Mazda Grand Familia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

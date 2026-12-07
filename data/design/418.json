@@ -1,0 +1,70 @@
+{
+  "id": 418,
+  "name": "McLaren Artura",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "chief designer / design director",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's Artura infobox names him as designer and its Rob Melville article says he was Chief Designer of the Artura. McLaren's 2021 launch release quotes him as Design Director."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren in-house."
+  },
+  "design_note": "McLaren's launch release says the shape was sculpted for aerodynamics and cooling under the principle 'everything for a reason', with few shutlines and a one-piece rear clamshell.",
+  "price": {
+    "new": {
+      "value": 237500,
+      "currency": "USD",
+      "year": 2023,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "The Drive review (January 2023): base price $237,500 ($258,585 as tested); destination treatment not stated. McLaren's 2021 release gave UK pricing 'from £185,500' for the standard specification."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of an Artura road coupe could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Artura",
+      "title": "McLaren Artura",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rob_Melville",
+      "title": "Rob Melville",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20210218155438/https://cars.mclaren.press/ww/releases/883",
+      "title": "McLaren unveils all-new, next-generation High-Performance Hybrid supercar - the McLaren Artura",
+      "publisher": "McLaren Automotive",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/car-reviews/2023-mclaren-artura-review-price-features-info",
+      "title": "2023 McLaren Artura review",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

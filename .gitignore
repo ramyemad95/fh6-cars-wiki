@@ -4,3 +4,4 @@ __pycache__/
 _site/
 # Raw Forza Wiki page dump (5 MB cache); regenerate with scripts/fetch_pages.py
 data/wiki_pages.json
+scratchpad/

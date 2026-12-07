@@ -1,0 +1,96 @@
+{
+  "id": 419,
+  "name": "McLaren 765LT Coupé",
+  "designers": [
+    {
+      "name": "Rob Melville",
+      "role": "design director",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia says he led design work including the 765LT; Ultimatecarpage quotes him as Design Director in its 765LT article."
+    },
+    {
+      "name": "Frank Stephenson",
+      "role": "base 720S designer",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Wikipedia's 720S infobox names Stephenson and Melville; credit is for the 720S body the 765LT is derived from."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren in-house."
+  },
+  "design_note": "A longtail derivative of the 720S with a longer nose, a larger active rear wing and polycarbonate rear glazing for more downforce and less weight.",
+  "price": {
+    "new": {
+      "value": 358000,
+      "currency": "USD",
+      "year": 2021,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        3,
+        4
+      ],
+      "note": "Base price of the coupé: Motor1's spec table; SlashGear (April 2020) reports McLaren saying it starts at that figure. Options extra; destination not stated."
+    },
+    "latest": {
+      "value": 410000,
+      "currency": "GBP",
+      "date": "2026-07",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        5
+      ],
+      "note": "RM Sotheby's, Woodcote Park, 8 July 2026, lot 120: 2021 coupé no. 371 with 663 miles, shown as sold at £410,000."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rob_Melville",
+      "title": "Rob Melville",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.ultimatecarpage.com/txt/7880/2/McLaren-765LT.html",
+      "title": "McLaren 765LT",
+      "publisher": "Ultimatecarpage",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "title": "McLaren 720S",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motor1.com/reviews/446256/2021-mclaren-765lt-first-drive/",
+      "title": "2021 McLaren 765LT first drive",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/mclaren-765lt-gets-a-us-price-tag-and-its-a-surprise-06615693",
+      "title": "McLaren 765LT gets a US price tag",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/wp26/lots/r0036-2021-mclaren-765lt-coupe",
+      "title": "2021 McLaren 765LT Coupé",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

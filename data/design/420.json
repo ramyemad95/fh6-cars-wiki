@@ -1,0 +1,43 @@
+{
+  "id": 420,
+  "name": "McLaren Sabre",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "McLaren Special Operations, McLaren's in-house division; not an outside design house."
+  },
+  "design_note": "Motor1 credits the car to designers and engineers at McLaren Special Operations in general; no individual is named. Wikipedia says its design draws heavily on the McLaren Ultimate Vision Gran Turismo and borrows some aerodynamic elements from the Senna.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Not published; Motor1 says it is unclear what the 15 cars cost."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a Sabre was found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motor1.com/news/461806/mclaren-sabre-supercar-debut/",
+      "title": "McLaren Sabre debut",
+      "publisher": "Motor1",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "title": "McLaren Senna",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

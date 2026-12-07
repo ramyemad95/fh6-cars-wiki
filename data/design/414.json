@@ -1,0 +1,37 @@
+{
+  "id": 414,
+  "name": "Mazda RX-3",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "None named."
+  },
+  "design_note": "The Forza Edition is the game's own variant; no real build or designer for it was found. No individual designer of the base RX-3 (the rotary Mazda Savanna, largely identical to the Grand Familia) is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A game-only Forza Edition; it was never sold."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "A game-only Forza Edition; there is no real car to price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mazda_Grand_Familia",
+      "title": "Mazda Grand Familia",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
