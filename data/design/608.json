@@ -1,0 +1,84 @@
+{
+  "id": 608,
+  "name": "Subaru LEGACY B4 2.0 GT",
+  "designers": [
+    {
+      "name": "Fumio Wakao",
+      "role": "chief exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fourth-generation Legacy (BL/BP), Wikipedia infobox: 'chief exterior designer: 1999-2004'."
+    },
+    {
+      "name": "Tetsuya Jiroubou",
+      "role": "chief designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fourth-generation Legacy (BL/BP), Wikipedia infobox: 'chief designer BL/BP'."
+    },
+    {
+      "name": "Toru Ozeki",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fourth-generation Legacy (BL/BP), Wikipedia infobox: 'exterior: 2000'."
+    },
+    {
+      "name": "Hiroyuki Kobayashi",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Fourth-generation Legacy (BL/BP), Wikipedia infobox: 'exterior: 2000'."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "Wikipedia says development began by early 1999 and styling was frozen in early 2001. Its infobox also lists interior, clay-modelling and colour and trim staff.",
+  "price": {
+    "new": {
+      "value": 2867000,
+      "currency": "JPY",
+      "year": 2004,
+      "market": "JP",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "2.0GT 5MT (May 2004 to May 2005) new price including tax, from a catalogue database"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a Japanese-market Legacy B4 2.0GT of this generation found; US 2.5GT sales are a different engine."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Legacy_(fourth_generation)",
+      "title": "Subaru Legacy (fourth generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://221616.com/catalog/subaru/legacyb4/200306_200905/10020946/",
+      "title": "２．０ＧＴ BL5 レガシィＢ４ price and specs (May 2004 to May 2005)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

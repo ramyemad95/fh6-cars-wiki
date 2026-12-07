@@ -1,0 +1,73 @@
+{
+  "id": 610,
+  "name": "Subaru IMPREZA WRX STI",
+  "designers": [
+    {
+      "name": "Peter Stevens",
+      "role": "facelift designer",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "'Blob-eye' facelift for Prodrive and Subaru: his studio lists design direction, modelling and prototype build for revised front end and interior details (2001)."
+    },
+    {
+      "name": "Hidefumi Kato",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Second-generation Impreza base design (1998); the infobox cites US design patents."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "After a mixed reaction to the round headlights, Subaru enlisted Peter Stevens of Prodrive to update the front of the second-generation Impreza.",
+  "price": {
+    "new": {
+      "value": 3171000,
+      "currency": "JPY",
+      "year": 2004,
+      "market": "JP",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "2.0 WRX STI (June 2004 revision) new price including tax, from a catalogue database"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a Japanese-market 2004 WRX STI could be opened; US-market 2.5 L sales are a different car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_(second_generation)",
+      "title": "Subaru Impreza (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20130806214224/http://www.peterstevens.co.uk/subaru.htm",
+      "title": "Subaru Impreza project",
+      "publisher": "Peter Stevens Design (archived)",
+      "type": "other"
+    },
+    {
+      "url": "https://www.kurumaerabi.com/catalog/subaru/5984/fmc001/60818/",
+      "title": "インプレッサWRX 2004年6月モデル 2.0 WRX STI 4WD",
+      "publisher": "Kurumaerabi",
+      "type": "database"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

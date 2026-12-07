@@ -1,0 +1,43 @@
+{
+  "id": 602,
+  "name": "Subaru WRX STI ARX Supercar",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "DirtFish credits the team at Vermont SportsCar with developing the rallycross car; The Drive reports it starts as a stock STI and is heavily modified. No individual designer is named.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Factory-team race car; no list price found."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a 2018 ARX Supercar found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://dirtfish.com/tech/2018-subaru-wrx-sti-arx-supercar-vt18x-specs/",
+      "title": "2018 Subaru WRX STI ARX Supercar (VT18x) specs",
+      "publisher": "DirtFish",
+      "type": "press"
+    },
+    {
+      "url": "https://www.thedrive.com/accelerator/21078/subaru-enters-600-horsepower-wrx-sti-in-americas-rallycross-championship",
+      "title": "Subaru enters 600-horsepower WRX STI in Americas Rallycross Championship",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 607,
+  "name": "Subaru IMPREZA WRX STI",
+  "designers": [
+    {
+      "name": "Andreas Zapatinas",
+      "role": "facelift front-end designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: penned the updated front end in 2004 for the June 2005 'Hawk Eye' facelift."
+    },
+    {
+      "name": "Hidefumi Kato",
+      "role": "designer (per Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Second-generation Impreza base design (1998); the infobox cites US design patents."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "The June 2005 facelift brought new headlights, tail lights and bumpers and Subaru's aircraft-inspired grille to the second-generation Impreza.",
+  "price": {
+    "new": {
+      "value": 3402000,
+      "currency": "JPY",
+      "year": 2005,
+      "market": "JP",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "WRX STI sedan 6MT maker's suggested retail price including consumption tax (¥3,240,000 without)"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a Japanese-market 2005 WRX STI could be opened; US-market 2.5 L sales are a different car."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Impreza_(second_generation)",
+      "title": "Subaru Impreza (second generation)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.subaru.co.jp/news/archives/05_04_06/05_06_16.pdf",
+      "title": "Subaru Impreza improvements, June 2005 (Japanese)",
+      "publisher": "Subaru (Fuji Heavy Industries)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

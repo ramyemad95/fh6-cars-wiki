@@ -1,0 +1,47 @@
+{
+  "id": 604,
+  "name": "Subaru BRZ",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "No BRZ-specific designer credit was found. For the twin Toyota 86's exterior, Wikipedia cites a US design patent whose inventors include Kenji Kido, Tatsuya Sonoda, Kosuke Kubo and Takanori Ito.",
+  "price": {
+    "new": {
+      "value": 25495,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "BRZ Premium 6MT (entry trim) before the $750 destination charge; reprint of Subaru's pricing release"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of an unmodified 2013 BRZ road car could be opened: the recent Bring a Trailer 2013 sales found were supercharged or track/race builds."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.theautochannel.com/news/2012/04/05/031575-subaru-america-announces-pricing-for-2013-brz.html",
+      "title": "Subaru of America announces pricing for 2013 BRZ",
+      "publisher": "The Auto Channel",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toyota_86",
+      "title": "Toyota 86",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

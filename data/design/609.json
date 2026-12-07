@@ -1,0 +1,47 @@
+{
+  "id": 609,
+  "name": "Subaru Forester STi Version",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "No individual designer of the second-generation Forester or its STi Version is named in the sources found; Wikipedia says the STi's front and rear were redesigned.",
+  "price": {
+    "new": {
+      "value": 3119000,
+      "currency": "JPY",
+      "year": 2005,
+      "market": "JP",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "STi Version (May to December 2005) new price including tax, from a catalogue database"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a Forester STi Version found."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://221616.com/catalog/subaru/forester/200202_200712/10027420/",
+      "title": "ＳＴｉバージョン SG9 フォレスター price and specs (May to December 2005)",
+      "publisher": "Gulliver (221616.com)",
+      "type": "database"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+      "title": "Subaru Forester",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

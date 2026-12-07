@@ -1,0 +1,51 @@
+{
+  "id": 605,
+  "name": "Subaru WRX STI",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "No individual designer of the third-generation WRX STI sedan is named in the sources found.",
+  "price": {
+    "new": {
+      "value": 33995,
+      "currency": "USD",
+      "year": 2011,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "WRX STI 4-door sedan base price before the $725 destination charge; the 5-door started at $35,995"
+    },
+    "latest": {
+      "value": 25000,
+      "currency": "USD",
+      "date": "2024-11",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sold 29 November 2024: sedan (GV chassis), 17k miles, modified intake, exhaust, fuel system and boost control; winning bid as published; BaT charges the buyer a separate service fee"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.subaru.com/pressrelease/35/subaru-announces-pricing-2011-impreza-wrx-sti-models",
+      "title": "Subaru announces pricing on 2011 Impreza WRX and WRX STI models",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2011-subaru-impreza-wrx-sti-46/",
+      "title": "Original-Owner 2011 Subaru Impreza WRX STi",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 612,
+  "name": "Subaru SVX",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designer",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Automobile: an angular design by Giugiaro; Wikipedia: styling by Giugiaro of Italdesign."
+    }
+  ],
+  "design_house": {
+    "value": "Italdesign",
+    "confidence": "single_source",
+    "sources": [
+      1
+    ],
+    "note": "Wikipedia infobox: Giorgetto Giugiaro at Italdesign"
+  },
+  "design_note": "Giugiaro's concept debuted at the 1989 Tokyo Motor Show, and the production car looked very much like it.",
+  "price": {
+    "new": {
+      "value": 36740,
+      "currency": "USD",
+      "year": 1996,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "1996 SVX LSi original price (top trim); the 1992 base SVX-L was $24,445"
+    },
+    "latest": {
+      "value": 7200,
+      "currency": "USD",
+      "date": "2026-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Sold 20 May 2026: 1996 SVX LSi, all-wheel drive, 75k miles; winning bid as published; BaT charges the buyer a separate service fee"
+    }
+  },
+  "sources": [
+    {
+      "url": "http://www.automobilemag.com/news/1992-1997-subaru-svx-collectible-classic/",
+      "title": "1992-1997 Subaru SVX: Collectible Classic",
+      "publisher": "Automobile Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Subaru_SVX",
+      "title": "Subaru SVX",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/1997-subaru-svx-9/",
+      "title": "No Reserve: 1996 Subaru SVX LSi",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

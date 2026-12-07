@@ -1,0 +1,57 @@
+{
+  "id": 601,
+  "name": "Subaru STI S209",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "no outside design house credited"
+  },
+  "design_note": "Subaru of America says the S209 draws on STI's WRX STI Nürburgring Challenge race car; its release names no individual designer.",
+  "price": {
+    "new": {
+      "value": 63995,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "list price before the $885 destination and delivery charge; 209 cars"
+    },
+    "latest": {
+      "value": 47000,
+      "currency": "USD",
+      "date": "2026-03",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Sold 25 March 2026, 48k miles, replacement engine; winning bid as published; BaT charges the buyer a separate service fee. A 3,700-mile car sold for $72,500 in August 2025."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.subaru.com/pressrelease/1497/1/subaru-announces-pricing-limited-edition-sti-s209",
+      "title": "Subaru announces pricing on limited-edition STI S209",
+      "publisher": "Subaru of America",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2019-subaru-wrx-sti-s209-18/",
+      "title": "No Reserve: 2019 Subaru WRX STi S209",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2019-subaru-wrx-sti-s209-13/",
+      "title": "3,700-Mile 2019 Subaru WRX STi S209",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
