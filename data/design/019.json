@@ -1,0 +1,69 @@
+{
+  "id": 19,
+  "name": "Alfa Romeo Giulia Sprint GTA Stradale",
+  "designers": [
+    {
+      "name": "Giorgetto Giugiaro",
+      "role": "designed the basic body shape (at Bertone)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia (Giulia Sprint GT): 'Giorgetto Giugiaro designed the basic body shape shared by all models for Bertone.' RM Sotheby's London 2014 lot: 'The Sprint GT Coupe was penned by Giorgetto Giugiaro.' This credits the Sprint GT body the GTA is built on; the GTA is its lightened Autodelta derivative."
+    }
+  ],
+  "design_house": {
+    "value": "Bertone",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: the 105 coupe was designed by Bertone; RM Sotheby's lot titles say 'by Bertone'."
+  },
+  "design_note": "The GTA ('Alleggerita', lightened) was developed by Autodelta from the Bertone-bodied Giulia Sprint GT for homologation racing; Wikipedia says GTAs were priced much higher than standard models.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found on any page opened (Wikipedia only says GTAs were priced much higher than standard models)."
+    },
+    "latest": {
+      "value": 270000,
+      "currency": "EUR",
+      "date": "2021",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "RM Sotheby's Paris 2021, lot 120, 1965 Giulia Sprint GTA by Bertone; page shows 'EUR 270,000 | Sold', buyer's premium not stated, exact date not given. A more recent Gooding Pebble Beach 2024 sale (USD 335,000 per a search result) could not be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_Sprint_GT",
+      "title": "Alfa Romeo Giulia Sprint GT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/lf14/lots/r172-1965-alfa-romeo-giulia-sprint-gta-by-bertone",
+      "title": "1965 Alfa Romeo Giulia Sprint GTA by Bertone (London 2014)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/pa21/lots/r0061-1965-alfa-romeo-giulia-sprint-gta-by-bertone",
+      "title": "1965 Alfa Romeo Giulia Sprint GTA by Bertone (Paris 2021)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

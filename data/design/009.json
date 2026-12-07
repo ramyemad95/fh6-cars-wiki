@@ -1,0 +1,63 @@
+{
+  "id": 9,
+  "name": "Alfa Romeo Giulia GTAm",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Developed in-house by Alfa Romeo; no individual designer named in the pages opened."
+  },
+  "design_note": "Per Motor1, Alfa Romeo engineers handled aerodynamics, handling, weight reduction and engine calibration, and Sauber Engineering helped with the active aerodynamics; Auto Express adds the aero parts used Sauber know-how. The GTA/GTAm were revealed in March 2020 (RM Sotheby's). No stylist is credited in any opened page.",
+  "price": {
+    "new": {
+      "value": 181500,
+      "currency": "EUR",
+      "year": 2020,
+      "market": "Europe",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Auto Express (6 May 2020): GTAm 'at least EUR 181,500' (GTA from EUR 176,500); UK price about GBP 158,000 for the GTAm converted, to be set at purchase. Other outlets' euro figures seen only in search snippets differed and were not opened."
+    },
+    "latest": {
+      "value": 114132,
+      "currency": "GBP",
+      "date": "2026-05",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Broad Arrow, Villa d'Este, 16 May 2026, lot 129, 2022 GTAm, listed Sold below estimate per The Classic Valuer; premium inclusion not stated and the mileage entry is inconsistent. RM Sotheby's Monaco 2024 sold another 2022 GTAm for EUR 161,000 (838 km, premium not stated)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.autoexpress.co.uk/alfa-romeo/giulia/351768/new-lightweight-533bhp-alfa-romeo-giulia-gta-cost-ps154k",
+      "title": "New lightweight 533bhp Alfa Romeo Giulia GTA to cost GBP 154k",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://www.theclassicvaluer.com/vehicle-details/broad-arrow-2026-05-16-alfa-romeo-giulia-952-gtam-d0e064",
+      "title": "Broad Arrow 2026-05-16 Alfa Romeo Giulia GTAm",
+      "publisher": "The Classic Valuer",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc24/lots/r0089-2022-alfa-romeo-giulia-gtam",
+      "title": "2022 Alfa Romeo Giulia GTAm",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.motor1.com/news/401660/alfa-romeo-giulia-gta-gtam/",
+      "title": "Alfa Romeo Giulia GTA and GTAm",
+      "publisher": "Motor1",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

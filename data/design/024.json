@@ -1,0 +1,65 @@
+{
+  "id": 24,
+  "name": "Apollo Intensa Emozione",
+  "designers": [
+    {
+      "name": "Jowyn Wong",
+      "role": "chief designer (per Wikipedia)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'designed by their chief designer Jowyn Wong'. Apollo's own archived pages and the MotorTrend article name no individual designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house by Apollo Automobil per Wikipedia; Apollo's archived page says HWA AG partnered on technical development and the chassis (co-developed with Apollo, HWA and Capricorn Group)."
+  },
+  "design_note": "Apollo describes the IE as a modern tribute to the Mercedes CLK-GTR era with sculpted bodywork for aero efficiency (over 1350 kg of downforce claimed) and a hand-built carbon monocoque chassis. Production was limited to ten cars.",
+  "price": {
+    "new": {
+      "value": 2670000,
+      "currency": "USD",
+      "year": 2017,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: priced at $2,670,000 in the US (and EUR 2,300,000 in Europe). MotorTrend (Oct 2017 unveiling): 'The price tag starts at $2.7 million', consistent but rounded. Base price before options."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "All ten cars were reportedly sold privately; no auction result or price guide found on a page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Apollo_Intensa_Emozione",
+      "title": "Apollo Intensa Emozione",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.motortrend.com/news/apollo-automobili-unveils-intensa-emozione/",
+      "title": "Apollo Automobili Unveils Intensa Emozione",
+      "publisher": "MotorTrend",
+      "type": "press"
+    },
+    {
+      "url": "https://web.archive.org/web/2019/http://apollo-automobil.com/apollo-ie/",
+      "title": "Apollo IE",
+      "publisher": "Apollo Automobil (archived)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 18,
+  "name": "Alfa Romeo Giulia TZ2",
+  "designers": [
+    {
+      "name": "Ercole Spada",
+      "role": "body designer at Zagato",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "supercars.net on the TZ2: 'It was the work of Ercole Spada from the Zagato design house in Milan.' An Artcurial lot page for a 1965 Giulia TZ (not TZ2) also credits Spada's pencil for the bodywork. Wikipedia does not name him."
+    }
+  ],
+  "design_house": {
+    "value": "Zagato",
+    "confidence": "verified",
+    "sources": [
+      0,
+      1
+    ],
+    "note": "Wikipedia: Zagato replaced the TZ's aluminium body with a fibreglass one for the TZ2; supercars.net also names Zagato."
+  },
+  "design_note": "The TZ2 is the race-only evolution shown at Turin in 1964 with a fibreglass Zagato body, lower drag and 620 kg weight; only 12 were built per Wikipedia (supercars.net says 12 to 14). Carlo Chiti, credited by supercars.net as engineer, was project leader of the original TZ.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Race-only car; no period list price on any page opened (supercars.net gives none)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Only sale found on an opened page: ConceptCarz lists one TZ2 sold at Coys in September 2016 for $215,034 USD (fees not stated). That figure looks far below other TZ results and the page does not say whether the car was genuine, so it is not used. An Artcurial 2024 result of EUR 667,520 is for a TZ (not TZ2), sale date not shown."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_TZ",
+      "title": "Alfa Romeo Giulia TZ",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.supercars.net/blog/1965-alfa-romeo-giulia-tz2",
+      "title": "1965 Alfa Romeo Giulia TZ2",
+      "publisher": "Supercars.net",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

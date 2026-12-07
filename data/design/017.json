@@ -1,0 +1,53 @@
+{
+  "id": 17,
+  "name": "Alfa Romeo 33 Stradale",
+  "designers": [
+    {
+      "name": "Franco Scaglione",
+      "role": "designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'The car, designed by Franco Scaglione, and built by Carrozzeria Marazzi'; the first prototype body was built by Scaglione and his team from Carrozzeria Marazzi. The CAR magazine page returned HTTP 402 and could not be read."
+    }
+  ],
+  "design_house": {
+    "value": "Carrozzeria Marazzi",
+    "confidence": "single_source",
+    "sources": [
+      0
+    ],
+    "note": "Wikipedia: built by Carrozzeria Marazzi; Autodelta worked on the technical aspects. Marazzi is the body builder; whether it also counts as design house is not stated."
+  },
+  "design_note": "Debuted at the Paris Salon on 5 October 1967 as the road version of the Autodelta Tipo 33 racer. Marazzi claims 18 chassis, 8 used for production cars and several for coachbuilder concepts (Pininfarina, Bertone, Italdesign).",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No period list price found in the sources opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of an original 1967-69 Stradale found on any page opened. The Classic Valuer page lists only a 2020 4C Spider 33 Stradale Tributo (a different car), so it is not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale",
+      "title": "Alfa Romeo 33 Stradale",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

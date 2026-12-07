@@ -1,0 +1,41 @@
+{
+  "id": 10,
+  "name": "Alfa Romeo Giulia Quadrifoglio",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house at Alfa Romeo (Centro Stile); no individual credited in the pages opened."
+  },
+  "design_note": "The pages opened (Jalopnik review) credit no designer. Search results mention Klaus Busse (head of design) and Lorenzo Ramaciotti, but no opened page credits either for this car, so neither is listed.",
+  "price": {
+    "new": {
+      "value": 72000,
+      "currency": "USD",
+      "year": 2016,
+      "market": "US",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Jalopnik's 2017 review: Giulia QV 'starts ... at $72,000' (a rounded base price; destination not stated); the reviewed car with options was $87,445. Year is the 2017 model year launch (2016 on sale); not from Alfa's own release."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Sale aggregator pages blocked access, and the one opened listing (Hypercars.io, Cars & Bids, 8 May 2025, $28,000) contradicted a search summary saying a similar lot ended reserve-not-met, so no price is recorded."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://jalopnik.com/2017-alfa-romeo-giulia-quadrifoglio-the-jalopnik-revie-1793422969",
+      "title": "2017 Alfa Romeo Giulia Quadrifoglio: The Jalopnik Review",
+      "publisher": "Jalopnik",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

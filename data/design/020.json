@@ -1,0 +1,41 @@
+{
+  "id": 20,
+  "name": "Alumicraft #6165 Trick Truck",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Built by Alumicraft (AlumiCraft); no individual designer found."
+  },
+  "design_note": "LSX Magazine says AlumiCraft began as an off-road parts maker and, after building a strong reputation, started building its own complete off-road race cars. No page opened names a founder or a designer for this model.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Alumicraft's own site could not be reached (DNS failure) and no opened page gives a price for this vehicle; LSX Magazine lists none."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale or current list price found on any page opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.lsxmag.com/?p=2173",
+      "title": "Play In The Dirt With LS-Powered Off-Roaders From AlumiCraft",
+      "publisher": "LSX Magazine",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

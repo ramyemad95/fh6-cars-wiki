@@ -51,5 +51,25 @@
       "type": "game"
     }
   ],
-  "researched_on": "2026-12-07"
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "year": null,
+      "market": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fictional vehicle (Halo franchise), no real price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "date": null,
+      "kind": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Fictional vehicle; no real sale. Real-world Warthog replicas are separate builds."
+    }
+  }
 }
