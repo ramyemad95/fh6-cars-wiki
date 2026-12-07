@@ -1,0 +1,70 @@
+{
+  "id": 55,
+  "name": "Audi RS 6",
+  "designers": [
+    {
+      "name": "Satoshi Wada",
+      "role": "designer of the 2004 Audi A6 (C6), the RS 6's base car",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Car Design News: 'The 2004 A6 was the first Audi design penned by Wada'; Wikipedia's infobox for the third-generation (C6) A6 lists 'Satoshi Wada (2001)'. The RS 6 (Typ 4F) is built on that body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The C6 RS 6 is based on the third-generation A6, whose design Car Design News attributes to Satoshi Wada.",
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20150128132/http://www.cardesignnews.com/site/designers/whos_where/display/store4/item164956/",
+      "title": "Who's Where: Satoshi Wada to open independent design studio",
+      "publisher": "Car Design News",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A6",
+      "title": "Audi A6",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2015/https://www.topgear.com/car-news/audi-rs6-news-avant-got-cash-2008",
+      "title": "Audi RS6 news - Avant got the cash? - 2008",
+      "publisher": "Top Gear",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2008-audi-rs6-7/",
+      "title": "Japanese-Market 2008 Audi RS6 Avant",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "year": null,
+      "market": null,
+      "note": "Only the Avant (estate) price was found; the game has the saloon, so it is not used. Found: 77,625 GBP. Top Gear, 30 Jan 2008: Audi announced 'GBP 77,625' for the RS6 Avant (the saloon is mentioned only as coming later). Avant price; the in-game car is t"
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "date": null,
+      "kind": null,
+      "note": "Only a sale of an Avant (estate) was found; the game has the saloon, so it is not used. Found: 30,000 USD. Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. Japanese-market 2008 RS6 Avant (wa"
+    }
+  }
+}

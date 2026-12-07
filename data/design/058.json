@@ -1,0 +1,67 @@
+{
+  "id": 58,
+  "name": "Audi RS 4 Avant",
+  "designers": [
+    {
+      "name": "Erwin Leo Himmel",
+      "role": "designer (per Wikipedia infobox, B5 RS 4)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Listed as 'designer' in the B5 section of Wikipedia's RS 4 infobox; no role wording and no source opened says what he did. Wikipedia's A4 infobox lists other names for the B5 A4 (Imre Hasanic, Jurgen Albamonte), so who shaped the RS 4 body is not settled here."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "Only Wikipedia names a designer for the B5 RS 4 Avant, with no role given; the underlying A4 B5 lists different names, so treat the credit as unconfirmed.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_RS_4",
+      "title": "Audi RS 4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://carmagazine.co.uk/car-news/motoring-issues/2012/used-cars-how-to-buy-a-second-hand-audi-rs4-avant-2000-2001",
+      "title": "Used cars: how to buy a second hand Audi RS4 Avant (2000-2001)",
+      "publisher": "CAR Magazine",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2000-audi-rs4-7/",
+      "title": "2000 Audi RS4 Avant",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 46500,
+      "currency": "GBP",
+      "year": 2000,
+      "market": "UK",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "CAR magazine buying guide: 'Original UK price (2000) GBP 46,500'. No German list price found in a source opened."
+    },
+    "latest": {
+      "value": 62000,
+      "currency": "USD",
+      "date": "2026-08",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. 2000 RS4 Avant first delivered in Monaco, 134k km, sold 26 Aug 2026 (a 2001 car sold for $60,500 earlier in Aug 2026)."
+    }
+  }
+}

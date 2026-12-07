@@ -23,6 +23,8 @@ Accuracy beats coverage: a null or empty list with a note is correct; a guessed 
    Write each record as soon as it is done, so finished work survives an interruption.
    Aggregators that convert currencies (e.g. The Classic Valuer, classic.com conversions) are not sources for a
    price: open the auction house's own result page and take its figure in its own currency.
+   A price must be for the same version as the game car (body style, engine, generation); a different market
+   or model year is fine if `note` says so. "From", "more than", "about" and ranges are not prices: leave null.
 4. Run `python3 -I scripts/validate_design.py data/design data/makers` and fix every error in your files.
    Edit no other files.
 5. If the drive /Volumes/DevSSD disappears mid-task, stop and report which items you finished; write nothing

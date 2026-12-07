@@ -1,0 +1,72 @@
+{
+  "id": 60,
+  "name": "Audi Sport quattro",
+  "designers": [
+    {
+      "name": "Martin Smith",
+      "role": "exterior stylist (quattro family)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Auto Express: the Ur-quattro's 'unique styling was the work of British designer Martin Smith'; Wikipedia (Audi Quattro): the flared wheel arches 'were styled by Martin Smith' and the infobox lists him for exteriors. The Sport quattro is the short-wheelbase derivative of that body; neither source states his role on the shortened car specifically."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The Sport quattro is the short-wheelbase Group B homologation version of the quattro, whose styling Auto Express credits to British designer Martin Smith.",
+  "sources": [
+    {
+      "url": "https://www.autoexpress.co.uk/car-reviews/39001/audi-ur-quattro",
+      "title": "Audi Ur-quattro",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_Quattro",
+      "title": "Audi Quattro",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/az15/lots/r192-1984-audi-sport-quattro/",
+      "title": "1984 Audi Sport quattro (Arizona 2015)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0016-1984-audi-sport-quattro/",
+      "title": "1984 Audi Sport quattro (Monterey 2025)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "year": null,
+      "market": null,
+      "note": "The source gives only a floor (\"more than 200,000 Deutschmarks\"), not a list price. Found: 200,000 DEM. RM Sotheby's lot text: in Germany the car 'retailed for more than 200,000 Deutschmarks'; so 200,000 is a floor, not an exact list price."
+    },
+    "latest": {
+      "value": 643000,
+      "currency": "USD",
+      "date": "2025",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        3
+      ],
+      "note": "RM Sotheby's Monterey 2025, lot 208 (page shows $643,000 USD 'Sold'; buyer's premium treatment and exact date not stated in the text read). Notable: the ex-Beddor 'Red Devil', federalized and modified for racing, so likely not representative of a stock car."
+    }
+  }
+}

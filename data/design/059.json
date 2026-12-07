@@ -1,0 +1,43 @@
+{
+  "id": 59,
+  "name": "Audi #2 Audi Sport quattro S1",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "No source opened credits a designer for the S1 E2 rally car. Auto Express credits British designer Martin Smith with the styling of the road-going Ur-quattro it descends from, but that is not a credit for this Group B car's body or aero.",
+  "sources": [
+    {
+      "url": "https://www.autoexpress.co.uk/car-reviews/39001/audi-ur-quattro",
+      "title": "Audi Ur-quattro",
+      "publisher": "Auto Express",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mc24/lots/r0102-1985-audi-sport-quattro-s1-e2/",
+      "title": "1985 Audi Sport quattro S1 E2 (Monaco 2024)",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works rally car, never sold new at a list price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Works car chassis 85ZGA905013 (Roehrl, 1986 Monte Carlo) is owned by Audi Tradition per the specs record. Other S1 E2s have sold (RM Sotheby's, Monaco 2024: EUR 635,000, chassis 905018) but they are different cars, so not recorded."
+    }
+  }
+}

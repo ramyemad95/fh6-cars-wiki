@@ -1,0 +1,47 @@
+{
+  "id": 50,
+  "name": "Audi RS 4 Avant",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "No source opened credits a designer for the B8 RS 4 Avant. Wikipedia's infobox for the fourth-generation (B8) A4 names Julian Hönig for exterior, but cites a dead portfolio link and is flagged 'unreliable source' on Wikipedia, so it is not recorded as a credit.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A4",
+      "title": "Audi A4",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://hypebeast.com/2012/06/2013-audi-rs4-avant",
+      "title": "2013 Audi RS4 Avant",
+      "publisher": "Hypebeast",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 76600,
+      "currency": "EUR",
+      "year": 2012,
+      "market": "Germany",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Hypebeast (June 2012, citing Autoblog) gives EUR 76,600 for German release in autumn 2012; it adds 'approximately $96,000 USD'. Base price, trim not stated. The RS 4 Avant was not sold in the US."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a B8 RS 4 Avant found on Bring a Trailer (the model was not sold in the US) or in other sources opened."
+    }
+  }
+}

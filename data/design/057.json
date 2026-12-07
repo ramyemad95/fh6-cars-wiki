@@ -1,0 +1,67 @@
+{
+  "id": 57,
+  "name": "Audi RS 6",
+  "designers": [
+    {
+      "name": "Claus Potthoff",
+      "role": "designer of the C5 A6 (per Wikipedia A6 infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the second-generation (C5) A6 lists 'Claus Potthoff (1992, 1994)'. The RS 6 (Typ 4B) uses this body; Wikipedia's RS 6 article leaves the designer field empty."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The C5 RS 6 is built on the C5 A6, whose Wikipedia infobox names Claus Potthoff; no designer is named for the RS 6 itself in the sources opened.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A6",
+      "title": "Audi A6",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://audiworld.com/?p=111",
+      "title": "Audi of America, Inc. Announces Pricing on 2003 RS 6 Sports Sedan",
+      "publisher": "Audi of America (via AudiWorld)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2003-audi-rs6-176/",
+      "title": "2003 Audi RS6",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 82700,
+      "currency": "USD",
+      "year": 2003,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi of America release: the 2003 RS 6 sedan at an MSRP of $82,700 (destination charge not stated in the text read)."
+    },
+    "latest": {
+      "value": 7900,
+      "currency": "USD",
+      "date": "2026-10",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. 2003 RS6 with 74k miles, sold 16 Oct 2026; a low result from a car with several prior sales."
+    }
+  }
+}

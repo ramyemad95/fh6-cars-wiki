@@ -1,0 +1,81 @@
+{
+  "id": 49,
+  "name": "Audi RS 7 Sportback",
+  "designers": [
+    {
+      "name": "Stefan Sielaff",
+      "role": "head of Audi design; listed as designer of first-generation A7 (Wikipedia infobox)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Wikipedia's infobox for the first-generation A7 (the RS 7 Sportback's base car) lists 'Stefan Sielaff (2006)', citing an Autocar article. In that Autocar piece (30 July 2010) Sielaff appears as 'Audi's design chief' explaining the A7 design; it does not itself use the word 'designer' for him."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "Wikipedia credits Stefan Sielaff in the infobox for the first-generation A7 that the RS 7 is based on. Autocar quotes him, as Audi's design chief, saying the team wanted the A7 to feel high-end and related to the A8 while being a gran turismo.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_A7",
+      "title": "Audi A7",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2012/http://www.autocar.co.uk/News/NewsArticle/AllCars/251571/",
+      "title": "Paris Motor Show 2010: Audi A7",
+      "publisher": "Autocar",
+      "type": "press"
+    },
+    {
+      "url": "https://www.slashgear.com/2014-audi-rs-7-u-s-pricing-unveiled-30292314",
+      "title": "2014 Audi RS 7 U.S. Pricing Unveiled",
+      "publisher": "SlashGear",
+      "type": "press"
+    },
+    {
+      "url": "https://www.autobytel.com/audi-prices-the-2014-rs-7",
+      "title": "Audi Prices the 2014 RS 7",
+      "publisher": "Autobytel",
+      "type": "press"
+    },
+    {
+      "url": "https://bringatrailer.com/listing/2014-audi-rs7/",
+      "title": "One-Owner 2014 Audi RS7",
+      "publisher": "Bring a Trailer",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 104900,
+      "currency": "USD",
+      "year": 2014,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Base MSRP of the 2014 RS 7 before the $895 destination charge: SlashGear gives $104,900 and Autobytel (31 July 2013) gives $105,795 including $895 destination. US-market first model year; the in-game car is a 2013 model."
+    },
+    "latest": {
+      "value": 30750,
+      "currency": "USD",
+      "date": "2025-09",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        4
+      ],
+      "note": "Bring a Trailer page shows 'Sold for USD'; whether the buyer's fee is included is not stated in the page text read. One-owner 2014 RS7 with 58k miles, sold 25 Sept 2025 on dealer consignment. Latest 2014 RS7 result found on BaT's Audi RS7 page (a later 2014 listing ended unsold)."
+    }
+  }
+}

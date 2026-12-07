@@ -1,0 +1,57 @@
+{
+  "id": 53,
+  "name": "Audi TT RS Coupé",
+  "designers": [
+    {
+      "name": "Walter de'Silva",
+      "role": "designer (per Wikipedia infobox, second-generation TT 8J)",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia's infobox for the second-generation (8J) TT lists 'Walter de'Silva'; no role word is given and no opened source says what he did on this car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The TT RS Coupé is the second-generation (8J) TT; Wikipedia's infobox for that generation names Walter de'Silva. Audi's TT RS release opened does not name a designer.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_TT",
+      "title": "Audi TT",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2022/https://www.audi-mediacenter.com/en/the-audi-tt-rs-2924/the-audi-tt-rs-the-purist-driving-machine-2929",
+      "title": "The Audi TT RS: the purist driving machine",
+      "publisher": "Audi AG",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 55800,
+      "currency": "EUR",
+      "year": 2009,
+      "market": "Germany",
+      "confidence": "verified",
+      "sources": [
+        1
+      ],
+      "note": "Audi (2009 press text): 'Delivery of the TT RS begins this summer, with the Coupé priced at EUR 55,800 and the Roadster at EUR 58,650'; prices refer to Germany. Coupé base price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed sale of a 2010-era TT RS Coupé found in sources opened (Bring a Trailer has no TT RS page; asking prices are not recorded)."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 54,
+  "name": "Audi R8 LMS",
+  "designers": [
+    {
+      "name": "Frank Lamberty",
+      "role": "designer of the Audi R8 road car (Type 42)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "The Drive calls Lamberty 'the daddy of the original Audi R8, designer Frank Lamberty'; Wikipedia says the R8 'was first conceived as the Audi Le Mans quattro concept... Designed by Frank Lamberty' and that his design was approved for production in 2004. The R8 LMS is the racing version of this body; no source opened credits the LMS racing aero separately."
+    },
+    {
+      "name": "Walter de Silva",
+      "role": "designer (per Wikipedia infobox, R8 Type 42)",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "Listed beside Lamberty in Wikipedia's R8 (Type 42) infobox; no role word and no opened source says what he did on the car."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No outside design house is named in the sources opened."
+  },
+  "design_note": "The R8 LMS racing car is based on the first-generation R8, which started as the 2003 Le Mans quattro concept designed by Frank Lamberty, per Wikipedia.",
+  "sources": [
+    {
+      "url": "https://www.thedrive.com/news/i-had-a-chat-with-the-original-audi-r8s-designer-and-he-drew-me-this-sweet-sketch",
+      "title": "I Had a Chat With the Original Audi R8's Designer",
+      "publisher": "The Drive",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audi_R8_(Type_42)",
+      "title": "Audi R8 (Type 42)",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/2012/http://www.audi.com/com/brand/en/company/news/models_and_services.detail.2009~11~audi_r8_lms_surpasses.html",
+      "title": "Audi R8 LMS surpasses all expectations",
+      "publisher": "Audi AG",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07",
+  "price": {
+    "new": {
+      "value": 298000,
+      "currency": "EUR",
+      "year": 2010,
+      "market": "customer teams (Germany-based Audi Sport), excl. VAT",
+      "confidence": "verified",
+      "sources": [
+        2
+      ],
+      "note": "Audi: the final version of the R8 LMS is delivered from end of March 2010 to customer teams 'at a price of 298,000 euros (plus VAT)'. This is the evolved 2010 version; an earlier target price at the 2008 Essen launch was reported at EUR 262,000 plus VAT (not opened). Price excludes VAT."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result for a 2009-spec R8 LMS found; dealer adverts seen are asking prices and not recorded."
+    }
+  }
+}
