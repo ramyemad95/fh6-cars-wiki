@@ -1,0 +1,62 @@
+{
+  "id": 330,
+  "name": "Jaguar E-type",
+  "designers": [
+    {
+      "name": "Malcolm Sayer",
+      "role": "bodywork designer (aeronautical engineer)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Jaguar Land Rover: 'The E-Type's perfectly proportioned bodywork was the work of Malcolm Sayer'; RM Sotheby's calls the car 'Malcolm Sayer-penned'. Covers the Series 1 body."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Jaguar"
+  },
+  "design_note": "Jaguar credits aeronautical engineer Malcolm Sayer, who also worked on the C- and D-Type racers, with the E-Type's bodywork; the car was shown in March 1961.",
+  "price": {
+    "new": {
+      "value": 2256.75,
+      "currency": "GBP",
+      "year": 1961,
+      "market": "UK",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Jaguar: launch price £2,256 15s 'including purchase tax and the all-important optional wire wheels'. Generic E-Type figure; the page does not split roadster and coupe, and the game's body style is not stated."
+    },
+    "latest": {
+      "value": 128800,
+      "currency": "USD",
+      "date": "2026",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's Miami 2026: 1961 Series 1 3.8-litre roadster, 241 miles at cataloguing, restored; buyer's premium inclusion not stated. Results vary widely by car and condition."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.jlr.com/corporate/news/2011/01/jaguar-celebrates-50-years-iconic-e-type",
+      "title": "Jaguar Celebrates 50 Years Of Iconic E-type",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mi26/lots/r0072-1961-jaguar-etype-series-1-38litre-roadster",
+      "title": "1961 Jaguar E-Type Series 1 3.8-Litre Roadster",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

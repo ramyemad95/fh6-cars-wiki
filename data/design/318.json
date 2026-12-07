@@ -1,0 +1,65 @@
+{
+  "id": 318,
+  "name": "Hyundai N Vision 74",
+  "designers": [
+    {
+      "name": "SangYup Lee",
+      "role": "exterior designer",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Wikipedia: 'Exterior design is credited to SangYup Lee'. Car Design News calls it 'clearly the bigger deal for SangYup Lee, SVP of Hyundai global design' but does not say he designed it; Hyundai's own pages credit 'Hyundai's designers' and name Lee only as head of Hyundai Design Center."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Designed in-house at Hyundai Design Center."
+  },
+  "design_note": "Hyundai says the design is a homage to the 1974 Pony Coupe Concept, whose styling Hyundai credits to Giorgetto Giugiaro; that is the inspiration, not the designer of this car.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Rolling-lab prototype, never sold; the Hyundai page opened gives no price."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Never sold; no price."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_N_Vision_74",
+      "title": "Hyundai N Vision 74",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-n-vision-74-a-ground-breaking-design-50-years-in-the-making.html",
+      "title": "N Vision 74: a ground-breaking design 50 years in the making",
+      "publisher": "Hyundai Motor Europe",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.hyundai-n.com/en/models/rolling-lab/n-vision-74.do",
+      "title": "N Vision 74",
+      "publisher": "Hyundai N",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.cardesignnews.com/cars/first-sight-sangyup-lee-dreams-big-with-hyundai-n-vision-74/486800",
+      "title": "First Sight: SangYup Lee dreams big with Hyundai N Vision 74",
+      "publisher": "Car Design News",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

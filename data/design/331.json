@@ -1,0 +1,71 @@
+{
+  "id": 331,
+  "name": "Jaguar D-Type",
+  "designers": [
+    {
+      "name": "Malcolm Sayer",
+      "role": "body designer (aerodynamicist)",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Motoring Weekly: Sayer designed the D-Type's bodywork; Wikipedia: 'The aerodynamic influence and overall body design was the work of Malcolm Sayer'. Chief engineer William Heynes is not credited here as a designer."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Jaguar"
+  },
+  "design_note": "Built to win Le Mans, the D-Type used an aluminium monocoque tub with a minimal frontal area; Sayer's body is credited for its aerodynamics.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No opened source gives the D-Type's price when new."
+    },
+    "latest": {
+      "value": 21780000,
+      "currency": "USD",
+      "date": "2016-08",
+      "kind": "auction sale",
+      "confidence": "verified",
+      "sources": [
+        2,
+        3
+      ],
+      "note": "Chassis XKD 501, the 1956 Le Mans-winning Ecurie Ecosse car, RM Sotheby's Monterey 2016: $19.8 million hammer, $21.78 million with fees (per Jaguar). Exceptional race-history car, not a typical D-Type; older than other sales and the most recent one opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motoringweekly.com.au/2018/10/08/malcolm-sayer/",
+      "title": "Malcolm Sayer",
+      "publisher": "Motoring Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jaguar_D-Type",
+      "title": "Jaguar D-Type",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo16/lots/r190-1955-jaguar-dtype/",
+      "title": "1955 Jaguar D-Type",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://newsroomcms.jaguarlandrover.com/en-us/blog/2016/going-once-going-twice-sold",
+      "title": "Going once, going twice, sold",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

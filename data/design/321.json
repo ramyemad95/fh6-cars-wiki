@@ -1,0 +1,48 @@
+{
+  "id": 321,
+  "name": "Hyundai Veloster N",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Hyundai."
+  },
+  "design_note": "Hyundai's US pricing release and The Drive's report name no designer; no individual designer is credited in the sources found.",
+  "price": {
+    "new": {
+      "value": 29000,
+      "currency": "USD",
+      "year": 2019,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "2019 Veloster N with the N Performance Package (275 hp, matching the game car), MSRP before the $885 destination charge; announced 13 Nov 2018. The standard Veloster N was $26,900 (The Drive shows $27,785 with destination, +$2,100 for the package)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or auction result opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/hyundai-announces-veloster-n-pricing-performance-package-model-starts-under-30-000--300749624",
+      "title": "Hyundai announces Veloster N pricing",
+      "publisher": "Hyundai Motor America (PR Newswire)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.thedrive.com/news/24918/2019-hyundai-veloster-n-pricing-announced-aimed-squarely-at-volkswagen-gti",
+      "title": "2019 Hyundai Veloster N Pricing Announced",
+      "publisher": "The Drive",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

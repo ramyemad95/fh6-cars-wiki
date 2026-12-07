@@ -1,0 +1,64 @@
+{
+  "id": 329,
+  "name": "Jaguar Lightweight E-Type",
+  "designers": [
+    {
+      "name": "Malcolm Sayer",
+      "role": "E-Type body designer (aerodynamicist)",
+      "confidence": "single_source",
+      "sources": [
+        0,
+        1
+      ],
+      "note": "Credit is for the E-Type body that the Lightweight is derived from: Motoring Weekly says Sayer developed a low-drag coupe and 'several lightweight versions'; Racecar.com says Sayer 'revised his E-Type coachwork' for the earlier Low-Drag Coupe. No opened source names a separate designer of the aluminium Lightweight itself."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "in-house at Jaguar"
+  },
+  "design_note": "The Lightweight E-Type was Jaguar's competition version of the E-Type; about twelve were built in 1963-64 (Wikipedia, not opened as a design source). Sources opened credit Malcolm Sayer for the E-Type's shape, not the Lightweight specifically.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No source opened states the original price of a factory Lightweight."
+    },
+    "latest": {
+      "value": 7370000,
+      "currency": "USD",
+      "date": "2017-01",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        2
+      ],
+      "note": "Ex-Bob Jane Lightweight, chassis S850667, Bonhams Scottsdale sale reported 21 January 2017; the page does not say whether the figure includes buyer's premium. Continuation cars sold by RM Sotheby's are not originals and are not used."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.motoringweekly.com.au/2018/10/08/malcolm-sayer/",
+      "title": "Malcolm Sayer",
+      "publisher": "Motoring Weekly",
+      "type": "press"
+    },
+    {
+      "url": "https://media.jlr.com/corporate/news/2011/01/jaguar-celebrates-50-years-iconic-e-type",
+      "title": "Jaguar Celebrates 50 Years Of Iconic E-type",
+      "publisher": "Jaguar Land Rover",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.racecar.com/news/84695/market-and-auction/ex-bob-jane-1963-australian-gt-championship-winning-jaguar-e-type-sells-for-us-7370000",
+      "title": "Ex Bob Jane 1963 Australian GT Championship winning Jaguar E-type sells for US $7,370,000",
+      "publisher": "Racecar Engineering",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

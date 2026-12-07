@@ -1,0 +1,41 @@
+{
+  "id": 316,
+  "name": "HSV GEN-F GTS",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "HSV is the maker; no outside design house named."
+  },
+  "design_note": "HSV's Gen-F pricing release quotes only its managing director and sales director and credits no designer; no individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": 92990,
+      "currency": "AUD",
+      "year": 2013,
+      "market": "Australia",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "Recommended retail price for the Gen-F GTS with manual gearbox, release dated 28 May 2013; A$95,490 for the 6-speed automatic. The page does not say whether GST or on-road costs are included."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or current list price opened; the car is no longer on sale."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hsv.com.au/live/story/hsv-announces-australian-pricing-for-new-gen-f-range/2bd9d4f4-8107-475e-9046-9e9e12731d33/",
+      "title": "HSV announces Australian pricing for new Gen-F range",
+      "publisher": "HSV",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 322,
+  "name": "Jaguar XKR-S GT",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Jaguar."
+  },
+  "design_note": "Jaguar's New York launch release quotes Ian Callum, Director of Design, about the car's development but does not credit him with this car's design; no individual designer is credited. Jaguar's UK release names none either.",
+  "price": {
+    "new": {
+      "value": 174000,
+      "currency": "USD",
+      "year": 2013,
+      "market": "US",
+      "confidence": "verified",
+      "sources": [
+        0
+      ],
+      "note": "MSRP excluding destination, tax, title and licence; 30 cars for North America (25 US, 5 Canada); release dated 26 Mar 2013. UK: 10 cars at £135,000 on the road (31 Jul 2013 release)."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result from an auction house's own page could be opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://media.jlr.com/jaguar/en-us/news/2013/03/2014-jaguar-xkr-s-gt-unveiled-new-york-auto-show",
+      "title": "2014 Jaguar XKR-S GT Unveiled At The New York Auto Show",
+      "publisher": "Jaguar (JLR media)",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://media.jlr.com/archive-jaguar/en-gb/news/2013/07/jaguar-announces-limited-uk-sales-record-breaking-xkr-s-gt",
+      "title": "Jaguar Announces Limited UK Sales Of Record-Breaking XKR-S GT",
+      "publisher": "Jaguar (JLR media)",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

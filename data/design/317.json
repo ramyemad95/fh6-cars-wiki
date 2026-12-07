@@ -1,0 +1,49 @@
+{
+  "id": 317,
+  "name": "Hyundai IONIQ 5 N",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Hyundai; no outside design house."
+  },
+  "design_note": "Wikipedia's Ioniq 5 article says the Ioniq 5's design was previewed by the 2019 Hyundai 45 EV Concept and is inspired by the original Hyundai Pony. The sources opened credit no individual designer for the N version.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Electrek (12 Mar 2024) says the 2025 US Ioniq 5 N 'starts at' $66,100 plus $1,375 destination ($67,475); 'starts at' wording is not a firm price under the rules, so left null."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Gear Patrol (16 Jul 2026) reports Hyundai cut the 2026 US MSRP by $6,300 to $59,900 before $1,600 destination ($61,500); a 'starting' figure, so left null."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5",
+      "title": "Hyundai Ioniq 5",
+      "publisher": "Wikipedia",
+      "type": "wikipedia"
+    },
+    {
+      "url": "https://electrek.co/2024/03/12/hyundai-ioniq-5-n-price-66100-topping-tesla-model-y/",
+      "title": "Hyundai Ioniq 5 N price $66,100",
+      "publisher": "Electrek",
+      "type": "press"
+    },
+    {
+      "url": "https://www.gearpatrol.com/cars/2026-hyundai-ioniq-5n-updates-price-decrease/",
+      "title": "2026 Hyundai Ioniq 5N price decrease",
+      "publisher": "Gear Patrol",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

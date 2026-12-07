@@ -1,0 +1,53 @@
+{
+  "id": 315,
+  "name": "HSV Limited Edition Gen-F GTS Maloo",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "HSV is the maker; no outside design house named."
+  },
+  "design_note": "HSV's release and the GoAuto report on the GTS Maloo name no designer; the car pairs the GTS sedan's supercharged powertrain with the Maloo ute body, limited to 250 (240 Australia, 10 New Zealand). No individual designer is credited in the sources found.",
+  "price": {
+    "new": {
+      "value": 87990,
+      "currency": "AUD",
+      "year": 2014,
+      "market": "Australia",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "GoAuto review of 13 Nov 2014: A$87,990 plus on-road costs. HSV's own 12 Sep 2014 release gives no price; GoAuto's launch report (12 Sep 2014) gave only a A$85,000-90,000 range."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No completed auction result or current list price opened; the car is no longer on sale."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hsv.com.au/live/story/hsv-introduces-limited-edition-gts-maloo/90f2dc6b-2edd-4f31-8a07-1e6ce6310628/",
+      "title": "HSV Introduces Limited Edition GTS Maloo",
+      "publisher": "HSV",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://www.goauto.com.au/car-reviews/hsv/gts/maloo/2014-11-13/28356.html",
+      "title": "HSV GTS Maloo review",
+      "publisher": "GoAuto",
+      "type": "press"
+    },
+    {
+      "url": "https://www.goauto.com.au/amp/7562/hsv-rsquo-s-gts-maloo-blasts-off.html",
+      "title": "HSV's GTS Maloo blasts off",
+      "publisher": "GoAuto",
+      "type": "press"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

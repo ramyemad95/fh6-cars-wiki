@@ -1,0 +1,37 @@
+{
+  "id": 319,
+  "name": "Hyundai i20 N",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Hyundai."
+  },
+  "design_note": "Hyundai UK's i20 N price release quotes only its managing director and credits no designer; no individual designer is named in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Hyundai UK's 17 Jun 2021 release says 'priced from £24,995 OTR'; 'from' is not a firm price, so left null."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No current list price or auction result opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hyundai.news/uk/articles/press-releases/hyundai-announces-all-new-i20-n-prices-and-specifications.html",
+      "title": "Hyundai announces all-new i20 N prices and specifications",
+      "publisher": "Hyundai Motor UK",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

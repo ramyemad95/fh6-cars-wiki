@@ -1,0 +1,53 @@
+{
+  "id": 324,
+  "name": "Jaguar XJ220S TWR",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "TWR (Tom Walkinshaw Racing) converted the road cars; no design house credited for the body in the sources opened."
+  },
+  "design_note": "RM Sotheby's credits Jaguar Design's Keith Helfet with the coachwork of the standard XJ220 (with Jim Randle initiating the project); that page is about the standard car. evo says TWR helped create the S and replaced the aluminium bodywork with carbonfibre. No opened source credits a designer for the S itself.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No XJ220S list price found; RM's page only mentions £50,000 deposits for the standard car."
+    },
+    "latest": {
+      "value": 933125,
+      "currency": "GBP",
+      "date": "2022",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "RM Sotheby's London 2022 (lot 121), 1993 XJ220 S, 'Sold'; the page does not say whether the buyer's premium is included or give the exact date."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0031-1993-jaguar-xj220-s/",
+      "title": "1993 Jaguar XJ220 S",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    },
+    {
+      "url": "https://www.evo.co.uk/news/12179/super-rare-jaguar-xj220s-up-for-auction",
+      "title": "Super-rare Jaguar XJ220S up for auction",
+      "publisher": "evo",
+      "type": "press"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/mo25/lots/r0103-1993-jaguar-xj220/",
+      "title": "1993 Jaguar XJ220",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

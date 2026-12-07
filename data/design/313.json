@@ -1,0 +1,47 @@
+{
+  "id": 313,
+  "name": "Honda S800",
+  "designers": [],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "No design house named in the sources opened."
+  },
+  "design_note": "Honda's own S800 history page describes the car's styling only in general terms and names no designer; no individual designer is credited in the sources found.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Honda's S800 page lists a price of 653,000 yen but does not say which body style, model year or equipment it applies to, so it is not recorded for the 1970 roadster."
+    },
+    "latest": {
+      "value": 50400,
+      "currency": "USD",
+      "date": "2020",
+      "kind": "auction sale",
+      "confidence": "single_source",
+      "sources": [
+        1
+      ],
+      "note": "RM Sotheby's, The Elkhart Collection (lot 2151), 1969 S800 convertible, 'Sold'; the page does not state whether the buyer's premium is included or the exact date (auction code el20)."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.honda.co.jp/memory/mem-s8/mem-s8st/s8colum.html",
+      "title": "Honda memorable cars: S800",
+      "publisher": "Honda",
+      "type": "manufacturer"
+    },
+    {
+      "url": "https://rmsothebys.com/auctions/el20/lots/r0196-1969-honda-s800-convertible/",
+      "title": "1969 Honda S800 Convertible",
+      "publisher": "RM Sotheby's",
+      "type": "auction"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}

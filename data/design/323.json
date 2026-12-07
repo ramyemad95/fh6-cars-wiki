@@ -1,0 +1,53 @@
+{
+  "id": 323,
+  "name": "Jaguar C-X75",
+  "designers": [
+    {
+      "name": "Ian Callum",
+      "role": "body stylist",
+      "confidence": "single_source",
+      "sources": [
+        0
+      ],
+      "note": "Supercars.net lists the body stylist as Ian Callum and quotes him as 'Design Director, Jaguar Cars'; Jaguar's own C-X75 page quotes Callum, Director of Design, on the styling but does not explicitly say he designed it. This credit is for the 2010 concept shape."
+    }
+  ],
+  "design_house": {
+    "value": null,
+    "confidence": null,
+    "sources": [],
+    "note": "Styled in-house by Jaguar Design."
+  },
+  "design_note": "The sources opened describe the 2010 Paris concept; Jaguar's page says it was 'not planned for production'. The in-game car is the later prototype, and no source opened credits its design separately.",
+  "price": {
+    "new": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "Never sold: production was cancelled and only development prototypes were built; no official price opened."
+    },
+    "latest": {
+      "value": null,
+      "currency": null,
+      "confidence": null,
+      "sources": [],
+      "note": "No sale of a prototype opened."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.supercars.net/blog/jaguar-c-x75/",
+      "title": "2010 Jaguar C-X75",
+      "publisher": "Supercars.net",
+      "type": "other"
+    },
+    {
+      "url": "https://www.jaguar.com/en-ca/jdx/about-jaguar/concept-cars/cx75.html",
+      "title": "C-X75 concept",
+      "publisher": "Jaguar",
+      "type": "manufacturer"
+    }
+  ],
+  "researched_on": "2026-12-07"
+}
