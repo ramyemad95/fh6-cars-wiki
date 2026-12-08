@@ -84,6 +84,45 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .panel h3{font:600 18px/1.1 var(--display);margin:0 0 8px;color:var(--muted)}
 .panel .opts{display:flex;flex-wrap:wrap;gap:6px}
 .panel .pill{--k:var(--neon)}
+.panel .ptitle{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 -6px}
+.panel .ptitle h2{font:italic 700 24px/1 var(--display);margin:0;color:var(--ink)}
+.panel .ptitle p{margin:0;color:var(--muted);font-size:14px}
+.panel h3 .lnk{font:500 14px/1 var(--body);margin-left:6px}
+.btn .bn{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:99px;background:var(--neon);color:#fff;font-size:13px;margin-left:6px;padding:0 5px}
+
+/* engines */
+.esv{display:block;width:100%;height:auto}
+.esv .cyl{fill:#0d1030;stroke:#4a51a8;stroke-width:2}
+.esv .pst{fill:#c9cdf2}
+.esv .fl{fill:#fea71d}
+.esv .crk{fill:#262b5e;stroke:var(--neon);stroke-width:3}
+.esv .pin{fill:var(--neon)}
+.esv .bar{stroke:var(--neon);stroke-width:4;stroke-linecap:round}
+.esv .hsg{fill:#0d1030;stroke:#4a51a8;stroke-width:3}
+.esv .rtr{fill:#c9cdf2;stroke:#fff;stroke-width:1}
+.esv .coil{fill:#262b5e;stroke:#4a51a8;stroke-width:2}
+.esv .mag-n{fill:var(--neon)}.esv .mag-s{fill:#2dcdf9}
+.eng-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.ecard{display:flex;flex-direction:column;text-align:left;padding:0;border:0;background:var(--deck);border-radius:16px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);transition:transform .18s ease, box-shadow .18s ease}
+.ecard:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px var(--neon),0 10px 30px -12px var(--neon)}
+.ecard .art{background:radial-gradient(circle at 50% 80%,#262b5e,#121530);padding:10px 18px 4px}
+.ecard .eb{padding:10px 14px 14px}
+.ecard h3{font:italic 700 26px/1 var(--display);margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ecard h3 small{font:500 14px/1 var(--body);color:var(--muted);font-style:normal}
+.ecard p{margin:0;color:var(--muted);font-size:14px}
+.e-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:6px 28px 6px}
+.e-hero .art{background:radial-gradient(circle at 50% 80%,#262b5e,#121530);border-radius:16px;padding:14px 24px 6px}
+.e-hero h2{font:italic 700 clamp(38px,5vw,60px)/.95 var(--display);margin:0 0 8px}
+.e-hero .tagl{font-size:19px;margin:0 0 14px}
+.e-body{padding:10px 28px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px 28px}
+.e-body h3{font:600 22px/1.1 var(--display);margin:8px 0 8px}
+.e-body p{margin:0 0 10px}
+.e-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin:4px 0 0}
+.e-stats button{display:block;text-align:left;background:var(--night);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.e-stats button:hover{border-color:var(--neon)}
+.e-stats b{display:block;font:700 22px/1.1 var(--display)}
+.e-stats span{color:var(--muted);font-size:13px}
+@media (max-width:760px){.e-hero{grid-template-columns:1fr}}
 
 /* grid + cards */
 main{padding:22px 0 60px}
@@ -322,6 +361,7 @@ button.lnk:hover{color:var(--neon)}
 
 <nav class="wrap tabs" aria-label="Sections">
   <button data-view="cars" aria-current="page">All cars</button>
+  <button data-view="engines">Engines</button>
   <button data-view="compare">Compare &amp; drag race</button>
   <button data-view="gap">Game vs real</button>
   <button data-view="records">Records</button>
@@ -339,7 +379,8 @@ button.lnk:hover{color:var(--neon)}
         <option value="pi">Sort by class (PI)</option><option value="hp">Most powerful</option><option value="ptw">Best power-to-weight</option>
         <option value="year">Newest first</option><option value="yearAsc">Oldest first</option><option value="name">A to Z</option><option value="value">Most expensive</option>
       </select>
-      <button class="btn" id="more" aria-expanded="false" aria-controls="panel">More filters</button>
+      <button class="btn" id="moreCar" data-group="car" aria-expanded="false" aria-controls="panel">Car filters</button>
+      <button class="btn" id="moreEngine" data-group="engine" aria-expanded="false" aria-controls="panel">Engine filters</button>
       <button class="btn hot" id="spin">Random car</button>
     </div>
     <div class="pills" id="classPills" aria-label="Filter by performance class"></div>
@@ -351,6 +392,11 @@ button.lnk:hover{color:var(--neon)}
 
 <main class="wrap v-cars"><div class="grid" id="grid"></div></main>
 
+<section class="view wrap" id="v-engines" hidden>
+  <h2>Engines</h2>
+  <p class="lead">Every kind of engine in the game, what makes each one tick, and the cars to try it in. Tap an engine to see it run.</p>
+  <div class="eng-grid" id="engines"></div>
+</section>
 <section class="view wrap" id="v-compare" hidden>
   <h2>Compare &amp; drag race</h2>
   <p class="lead">Put two or three cars side by side. Every bar is the real car's figure, with its confidence colour, and the drag race runs on real sprint times next to the game's.</p>
@@ -408,16 +454,22 @@ for (const c of CARS){
 for (const c of CARS){
   const m = MAKER.get(c.maker);
   c.cats.maker = m ? m.name : 'Unknown';
-  c.cats.group = m?.record?.parent_now?.value || (m?.record ? 'Independent or not known' : 'Not researched yet');
 }
 const CLASSES = ['D','C','B','A','S1','S2','R'];
 const RARITIES = [['Common','common'],['Rare','rare'],['Epic','epic'],['Legendary','legendary'],['Forza Edition','fe'],['Barn Find','barn'],['Treasure Car','treasure']];
 const RKEY = Object.fromEntries(RARITIES);
-const FACETS = [['maker','Maker'],['group','Parent company today'],['rarity','Rarity'],['kind','Kind of car'],['engine','Engine'],['aspiration','Aspiration'],['power','Power'],['ptw','Power-to-weight'],
-  ['drivetrain','Drivetrain'],['position','Engine position'],['gap','Game vs real power'],['decade','Decade'],['country','Country']];
+const GROUPS = {
+  car: {title: 'The car', sub: 'Who made it, when, where, and what kind of car it is.',
+    facets: [['maker','Maker'],['decade','Decade'],['country','Country'],['kind','Kind of car'],['drivetrain','Drivetrain'],['gap','Game vs real power']]},
+  engine: {title: 'Engine & power', sub: 'What is under the hood. Real figures where sourced; otherwise the game\'s.',
+    facets: [['engine','Engine'],['cyl','Cylinders'],['aspiration','Aspiration'],['fuel','Fuel'],['cc','Engine size'],['power','Power'],
+      ['torque','Torque'],['rpm','Peak power at'],['ptw','Power-to-weight'],['position','Engine position']]}};
+const FACET_GROUP = Object.fromEntries(Object.entries(GROUPS).flatMap(([g, x]) => x.facets.map(([k]) => [k, g])));
+// Number-ordered buckets: 'Under …' first, then by the first number, words (Electric, Rotary…) next, Unknown last.
+const bandRank = x => x === 'Unknown' ? 1e9 : /^Under/.test(x) ? -1 : /^\d/.test(x) ? parseFloat(x.replace(/,/g, '')) : 1e8;
 const ORDER = {power:['Under 100 hp','100–199 hp','200–299 hp','300–399 hp','400–499 hp','500–599 hp','600–799 hp','800–999 hp','1,000+ hp','Unknown'],
   ptw:['Under 100 hp/t','100–149 hp/t','150–199 hp/t','200–299 hp/t','300–399 hp/t','400–599 hp/t','600+ hp/t','Unknown']};
-const LABEL = {maker:'', group:'Owned by ', kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
+const LABEL = {cyl:'Cylinders: ', fuel:'', cc:'', torque:'Torque ', rpm:'Peak power at ', maker:'', kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-US');
@@ -458,13 +510,28 @@ function renderPills(){
     `<button class="pill plain" style="--k:var(--r-${key})" data-k="rarity" data-v="${r}" aria-pressed="${pressed('rarity', r)}" ${rn[r] ? '' : 'disabled'}><span style="color:${pressed('rarity', r) ? '#fff' : `var(--r-${key})`}">${r}</span> <span class="n">${rn[r] || 0}</span></button>`).join('');
   if ($('#panel').classList.contains('open')) renderPanel();
 }
+let openGroup = null;
 function renderPanel(){
-  $('#panel').innerHTML = FACETS.map(([k, label]) => {
+  const g = GROUPS[openGroup]; if (!g) return;
+  $('#panel').innerHTML = `<div class="ptitle"><h2>${g.title}</h2><p>${g.sub}</p></div>` + g.facets.map(([k, label]) => {
     const n = counts(k); let keys = Object.keys(n);
-    keys.sort(ORDER[k] ? (a, b) => ORDER[k].indexOf(a) - ORDER[k].indexOf(b) : k === 'decade' ? undefined : (a, b) => n[b] - n[a]);
-    return `<div><h3>${label}</h3><div class="opts">` + keys.map(v =>
+    keys.sort(ORDER[k] ? (a, b) => ORDER[k].indexOf(a) - ORDER[k].indexOf(b) : k === 'decade' ? undefined
+      : ['cc', 'torque', 'rpm', 'cyl'].includes(k) ? (a, b) => bandRank(a) - bandRank(b) : (a, b) => n[b] - n[a]);
+    const more = k === 'engine' ? ' <button class="lnk" data-view="engines">Meet the engines</button>' : '';
+    return `<div><h3>${label}${more}</h3><div class="opts">` + keys.map(v =>
       `<button class="pill plain" data-k="${k}" data-v="${esc(v)}" aria-pressed="${pressed(k, v)}">${esc(v)} <span class="n">${n[v]}</span></button>`).join('') + '</div></div>';
   }).join('');
+}
+function groupButtons(){
+  for (const [g, id] of [['car', '#moreCar'], ['engine', '#moreEngine']]){
+    const b = $(id), n = Object.entries(sel).filter(([k, s]) => FACET_GROUP[k] === g && s.size).reduce((t, [, s]) => t + s.size, 0);
+    b.innerHTML = (g === 'car' ? 'Car filters' : 'Engine filters') + (n ? `<span class="bn">${n}</span>` : '');
+    b.setAttribute('aria-expanded', openGroup === g); b.setAttribute('aria-pressed', openGroup === g);
+  }
+}
+function setGroup(g){
+  openGroup = openGroup === g ? null : g;
+  $('#panel').classList.toggle('open', !!openGroup); renderPanel(); groupButtons();
 }
 function renderChips(n){
   const chips = [];
@@ -501,7 +568,7 @@ function render(){
   current = CARS.filter(c => matches(c)).sort(SORTS[$('#sort').value]);
   $('#grid').innerHTML = current.length ? current.map(card).join('') :
     `<div class="empty"><b>No cars match</b>Remove a filter or try a shorter search.</div>`;
-  renderPills(); renderChips(current.length);
+  renderPills(); renderChips(current.length); groupButtons();
 }
 
 // Featured car
@@ -582,7 +649,7 @@ function openCar(id){
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
       ${madeBy(c)}
-      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button></div>
+      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}</div>
     </div>
     ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
     ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
@@ -709,9 +776,9 @@ const viewHash = () => view === 'cars' ? location.pathname + location.search : v
 function setView(v){
   view = v;
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['engines', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
+  if (v === 'engines') renderEngines(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   history.replaceState(null, '', viewHash());
 }
 
@@ -835,12 +902,185 @@ function renderRecords(){
   }).join('');
 }
 
+// Engines: what each kind of engine is, drawn running. General engineering background, not car-specific figures;
+// the car lists and numbers under each engine come from the sourced car records.
+const ENG = {
+  'V8': {lay: 'v', n: 8, ang: 90, wiki: 'V8_engine',
+    tag: 'The sound of muscle cars and supercars alike.',
+    how: 'Two banks of four cylinders, usually set 90° apart, share one crankshaft. That packs eight cylinders into a short, wide block that fits under almost any bonnet.',
+    feel: 'The crankshaft decides its voice. A cross-plane crank fires each bank unevenly, which gives the deep, lumpy burble of American muscle cars and AMG Mercedes. A flat-plane crank revs faster and screams instead, which is why Ferrari, McLaren and the Corvette Z06 use one. Either way, a V8 gives big torque from low revs.'},
+  'Inline-4': {lay: 'inline', n: 4, wiki: 'Straight-four_engine',
+    tag: 'Small, light, and the tuner\'s favourite.',
+    how: 'Four cylinders in one straight row. It is the most common car engine in the world: simple, compact, light and cheap to build.',
+    feel: 'Light at the front, so cars with one turn in sharply. Add a turbo and a small four punches far above its size, which made legends of hot hatches, rally cars and JDM tuners such as the Honda VTEC engines and Mitsubishi\'s 4G63 in the Lancer Evolution. Larger fours buzz a little at high revs, so many use balance shafts.'},
+  'V6': {lay: 'v', n: 6, ang: 60, wiki: 'V6_engine',
+    tag: 'Six cylinders in the space of four.',
+    how: 'Two banks of three cylinders. It is much shorter than a straight six, so it fits sideways in front-drive cars and tight behind the seats of mid-engine cars.',
+    feel: 'Compact enough to sit low and central, and strong enough for twin turbos: the Nissan GT-R, the 2017 Ford GT and the first Honda NSX all use a V6. It is not as naturally smooth as a straight six, so engineers pick the bank angle and crankshaft with care.'},
+  'V12': {lay: 'v', n: 12, ang: 60, wiki: 'V12_engine',
+    tag: 'Perfect balance, and the classic supercar wail.',
+    how: 'Two straight sixes joined on one crankshaft. Each bank is already perfectly balanced, so the whole engine is too, and with twelve cylinders a power stroke starts every 60° of crank rotation, so they overlap.',
+    feel: 'Silky smooth, keen to rev, with a rising howl near the redline. Ferrari\'s very first car had a V12, and it has been the engine of Lamborghini, Aston Martin and Pagani flagships ever since.'},
+  'Inline-6': {lay: 'inline', n: 6, wiki: 'Straight-six_engine',
+    tag: 'Silky smooth, and famous for big boost.',
+    how: 'Six cylinders in a row. The front three and the back three mirror each other, so the forces cancel out and the engine is perfectly balanced without help.',
+    feel: 'Smooth all the way to the redline, with a sound tuners love. Toyota\'s 2JZ-GTE (Supra), Nissan\'s RB26DETT (Skyline GT-R) and BMW\'s M straight sixes made it a legend, and the strong iron-block versions are famous for handling far more boost than they left the factory with.'},
+  'V10': {lay: 'v', n: 10, ang: 72, wiki: 'V10_engine',
+    tag: 'Rare, high-revving, and born of racing.',
+    how: 'Two banks of five cylinders. It is rarer than a V8 or V12: Formula 1 used V10s from the 1990s until 2005, and only a few road cars ever got one.',
+    feel: 'A hard, high-pitched shriek that sounds like nothing else. Road cars with one tend to be special: the Dodge Viper, the Lexus LFA, the Porsche Carrera GT, and the Lamborghini Huracán and Audi R8, which share theirs.'},
+  'Flat-4': {lay: 'flat', n: 4, wiki: 'Flat-four_engine',
+    tag: 'Pistons that punch like boxers.',
+    how: 'Two pairs of cylinders lie flat, facing away from each other. Opposite pistons move in and out at the same time, like boxers punching, so they cancel each other\'s shaking. That is why it is called a boxer engine.',
+    feel: 'Low and flat, so the car\'s weight sits low and it corners keenly. It powered the original Volkswagen Beetle and every Subaru WRX STI, and the classic Subaru burble comes from exhaust pipes of different lengths on its older engines.'},
+  'Flat-6': {lay: 'flat', n: 6, wiki: 'Flat-six_engine',
+    tag: 'The heart of the Porsche 911.',
+    how: 'Three cylinders on each side, lying flat and facing away from each other. Like a straight six it is perfectly balanced, but it is short and sits very low.',
+    feel: 'Smooth, low and eager, with a metallic howl at high revs. Porsche has put one in the tail of every 911 since 1964, and Subaru and the Chevrolet Corvair used flat sixes too.'},
+  'Electric': {lay: 'electric', wiki: 'Electric_motor',
+    tag: 'Full torque the moment you touch the pedal.',
+    how: 'Instead of burning fuel, the motor uses magnetic fields from coils around a spinning rotor. Power comes from a battery, and most electric cars need only one gear.',
+    feel: 'An electric motor makes its full torque from zero revs, so it launches instantly with no wait for a turbo or a downshift. It is almost silent, and the heavy battery usually sits in the floor, keeping the weight low.'},
+  'Rotary': {lay: 'rotary', wiki: 'Wankel_engine',
+    tag: 'No pistons at all: a spinning triangle.',
+    how: 'A rounded triangle (the rotor) turns inside an oval chamber. Each of its three faces takes a turn at drawing in fuel, squeezing, firing and pushing out the exhaust, so every rotor turn gives three power pulses, and the output shaft spins three times for each turn of the rotor. There are no valves and no pistons going up and down.',
+    feel: 'Tiny, light and smooth, and it loves to rev, with a buzzing, angry sound. The trade-offs are thirst for fuel and oil and wear on the rotor tips. Mazda made it its own: Cosmo, RX-7, RX-8, and the four-rotor 787B, the only car without pistons ever to win Le Mans (1991).'},
+  'Inline-3': {lay: 'inline', n: 3, wiki: 'Straight-three_engine',
+    tag: 'Three cylinders, a lot of attitude.',
+    how: 'Three cylinders in a row, firing every 240° of crank rotation. It is short and light, with less internal friction than a four.',
+    feel: 'A distinctive off-beat thrum. It powers Japan\'s tiny kei cars, which are limited to 660 cc, and, turbocharged, some serious modern hot hatches such as the Toyota GR Yaris and GR Corolla.'},
+  'Inline-5': {lay: 'inline', n: 5, wiki: 'Straight-five_engine',
+    tag: 'The warble of Audi\'s rally era.',
+    how: 'Five cylinders in a row, a power stroke every 144° of crank rotation: an odd number that gives it a voice of its own.',
+    feel: 'An off-beat warble somewhere between a four and a six. Audi made it famous in its quattro rally cars and still builds it for the RS 3 and TT RS; Volvo built them too, and the Mk2 Ford Focus RS used a Volvo-based five.'},
+  'Inline-2': {lay: 'inline', n: 2, wiki: 'Straight-twin_engine',
+    tag: 'Two cylinders, maximum fun per cc.',
+    how: 'Just two cylinders side by side. Very small, light and cheap, which suited tiny post-war city cars.',
+    feel: 'A chuggy, motorbike-like beat. You will find it in old Fiat 500-based Abarths and early Honda kei cars, and turbocharged in modern side-by-side off-roaders.'},
+  'Single-cylinder': {lay: 'inline', n: 1, wiki: 'Single-cylinder_engine',
+    tag: 'One cylinder. That is the whole engine.',
+    how: 'The simplest piston engine there is: one cylinder, one piston, one crankshaft.',
+    feel: 'It thumps rather than hums. In the game it powers microcars like the Peel P50 and BMW Isetta, and off-road machines that borrow motorbike engines.'},
+  'Flat-2': {lay: 'flat', n: 2, wiki: 'Flat-twin_engine',
+    tag: 'Two cylinders lying flat, facing away from each other.',
+    how: 'Two opposed cylinders, one on each side of the crankshaft. Each piston cancels the other\'s shaking, so even this small engine runs quite smoothly.',
+    feel: 'Simple and usually air-cooled. It is the engine of the Citroën 2CV and the Toyota Sports 800, and of BMW\'s boxer motorbikes.'},
+  'Flat-12': {lay: 'flat', n: 12, wiki: 'Flat-twelve_engine',
+    tag: 'Twelve cylinders laid flat: 1970s and 80s exotica.',
+    how: 'Six cylinders on each side, lying flat. Strictly, Ferrari\'s versions are 180° V12s: facing pistons share a crank pin, so they move the same way instead of mirroring each other like a true boxer.',
+    feel: 'Low, wide and smooth. It powered Ferrari\'s Berlinetta Boxer and Testarossa line, and the Porsche 917 race car.'},
+  'W12': {lay: 'w', n: 12, wiki: 'W12_engine',
+    tag: 'Twelve cylinders in the space of a V8.',
+    how: 'Volkswagen\'s design: two narrow-angle V6s (VR6s) share one crankshaft, so you get four rows of three cylinders. It is barely longer than a V8.',
+    feel: 'Effortless, quiet torque for big luxury cars rather than a screaming redline: in the game you meet it in Bentleys. Bugatti\'s W16 is the same idea with four more cylinders.'},
+  'Inline-8': {lay: 'inline', n: 8, wiki: 'Straight-eight_engine',
+    tag: 'The long, smooth engine of pre-war grand prix cars.',
+    how: 'Eight cylinders in one long row. It was the engine of luxury and racing cars in the 1920s to 1950s, before shorter, stiffer V8s took over.',
+    feel: 'Very smooth, but its long crankshaft can flex. Bugatti, Duesenberg, Alfa Romeo and Mercedes-Benz raced them; the 300 SLR in the game carries one.'}
+};
+
+// Firing order for the drawing only: spread the firing evenly over two turns (four-stroke).
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const coprime = n => { for (let k = 2; k < n; k++) if (gcd(n, k) === 1) return k; return 1; };
+function engSvg(type, T = 1.2){
+  const e = ENG[type]; if (!e) return '';
+  const rep = `repeatCount="indefinite"`, spl = `calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"`;
+  const fire = (k, n) => (k * 2 * T / n);
+  // One cylinder pointing up from its crank at local 0,0. k = place in the firing order.
+  const cyl = (k, n, op = 1) => { const t = fire(k, n);
+    return `<g opacity="${op}"><rect class="cyl" x="-13" y="-80" width="26" height="58" rx="5"/>
+      <circle class="fl" cx="0" cy="-72" r="7" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;.18;1" dur="${2 * T}s" begin="-${t.toFixed(3)}s" ${rep}/></circle>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 24;0 0" ${spl} dur="${T}s" begin="-${(t % T).toFixed(3)}s" ${rep}/>
+      <rect class="pst" x="-11" y="-66" width="22" height="15" rx="2"/></g></g>`; };
+  const crank = (x, y, r = 13) => `<g transform="translate(${x} ${y})"><circle class="crk" r="${r}"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/><circle class="pin" cx="${r - 5}" cy="0" r="4"/></g></g>`;
+  let body = '';
+  if (e.lay === 'inline'){
+    const n = e.n, step = coprime(n), gap = 32, s = Math.min(1, 176 / (n * gap)), w = n * gap * s;
+    const x0 = 100 - w / 2 + gap * s / 2;
+    body = `<line class="bar" x1="${x0 - 12}" y1="122" x2="${x0 + (n - 1) * gap * s + 12}" y2="122"/>` +
+      Array.from({length: n}, (_, i) => `<g transform="translate(${x0 + i * gap * s} 118) scale(${s})">${cyl((i * step) % n, n)}</g>`).join('') +
+      crank(x0 - 12, 122, 9);
+  } else if (e.lay === 'rotary'){
+    const tri = 'M0,-38 Q24,-8 32.9,19 Q0,26 -32.9,19 Q-24,-8 0,-38Z';
+    body = `<ellipse class="hsg" cx="100" cy="70" rx="66" ry="54"/>
+      <g transform="translate(100 70)"><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/>
+        <g transform="translate(7 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;-240" dur="${T}s" ${rep}/>
+          <path class="rtr" d="${tri}"/><circle class="crk" r="11"/></g></g></g><circle class="pin" r="4"/></g>
+      <circle class="fl" cx="166" cy="70" r="8" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;.15;1" dur="${T}s" ${rep}/></circle>`;
+  } else if (e.lay === 'electric'){
+    const N = 9;
+    body = Array.from({length: N}, (_, i) => { const a = i * 360 / N;
+      return `<g transform="translate(100 70) rotate(${a})"><rect class="coil" x="-9" y="-62" width="18" height="20" rx="3"/><rect class="fl" x="-9" y="-62" width="18" height="20" rx="3" opacity="0"><animate attributeName="opacity" values=".9;0;0" keyTimes="0;.25;1" dur="${T}s" begin="-${(T - i * T / N).toFixed(3)}s" ${rep}/></rect></g>`; }).join('') +
+      `<g transform="translate(100 70)"><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/>
+        <circle class="crk" r="36"/>${[0, 90, 180, 270].map((a, i) => `<rect class="${i % 2 ? 'mag-s' : 'mag-n'}" x="-8" y="-33" width="16" height="12" rx="2" transform="rotate(${a})"/>`).join('')}<circle class="pin" r="6"/></g></g>`;
+  } else {
+    // v, flat, w: banks seen from the front, the cylinders behind drawn smaller and fainter.
+    const banks = e.lay === 'flat' ? [-90, 90] : e.lay === 'w' ? [-44, -29, 29, 44] : [-e.ang / 2, e.ang / 2];
+    const nb = banks.length, per = e.n / nb, cx = 100, cy = e.lay === 'flat' ? 80 : 128, step = coprime(e.n);
+    const s = e.lay === 'flat' ? .95 : e.lay === 'w' ? 1 : 1.1, dx = 4, dy = e.lay === 'flat' ? -4 : -3;
+    for (let j = per - 1; j >= 0; j--) for (let b = 0; b < nb; b++){
+      const i = j * nb + b, k = (i * step) % e.n;
+      body += `<g transform="translate(${cx + j * dx} ${cy + j * dy}) rotate(${banks[b]}) scale(${s})">${cyl(k, e.n, j ? Math.max(.35, 1 - j * .14) : 1)}</g>`;
+    }
+    body += crank(cx, cy, 14);
+  }
+  return `<svg class="esv" viewBox="0 0 200 140" role="img" aria-label="${esc(type)} engine running">${body}</svg>`;
+}
+const ENGINE_ORDER = Object.keys(ENG);
+const engCars = t => CARS.filter(c => c.cats.engine === t);
+function renderEngines(){
+  const list = ENGINE_ORDER.map(t => [t, engCars(t).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+  $('#engines').innerHTML = list.map(([t, n]) => `<button class="ecard" data-engine="${esc(t)}"><div class="art">${engSvg(t)}</div>
+    <div class="eb"><h3>${esc(t)}<small>${n} ${n === 1 ? 'car' : 'cars'}</small></h3><p>${esc(ENG[t].tag)}</p></div></button>`).join('');
+  motionCheck($('#engines'));
+}
+function motionCheck(root){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) root.querySelectorAll('svg.esv').forEach(s => { s.pauseAnimations?.(); s.setCurrentTime?.(0.3); });
+}
+function openEngine(t){
+  const e = ENG[t]; if (!e) return;
+  const cars = engCars(t);
+  const real = cars.filter(isReal);
+  // Standouts among real cars, from their sourced figures.
+  const top = (f, dir, unit, label) => { const xs = real.map(c => ({c, v: f === 'rpm' ? (() => { const m = String(c.record?.real_specs?.power_rpm?.value ?? '').replace(/,/g, '').match(/\d{3,5}/); return m ? +m[0] : null; })() : rv(c, f)?.value}))
+      .filter(x => isNum(x.v)).sort((a, b) => dir * (b.v - a.v))[0];
+    return xs ? `<button data-open="${xs.c.id}"><b>${nfmt(xs.v)} ${unit}</b><span>${label}: ${esc(xs.c.year + ' ' + short(xs.c))}</span></button>` : ''; };
+  const stats = t === 'Electric'
+    ? [top('power_hp', 1, 'hp', 'Most powerful'), top('torque_nm', 1, 'N·m', 'Most torque'), top('weight_kg', -1, 'kg', 'Lightest')]
+    : [top('power_hp', 1, 'hp', 'Most powerful'), top('rpm', 1, 'rpm', 'Peak power highest in the revs'), top('displacement_cc', 1, 'cc', 'Biggest'), top('displacement_cc', -1, 'cc', 'Smallest')];
+  const best = [...cars].sort((a, b) => (+b.pi || 0) - (+a.pi || 0)).slice(0, 12);
+  showDialog(`<div class="plain-head" style="padding-bottom:0"><button class="btn d-close" id="d-close">Close</button></div>
+    <div class="e-hero"><div class="art" id="eart">${engSvg(t)}</div>
+      <div><p class="kicker" style="color:var(--muted);margin:0 0 4px">${cars.length} ${cars.length === 1 ? 'car' : 'cars'} in Forza Horizon 6</p>
+        <h2 id="d-title">${esc(t)}${t === 'Rotary' || t === 'Electric' ? '' : ' engine'}</h2><p class="tagl">${esc(e.tag)}</p>
+        <div class="row"><button class="btn hot" data-showengine="${esc(t)}">Show all ${cars.length} ${cars.length === 1 ? 'car' : 'cars'}</button>
+          <button class="btn" id="rev" data-t="${esc(t)}" aria-pressed="false">Rev it</button></div></div></div>
+    <div class="e-body">
+      <div><h3>How it works</h3><p>${esc(e.how)}</p><h3>Why people love it</h3><p>${esc(e.feel)}</p>
+        <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale.
+        Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div>
+      <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div><p class="missing">From each car's sourced real-world figures.</p>` : ''}</div>
+    </div>
+    <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
+      ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
+  motionCheck($('#detail'));
+}
+function revEngine(b){
+  const on = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', on); b.textContent = on ? 'Back to idle' : 'Rev it';
+  $('#eart').innerHTML = engSvg(b.dataset.t, on ? 0.32 : 1.2); motionCheck($('#eart'));
+}
+
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer]');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev');
   if (!t) return;
-  if (t.dataset.view) { setView(t.dataset.view); return; }
+  if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
+  if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
+  if (t.dataset.showengine) { for (const k in sel) delete sel[k]; $('#q').value = ''; sel.engine = new Set([t.dataset.showengine]);
+    $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'}); return; }
+  if (t.id === 'rev') { revEngine(t); return; }
   if (t.dataset.maker) { openMaker(t.dataset.maker); return; }
   if (t.dataset.designer) { openDesigner(t.dataset.designer); return; }
   if (t.dataset.pick) { addCompare(+t.dataset.pick); renderCompare(); history.replaceState(null, '', viewHash()); document.querySelector('.pick')?.focus(); return; }
@@ -857,14 +1097,15 @@ $('#detail').addEventListener('close', () => history.replaceState(null, '', view
 $('#detail').addEventListener('click', e => { if (e.target === $('#detail')) $('#detail').close(); });
 $('#q').addEventListener('input', render);
 $('#sort').addEventListener('change', render);
-$('#more').addEventListener('click', () => { const p = $('#panel'); const open = p.classList.toggle('open'); $('#more').setAttribute('aria-expanded', open); if (open) renderPanel(); });
+for (const id of ['#moreCar', '#moreEngine']) $(id).addEventListener('click', e => setGroup(e.currentTarget.dataset.group));
 $('#spin').addEventListener('click', () => { const list = current.length ? current : CARS; openCar(pick(list).id); });
 
 feature(pick(featurable)); render();
 const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
 const hm = location.hash.match(/^#maker-([a-z0-9-]+)$/); if (hm) openMaker(hm[1]);
 const hd = location.hash.match(/^#designer-(.+)$/); if (hd) openDesigner(decodeURIComponent(hd[1]));
-const hv = location.hash.match(/^#(compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
+const he = location.hash.match(/^#engine-(.+)$/); if (he) openEngine(decodeURIComponent(he[1]));
+const hv = location.hash.match(/^#(engines|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
 if (hv) { if (hv[2]) cmpIds = hv[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3); setView(hv[1]); }
 </script>
 </body>

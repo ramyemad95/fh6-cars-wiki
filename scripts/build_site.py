@@ -36,9 +36,11 @@ def engine_type(layout, fuel, ig):
     for pat, name in [(r'\bw ?16', 'W16'), (r'\bw ?12', 'W12'), (r'\bv ?16', 'V16'), (r'\bv ?12', 'V12'), (r'\bv ?10', 'V10'),
                       (r'\bv ?8', 'V8'), (r'\bv ?6', 'V6'), (r'\bv ?4', 'V4'), (r'flat[- ]?12|boxer[- ]?12|f12', 'Flat-12'),
                       (r'flat[- ]?6|boxer[- ]?6|\bf6|h6', 'Flat-6'), (r'flat[- ]?4|boxer[- ]?4|\bf4|h4', 'Flat-4'),
-                      (r'flat[- ]?2|boxer[- ]?2', 'Flat-2'), (r'\bi ?6|inline[- ]?6|straight[- ]?6', 'Inline-6'),
+                      (r'flat[- ]?(2|twin)|boxer[- ]?(2|twin)|opposed 2|\bf2', 'Flat-2'), (r'\bi ?6|inline[- ]?6|straight[- ]?6', 'Inline-6'),
                       (r'\bi ?5|inline[- ]?5', 'Inline-5'), (r'\bi ?4|inline[- ]?4|straight[- ]?4', 'Inline-4'),
-                      (r'\bi ?3|inline[- ]?3', 'Inline-3'), (r'\bi ?2|inline[- ]?2|twin', 'Inline-2'),
+                      (r'\bi ?3|inline[- ]?3', 'Inline-3'),
+                      (r'\bi ?2|inline[- ]?(2|twin)|parallel[- ]twin|twin[- ]cylinder|\b2[- ]cylinder', 'Inline-2'),
+                      (r'single[- ]cylinder|\bi ?1\b|one[- ]cylinder', 'Single-cylinder'),
                       (r'\bi ?8|inline[- ]?8|straight[- ]?8', 'Inline-8'), (r'turbine', 'Gas turbine')]:
         if re.search(pat, s): return name
     if 'electric' in s: return 'Electric'
@@ -56,6 +58,31 @@ def aspiration(asp, fuel, et):
     elif 'natural' in s or 'n/a' in s: b = 'Naturally aspirated'
     else: return 'Unknown'
     return b + (' hybrid' if hybrid else '')
+
+CYL = {'Single-cylinder': '1', 'Inline-2': '2', 'Flat-2': '2', 'Inline-3': '3', 'Inline-4': '4', 'Flat-4': '4', 'V4': '4',
+       'Inline-5': '5', 'V6': '6', 'Inline-6': '6', 'Flat-6': '6', 'V8': '8', 'Inline-8': '8', 'V10': '10',
+       'V12': '12', 'W12': '12', 'Flat-12': '12', 'V16': '16', 'W16': '16', 'Rotary': 'Rotary (no cylinders)',
+       'Electric': 'Electric (no cylinders)'}
+
+def cylinders(et):
+    return CYL.get(et, 'Unknown')
+
+def band(v, steps, last, unit):
+    """Bucket v by ascending limits; labels are 'Under X', 'X–Y', 'last+'."""
+    if v is None: return 'Unknown'
+    lo = None
+    for lim in steps:
+        if v < lim:
+            return f'Under {lim:,} {unit}' if lo is None else f'{lo:,}–{lim - 1:,} {unit}'
+        lo = lim
+    return f'{last:,}+ {unit}'
+
+def fuel(et, asp, fuel_v, engine_v):
+    if et == 'Electric': return 'Electric'
+    if asp.endswith('hybrid'): return 'Hybrid'
+    s = ' '.join(str(x) for x in (fuel_v, engine_v) if x).lower()
+    if re.search(r'diesel|tdi\b|\bcrd', s): return 'Diesel'
+    return 'Petrol or other fuel'
 
 def power_band(hp):
     if hp is None: return 'Unknown'
@@ -124,6 +151,12 @@ for b in base:
     dt = drivetrain(val(r, 'drivetrain') or ig.get('drivetrain'))
     pos = position(val(r, 'engine_position') or ig.get('engine_position'))
     ptw = round(hp / kg * 1000) if hp and kg else None
+    cc = num(val(r, 'displacement_cc')); cc_from_game = False
+    if cc is None and num(ig.get('displacement_l')): cc = num(ig['displacement_l']) * 1000; cc_from_game = True
+    nm = num(val(r, 'torque_nm'))
+    if nm is None and num(val(r, 'torque_lbft')): nm = num(val(r, 'torque_lbft')) * 1.3558
+    if nm is None and num(ig.get('torque_lbft')) and 'typo' not in str(ig.get('torque_lbft')): nm = num(ig['torque_lbft']) * 1.3558
+    rpm = num(val(r, 'power_rpm')) if r and r['classification']['is_real'] else None
     gap = None
     if r and r['classification']['is_real'] and real_hp and ig_hp:
         gap = round((ig_hp - real_hp) / real_hp * 100)
@@ -135,7 +168,11 @@ for b in base:
         stats={k: num(v) for k, v in b['fh6_stats'].items() if k != 'pi'},
         researched=bool(r), record=r, design=DESIGN.get(b['id']), maker=MAKE_SLUG.get(r['make']) if r else None,
         cats=dict(kind=(r['classification']['kind'].replace('_', ' ') if r else 'not researched yet'),
-                  engine=et, aspiration=asp, power=power_band(hp), ptw=ptw_band(ptw), drivetrain=dt, position=pos,
+                  engine=et, cyl=cylinders(et), aspiration=asp,
+                  fuel=fuel(et, asp, val(r, 'fuel_or_energy'), val(r, 'engine')),
+                  cc='Electric (no engine size)' if et == 'Electric' else band(cc, [1000, 2000, 3000, 4000, 5000, 6000, 7000], 7000, 'cc'),
+                  torque=band(round(nm) if nm else None, [200, 400, 600, 800, 1000], 1000, 'N·m'),
+                  rpm='Electric (no rev limit to chase)' if et == 'Electric' else band(rpm, [5000, 6000, 7000, 8000, 9000], 9000, 'rpm'), power=power_band(hp), ptw=ptw_band(ptw), drivetrain=dt, position=pos,
                   decade=f"{(b['year'] // 10) * 10}s" if isinstance(b['year'], int) and b['year'] < 2100 else 'Future / fictional',
                   country=COUNTRY.get(b['country'], b['country']), cls=pi_class(b['fh6_stats']['pi']) or 'Unknown',
                   rarity=RARITY.get(b['rarity'], b['rarity']),
