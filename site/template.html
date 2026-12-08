@@ -141,6 +141,13 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .strokes{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
 .strokes li{padding:8px 12px;border-radius:10px;border:1px solid var(--line);color:var(--muted)}.strokes li b{display:block;font:600 18px/1.1 var(--display);color:var(--muted)}
 .strokes li.on{border-color:var(--neon);background:var(--neon-soft);color:var(--ink)}.strokes li.on b{color:var(--ink)}
+.strokes li:not(.on) span{display:none}.strokes li{padding:6px 12px}
+.cyl4 .rh{margin:0 0 12px}.cyl4.rot{grid-template-columns:1fr}.cutbox .cap{margin:2px 0 4px;text-align:center;color:var(--muted);font-size:13px}
+.tlbox{grid-column:1/-1}.tl{display:block;width:100%;height:auto}.tlscroll{overflow-x:auto}.tl text{fill:#a3a8d6;font:13px var(--body)}.tl text.me{fill:var(--ink);font-weight:600}
+.tl .gl{stroke:#33397a}.tl .ph{stroke:#fff;stroke-width:2.5}.tl .t0,.k.t0{fill:#2dcdf955;background:#2dcdf955}.tl .t1,.k.t1{fill:#2dcdf9aa;background:#2dcdf9aa}
+.tl .t2,.k.t2{fill:#fea71d;background:#fea71d}.tl .t3,.k.t3{fill:#7d83b866;background:#7d83b866}
+.tlkey{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:4px 0;color:var(--muted);font-size:13px}.tlkey .k{display:inline-block;width:14px;height:10px;border-radius:2px;margin-left:6px}
+.push{margin:0 0 6px;font:600 18px/1.2 var(--display)}.push b{color:#fea71d;font-size:24px}.push.zero b{color:#f87171}
 .mixbar{display:flex;height:26px;border-radius:8px;overflow:hidden;gap:2px;margin:0 0 8px}.mixbar button{border:0;padding:0;background:var(--ac);min-width:6px}.mixbar button:hover{filter:brightness(1.2)}
 .mixkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}.mixkey button{border:0;background:none;padding:0;font-size:14px;color:var(--muted)}.mixkey button:hover{color:var(--ink)}
 .mixkey i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:6px}.mixkey b{color:var(--ink)}
@@ -148,7 +155,7 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .perl button:hover{border-color:var(--neon)}.perl b{grid-row:span 2;font:700 22px/1.1 var(--display)}.perl small{color:var(--muted)}
 .chips2{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.chips2 span{background:var(--night);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
 .leg-chips{display:flex;flex-wrap:wrap;gap:8px}.leg-chips small{color:var(--muted);margin-left:4px}
-@media (max-width:760px){.cyl4{grid-template-columns:1fr;margin:8px 14px}}
+@media (max-width:760px){.tl{min-width:540px}.cyl4{grid-template-columns:1fr;margin:8px 14px;padding:12px}.cutbox{max-width:220px;margin:0 auto}}
 /* family tree */
 .fchart{width:100%;height:auto;display:block;margin:0 0 4px}
 .fchart .gl{stroke:#33397a;stroke-width:1}.fchart text{fill:#a3a8d6;font:13px var(--body)}.fchart .ax{fill:#a3a8d6}
@@ -1168,10 +1175,17 @@ function strokeSvg(){
     <text x="20" y="28">air in</text><text x="200" y="28" text-anchor="end">exhaust out</text></svg>`;
 }
 function drawCyl(th){
+  const q = id => document.getElementById(id);
+  if (!q('c4head')) return false;
+  const C = cyl4.cycle, sl = C / 4, dc = ((th % C) + C) % C;
+  q('c4head').setAttribute('transform', `translate(${(TL.x0 + dc / C * TL.w).toFixed(1)} 0)`);
+  let pushing = 0; for (let i = 0; i < cyl4.n; i++){ const ph = ((dc - i * C / cyl4.n) % C + C) % C; if (ph >= 2 * sl && ph < 3 * sl) pushing++; }
+  q('c4push').innerHTML = `<b>${pushing}</b> of ${cyl4.n} ${cyl4.unit}${cyl4.n === 1 ? '' : 's'} pushing right now`;
+  q('c4push').classList.toggle('zero', !pushing);
+  if (!q('c4pst')) return true;
   const d = ((th % 720) + 720) % 720, r = 30, L = 80, cx = 110, cy = 215, rad = d * Math.PI / 180;
   const pinY = cy - (r * Math.cos(rad) + Math.sqrt(L * L - (r * Math.sin(rad)) ** 2)), top = pinY - 18;
   const s = Math.min(3, Math.floor(d / 180)), lift = (k0, k1) => d >= k0 && d < k1 ? Math.sin((d - k0) / (k1 - k0) * Math.PI) * 11 : 0;
-  const q = id => document.getElementById(id); if (!q('c4pst')) return false;
   q('c4pst').setAttribute('transform', `translate(0 ${top.toFixed(1)})`);
   const px = cx + r * Math.sin(rad), py = cy - r * Math.cos(rad);
   q('c4cp').setAttribute('cx', px.toFixed(1)); q('c4cp').setAttribute('cy', py.toFixed(1));
@@ -1185,18 +1199,61 @@ function drawCyl(th){
 }
 function cylLoop(now){
   const dt = Math.min(.25, (now - (cyl4.last || now)) / 1000); cyl4.last = now;
-  if (cyl4.play) cyl4.th += dt * 240, cyl4.target = cyl4.th;
-  else if (cyl4.th < cyl4.target) cyl4.th = Math.min(cyl4.target, cyl4.th + dt * 300);
-  else if (cyl4.th > cyl4.target) cyl4.th = Math.max(cyl4.target, cyl4.th - dt * 300);
+  const sp = cyl4.cycle / 720;
+  if (cyl4.play) cyl4.th += dt * 240 * sp, cyl4.target = cyl4.th;
+  else if (cyl4.th < cyl4.target) cyl4.th = Math.min(cyl4.target, cyl4.th + dt * 300 * sp);
+  else if (cyl4.th > cyl4.target) cyl4.th = Math.max(cyl4.target, cyl4.th - dt * 300 * sp);
   if (!drawCyl(cyl4.th)) return;
   if (cyl4.play || cyl4.th !== cyl4.target) cyl4.raf = requestAnimationFrame(cylLoop); else cyl4.raf = 0;
 }
 function cylGo(){ cyl4.last = 0; if (!cyl4.raf) cyl4.raf = requestAnimationFrame(cylLoop); }
 function cylStep(dir){
   cyl4.play = false; const b = $('#c4play'); if (b) b.textContent = 'Play';
-  cyl4.target = dir > 0 ? (Math.floor(cyl4.th / 180 + 1e-6) + 1) * 180 : Math.max(0, (Math.ceil(cyl4.th / 180 - 1e-6) - 1) * 180);
+  const st = cyl4.cycle / 4;
+  cyl4.target = dir > 0 ? (Math.floor(cyl4.th / st + 1e-6) + 1) * st : Math.max(0, (Math.ceil(cyl4.th / st - 1e-6) - 1) * st);
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) cyl4.th = cyl4.target;
   cylGo();
+}
+
+// The firing timeline: every cylinder (or rotor face) of this engine through its four strokes, in firing order.
+const TL = {x0: 92, w: 538};
+const ord = i => ['1st', '2nd', '3rd'][i] || (i + 1) + 'th';
+function timelineSvg(n, cycle, label){
+  const sl = cycle / 4, rh = n <= 4 ? 26 : n <= 6 ? 22 : n <= 8 ? 19 : 16, H = 38 + n * rh, X = a => TL.x0 + a / cycle * TL.w;
+  const cls = ['t0', 't1', 't2', 't3'];
+  const rows = Array.from({length: n}, (_, i) => { const o = i * cycle / n, y = 22 + i * rh;
+    const segs = [0, 1, 2, 3].flatMap(k => { const a = (o + k * sl) % cycle, b = a + sl;
+      return b <= cycle ? [[a, b, k]] : [[a, cycle, k], [0, b - cycle, k]]; });
+    return `<text x="${TL.x0 - 8}" y="${y + rh * .7}" text-anchor="end"${i ? '' : ' class="me"'}>${label(i)}</text>` +
+      segs.map(([a, b, k]) => `<rect x="${X(a).toFixed(1)}" y="${y + 1}" width="${(X(b) - X(a)).toFixed(1)}" height="${rh - 3}" rx="2" class="${cls[k]}"/>`).join(''); }).join('');
+  const marks = []; for (let a = 0; a <= cycle; a += 360) marks.push(`<line x1="${X(a)}" x2="${X(a)}" y1="16" y2="${H - 10}" class="gl"/><text x="${Math.min(X(a), 620)}" y="12" text-anchor="middle">${a}°</text>`);
+  return `<svg class="tl" viewBox="0 0 640 ${H}" role="img" aria-label="Four-stroke timeline of every ${label(0).includes('face') ? 'rotor face' : 'cylinder'}">${marks.join('')}${rows}
+    <g id="c4head"><line x1="0" x2="0" y1="16" y2="${H - 8}" class="ph"/></g></svg>`;
+}
+function rhythm(t, n){
+  if (t === 'Rotary') return 'Each of the rotor\'s three faces goes through intake, compression, power and exhaust in one turn of the rotor, while the output shaft turns three times. So a single rotor gives one power pulse per turn of the shaft, as often as a two-cylinder piston engine, and each pulse lasts three quarters of a turn. With two, three or four rotors (as in the game\'s Mazdas) the pulses overlap.';
+  const iv = 720 / n;
+  if (n === 1) return 'One cylinder fires once every two turns of the crankshaft, so for three quarters of the time nothing is pushing at all. A heavy flywheel keeps it spinning between bangs: that is the thump you feel.';
+  if (n === 2) return 'In an even-firing twin a power stroke starts every 360°, so half the time nothing is pushing. That gaps-and-bangs rhythm is the motorbike-like chug. (Some twins fire unevenly instead.)';
+  if (n === 3) return 'A power stroke starts every 240° and lasts 180°, so after each one there is a short 60° gap with nothing pushing. That is the off-beat three-cylinder thrum.';
+  if (n === 4) return 'A power stroke starts every 180°, exactly as the last one ends: no gaps and no overlap. Smooth enough, but there is always just one cylinder doing the work.';
+  if (n === 5) return 'A power stroke starts every 144°, so each one overlaps the next by 36°: the push never stops, and the uneven beat gives the famous five-cylinder warble.';
+  const k = 180 / iv;
+  return `With ${n} cylinders a power stroke starts every ${iv}°, so ${k % 1 ? `${Math.floor(k)} or ${Math.ceil(k)}` : k} of them are always pushing at once and the push never drops. That overlap is why ${n >= 10 ? 'it feels so silky and sounds like a continuous howl' : 'it feels smooth and strong at any revs'}.`;
+}
+function cylSection(t){
+  const e = ENG[t]; if (!e || t === 'Electric') return '';
+  const rotary = t === 'Rotary', n = rotary ? 3 : e.n, cycle = rotary ? 1080 : 720;
+  Object.assign(cyl4, {n, cycle, unit: rotary ? 'rotor face' : 'cylinder'});
+  const label = rotary ? i => 'face ' + (i + 1) : n === 1 ? () => 'the cylinder' : i => ord(i) + ' to fire';
+  const title = rotary ? 'Inside a rotary: three faces, one rotor' : n === 1 ? 'Inside a single-cylinder: one piston does it all' : `Inside a${/^[AEIOUF]/.test(t) && !/^F/.test(t) ? 'n' : ''} ${esc(t)}: ${n} cylinders, one rhythm`;
+  return `<section class="cyl4${rotary ? ' rot' : ''}">${rotary ? '' : `<div class="cutbox">${strokeSvg()}<p class="cap">${n === 1 ? 'The only cylinder' : 'The cylinder that fires 1st'}</p></div>`}
+    <div><h3>${title}</h3><p class="rh">${esc(rhythm(t, n))}</p>
+      ${rotary ? '' : `<ol class="strokes">${STROKES.map(([nm, d], i) => `<li${i ? '' : ' class="on"'}><b>${i + 1}. ${nm}</b><span>${d}</span></li>`).join('')}</ol>`}
+      <div class="row"><button class="btn" id="c4prev">Previous</button><button class="btn hot" id="c4next">Next stroke</button><button class="btn" id="c4play">Play</button></div></div>
+    <div class="tlbox"><p id="c4push" class="push"></p><div class="tlscroll">${timelineSvg(n, cycle, label)}</div>
+      <p class="tlkey"><span class="k t0"></span>intake <span class="k t1"></span>compression <span class="k t2"></span>power <span class="k t3"></span>exhaust</p>
+      <p class="missing">${rotary ? 'Shaft degrees; one rotor shown. ' : 'Crank degrees: 720° is two turns. '}Rows are in firing order, spaced evenly; ${rotary ? 'the drawing at the top shows the rotor turning.' : 'some V6, V10 and twin engines fire unevenly, so their real gaps differ.'}</p></div></section>`;
 }
 
 // By the numbers: from the sourced records of the cars with this engine type.
@@ -1245,7 +1302,6 @@ function openEngine(t){
   const nums = engNumbers(t);
   const legends = LEGENDS.map(l => ({l, n: l.cars.filter(c => c.cats.engine === t).length})).filter(x => x.n);
   const borrowed = cars.filter(c => BORROWED[c.id]).sort((a, b) => a.year - b.year);
-  const piston = !['Electric', 'Rotary'].includes(t);
   showDialog(`<div class="plain-head" style="padding-bottom:0"><button class="btn d-close" id="d-close">Close</button></div>
     <div class="e-hero"><div><div class="art" id="eart">${engSvg(t)}</div>
         <div class="revbox">${t === 'Electric' ? '' : `<div id="tach" data-top="${topRpm}">${tachSvg(900, topRpm, ENG_ZONE)}</div>`}
@@ -1257,10 +1313,7 @@ function openEngine(t){
         <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
         <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
         <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
-    ${piston ? `<section class="cyl4"><div class="cutbox">${strokeSvg()}</div><div><h3>Inside one cylinder: the four strokes</h3>
-      <ol class="strokes">${STROKES.map(([n, d], i) => `<li${i ? '' : ' class="on"'}><b>${i + 1}. ${n}</b><span>${d}</span></li>`).join('')}</ol>
-      <div class="row"><button class="btn" id="c4prev">Previous</button><button class="btn hot" id="c4next">Next stroke</button><button class="btn" id="c4play">Play</button></div>
-      <p class="missing">Four strokes take two turns of the crankshaft, so each cylinder fires once every other turn. More cylinders means the power strokes overlap, which is why a V12 feels smoother than a four.</p></div></section>` : ''}
+    ${cylSection(t)}
     <div class="e-body">
       <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
       <div>${nums.mix}${nums.sits}</div>
@@ -1271,7 +1324,7 @@ function openEngine(t){
     <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
       ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
   motionCheck($('#detail'));
-  cancelAnimationFrame(cyl4.raf); Object.assign(cyl4, {th: 0, target: 0, play: false, raf: 0, last: 0}); if (piston) drawCyl(0);
+  cancelAnimationFrame(cyl4.raf); Object.assign(cyl4, {th: 0, target: 0, play: false, raf: 0, last: 0}); drawCyl(0);
 }
 function showEngAsp(v){
   const [t, id] = v.split('|'), a = AIR.find(x => x.id === id); if (!a) return;
