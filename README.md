@@ -12,7 +12,10 @@ Filter by class and rarity, then in two panels: **Car filters** (maker, decade, 
 game-vs-real power gap) and **Engine filters** (engine type, cylinders, aspiration, fuel, engine size in cc, power, torque,
 the revs where peak power arrives, power-to-weight, engine position).
 The **Engines** section explains each of the 18 kinds of engine in the game with a running drawing, the standout real cars
-for that engine and the best ones to try in the game; every car page links to its engine.
+for that engine and the best ones to try in the game; every car page links to its engine. Each engine page also has a
+revs slider with a rev counter (its pink band is where the real cars of that type make peak power), a step-by-step cutaway
+of the four strokes, how the cars of that type breathe, power over the years, the most power per litre, where the engine
+sits, the legendary engines of that type, and cars that borrow another maker's engine (a hand-checked list).
 The **Legends** section lists famous engines (2JZ, RB26DETT, VTEC, HEMI…), each holding only the cars whose sourced engine
 description names it, plus themed collections (rev kings, torque monsters, bargain rockets…) built from stated rules over the
 sourced figures.

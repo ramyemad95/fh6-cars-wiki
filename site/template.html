@@ -124,6 +124,31 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .e-stats span{color:var(--muted);font-size:13px}
 @media (max-width:760px){.e-hero{grid-template-columns:1fr}}
 .lh{font:italic 700 30px/1 var(--display);margin:26px 0 4px}
+/* engine page extras */
+.revbox{margin-top:10px;display:grid;gap:6px}
+.tach{display:block;width:min(260px,100%);margin:0 auto}.tach .tk{fill:none;stroke:#33397a;stroke-width:10}.tach .zn{fill:none;stroke:var(--neon);stroke-width:10;opacity:.75}
+.tach text{fill:#a3a8d6;font:11px var(--body)}.tach .rd{fill:var(--ink);font:700 17px var(--display)}.tach .nd{stroke:#fea71d;stroke-width:4;stroke-linecap:round}.tach .hub{fill:#fea71d}
+.rev{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font:600 17px/1 var(--display)}.rev input{width:100%;accent-color:var(--neon)}
+.cyl4{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:24px;align-items:center;margin:8px 28px 6px;padding:16px 20px;background:var(--night);border:1px solid var(--line);border-radius:16px}
+.cyl4 h3{font:600 22px/1.1 var(--display);margin:0 0 10px}
+.cutbox{background:radial-gradient(circle at 50% 70%,#262b5e,#121530);border-radius:12px;padding:8px}
+.cut{display:block;width:100%;height:auto}.cut text{fill:#a3a8d6;font:11px var(--body)}
+.cut .bore{fill:#0d1030;stroke:#4a51a8;stroke-width:3}.cut .head{fill:#262b5e;stroke:#4a51a8;stroke-width:2}
+.cut .port.in{fill:#2dcdf933}.cut .port.ex{fill:#fea71d33}.cut .stem{stroke:#c9cdf2;stroke-width:3}.cut .vin{fill:#2dcdf9}.cut .vex{fill:#fea71d}
+.cut .plug{fill:#a3a8d6}.cut .spark{fill:#fff3a0}.cut .pst{fill:#c9cdf2}.cut .ring{stroke:#7d83b8;stroke-width:1.5}.cut .pin{fill:var(--neon)}
+.cut .rod{stroke:#a3a8d6;stroke-width:8;stroke-linecap:round}.cut .web{fill:#262b5e;stroke:var(--neon);stroke-width:3}.cut .hub{fill:var(--neon)}
+.cut .gas{transition:fill .2s}.cut .gas.g0{fill:#2dcdf955}.cut .gas.g1{fill:#2dcdf999}.cut .gas.g2{fill:#fea71daa}.cut .gas.g3{fill:#7d83b866}
+.strokes{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.strokes li{padding:8px 12px;border-radius:10px;border:1px solid var(--line);color:var(--muted)}.strokes li b{display:block;font:600 18px/1.1 var(--display);color:var(--muted)}
+.strokes li.on{border-color:var(--neon);background:var(--neon-soft);color:var(--ink)}.strokes li.on b{color:var(--ink)}
+.mixbar{display:flex;height:26px;border-radius:8px;overflow:hidden;gap:2px;margin:0 0 8px}.mixbar button{border:0;padding:0;background:var(--ac);min-width:6px}.mixbar button:hover{filter:brightness(1.2)}
+.mixkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}.mixkey button{border:0;background:none;padding:0;font-size:14px;color:var(--muted)}.mixkey button:hover{color:var(--ink)}
+.mixkey i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:6px}.mixkey b{color:var(--ink)}
+.perl{list-style:none;margin:0;padding:0;display:grid;gap:6px}.perl button{display:grid;grid-template-columns:110px 1fr;gap:0 12px;width:100%;text-align:left;background:var(--night);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.perl button:hover{border-color:var(--neon)}.perl b{grid-row:span 2;font:700 22px/1.1 var(--display)}.perl small{color:var(--muted)}
+.chips2{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}.chips2 span{background:var(--night);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
+.leg-chips{display:flex;flex-wrap:wrap;gap:8px}.leg-chips small{color:var(--muted);margin-left:4px}
+@media (max-width:760px){.cyl4{grid-template-columns:1fr;margin:8px 14px}}
 /* family tree */
 .fchart{width:100%;height:auto;display:block;margin:0 0 4px}
 .fchart .gl{stroke:#33397a;stroke-width:1}.fchart text{fill:#a3a8d6;font:13px var(--body)}.fchart .ax{fill:#a3a8d6}
@@ -1083,38 +1108,176 @@ function renderEngines(){
 function motionCheck(root){
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) root.querySelectorAll('svg.esv').forEach(s => { s.pauseAnimations?.(); s.setCurrentTime?.(0.3); });
 }
+// Cars powered by another maker's engine, checked by hand against each car's sourced engine description.
+const BORROWED = {13: 'Ferrari', 14: 'Fiat', 24: 'Ferrari', 25: 'Honda', 26: 'Suzuki Hayabusa', 27: 'Cosworth', 28: 'Cosworth', 29: 'Mercedes-AMG',
+  32: 'Mercedes-AMG', 62: 'Suzuki', 63: 'Ford', 104: 'GM', 148: 'Ford', 166: 'GM', 247: 'Cosworth', 248: 'Cosworth', 268: 'Chevrolet',
+  270: 'Chevrolet', 272: 'Ford', 277: 'Cosworth', 281: 'GM', 337: 'Chevrolet', 345: 'Audi', 374: 'Ferrari', 384: 'Toyota', 387: 'Honda',
+  388: 'Toyota', 390: 'Rover', 395: 'Ferrari', 428: 'BMW', 429: 'BMW', 455: 'Volkswagen', 519: 'Yamaha', 522: 'Mercedes-AMG',
+  523: 'Mercedes-AMG', 524: 'Mercedes-AMG', 525: 'DKW', 526: 'DKW', 552: 'Ford', 573: 'Ford', 590: 'Porsche', 593: 'Suzuki Hayabusa',
+  594: 'Yamaha', 595: 'Suzuki Hayabusa', 622: 'Subaru', 624: 'BMW', 657: 'Ford', 660: 'Chevrolet'};
+
+// The rpm where real cars of this engine type make their peak power (10th to 90th percentile).
+function peakZone(t){
+  const xs = engCars(t).filter(isReal).map(rpmReal).filter(Boolean).sort((a, b) => a - b);
+  if (xs.length < 3) return null;
+  const q = p => xs[Math.min(xs.length - 1, Math.floor(p * xs.length))];
+  return {lo: q(.1), hi: q(.9), max: xs.at(-1), n: xs.length};
+}
+function tachSvg(rpm, top, zone){
+  const a = v => Math.PI * (1 - v / top), P = (v, r) => [100 + r * Math.cos(a(v)), 100 - r * Math.sin(a(v))];
+  const arc = (v0, v1, r) => { const [x0, y0] = P(v0, r), [x1, y1] = P(v1, r); return `M${x0.toFixed(1)},${y0.toFixed(1)} A${r},${r} 0 0 1 ${x1.toFixed(1)},${y1.toFixed(1)}`; };
+  const ticks = []; for (let v = 0; v <= top; v += 1000){ const [x0, y0] = P(v, 78), [x1, y1] = P(v, 88), [tx, ty] = P(v, 66);
+    ticks.push(`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="#7d83b8" stroke-width="2"/>${v % 2000 === 0 || top <= 10000 ? `<text x="${tx}" y="${ty + 4}" text-anchor="middle">${v / 1000}</text>` : ''}`); }
+  const [nx, ny] = P(Math.min(rpm, top), 74);
+  return `<svg class="tach" viewBox="0 0 200 116" role="img" aria-label="Rev counter at ${Math.round(rpm)} rpm">
+    <path d="${arc(0, top, 88)}" class="tk"/>${zone ? `<path d="${arc(zone.lo, Math.min(zone.hi, top), 88)}" class="zn"/>` : ''}${ticks.join('')}
+    <line x1="100" y1="100" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" class="nd"/><circle cx="100" cy="100" r="6" class="hub"/>
+    <text x="100" y="86" text-anchor="middle" class="rd">${nfmt(Math.round(rpm / 100) * 100)} rpm</text><text x="100" y="114" text-anchor="middle">× 1000 rpm</text></svg>`;
+}
+let revRaf = 0;
+function setRevs(t, rpm){
+  const T = Math.max(.12, 1.6 * 900 / rpm);
+  cancelAnimationFrame(revRaf);
+  revRaf = requestAnimationFrame(() => {
+    $('#eart').innerHTML = engSvg(t, T); motionCheck($('#eart'));
+    const tach = $('#tach'); if (tach) tach.innerHTML = tachSvg(rpm, +tach.dataset.top, ENG_ZONE);
+  });
+}
+let ENG_ZONE = null;
+
+// One cylinder going through its four strokes. Angle 0 = piston at the top; 720 = two crank turns.
+const STROKES = [
+  ['Intake', 'The piston moves down and the intake valve opens, drawing in fresh air (with fuel, in most petrol engines).'],
+  ['Compression', 'Both valves close and the piston moves up, squeezing the mixture into a small space so it burns harder.'],
+  ['Power', 'The spark plug fires (in a diesel, the heat of compression does it) and the burning gas shoves the piston down. This is the only stroke that makes power.'],
+  ['Exhaust', 'The exhaust valve opens and the piston moves up, pushing the burnt gas out. Then it starts again.'],
+];
+const cyl4 = {th: 0, target: 0, play: false, raf: 0, last: 0};
+function strokeSvg(){
+  return `<svg class="cut" viewBox="0 0 220 260" role="img" aria-label="Cutaway of one cylinder">
+    <path d="M20,34 L82,34 L82,48 L20,48Z" class="port in"/><path d="M138,34 L200,34 L200,48 L138,48Z" class="port ex"/>
+    <rect x="62" y="40" width="96" height="140" rx="3" class="bore"/>
+    <rect id="c4gas" x="64" y="42" width="92" height="40" class="gas"/>
+    <rect x="58" y="20" width="104" height="22" rx="4" class="head"/>
+    <g id="c4iv"><line x1="85" y1="4" x2="85" y2="42" class="stem"/><ellipse cx="85" cy="44" rx="13" ry="4" class="vin"/></g>
+    <g id="c4ev"><line x1="135" y1="4" x2="135" y2="42" class="stem"/><ellipse cx="135" cy="44" rx="13" ry="4" class="vex"/></g>
+    <rect x="105" y="4" width="10" height="34" rx="2" class="plug"/><circle id="c4spark" cx="110" cy="48" r="9" class="spark" opacity="0"/>
+    <line id="c4rod" x1="110" y1="120" x2="110" y2="215" class="rod"/>
+    <g id="c4pst"><rect x="66" y="0" width="88" height="30" rx="4" class="pst"/><line x1="66" y1="8" x2="154" y2="8" class="ring"/><line x1="66" y1="14" x2="154" y2="14" class="ring"/><circle cx="110" cy="18" r="5" class="pin"/></g>
+    <circle cx="110" cy="215" r="34" class="web"/><circle id="c4cp" cx="110" cy="185" r="7" class="pin"/><circle cx="110" cy="215" r="6" class="hub"/>
+    <text x="20" y="28">air in</text><text x="200" y="28" text-anchor="end">exhaust out</text></svg>`;
+}
+function drawCyl(th){
+  const d = ((th % 720) + 720) % 720, r = 30, L = 80, cx = 110, cy = 215, rad = d * Math.PI / 180;
+  const pinY = cy - (r * Math.cos(rad) + Math.sqrt(L * L - (r * Math.sin(rad)) ** 2)), top = pinY - 18;
+  const s = Math.min(3, Math.floor(d / 180)), lift = (k0, k1) => d >= k0 && d < k1 ? Math.sin((d - k0) / (k1 - k0) * Math.PI) * 11 : 0;
+  const q = id => document.getElementById(id); if (!q('c4pst')) return false;
+  q('c4pst').setAttribute('transform', `translate(0 ${top.toFixed(1)})`);
+  const px = cx + r * Math.sin(rad), py = cy - r * Math.cos(rad);
+  q('c4cp').setAttribute('cx', px.toFixed(1)); q('c4cp').setAttribute('cy', py.toFixed(1));
+  q('c4rod').setAttribute('x1', 110); q('c4rod').setAttribute('y1', pinY.toFixed(1)); q('c4rod').setAttribute('x2', px.toFixed(1)); q('c4rod').setAttribute('y2', py.toFixed(1));
+  q('c4iv').setAttribute('transform', `translate(0 ${lift(0, 180).toFixed(1)})`); q('c4ev').setAttribute('transform', `translate(0 ${lift(540, 720).toFixed(1)})`);
+  q('c4gas').setAttribute('height', Math.max(0, top - 42).toFixed(1));
+  q('c4gas').setAttribute('class', 'gas g' + s);
+  q('c4spark').setAttribute('opacity', d >= 352 && d < 400 ? (1 - (d - 352) / 48).toFixed(2) : 0);
+  document.querySelectorAll('.strokes li').forEach((li, i) => li.classList.toggle('on', i === s));
+  return true;
+}
+function cylLoop(now){
+  const dt = Math.min(.25, (now - (cyl4.last || now)) / 1000); cyl4.last = now;
+  if (cyl4.play) cyl4.th += dt * 240, cyl4.target = cyl4.th;
+  else if (cyl4.th < cyl4.target) cyl4.th = Math.min(cyl4.target, cyl4.th + dt * 300);
+  else if (cyl4.th > cyl4.target) cyl4.th = Math.max(cyl4.target, cyl4.th - dt * 300);
+  if (!drawCyl(cyl4.th)) return;
+  if (cyl4.play || cyl4.th !== cyl4.target) cyl4.raf = requestAnimationFrame(cylLoop); else cyl4.raf = 0;
+}
+function cylGo(){ cyl4.last = 0; if (!cyl4.raf) cyl4.raf = requestAnimationFrame(cylLoop); }
+function cylStep(dir){
+  cyl4.play = false; const b = $('#c4play'); if (b) b.textContent = 'Play';
+  cyl4.target = dir > 0 ? (Math.floor(cyl4.th / 180 + 1e-6) + 1) * 180 : Math.max(0, (Math.ceil(cyl4.th / 180 - 1e-6) - 1) * 180);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) cyl4.th = cyl4.target;
+  cylGo();
+}
+
+// By the numbers: from the sourced records of the cars with this engine type.
+function engNumbers(t){
+  const cars = engCars(t), real = cars.filter(isReal);
+  // Aspiration mix, in the same groups as the air explainer.
+  const groups = AIR.map(a => ({a, n: cars.filter(c => airOf(c) === a.id).length})).filter(g => g.n);
+  const tot = groups.reduce((s, g) => s + g.n, 0);
+  const mix = tot ? `<h3>How they breathe</h3><div class="mixbar">${groups.map(g => `<button style="--ac:${g.a.col};flex:${g.n}" data-engasp="${esc(t)}|${g.a.id}" title="${esc(g.a.name)}: ${g.n}"></button>`).join('')}</div>
+    <div class="mixkey">${groups.map(g => `<button data-engasp="${esc(t)}|${g.a.id}" style="--ac:${g.a.col}"><i></i>${esc(g.a.name)} <b>${g.n}</b></button>`).join('')}</div>` : '';
+  // Power over the years.
+  const pts = real.map(c => ({c, hp: rv(c, 'power_hp')?.value})).filter(p => isNum(p.hp) && isNum(p.c.year) && p.c.year < 2100);
+  let scatter = '';
+  if (pts.length >= 4){
+    const y0 = Math.min(...pts.map(p => p.c.year)), y1 = Math.max(...pts.map(p => p.c.year)), span = Math.max(1, y1 - y0), mx = Math.max(...pts.map(p => p.hp));
+    const W = 640, H = 200, px = y => 34 + (y - y0) / span * (W - 60), py = h => H - 26 - h / mx * (H - 46);
+    const dec = []; for (let d = Math.ceil(y0 / 10) * 10; d <= y1; d += 10) dec.push(d);
+    scatter = `<h3>Power over the years</h3><svg class="fchart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Real power of each car with this engine, by year">
+      ${dec.map(d => `<line x1="${px(d)}" x2="${px(d)}" y1="10" y2="${H - 22}" class="gl"/><text x="${px(d)}" y="${H - 6}" text-anchor="middle">${d}s</text>`).join('')}
+      ${pts.map(p => `<circle cx="${px(p.c.year).toFixed(1)}" cy="${py(p.hp).toFixed(1)}" r="5" class="pd${/production/.test(p.c.cats.kind) ? '' : ' race'}" data-open="${p.c.id}"><title>${esc(p.c.year + ' ' + p.c.name)}: ${nfmt(p.hp)} hp</title></circle>`).join('')}
+      <text x="34" y="14">${nfmt(mx)} hp</text></svg><p class="missing">One dot per real car with a sourced power figure; grey dots are race and modified cars.</p>`;
+  }
+  // Most power per litre.
+  const perL = t === 'Electric' ? [] : real.map(c => { const h = rv(c, 'power_hp'), cc = rv(c, 'displacement_cc'); return h && cc && cc.value > 0 ? {c, v: h.value / cc.value * 1000, h: h.value, cc: cc.value} : null; })
+    .filter(Boolean).sort((a, b) => b.v - a.v).slice(0, 5);
+  const perLHtml = perL.length >= 2 ? `<h3>Most power per litre</h3><ol class="perl">${perL.map(x => `<li><button data-open="${x.c.id}"><b>${nfmt(x.v)} hp/L</b><span>${esc(x.c.year + ' ' + short(x.c))}</span><small>${nfmt(x.h)} hp from ${nfmt(x.cc)} cc</small></button></li>`).join('')}</ol>
+    <p class="missing">Sourced power divided by sourced engine size.</p>` : '';
+  // Where it sits and which wheels it drives.
+  const cnt = k => { const n = {}; for (const c of cars) if (c.cats[k] !== 'Unknown') n[c.cats[k]] = (n[c.cats[k]] || 0) + 1; return Object.entries(n).sort((a, b) => b[1] - a[1]); };
+  const sits = `<h3>Where it sits</h3><p class="chips2">${cnt('position').map(([k, n]) => `<span>${esc(k)}-engined <b>${n}</b></span>`).join('')}</p><p class="chips2">${cnt('drivetrain').map(([k, n]) => `<span>${esc(k)} <b>${n}</b></span>`).join('')}</p>`;
+  return {mix, scatter, perLHtml, sits};
+}
+
 function openEngine(t){
   const e = ENG[t]; if (!e) return;
-  const cars = engCars(t);
-  const real = cars.filter(isReal);
-  // Standouts among real cars, from their sourced figures.
-  const top = (f, dir, unit, label) => { const xs = real.map(c => ({c, v: f === 'rpm' ? (() => { const m = String(c.record?.real_specs?.power_rpm?.value ?? '').replace(/,/g, '').match(/\d{3,5}/); return m ? +m[0] : null; })() : rv(c, f)?.value}))
+  const cars = engCars(t), real = cars.filter(isReal);
+  const top = (f, dir, unit, label) => { const xs = real.map(c => ({c, v: f === 'rpm' ? rpmReal(c) : rv(c, f)?.value}))
       .filter(x => isNum(x.v)).sort((a, b) => dir * (b.v - a.v))[0];
     return xs ? `<button data-open="${xs.c.id}"><b>${nfmt(xs.v)} ${unit}</b><span>${label}: ${esc(xs.c.year + ' ' + short(xs.c))}</span></button>` : ''; };
   const stats = t === 'Electric'
     ? [top('power_hp', 1, 'hp', 'Most powerful'), top('torque_nm', 1, 'N·m', 'Most torque'), top('weight_kg', -1, 'kg', 'Lightest')]
     : [top('power_hp', 1, 'hp', 'Most powerful'), top('rpm', 1, 'rpm', 'Peak power highest in the revs'), top('displacement_cc', 1, 'cc', 'Biggest'), top('displacement_cc', -1, 'cc', 'Smallest')];
   const best = [...cars].sort((a, b) => (+b.pi || 0) - (+a.pi || 0)).slice(0, 12);
+  ENG_ZONE = t === 'Electric' ? null : peakZone(t);
+  const topRpm = Math.max(8000, Math.ceil(((ENG_ZONE?.max || 7000) + 1000) / 1000) * 1000);
+  const nums = engNumbers(t);
+  const legends = LEGENDS.map(l => ({l, n: l.cars.filter(c => c.cats.engine === t).length})).filter(x => x.n);
+  const borrowed = cars.filter(c => BORROWED[c.id]).sort((a, b) => a.year - b.year);
+  const piston = !['Electric', 'Rotary'].includes(t);
   showDialog(`<div class="plain-head" style="padding-bottom:0"><button class="btn d-close" id="d-close">Close</button></div>
-    <div class="e-hero"><div class="art" id="eart">${engSvg(t)}</div>
+    <div class="e-hero"><div><div class="art" id="eart">${engSvg(t)}</div>
+        <div class="revbox">${t === 'Electric' ? '' : `<div id="tach" data-top="${topRpm}">${tachSvg(900, topRpm, ENG_ZONE)}</div>`}
+          <label class="rev"><span>${t === 'Electric' ? 'Motor speed' : 'Revs'}</span><input type="range" id="revs" min="900" max="${topRpm}" step="100" value="900" data-t="${esc(t)}" aria-label="Engine speed"></label>
+          ${ENG_ZONE ? `<p class="missing" style="margin:0">Pink band: where the ${ENG_ZONE.n} real ${esc(t)} cars with a sourced figure make their peak power (most of them, ${nfmt(ENG_ZONE.lo)} to ${nfmt(ENG_ZONE.hi)} rpm). The drawing speeds up with the revs but is slowed right down so you can follow it.</p>` : ''}</div></div>
       <div><p class="kicker" style="color:var(--muted);margin:0 0 4px">${cars.length} ${cars.length === 1 ? 'car' : 'cars'} in Forza Horizon 6</p>
         <h2 id="d-title">${esc(t)}${t === 'Rotary' || t === 'Electric' ? '' : ' engine'}</h2><p class="tagl">${esc(e.tag)}</p>
-        <div class="row"><button class="btn hot" data-showengine="${esc(t)}">Show all ${cars.length} ${cars.length === 1 ? 'car' : 'cars'}</button>
-          <button class="btn" id="rev" data-t="${esc(t)}" aria-pressed="false">Rev it</button></div></div></div>
+        <div class="row"><button class="btn hot" data-showengine="${esc(t)}">Show all ${cars.length} ${cars.length === 1 ? 'car' : 'cars'}</button></div>
+        <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
+        <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
+        <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
+    ${piston ? `<section class="cyl4"><div class="cutbox">${strokeSvg()}</div><div><h3>Inside one cylinder: the four strokes</h3>
+      <ol class="strokes">${STROKES.map(([n, d], i) => `<li${i ? '' : ' class="on"'}><b>${i + 1}. ${n}</b><span>${d}</span></li>`).join('')}</ol>
+      <div class="row"><button class="btn" id="c4prev">Previous</button><button class="btn hot" id="c4next">Next stroke</button><button class="btn" id="c4play">Play</button></div>
+      <p class="missing">Four strokes take two turns of the crankshaft, so each cylinder fires once every other turn. More cylinders means the power strokes overlap, which is why a V12 feels smoother than a four.</p></div></section>` : ''}
     <div class="e-body">
-      <div><h3>How it works</h3><p>${esc(e.how)}</p><h3>Why people love it</h3><p>${esc(e.feel)}</p>
-        <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale.
-        Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div>
-      <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div><p class="missing">From each car's sourced real-world figures.</p>` : ''}</div>
+      <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
+      <div>${nums.mix}${nums.sits}</div>
     </div>
+    ${nums.scatter ? `<div style="padding:0 28px 8px">${nums.scatter}</div>` : ''}
+    ${legends.length || borrowed.length ? `<div class="e-body">${legends.length ? `<div><h3>Legendary engines of this kind</h3><div class="leg-chips">${legends.map(({l, n}) => `<button class="btn" data-legend="e:${l.id}">${esc(l.name)} <small>${n}</small></button>`).join('')}</div></div>` : ''}
+      ${borrowed.length ? `<div><h3>Borrowed engines</h3><p class="missing" style="margin-top:0">Cars in the game powered by another maker's ${esc(t)}, checked against each car's sourced engine description.</p>${miniCars(borrowed.map(c => ({c, sub: BORROWED[c.id] + ' engine'})))}</div>` : ''}</div>` : ''}
     <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
       ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
   motionCheck($('#detail'));
+  cancelAnimationFrame(cyl4.raf); Object.assign(cyl4, {th: 0, target: 0, play: false, raf: 0, last: 0}); if (piston) drawCyl(0);
 }
-function revEngine(b){
-  const on = b.getAttribute('aria-pressed') !== 'true';
-  b.setAttribute('aria-pressed', on); b.textContent = on ? 'Back to idle' : 'Rev it';
-  $('#eart').innerHTML = engSvg(b.dataset.t, on ? 0.32 : 1.2); motionCheck($('#eart'));
+function showEngAsp(v){
+  const [t, id] = v.split('|'), a = AIR.find(x => x.id === id); if (!a) return;
+  for (const k in sel) delete sel[k]; $('#q').value = '';
+  sel.engine = new Set([t]); sel.aspiration = new Set(Object.keys(counts('aspiration')).filter(x => engCars(t).some(c => c.cats.aspiration === x && airOf(c) === id)));
+  $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'});
 }
 
 // Legends: famous engine families and themed collections. A car joins a legendary engine only when its sourced engine
@@ -1378,9 +1541,9 @@ function showAir(id){
 
 document.querySelector('.air-intro .art-box').innerHTML = airDiagram('turbo');
 // Events
-document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); });
+document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev,[data-legend],[data-family],[data-airopen],[data-showair],#floor');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#c4prev,#c4next,#c4play,[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
@@ -1391,7 +1554,9 @@ document.addEventListener('click', e => {
   if (t.id === 'floor') { floorIt(); return; }
   if (t.dataset.showengine) { for (const k in sel) delete sel[k]; $('#q').value = ''; sel.engine = new Set([t.dataset.showengine]);
     $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'}); return; }
-  if (t.id === 'rev') { revEngine(t); return; }
+  if (t.dataset.engasp) { showEngAsp(t.dataset.engasp); return; }
+  if (t.id === 'c4prev' || t.id === 'c4next') { cylStep(t.id === 'c4next' ? 1 : -1); return; }
+  if (t.id === 'c4play') { cyl4.play = !cyl4.play; t.textContent = cyl4.play ? 'Pause' : 'Play'; cylGo(); return; }
   if (t.dataset.maker) { openMaker(t.dataset.maker); return; }
   if (t.dataset.designer) { openDesigner(t.dataset.designer); return; }
   if (t.dataset.pick) { addCompare(+t.dataset.pick); renderCompare(); history.replaceState(null, '', viewHash()); document.querySelector('.pick')?.focus(); return; }
