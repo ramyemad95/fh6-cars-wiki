@@ -197,6 +197,8 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .solo{margin:8px 28px 6px}.litre.solo{background:var(--night);border-radius:16px}.litre h3{font:600 24px/1.1 var(--display)}.lgame button.on{border-color:var(--neon);background:var(--neon-soft)}
 .lcans .canline{min-height:40px;margin:2px 0 0}.lcans p{margin:0;font-size:14px}
 @media (max-width:760px){.litre{grid-template-columns:1fr;padding:14px}.solo{margin:8px 14px}}
+.horses{display:flex;flex-wrap:wrap;gap:2px;font-size:22px;line-height:1;margin:4px 0}.horses span{display:inline-block;animation:gallop .5s ease-in-out infinite alternate}
+@keyframes gallop{from{transform:translateY(0)}to{transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.horses span{animation:none}}
 /* tuning */
 .tnote{max-width:80ch}.tjump{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}.tjump button{border:1px solid var(--line);background:var(--night);color:var(--muted);border-radius:99px;padding:5px 12px;font:600 15px var(--body)}.tjump button:hover{color:var(--ink);border-color:var(--neon)}
 .tgrid{display:grid;grid-template-columns:1fr;gap:18px}
@@ -1300,6 +1302,49 @@ function drawLitre(){
   $('#lcar').innerHTML = LIT.car ? `Showing the <button class="lnk" data-open="${LIT.car.c.id}">${esc(LIT.car.c.year + ' ' + short(LIT.car.c))}</button>: ${nfmt(LIT.car.cc)} cc from its sourced specs.` : 'Your own size: drag the slider or pick a real engine below.';
   document.querySelectorAll('.lgame button').forEach(b => b.classList.toggle('on', LIT.car && +b.dataset.litre === LIT.car.c.id));
 }
+// Horsepower for one engine type, from the sourced power (and, where a single figure is given, the revs it comes at) of
+// the real cars with that engine. Torque at the peak-power revs follows from hp = N·m × rpm ÷ 7,121.
+const HP = {xs: [], car: null, maxT: 1};
+const t0 = x => x.c.cats.engine !== 'Electric';
+const rpmOne = c => { const ns = String(c.record?.real_specs?.power_rpm?.value ?? '').replace(/,/g, '').match(/\d{3,5}/g); return ns && ns.length === 1 && +ns[0] >= 1000 ? +ns[0] : null; };
+function hpPanel(t){
+  const xs = engCars(t).filter(isReal).map(c => { const h = rv(c, 'power_hp'); if (!h || !(h.value > 0)) return null; const r = rpmOne(c);
+    const hyb = /hybrid/i.test(c.cats.aspiration) || t === 'Electric';
+    return {c, hp: h.value, hyb, rpm: hyb ? null : r, nm: r && !hyb ? h.value * 7121 / r : null}; }).filter(Boolean).sort((a, b) => a.hp - b.hp);
+  if (!xs.length) return '';
+  const first = xs[0], last = xs[xs.length - 1], mid = xs[Math.floor(xs.length / 2)];
+  const pick = [['Least powerful', first]]; if (xs.length >= 3 && mid.hp !== first.hp && mid.hp !== last.hp) pick.push(['Middle of the pack', mid]); if (last.hp !== first.hp) pick.push(['Most powerful', last]);
+  Object.assign(HP, {xs, car: mid, maxT: Math.max(...xs.map(x => x.nm || 0), 1), t});
+  const ev = t === 'Electric', a = /^[AEIOU]/.test(t) ? 'an' : 'a';
+  return `<section class="litre solo hpbox"><div><div id="hpart"></div></div>
+    <div><h3>How strong is ${ev ? 'an electric motor' : a + ' ' + esc(t)}?</h3>
+      <p>Horsepower is how fast an engine can do work. James Watt defined one horsepower as lifting 33,000 pounds by one foot in one minute, about 746 watts. ${ev ? 'An electric motor is rated the same way.' : 'Torque is the twist on the crankshaft; power is that twist multiplied by how fast it spins.'}</p>
+      <p class="lsum" id="hpsum"></p><div class="horses" id="hphorses" aria-hidden="true"></div><p class="muted" id="hpnote"></p>
+      <p class="muted" id="hpcar" style="min-height:1.4em"></p>
+      <p style="margin:10px 0 4px"><b>Real ${esc(t)} ${ev ? 'cars' : 'engines'} in the game</b></p><div class="lgame" id="hpgame">${pick.map(([lab, x]) => `<button data-hp="${x.c.id}"><small>${lab}</small>${esc(x.c.year + ' ' + short(x.c))}: ${nfmt(x.hp)} hp</button>`).join('')}</div>
+      <p class="missing">hp = torque (lb-ft) × rpm ÷ 5,252, or N·m × rpm ÷ 7,121. Europe and Japan often quote PS (metric horsepower): 100 PS is about 98.6 hp. From the sourced power of ${xs.length} real ${xs.length === 1 ? 'car' : 'cars'}; one horse = 100 hp.</p></div></section>`;
+}
+function drawHp(){
+  const x = HP.car; if (!x || !$('#hpart')) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const turn = x.rpm ? (60 / x.rpm * 220).toFixed(2) : '1.2', tq = x.nm ? 20 + x.nm / HP.maxT * 70 : 0;
+  $('#hpart').innerHTML = `<svg class="lsv esv" viewBox="0 0 400 230" role="img" aria-label="Crankshaft turning">
+    <circle cx="150" cy="120" r="70" class="wall"/><g>${reduce ? '' : `<animateTransform attributeName="transform" type="rotate" values="0 150 120;360 150 120" dur="${turn}s" repeatCount="indefinite"/>`}
+      <line x1="150" y1="120" x2="150" y2="62" stroke="#7d83b8" stroke-width="10" stroke-linecap="round"/><circle cx="150" cy="62" r="11" fill="var(--neon)"/>
+      ${tq ? `<path d="M150,62 l${tq.toFixed(1)},0" stroke="#fea71d" stroke-width="5" marker-end="url(#hpah)"/>` : ''}</g>
+    <circle cx="150" cy="120" r="10" fill="#c9cdf2"/>
+    <defs><marker id="hpah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fea71d"/></marker></defs>
+    <text x="280" y="70">${x.nm ? 'orange: torque' : ''}</text><text x="280" y="88">${x.nm ? 'about ' + nfmt(x.nm) + ' N·m' : ''}</text>
+    <text x="280" y="120">${x.rpm ? 'spin: ' + nfmt(x.rpm) + ' rpm' : x.hyb ? 'engine + motors' : 'revs not sourced'}</text><text x="280" y="138">${x.rpm ? '(slowed right down)' : x.hyb ? 'combined output' : ''}</text>
+    <text x="200" y="218" text-anchor="middle">${x.rpm ? `about ${nfmt(x.nm)} N·m × ${nfmt(x.rpm)} rpm ÷ 7,121 = ${nfmt(x.hp)} hp` : `${nfmt(x.hp)} hp${x.hyb && t0(x) ? ' combined' : ''}`}</text></svg>`;
+  motionCheck($('#hpart'));
+  $('#hpsum').innerHTML = `<b>${nfmt(x.hp)} hp</b>${x.rpm ? ` at ${nfmt(x.rpm)} rpm` : ''} = ${nfmt(x.hp * 0.7457)} kW${x.hyb && t0(x) ? ' <small class="muted">engine + electric motors combined</small>' : ''}`;
+  const n = x.hp / 100, full = Math.floor(n), part = n - full;
+  $('#hphorses').innerHTML = Array.from({length: full}, (_, i) => `<span style="animation-delay:-${(i * .13).toFixed(2)}s">🐎</span>`).join('') + (part > .05 ? `<span class="part" style="opacity:${(.25 + part * .75).toFixed(2)}">🐎</span>` : '');
+  $('#hpnote').textContent = `${nfmt(n, 1)} horses of 100 hp each${x.nm ? `. At ${nfmt(x.rpm)} rpm the engine is twisting with about ${nfmt(x.nm)} N·m; its peak torque usually comes lower in the revs` : ''}.`;
+  $('#hpcar').innerHTML = `Showing the <button class="lnk" data-open="${x.c.id}">${esc(x.c.year + ' ' + short(x.c))}</button>, from its sourced specs.`;
+  document.querySelectorAll('#hpgame button').forEach(b => b.classList.toggle('on', +b.dataset.hp === x.c.id));
+}
 // By the numbers: from the sourced records of the cars with this engine type.
 function engNumbers(t){
   const cars = engCars(t), real = cars.filter(isReal);
@@ -1357,7 +1402,7 @@ function openEngine(t){
         <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
         <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
         <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
-    ${litrePanel(t)}${racePanel(t)}
+    ${litrePanel(t)}${hpPanel(t)}${racePanel(t)}
     <div class="e-body">
       <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
       <div>${nums.mix}${nums.sits}</div>
@@ -1367,7 +1412,7 @@ function openEngine(t){
       ${borrowed.length ? `<div><h3>Borrowed engines</h3><p class="missing" style="margin-top:0">Cars in the game powered by another maker's ${esc(t)}, checked against each car's sourced engine description.</p>${miniCars(borrowed.map(c => ({c, sub: BORROWED[c.id] + ' engine'})))}</div>` : ''}</div>` : ''}
     <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
       ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
-  motionCheck($('#detail')); fillRace(false); drawLitre();
+  motionCheck($('#detail')); fillRace(false); drawLitre(); drawHp();
 }
 function showEngAsp(v){
   const [t, id] = v.split('|'), a = AIR.find(x => x.id === id); if (!a) return;
@@ -1942,10 +1987,11 @@ function drawTune(id){
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); if (e.target.dataset?.tv) drawTune(e.target.dataset.tv); if (e.target.id === 'lper') { LIT.per = +e.target.value; LIT.car = null; drawLitre(); } });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-hp],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
+  if (t.dataset.hp) { const x = HP.xs.find(x => x.c.id === +t.dataset.hp); if (x) { HP.car = x; drawHp(); } return; }
   if (t.dataset.litre) { const x = LIT.xs.find(x => x.c.id === +t.dataset.litre); if (x) { LIT.per = Math.round(x.cc / x.n); LIT.car = x; drawLitre(); } return; }
   if (t.dataset.tjump) { $('#' + t.dataset.tjump)?.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
   if (t.id === 'raceGo') { fillRace(true); return; }
