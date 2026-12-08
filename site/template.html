@@ -123,6 +123,7 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .e-stats b{display:block;font:700 22px/1.1 var(--display)}
 .e-stats span{color:var(--muted);font-size:13px}
 @media (max-width:760px){.e-hero{grid-template-columns:1fr}}
+.lh{font:italic 700 30px/1 var(--display);margin:26px 0 4px}
 
 /* grid + cards */
 main{padding:22px 0 60px}
@@ -362,6 +363,7 @@ button.lnk:hover{color:var(--neon)}
 <nav class="wrap tabs" aria-label="Sections">
   <button data-view="cars" aria-current="page">All cars</button>
   <button data-view="engines">Engines</button>
+  <button data-view="legends">Legends</button>
   <button data-view="compare">Compare &amp; drag race</button>
   <button data-view="gap">Game vs real</button>
   <button data-view="records">Records</button>
@@ -396,6 +398,11 @@ button.lnk:hover{color:var(--neon)}
   <h2>Engines</h2>
   <p class="lead">Every kind of engine in the game, what makes each one tick, and the cars to try it in. Tap an engine to see it run.</p>
   <div class="eng-grid" id="engines"></div>
+</section>
+<section class="view wrap" id="v-legends" hidden>
+  <h2>Legends</h2>
+  <p class="lead">Famous engines and themed collections: a quick way to find a car worth taking for a drive tonight.</p>
+  <div id="legends"></div>
 </section>
 <section class="view wrap" id="v-compare" hidden>
   <h2>Compare &amp; drag race</h2>
@@ -649,7 +656,7 @@ function openCar(id){
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
       ${madeBy(c)}
-      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}</div>
+      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}${legendOf(c) ? `<button class="btn" data-legend="e:${legendOf(c).id}">Legendary engine: ${esc(legendOf(c).name)}</button>` : ''}</div>
     </div>
     ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
     ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
@@ -776,9 +783,9 @@ const viewHash = () => view === 'cars' ? location.pathname + location.search : v
 function setView(v){
   view = v;
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['engines', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['engines', 'legends', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'engines') renderEngines(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
+  if (v === 'engines') renderEngines(); else if (v === 'legends') renderLegends(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   history.replaceState(null, '', viewHash());
 }
 
@@ -1071,13 +1078,107 @@ function revEngine(b){
   $('#eart').innerHTML = engSvg(b.dataset.t, on ? 0.32 : 1.2); motionCheck($('#eart'));
 }
 
+// Legends: famous engine families and themed collections. A car joins a legendary engine only when its sourced engine
+// description names that engine; collections are rules over the sourced figures, stated on each page.
+const engText = c => String(c.record?.real_specs?.engine?.value ?? '');
+const legendCars = (re, extra, not) => CARS.filter(c => isReal(c) && !(not && not.test(engText(c))) && ((re && re.test(engText(c))) || (extra && extra(c))));
+const LEGENDS = [
+  {id: 'jz', name: 'Toyota JZ straight-six', tag: 'The engine that made the Supra a tuning icon.', re: /\b[12]JZ/,
+    story: 'Toyota\'s 1JZ (2.5 L) and 2JZ (3.0 L) straight sixes powered Supras, Chasers and Soarers. The twin-turbo 2JZ-GTE in the fourth-generation Supra became a tuning legend: its iron block and strong internals cope with far more boost than Toyota ever gave it.'},
+  {id: 'rb26', name: 'Nissan RB26DETT', tag: 'Godzilla\'s heart.', re: /RB26/,
+    story: 'The 2.6 L twin-turbo straight six of the R32, R33 and R34 Skyline GT-R. Its unusual size suited the Group A touring-car rules of the day, where the R32 GT-R won so much that the Australian press nicknamed it Godzilla.'},
+  {id: 'vr38', name: 'Nissan VR38DETT', tag: 'Hand-built for the R35 GT-R.', re: /VR38/,
+    story: 'The 3.8 L twin-turbo V6 of the R35 GT-R since 2007. Nissan has each one assembled by hand by a single craftsman, a takumi, who signs a plate on the engine.'},
+  {id: 'vtec', name: 'Honda VTEC', tag: 'Mild in town, wild above the switch-over.', re: /VTEC|\bB16|\bB18C|\bK2[04]|\bF20C|\bC3[02]B?\b/, not: /non-VTEC/i,
+    story: 'VTEC moves the valves onto a second, wilder cam profile at high revs, so one engine is calm at low revs and fierce near the redline. It made legends of Honda\'s Type R Civics and Integras, the S2000 and the NSX, and Honda K-series engines are a favourite swap in other cars.'},
+  {id: 'rotary', name: 'Mazda rotary', tag: 'No pistons, all scream.', extra: c => c.cats.engine === 'Rotary',
+    story: 'From the 1967 Cosmo Sport to the RX-8, Mazda kept the Wankel rotary alive almost on its own. Its four-rotor 787B won Le Mans in 1991, the first Japanese win there and the only one for a car without pistons.'},
+  {id: 'ej', name: 'Subaru EJ boxer', tag: 'The burble of a rally-bred Impreza.', re: /\bEJ2/,
+    story: 'Subaru\'s EJ flat four, turbocharged in the WRX STI and the 22B. Imprezas won the World Rally Championship makers\' title three years running (1995 to 1997), and the off-beat burble of the older EJ engines comes from their unequal-length exhaust headers.'},
+  {id: '4g63', name: 'Mitsubishi 4G63', tag: 'Four straight world titles with Tommi Mäkinen.', re: /4G63/,
+    story: 'The turbocharged 2.0 L four of the Lancer Evolution I to IX. Tommi Mäkinen won four World Rally Championship drivers\' titles in a row (1996 to 1999) in Evos powered by it.'},
+  {id: 'sr20', name: 'Nissan SR20DET', tag: 'A drift-scene staple.', re: /SR20/,
+    story: 'The turbocharged 2.0 L four of the Silvia and 180SX (and the Pulsar GTI-R): light, rear-wheel drive and easy to tune, which made it a fixture of grassroots drifting.'},
+  {id: '4age', name: 'Toyota 4A-G', tag: 'The AE86\'s twin-cam.', re: /4A-G/,
+    story: 'The free-revving 1.6 L twin-cam four of the AE86 Corolla Levin and Sprinter Trueno, the cheap, light rear-drive coupé that touge racers, and later the Initial D manga, made famous. A supercharged version, the 4A-GZE, went into the first MR2.'},
+  {id: 'hemi', name: 'Chrysler HEMI', tag: 'The Elephant, and the Hellcat.', re: /hemi|hellcat|demon/i,
+    story: 'Named after its hemispherical combustion chambers. The 426 HEMI of the 1960s, nicknamed the Elephant, ruled drag strips and NASCAR ovals; the modern supercharged 6.2 L Hellcat and Demon versions took Dodge muscle cars past 700 hp.'},
+  {id: 'chevy', name: 'Chevrolet V8', tag: 'Small-block, big-block, LS and LT.', re: /chevrolet|\bGM\b|\bLQ\d/i, not: /M178|Toyota|Ford|Plymouth/, extra: c => c.maker === 'chevrolet' && c.cats.engine === 'V8' && !!engText(c),
+    story: 'Chevrolet\'s small-block V8 arrived in 1955 and, through the LS (from 1997) and LT generations, is still in production. This list holds Chevrolets with a V8 and other cars whose sourced engine is a Chevrolet or GM V8. Big-blocks like the 396, 427 and 454 powered muscle-era Chevelles, Camaros and Corvettes, and LS engines get swapped into almost anything.'},
+  {id: 'ford', name: 'Ford Coyote, Voodoo & Predator', tag: 'Modern Mustang muscle.', re: /coyote|voodoo|predator/i,
+    story: 'Ford\'s 5.0 L Coyote V8 has powered the Mustang GT since 2011. Its 5.2 L siblings are the flat-plane-crank Voodoo of the Shelby GT350 and the supercharged Predator of the GT500.'},
+  {id: 'f140', name: 'Ferrari F140 V12', tag: 'Ferrari\'s naturally aspirated flagship V12.', re: /F140/,
+    story: 'The naturally aspirated V12 that arrived in the Enzo in 2002 and went on to power the LaFerrari (with hybrid help), the F12, the 812 Superfast and the Purosangue.'},
+  {id: 's70', name: 'BMW S70 V12', tag: 'The McLaren F1\'s engine, and its gold-lined bay.', re: /\bS70/,
+    story: 'BMW\'s S70 V12: a 5.6 L version powered the 850CSi, and BMW Motorsport built the 6.1 L S70/2 for the McLaren F1, whose engine bay is lined with gold foil because gold reflects heat so well.'},
+  {id: 'lfa', name: 'Lexus LFA V10', tag: 'Too quick for a needle.', re: /1LR/,
+    story: 'Developed with Yamaha for the LFA. It gains revs so fast that Lexus fitted a digital rev counter, because a mechanical needle could not keep up.'},
+  {id: 'amg', name: 'AMG 4.0 twin-turbo V8', tag: 'Turbos inside the V.', re: /M17[78]/,
+    story: 'Mercedes-AMG\'s 4.0 L V8 (M177 and M178) puts its two turbos inside the V, a "hot vee" that keeps the pipes short and the response quick. AMG builds them under its "one man, one engine" rule, and Aston Martin buys them too.'},
+  {id: 'audi5', name: 'Audi five-cylinder', tag: 'The quattro warble.', extra: c => c.maker === 'audi' && c.cats.engine === 'Inline-5',
+    story: 'Audi\'s turbocharged straight five powered the Group B Sport quattro and lives on in the RS 3 and TT RS. Its off-beat warble comes from the odd number of cylinders.'},
+].map(l => ({...l, cars: legendCars(l.re, l.extra, l.not)})).filter(l => l.cars.length);
+
+const ptwReal = c => { const h = rv(c, 'power_hp'), w = rv(c, 'weight_kg'); return h && w ? h.value / w.value * 1000 : null; };
+const rpmReal = c => { const m = String(c.record?.real_specs?.power_rpm?.value ?? '').replace(/,/g, '').match(/\d{4,5}/); return m ? +m[0] : null; };
+const body = c => String(c.record?.real_specs?.body_style?.value ?? '').toLowerCase();
+const COLLECTIONS = [
+  {id: 'jdm', name: 'Japan\'s golden era', tag: 'Japanese performance cars from 1989 to 2002.',
+    rule: 'Real Japanese production cars from 1989 to 2002 with at least 200 hp (sourced).',
+    test: c => c.country === 'Japan' && c.year >= 1989 && c.year <= 2002 && /production/.test(c.cats.kind) && (rv(c, 'power_hp')?.value || 0) >= 200},
+  {id: 'muscle', name: 'The muscle-car era', tag: 'American V8s from 1964 to 1974.',
+    rule: 'Real American road cars (production or limited production) from 1964 to 1974 with a V8, leaving out pickups and off-roaders.',
+    test: c => c.country === 'United States' && c.year >= 1964 && c.year <= 1974 && c.cats.engine === 'V8' && /production/.test(c.cats.kind) && !/truck|pickup|utility/.test(body(c)) && !/K-10|Jimmy|Bronco|Blazer/.test(c.name)},
+  {id: 'revs', name: 'Rev kings', tag: 'Peak power at 8,500 rpm or higher.',
+    rule: 'Real cars whose sourced peak power arrives at 8,500 rpm or more.', test: c => (rpmReal(c) || 0) >= 8500, sort: c => -rpmReal(c), sub: c => nfmt(rpmReal(c)) + ' rpm'},
+  {id: 'torque', name: 'Torque monsters', tag: '1,000 N·m or more.',
+    rule: 'Real cars with a sourced torque figure of 1,000 N·m or more.', test: c => (rv(c, 'torque_nm')?.value || 0) >= 1000, sort: c => -rv(c, 'torque_nm').value, sub: c => nfmt(rv(c, 'torque_nm').value) + ' N·m'},
+  {id: 'hybrid', name: 'Hybrid hypercars', tag: 'Electric help, 700 hp or more.',
+    rule: 'Real hybrids with a sourced output of at least 700 hp.', test: c => c.cats.fuel === 'Hybrid' && (rv(c, 'power_hp')?.value || 0) >= 700, sort: c => -rv(c, 'power_hp').value, sub: c => nfmt(rv(c, 'power_hp').value) + ' hp'},
+  {id: 'light', name: 'Featherweights', tag: '800 kg or less.',
+    rule: 'Real cars with a sourced weight of 800 kg or less.', test: c => (rv(c, 'weight_kg')?.value || 1e9) <= 800, sort: c => rv(c, 'weight_kg').value, sub: c => nfmt(rv(c, 'weight_kg').value) + ' kg'},
+  {id: 'bargain', name: 'Bargain rockets', tag: 'Cheap in the game, quick in real life.',
+    rule: 'Cars worth 60,000 CR or less in the game whose sourced real power and weight give 250 hp per tonne or more.',
+    test: c => (+String(c.value).replace(/,/g, '') || 1e12) <= 60000 && (ptwReal(c) || 0) >= 250, sort: c => +String(c.value).replace(/,/g, ''), sub: c => esc(c.value) + ' CR'},
+  {id: 'rare', name: 'Almost nobody has one', tag: '25 built or fewer.',
+    rule: 'Real cars whose sourced production count is 25 or fewer.', test: c => { const u = rv(c, 'units_built'); return u && u.value > 0 && u.value <= 25; }, sort: c => rv(c, 'units_built').value, sub: c => nfmt(rv(c, 'units_built').value) + ' built'},
+  {id: 'tiny', name: 'Tiny engines', tag: 'Under 700 cc.',
+    rule: 'Real cars with a sourced engine size under 700 cc.', test: c => (rv(c, 'displacement_cc')?.value || 1e9) < 700, sort: c => rv(c, 'displacement_cc').value, sub: c => nfmt(rv(c, 'displacement_cc').value) + ' cc'},
+  {id: 'dirt', name: 'Built for dirt', tag: 'The game\'s best off-roaders.',
+    rule: 'Cars with an off-road rating of 8 or more in the game.', test: c => (c.stats.offroad || 0) >= 8, sort: c => -c.stats.offroad, sub: c => 'off-road ' + c.stats.offroad},
+  {id: 'old', name: 'Before 1960', tag: 'The oldest cars in the game.',
+    rule: 'Cars from before 1960, by the model year the game lists.', test: c => c.year < 1960, sort: c => c.year, sub: c => String(c.year)},
+].map(x => ({...x, cars: CARS.filter(c => (x.id === 'dirt' || x.id === 'old' || isReal(c)) && x.test(c))})).filter(x => x.cars.length);
+
+const heroOf = cars => { const road = c => /production/.test(c.cats.kind) ? 1 : 0;
+  return [...cars].filter(c => c.img).sort((a, b) => road(b) - road(a) || (+b.pi || 0) - (+a.pi || 0))[0]; };
+const lcard = (x, kind) => { const h = heroOf(x.cars);
+  return `<button class="mk" data-legend="${kind}:${x.id}">${h ? `<div class="shot">${img(h)}</div>` : ''}<div class="mb"><span class="cnt">${x.cars.length} ${x.cars.length === 1 ? 'car' : 'cars'}</span><h3>${esc(x.name)}</h3><p>${esc(x.tag)}</p></div></button>`; };
+function renderLegends(){
+  $('#legends').innerHTML = `<h3 class="lh">Legendary engines</h3><p class="missing">A car is listed only when its sourced engine description names the engine.</p><div class="mk-grid">${LEGENDS.map(l => lcard(l, 'e')).join('')}</div>
+    <h3 class="lh">Collections</h3><p class="missing">Each collection is a rule over the sourced figures, shown on its page.</p><div class="mk-grid">${COLLECTIONS.map(x => lcard(x, 'c')).join('')}</div>`;
+}
+function openLegend(key){
+  const [kind, id] = key.split(':'); const x = (kind === 'e' ? LEGENDS : COLLECTIONS).find(y => y.id === id); if (!x) return;
+  const cars = [...x.cars].sort(x.sort ? (a, b) => x.sort(a) - x.sort(b) : (a, b) => a.year - b.year);
+  const h = heroOf(x.cars);
+  showDialog(`<div class="d-hero">${h ? img(h) : ''}<button class="btn d-close" id="d-close">Close</button></div>
+    <div class="d-head"><p class="meta" style="margin:0">${kind === 'e' ? 'Legendary engine' : 'Collection'}, ${cars.length} ${cars.length === 1 ? 'car' : 'cars'} in the game</p>
+      <h2 id="d-title">${esc(x.name)}</h2><p class="tagl" style="font-size:19px;margin:4px 0 0">${esc(x.tag)}</p></div>
+    <div style="padding:16px 28px 28px">${x.story ? `<p style="max-width:70ch">${esc(x.story)}</p>` : ''}
+      <p class="missing">${kind === 'e' ? `Cars whose sourced engine description names this engine. Read more on <a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(x.name.replace(/\(.*\)/, ''))}" target="_blank" rel="noopener">Wikipedia</a>.` : esc(x.rule)}</p>
+      ${miniCars(cars.map(c => ({c, sub: x.sub ? x.sub(c) : ''})))}</div>`, '#legend-' + key.replace(':', '-'));
+}
+const legendOf = c => LEGENDS.find(l => l.cars.includes(c));
+
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev,[data-legend]');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
+  if (t.dataset.legend) { openLegend(t.dataset.legend); return; }
   if (t.dataset.showengine) { for (const k in sel) delete sel[k]; $('#q').value = ''; sel.engine = new Set([t.dataset.showengine]);
     $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'}); return; }
   if (t.id === 'rev') { revEngine(t); return; }
@@ -1105,7 +1206,8 @@ const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
 const hm = location.hash.match(/^#maker-([a-z0-9-]+)$/); if (hm) openMaker(hm[1]);
 const hd = location.hash.match(/^#designer-(.+)$/); if (hd) openDesigner(decodeURIComponent(hd[1]));
 const he = location.hash.match(/^#engine-(.+)$/); if (he) openEngine(decodeURIComponent(he[1]));
-const hv = location.hash.match(/^#(engines|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
+const hl = location.hash.match(/^#legend-([ec])-([a-z0-9]+)$/); if (hl) openLegend(hl[1] + ':' + hl[2]);
+const hv = location.hash.match(/^#(engines|legends|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
 if (hv) { if (hv[2]) cmpIds = hv[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3); setView(hv[1]); }
 </script>
 </body>
