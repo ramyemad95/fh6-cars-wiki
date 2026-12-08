@@ -15,7 +15,11 @@ The **Engines** section explains each of the 18 kinds of engine in the game with
 for that engine and the best ones to try in the game; every car page links to its engine.
 The **Legends** section lists famous engines (2JZ, RB26DETT, VTEC, HEMI…), each holding only the cars whose sourced engine
 description names it, plus themed collections (rev kings, torque monsters, bargain rockets…) built from stated rules over the
-sourced figures. Click a car to see
+sourced figures.
+**Family trees** line up the cars that share a nameplate (Skyline & GT-R, 911, Mustang…) or replaced one another
+(Gallardo → Huracán → Temerario), with a chart of real power over the years and the change from one road car to the next.
+**Turbo, supercharger, or breathing on its own?** (in Engines) races the kinds of aspiration against each other and shows how
+a turbo and a supercharger work inside; the response curves are illustrations, not measurements. Click a car to see
 the real car first (power, torque, weight, 0–100, top speed), then its full real-world specs with a confidence colour per
 figure, a real-vs-game comparison, what makes it special, and its sources at the bottom. Figures shown on cards that come from the game rather than a real source are marked "(game)".
 

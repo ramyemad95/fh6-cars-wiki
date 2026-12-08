@@ -124,6 +124,37 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .e-stats span{color:var(--muted);font-size:13px}
 @media (max-width:760px){.e-hero{grid-template-columns:1fr}}
 .lh{font:italic 700 30px/1 var(--display);margin:26px 0 4px}
+/* family tree */
+.fchart{width:100%;height:auto;display:block;margin:0 0 4px}
+.fchart .gl{stroke:#33397a;stroke-width:1}.fchart text{fill:#a3a8d6;font:13px var(--body)}.fchart .ax{fill:#a3a8d6}
+.fchart .pl{fill:none;stroke:var(--neon);stroke-width:3;stroke-linejoin:round}
+.fchart .pd{fill:#121530;stroke:var(--neon);stroke-width:3;cursor:pointer}.fchart .pd:hover{fill:var(--neon)}.fchart .pd.race{stroke:#7d83b8;stroke-dasharray:3 2}
+.tree{list-style:none;margin:18px 0 0;padding:0 0 0 18px;border-left:3px solid var(--line)}
+.tree li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;margin:0 0 12px}
+.tree li::before{content:"";position:absolute;left:-26px;top:50%;width:13px;height:13px;border-radius:99px;background:var(--neon);box-shadow:0 0 0 4px var(--deck)}
+.tree .yr{font:italic 700 24px/1 var(--display);color:var(--muted)}
+.tree .step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center;text-align:left;background:var(--night);border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:0}
+.tree .step:hover{border-color:var(--neon)}
+.tree .step img{width:150px;aspect-ratio:16/10;object-fit:cover;display:block}
+.tree .sb{padding:8px 12px 8px 0}.tree .sb>b{font:italic 700 20px/1.1 var(--display);margin-right:8px}
+.tree .fig{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px;color:var(--muted);font-size:14px}.tree .fig b{color:var(--ink);font:700 18px/1 var(--display)}
+.tree em{font-style:normal;font-weight:600}.tree em.up{color:#4ade80}.tree em.dn{color:#f87171}.tree .none{font-style:italic}
+.tree .eng{width:100%}
+@media (max-width:640px){.tree li{grid-template-columns:1fr}.tree .step{grid-template-columns:96px minmax(0,1fr)}.tree .step img{width:96px}}
+/* air */
+.air-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center;text-align:left;width:100%;margin:0 0 22px;padding:16px 20px;background:linear-gradient(110deg,var(--deck),#221a4d);border:1px solid var(--line);border-radius:18px}
+.air-intro:hover{border-color:var(--neon)}.air-intro h3{font:italic 700 30px/1 var(--display);margin:0 0 6px}.air-intro p{margin:0;color:var(--muted)}
+.air-lanes{display:grid;gap:8px}
+.air-lane{display:grid;grid-template-columns:170px minmax(0,1fr) 116px;gap:12px;align-items:center}
+.air-lane .an{font:600 18px/1 var(--display)}.air-lane.on .an{color:var(--ac)}
+.air-lane .at{height:22px;border-radius:8px;background:var(--night);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.air-lane .at i{display:block;height:100%;width:0;background:var(--ac);border-radius:8px}
+.air-lane b{font:700 17px/1 var(--display);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.art-box{background:radial-gradient(circle at 50% 80%,#262b5e,#121530);border-radius:16px;padding:10px 16px}
+.art-box h3{margin:4px 0 0}
+.air-card{background:var(--night);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:12px;padding:10px 14px}
+.air-card.on{box-shadow:0 0 0 2px var(--ac)}.air-card h3{color:var(--ac)}.air-card .muted{color:var(--muted)}
+@media (max-width:640px){.air-lane{grid-template-columns:96px minmax(0,1fr) 92px}.air-intro{grid-template-columns:1fr}}
 
 /* grid + cards */
 main{padding:22px 0 60px}
@@ -364,6 +395,7 @@ button.lnk:hover{color:var(--neon)}
   <button data-view="cars" aria-current="page">All cars</button>
   <button data-view="engines">Engines</button>
   <button data-view="legends">Legends</button>
+  <button data-view="families">Family trees</button>
   <button data-view="compare">Compare &amp; drag race</button>
   <button data-view="gap">Game vs real</button>
   <button data-view="records">Records</button>
@@ -397,12 +429,19 @@ button.lnk:hover{color:var(--neon)}
 <section class="view wrap" id="v-engines" hidden>
   <h2>Engines</h2>
   <p class="lead">Every kind of engine in the game, what makes each one tick, and the cars to try it in. Tap an engine to see it run.</p>
+  <button class="air-intro" data-airopen="1"><div class="art-box"></div><div><h3>Turbo, supercharger, or breathing on its own?</h3>
+    <p>Floor it and watch how quickly each kind delivers its push, see how a turbo works inside, and find the cars of each kind.</p></div></button>
   <div class="eng-grid" id="engines"></div>
 </section>
 <section class="view wrap" id="v-legends" hidden>
   <h2>Legends</h2>
   <p class="lead">Famous engines and themed collections: a quick way to find a car worth taking for a drive tonight.</p>
   <div id="legends"></div>
+</section>
+<section class="view wrap" id="v-families" hidden>
+  <h2>Family trees</h2>
+  <p class="lead">The same nameplate across the years, or a line of cars where each one replaced the last. See how the power grew from one generation to the next.</p>
+  <div class="mk-grid" id="families"></div>
 </section>
 <section class="view wrap" id="v-compare" hidden>
   <h2>Compare &amp; drag race</h2>
@@ -524,7 +563,7 @@ function renderPanel(){
     const n = counts(k); let keys = Object.keys(n);
     keys.sort(ORDER[k] ? (a, b) => ORDER[k].indexOf(a) - ORDER[k].indexOf(b) : k === 'decade' ? undefined
       : ['cc', 'torque', 'rpm', 'cyl'].includes(k) ? (a, b) => bandRank(a) - bandRank(b) : (a, b) => n[b] - n[a]);
-    const more = k === 'engine' ? ' <button class="lnk" data-view="engines">Meet the engines</button>' : '';
+    const more = k === 'engine' ? ' <button class="lnk" data-view="engines">Meet the engines</button>' : k === 'aspiration' ? ' <button class="lnk" data-airopen="1">How they work</button>' : '';
     return `<div><h3>${label}${more}</h3><div class="opts">` + keys.map(v =>
       `<button class="pill plain" data-k="${k}" data-v="${esc(v)}" aria-pressed="${pressed(k, v)}">${esc(v)} <span class="n">${n[v]}</span></button>`).join('') + '</div></div>';
   }).join('');
@@ -656,7 +695,7 @@ function openCar(id){
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
       ${madeBy(c)}
-      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}${legendOf(c) ? `<button class="btn" data-legend="e:${legendOf(c).id}">Legendary engine: ${esc(legendOf(c).name)}</button>` : ''}</div>
+      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}${legendOf(c) ? `<button class="btn" data-legend="e:${legendOf(c).id}">Legendary engine: ${esc(legendOf(c).name)}</button>` : ''}${familyOf(c) ? `<button class="btn" data-family="${familyOf(c).id}">Family tree: ${esc(familyOf(c).name)}</button>` : ''}${airOf(c) ? `<button class="btn" data-airopen="${airOf(c)}">How its ${esc(AIR.find(a => a.id === airOf(c)).name.toLowerCase())} engine breathes</button>` : ''}</div>
     </div>
     ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
     ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
@@ -783,9 +822,9 @@ const viewHash = () => view === 'cars' ? location.pathname + location.search : v
 function setView(v){
   view = v;
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['engines', 'legends', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['engines', 'legends', 'families', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'engines') renderEngines(); else if (v === 'legends') renderLegends(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
+  if (v === 'engines') renderEngines(); else if (v === 'legends') renderLegends(); else if (v === 'families') renderFamilies(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   history.replaceState(null, '', viewHash());
 }
 
@@ -1171,14 +1210,185 @@ function openLegend(key){
 }
 const legendOf = c => LEGENDS.find(l => l.cars.includes(c));
 
+// Family trees: cars in the game that share a nameplate, or a line where each model replaced the last.
+// Membership comes from the car's name only; the figures on each step are the car's sourced real figures.
+const FAMILIES = [
+  {id: 'skyline', name: 'Nissan Skyline & GT-R', re: /Nissan.*(Skyline|GT-R|400R)/, note: 'Every Skyline and GT-R in the game, from the 1970s "Hakosuka" era to the R35.'},
+  {id: 'z', name: 'Nissan Z', re: /(Fairlady Z|370Z|Nissan Z\b|240Z)/, note: 'The Z cars, including the Datsun 240Z, as the game lists them.'},
+  {id: 'silvia', name: 'Nissan Silvia & 240SX', re: /Nissan.*(Silvia|240SX)/},
+  {id: 'supra', name: 'Toyota Supra', re: /Supra/},
+  {id: 'celica', name: 'Toyota Celica', re: /Celica/},
+  {id: 'cruiser', name: 'Toyota Land Cruiser', re: /Land Cruiser|FJ40/},
+  {id: 'twins', name: 'Toyota 86 & Subaru BRZ', re: /Toyota 86|GR86|Subaru BRZ/, note: 'The rear-drive coupés Toyota and Subaru developed together.'},
+  {id: 'rx', name: 'Mazda RX', re: /Mazda.*RX-[378]/},
+  {id: 'mx5', name: 'Mazda MX-5', re: /MX-5/},
+  {id: 'civic', name: 'Honda Civic', re: /Honda.*(Civic|CR-?X)/},
+  {id: 'nsx', name: 'Honda NSX', re: /NSX/},
+  {id: 'evo', name: 'Mitsubishi Lancer Evolution', re: /Lancer Evolution/},
+  {id: 'wrx', name: 'Subaru Impreza & WRX', re: /Subaru.*(Impreza|WRX|S209)/i},
+  {id: '911', name: 'Porsche 911', re: /Porsche.* 911/},
+  {id: 'porsche-hyper', name: 'Porsche hypercars', re: /Porsche (959|Carrera GT|918)/, note: 'Porsche\'s technology flagships: 959, Carrera GT and 918 Spyder.'},
+  {id: 'corvette', name: 'Chevrolet Corvette', re: /Corvette/},
+  {id: 'camaro', name: 'Chevrolet Camaro', re: /Camaro/},
+  {id: 'mustang', name: 'Ford Mustang', re: /Mustang/},
+  {id: 'fordgt', name: 'Ford GT & GT40', re: /Ford (#2 )?GT(40)?\b/},
+  {id: 'f150', name: 'Ford F-150', re: /F-150/},
+  {id: 'focus', name: 'Ford Focus RS & ST', re: /Focus/},
+  {id: 'challenger', name: 'Dodge Challenger', re: /Challenger/},
+  {id: 'charger', name: 'Dodge Charger', re: /Dodge Charger/},
+  {id: 'viper', name: 'Dodge & SRT Viper', re: /Viper/},
+  {id: 'm3', name: 'BMW M3 & M4', re: /BMW M[34]\b/},
+  {id: 'm5', name: 'BMW M5', re: /BMW M5/},
+  {id: 'r8', name: 'Audi R8', re: /Audi R8/},
+  {id: 'rs', name: 'Audi RS 4, RS 6 & RS 7', re: /Audi RS [467]/},
+  {id: 'golf', name: 'Volkswagen Golf GTI & R', re: /Golf/},
+  {id: 'beetle', name: 'Volkswagen Beetle', re: /Beetle|Baja Bug/},
+  {id: 'amggt', name: 'Mercedes-AMG GT', re: /AMG GT/},
+  {id: 'ferrari-v8', name: 'Ferrari mid-engine V8', re: /Ferrari (F355|430|458|488|F8\b)/, note: 'Ferrari\'s mid-engine V8 berlinettas, each one replacing the last: F355, 430, 458, 488, F8.'},
+  {id: 'ferrari-halo', name: 'Ferrari hypercars', re: /Ferrari (288 GTO|F40|F50|Enzo|LaFerrari|F80)/, note: 'Ferrari\'s flagship hypercars, one or two a decade: 288 GTO, F40, F50, Enzo, LaFerrari, F80.'},
+  {id: 'lambo-v12', name: 'Lamborghini V12 flagships', re: /Lamborghini (Miura|Countach|Diablo|Murci|Aventador|Revuelto)/, note: 'Lamborghini\'s mid-engine V12 line: Miura, Countach, Diablo, Murciélago, Aventador, Revuelto.'},
+  {id: 'lambo-v10', name: 'Lamborghini Gallardo to Temerario', re: /Lamborghini (Gallardo|Huracán|Temerario)/, note: 'Lamborghini\'s smaller supercars: the Gallardo, the Huracán that replaced it, and the Temerario after that.'},
+  {id: 'mclaren-1', name: 'McLaren F1, P1 & W1', re: /McLaren (F1|P1|W1)/, note: 'McLaren\'s "1" hypercars, one per generation.'},
+  {id: 'megane', name: 'Renault Mégane R.S.', re: /M[eé]gane/},
+].map(f => ({...f, cars: CARS.filter(c => f.re.test(c.year + ' ' + c.name)).sort((a, b) => a.year - b.year || a.id - b.id)}))
+ .filter(f => f.cars.length >= 3 && new Set(f.cars.map(c => c.year)).size >= 2);
+const familyOf = c => FAMILIES.find(f => f.cars.includes(c));
+function renderFamilies(){
+  const list = [...FAMILIES].sort((a, b) => b.cars.length - a.cars.length || a.name.localeCompare(b.name));
+  $('#families').innerHTML = list.map(f => { const h = heroOf(f.cars), y0 = f.cars[0].year, y1 = f.cars.at(-1).year;
+    return `<button class="mk" data-family="${f.id}">${h ? `<div class="shot">${img(h)}</div>` : ''}<div class="mb"><span class="cnt">${f.cars.length} cars</span><h3>${esc(f.name)}</h3><p>${y0}–${y1}</p></div></button>`; }).join('');
+}
+function openFamily(id){
+  const f = FAMILIES.find(x => x.id === id); if (!f) return;
+  const hpOf = c => rv(c, 'power_hp')?.value ?? null;
+  const pts = f.cars.map(c => ({c, hp: isReal(c) ? hpOf(c) : null}));
+  const withHp = pts.filter(p => p.hp != null), maxHp = Math.max(...withHp.map(p => p.hp), 1);
+  const y0 = f.cars[0].year, y1 = f.cars.at(-1).year, span = Math.max(1, y1 - y0);
+  // Power over the years: one dot per car with a sourced figure.
+  const W = 640, H = 170, px = y => 30 + (y - y0) / span * (W - 60), py = hp => H - 26 - hp / maxHp * (H - 50);
+  const decades = []; for (let d = Math.ceil(y0 / 10) * 10; d <= y1; d += 10) decades.push(d);
+  const road = c => /production/.test(c.cats.kind);
+  const line = withHp.filter(p => road(p.c)).map((p, i) => `${i ? 'L' : 'M'}${px(p.c.year).toFixed(1)},${py(p.hp).toFixed(1)}`).join('');
+  const chart = withHp.length >= 2 ? `<svg class="fchart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Real power of each car in the family over the years">
+    ${decades.map(d => `<line x1="${px(d)}" x2="${px(d)}" y1="10" y2="${H - 22}" class="gl"/><text x="${px(d)}" y="${H - 6}" text-anchor="middle">${d}s</text>`).join('')}
+    <path d="${line}" class="pl"/>${withHp.map(p => `<circle cx="${px(p.c.year)}" cy="${py(p.hp)}" r="6" class="pd${road(p.c) ? '' : ' race'}" data-open="${p.c.id}"><title>${esc(p.c.year + ' ' + p.c.name)}: ${nfmt(p.hp)} hp</title></circle>`).join('')}
+    <text x="30" y="14" class="ax">${nfmt(maxHp)} hp</text></svg><p class="missing">Real power from each car's sources. The line joins the road cars; grey dots are race and modified cars. Cars without a sourced figure are left off.</p>` : '';
+  let prev = null;
+  const steps = pts.map(({c, hp}) => {
+    const w = isReal(c) ? rv(c, 'weight_kg')?.value : null, sp = isReal(c) ? (rv(c, 'zero_100_kmh_s') || rv(c, 'zero_60_mph_s')) : null;
+    const spLabel = rv(c, 'zero_100_kmh_s') ? '0–100' : '0–60 mph';
+    const delta = hp != null && prev != null && road(c) ? Math.round(hp - prev) : null; if (hp != null && road(c)) prev = hp;
+    const kind = /production/.test(c.cats.kind) ? '' : `<span class="badge">${esc(c.cats.kind)}</span>`;
+    return `<li><span class="yr">${c.year}</span><button class="step" data-open="${c.id}">${img(c)}<span class="sb"><b>${esc(c.name)}</b>${kind}
+      <span class="fig">${hp != null ? `<span><b>${nfmt(hp)}</b> hp${delta ? ` <em class="${delta > 0 ? 'up' : 'dn'}">${delta > 0 ? '+' : ''}${nfmt(delta)}</em>` : ''}</span>` : `<span class="none">${isReal(c) ? 'no sourced power' : 'imaginary car'}</span>`}
+      ${w ? `<span><b>${nfmt(w)}</b> kg</span>` : ''}${sp ? `<span><b>${nfmt(sp.value, 1)}</b> s ${spLabel}</span>` : ''}
+      <span class="eng">${esc(c.cats.engine)}${c.cats.aspiration !== 'Unknown' ? ', ' + esc(c.cats.aspiration.toLowerCase()) : ''}</span></span></span></button></li>`; }).join('');
+  showDialog(`<div class="plain-head"><button class="btn d-close" id="d-close">Close</button>
+      <p class="meta" style="margin:0">Family tree, ${f.cars.length} cars from ${y0} to ${y1}</p><h2 id="d-title">${esc(f.name)}</h2>
+      ${f.note ? `<p style="margin:6px 0 0;max-width:70ch">${esc(f.note)}</p>` : ''}</div>
+    <div style="padding:18px 28px 28px">${chart}<ol class="tree">${steps}</ol>
+      <p class="missing">The change in power is against the road car above it with a sourced figure; race and modified cars are labelled and left out of that comparison.</p></div>`, '#family-' + f.id);
+}
+
+// How air gets in: naturally aspirated, turbo, supercharger, hybrid and electric, side by side.
+// The response curves are illustrations of the idea, not measurements of any engine.
+const AIR = [
+  {id: 'na', name: 'Naturally aspirated', col: '#2dcdf9', match: a => a.startsWith('Naturally'),
+    how: 'The engine breathes on its own: the pistons going down suck air in at ordinary air pressure. Nothing forces extra air in.',
+    feel: 'The sharpest throttle response there is: the engine answers the instant you press, and the power builds steadily with the revs, often to a high, howling redline.',
+    f: t => 1 - Math.exp(-t / 0.08)},
+  {id: 'sc', name: 'Supercharged', col: '#d247ed', match: a => a.startsWith('Supercharged') || a.startsWith('Twin-charged'),
+    how: 'A compressor driven by a belt from the crankshaft pushes extra air in. Because the engine itself spins it, the boost is there from the moment you press.',
+    feel: 'Instant, muscular shove with a signature whine. The cost is that driving the compressor takes some of the engine\'s own power.',
+    f: t => 1 - Math.exp(-t / 0.09)},
+  {id: 'turbo', name: 'Turbocharged', col: '#fea71d', match: a => a.startsWith('Turbocharged') || a.startsWith('Twin-charged'),
+    how: 'The exhaust gas spins a turbine; on the same shaft a compressor wheel pushes extra air into the engine. It turns waste heat into power.',
+    feel: 'Press the pedal and there is a short wait while the turbo spools up (turbo lag), then the push arrives in a rush. Modern turbos are much quicker than the 1980s ones.',
+    f: t => t < .35 ? .42 * (1 - Math.exp(-t / .08)) : .42 + .58 * (s => s * s * (3 - 2 * s))(Math.min(1, (t - .35) / .9))},
+  {id: 'twin', name: 'Twin-turbo', col: '#ff3d7f', match: a => a.startsWith('Twin-turbo') || a.startsWith('Quad-turbo'),
+    how: 'Two turbos instead of one: either one per cylinder bank, or a small one for low revs and a big one for high revs (sequential). Smaller turbos spin up faster.',
+    feel: 'Less lag than one big turbo and lots of top-end power. The R35 GT-R, the fourth-generation Supra and many supercars use them.',
+    f: t => t < .2 ? .5 * (1 - Math.exp(-t / .07)) : .5 + .5 * (s => s * s * (3 - 2 * s))(Math.min(1, (t - .2) / .6))},
+  {id: 'hybrid', name: 'Hybrid', col: '#2fd3a6', match: a => a.endsWith('hybrid'),
+    how: 'An electric motor works alongside the engine. It can fill the moment before a turbo spools or the engine reaches its strong revs.',
+    feel: 'Electric shove first, engine on top: hypercars like the LaFerrari and 918 Spyder use it to feel instant everywhere.',
+    f: t => Math.max(.7 * (1 - Math.exp(-t / .05)), t < .2 ? .5 * (1 - Math.exp(-t / .07)) : .5 + .5 * (s => s * s * (3 - 2 * s))(Math.min(1, (t - .2) / .6)))},
+  {id: 'ev', name: 'Electric', col: '#7acb49', match: a => a === 'Electric',
+    how: 'No air at all: the motor turns magnetic force into motion, with full torque from standstill.',
+    feel: 'Instant and silent. Nothing to spool, nothing to wait for.',
+    f: t => 1 - Math.exp(-t / .04)},
+];
+const airCount = a => CARS.filter(c => a.match(c.cats.aspiration)).length;
+const airOf = c => { const a = c.cats.aspiration; if (a === 'Unknown') return null;
+  if (a.endsWith('hybrid')) return 'hybrid'; if (a === 'Electric') return 'ev'; if (a.startsWith('Twin-turbo') || a.startsWith('Quad')) return 'twin';
+  if (a.startsWith('Turbo')) return 'turbo'; if (a.startsWith('Super') || a.startsWith('Twin-charged')) return 'sc'; return 'na'; };
+// Diagram of a turbo (exhaust spins the turbine, the shaft spins the compressor) or a belt-driven supercharger.
+function airDiagram(kind, fast){
+  const T = fast ? .25 : 1.6, rep = 'repeatCount="indefinite"';
+  const flow = (path, col, n, dur) => Array.from({length: n}, (_, i) => `<circle r="3.5" fill="${col}"><animateMotion dur="${dur}s" begin="-${(i * dur / n).toFixed(2)}s" ${rep} path="${path}"/></circle>`).join('');
+  const wheel = (x, y, col) => `<g transform="translate(${x} ${y})"><circle r="26" fill="#0d1030" stroke="${col}" stroke-width="3"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/>${[0, 60, 120, 180, 240, 300].map(a => `<path d="M0,0 Q8,-12 4,-23" stroke="${col}" stroke-width="3" fill="none" transform="rotate(${a})"/>`).join('')}</g><circle r="4" fill="${col}"/></g>`;
+  const engine = `<rect x="150" y="110" width="100" height="70" rx="10" fill="#262b5e" stroke="#4a51a8" stroke-width="2"/><text x="200" y="150" text-anchor="middle" fill="#c9cdf2" font-size="15" font-family="Barlow Condensed">ENGINE</text>`;
+  if (kind === 'sc') return `<svg class="esv" viewBox="0 0 400 200">${engine}
+    <rect x="160" y="40" width="80" height="44" rx="8" fill="#0d1030" stroke="#d247ed" stroke-width="3"/><text x="200" y="67" text-anchor="middle" fill="#d247ed" font-size="13" font-family="Barlow Condensed">SUPERCHARGER</text>
+    <circle cx="290" cy="160" r="14" fill="#262b5e" stroke="#ff3d7f" stroke-width="3"/><circle cx="250" cy="62" r="9" fill="#262b5e" stroke="#ff3d7f" stroke-width="3"/>
+    <path d="M250,53 L290,146 M250,71 L290,174" stroke="#ff3d7f" stroke-width="2" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" values="0;-22" dur="${T / 2}s" ${rep}/></path>
+    <text x="392" y="196" text-anchor="end" fill="#a3a8d6" font-size="12" font-family="Barlow">belt from the crankshaft</text>
+    ${flow('M20,62 L160,62', '#2dcdf9', 6, T * 1.4)}${flow('M200,84 L200,112', '#2dcdf9', 3, T * .6)}<text x="20" y="52" fill="#2dcdf9" font-size="12" font-family="Barlow">fresh air in</text></svg>`;
+  return `<svg class="esv" viewBox="0 0 400 200">${engine}
+    <rect x="96" y="40" width="208" height="8" rx="4" fill="#4a51a8"/>${wheel(96, 44, '#2dcdf9')}${wheel(304, 44, '#fea71d')}
+    <text x="96" y="92" text-anchor="middle" fill="#2dcdf9" font-size="12" font-family="Barlow">compressor</text><text x="304" y="92" text-anchor="middle" fill="#fea71d" font-size="12" font-family="Barlow">turbine</text>
+    <text x="200" y="34" text-anchor="middle" fill="#a3a8d6" font-size="12" font-family="Barlow">one shaft</text>
+    ${flow('M10,44 L70,44', '#2dcdf9', 4, T)}${flow('M96,70 L96,140 L150,140', '#2dcdf9', 5, T * 1.2)}
+    ${flow('M250,140 L304,140 L304,70', '#fea71d', 5, T * 1.2)}${flow('M330,44 L395,44', '#fea71d', 4, T)}
+    <text x="10" y="30" fill="#2dcdf9" font-size="12" font-family="Barlow">fresh air in</text><text x="330" y="30" fill="#fea71d" font-size="12" font-family="Barlow">exhaust out</text></svg>`;
+}
+function openAir(focus){
+  const lanes = AIR.map(a => ({a, n: airCount(a)}));
+  showDialog(`<div class="plain-head"><button class="btn d-close" id="d-close">Close</button>
+      <p class="meta" style="margin:0">How an engine gets its air</p><h2 id="d-title">Turbo, supercharger, or breathing on its own?</h2>
+      <p style="margin:6px 0 0;max-width:70ch">Press the pedal and watch how quickly each kind delivers its push.</p></div>
+    <div style="padding:18px 28px 6px">
+      <div class="row" style="margin-bottom:10px"><button class="btn hot" id="floor">Floor it</button><span class="missing" style="margin:0" id="airclock">0.00 s</span></div>
+      <div class="air-lanes">${lanes.map(({a}) => `<div class="air-lane${focus === a.id ? ' on' : ''}" style="--ac:${a.col}"><span class="an">${esc(a.name)}</span><span class="at"><i data-air="${a.id}"></i></span><b data-airv="${a.id}">0%</b></div>`).join('')}</div>
+      <p class="missing">An illustration of how quickly the push arrives after you floor it, not a measurement of any engine: real lag depends on the turbo size, the revs and the tune.</p></div>
+    <div class="e-body" style="padding-top:0"><div class="art-box"><h3>Inside a turbo</h3>${airDiagram('turbo')}</div><div class="art-box"><h3>Inside a supercharger</h3>${airDiagram('sc')}</div></div>
+    <div class="e-body air-cards">${lanes.map(({a, n}) => `<section class="air-card${focus === a.id ? ' on' : ''}" style="--ac:${a.col}" id="air-${a.id}"><h3>${esc(a.name)}</h3><p>${esc(a.how)}</p><p class="muted">${esc(a.feel)}</p>
+      <button class="lnk" data-showair="${a.id}">Show the ${n} ${n === 1 ? 'car' : 'cars'} in the game</button></section>`).join('')}</div>`, '#air' + (focus ? '-' + focus : ''));
+  motionCheck($('#detail'));
+  if (focus) setTimeout(() => $('#air-' + focus)?.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50);
+}
+let airRaf = 0;
+function floorIt(){
+  cancelAnimationFrame(airRaf);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, end = 2, t0 = performance.now();
+  // When each kind first reaches 95% of its push.
+  const full = Object.fromEntries(AIR.map(a => { let t = 0; while (t < end && a.f(t) < .95) t += .005; return [a.id, t]; }));
+  const step = now => { const t = reduce ? end : Math.min((now - t0) / 1000, end); if (!$('#airclock')) return;
+    for (const a of AIR){ const v = Math.max(0, Math.min(1, a.f(t))); const i = document.querySelector(`[data-air="${a.id}"]`), b = document.querySelector(`[data-airv="${a.id}"]`);
+      if (i) i.style.width = (v * 100).toFixed(1) + '%'; if (b) b.textContent = t >= full[a.id] ? 'full at ' + full[a.id].toFixed(2) + ' s' : Math.round(v * 100) + '%'; }
+    $('#airclock').textContent = t.toFixed(2) + ' s'; if (t < end) airRaf = requestAnimationFrame(step); };
+  airRaf = requestAnimationFrame(step);
+}
+function showAir(id){
+  const a = AIR.find(x => x.id === id); if (!a) return;
+  for (const k in sel) delete sel[k]; $('#q').value = '';
+  sel.aspiration = new Set(Object.keys(counts('aspiration')).filter(v => a.match(v)));
+  $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'});
+}
+
+document.querySelector('.air-intro .art-box').innerHTML = airDiagram('turbo');
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev,[data-legend]');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],#rev,[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
   if (t.dataset.legend) { openLegend(t.dataset.legend); return; }
+  if (t.dataset.family) { openFamily(t.dataset.family); return; }
+  if (t.dataset.airopen) { openAir(t.dataset.airopen === '1' ? null : t.dataset.airopen); return; }
+  if (t.dataset.showair) { showAir(t.dataset.showair); return; }
+  if (t.id === 'floor') { floorIt(); return; }
   if (t.dataset.showengine) { for (const k in sel) delete sel[k]; $('#q').value = ''; sel.engine = new Set([t.dataset.showengine]);
     $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'}); return; }
   if (t.id === 'rev') { revEngine(t); return; }
@@ -1206,8 +1416,10 @@ const m = location.hash.match(/^#car-(\d+)$/); if (m) openCar(+m[1]);
 const hm = location.hash.match(/^#maker-([a-z0-9-]+)$/); if (hm) openMaker(hm[1]);
 const hd = location.hash.match(/^#designer-(.+)$/); if (hd) openDesigner(decodeURIComponent(hd[1]));
 const he = location.hash.match(/^#engine-(.+)$/); if (he) openEngine(decodeURIComponent(he[1]));
+const hf = location.hash.match(/^#family-([a-z0-9-]+)$/); if (hf) openFamily(hf[1]);
+const ha = location.hash.match(/^#air(?:-([a-z]+))?$/); if (ha) openAir(ha[1] || null);
 const hl = location.hash.match(/^#legend-([ec])-([a-z0-9]+)$/); if (hl) openLegend(hl[1] + ':' + hl[2]);
-const hv = location.hash.match(/^#(engines|legends|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
+const hv = location.hash.match(/^#(engines|legends|families|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
 if (hv) { if (hv[2]) cmpIds = hv[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3); setView(hv[1]); }
 </script>
 </body>
