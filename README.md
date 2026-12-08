@@ -13,16 +13,20 @@ game-vs-real power gap) and **Engine filters** (engine type, cylinders, aspirati
 the revs where peak power arrives, power-to-weight, engine position).
 The **Engines** section explains each of the 18 kinds of engine in the game with a running drawing, the standout real cars
 for that engine and the best ones to try in the game; every car page links to its engine. Each engine page also has a
-revs slider with a rev counter (its pink band is where the real cars of that type make peak power), a step-by-step cutaway
-of the four strokes, how the cars of that type breathe, power over the years, the most power per litre, where the engine
+revs slider with a rev counter (its pink band is where the real cars of that type make peak power), a "How big is it?"
+section (the litre figure animated with that engine's cylinder count, in soda cans, with its real smallest and biggest), a
+power-per-tonne race of its real cars, how the cars of that type breathe, power over the years, the most power per litre, where the engine
 sits, the legendary engines of that type, and cars that borrow another maker's engine (a hand-checked list).
 The **Legends** section lists famous engines (2JZ, RB26DETT, VTEC, HEMI…), each holding only the cars whose sourced engine
 description names it, plus themed collections (rev kings, torque monsters, bargain rockets…) built from stated rules over the
 sourced figures.
 **Family trees** line up the cars that share a nameplate (Skyline & GT-R, 911, Mustang…) or replaced one another
 (Gallardo → Huracán → Temerario), with a chart of real power over the years and the change from one road car to the next.
-**Turbo, supercharger, or breathing on its own?** (in Engines) races the kinds of aspiration against each other and shows how
-a turbo and a supercharger work inside; the response curves are illustrations, not measurements. Click a car to see
+**Turbo & air** races the kinds of aspiration against each other and animates how each one breathes (natural, supercharger,
+turbo, twin-turbo, hybrid, electric); the response curves are illustrations, not measurements.
+**Tuning** explains every slider in the FH6 tuning menu with a drawing you can move, what raising or lowering it does, what
+FH6 tuners say (disputes labelled, sources linked) and starting points per discipline. Playground has published no official
+slider guide, so numbers are community starting points; the research is in `reports/FH6 tuning parameters explained.md`. Click a car to see
 the real car first (power, torque, weight, 0–100, top speed), then its full real-world specs with a confidence colour per
 figure, a real-vs-game comparison, what makes it special, and its sources at the bottom. Figures shown on cards that come from the game rather than a real source are marked "(game)".
 
