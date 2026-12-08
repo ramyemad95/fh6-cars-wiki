@@ -133,13 +133,15 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .epanel h3{font:600 22px/1.1 var(--display);margin:0 0 6px}.epanel .sub{margin:0 0 12px;color:var(--muted)}
 .race-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.race-ctl .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .race-ctl .seg button{border:0;background:none;color:var(--muted);padding:6px 12px;font:600 15px var(--body)}.race-ctl .seg button.on{background:var(--neon-soft);color:var(--ink)}
-.ptl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.ptr{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:center}.ptr .pos{font:700 18px var(--display);color:var(--muted);text-align:right}
-.ptr button{position:relative;display:block;width:100%;text-align:left;border:0;background:#121530;border-radius:8px;padding:0;height:34px;overflow:hidden}
-.ptr .bar{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#ff2d8a55,var(--neon));border-radius:8px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.ptl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ptr{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start}.ptr .pos{font:700 20px/1 var(--display);color:var(--muted);text-align:right;padding-top:2px}.ptr.win .pos{color:#fea71d}
+.ptr button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;width:100%;text-align:left;border:0;background:none;padding:0;color:var(--ink)}
+.ptr .pn{font:600 15px/1.25 var(--body);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ptr button:hover .pn{text-decoration:underline}
+.ptr .pv{font:700 18px/1.1 var(--display);white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.ptr .pd2{grid-column:1/-1;color:var(--muted);font-size:13px}
+.ptr .trk{grid-column:1/-1;display:block;height:12px;border-radius:99px;background:#121530;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;margin-top:2px}
+.ptr .bar{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#ff2d8a66,var(--neon));transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
 .ptr.win .bar{background:linear-gradient(90deg,#fea71d66,#fea71d)}
-.ptr .nm{position:relative;display:flex;justify-content:space-between;gap:10px;padding:0 10px;line-height:34px;font-size:14px;white-space:nowrap}
-.ptr .nm span{overflow:hidden;text-overflow:ellipsis}.ptr .nm b{font:700 16px var(--display)}.ptr button:hover .nm span{text-decoration:underline}
 .canline{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0 2px;min-height:44px;align-items:flex-end}.canline svg{width:24px;height:44px}
 .canline .shell{fill:#121530;stroke:#4a51a8;stroke-width:1.5}.canline .liq{fill:var(--neon)}.canline .rim{fill:#7d83b8}
 @media (max-width:760px){.epanel{padding:12px}}
@@ -1176,7 +1178,7 @@ function racePanel(t){
   if (all.length < 2) return '';
   const both = road.length >= 2 && road.length < all.length;
   return `<section class="epanel solo" id="race" data-t="${esc(t)}" data-road="${both ? 1 : 0}"><h3>Power-per-tonne race</h3>
-    <p class="sub">Who has the most horsepower for every tonne they carry? The biggest power figure doesn't always win.</p>
+    <p class="sub">Horsepower divided by weight: how much power each tonne of car gets. Higher means quicker, so a light car can beat a more powerful heavy one. Tap Go to race them.</p>
     <div class="race-ctl"><button class="btn hot" id="raceGo">Go</button>${both ? `<span class="seg"><button data-race="1" class="on">Road cars</button><button data-race="0">All real cars</button></span>` : ''}</div>
     <ol class="ptl" id="lanes"></ol>
     <p class="missing" id="racenote"></p></section>`;
@@ -1185,14 +1187,16 @@ function fillRace(go){
   const box = $('#race'); if (!box) return;
   const road = box.dataset.road === '1' && box.querySelector('[data-race="1"]').classList.contains('on');
   const rows = raceRows(box.dataset.t, road), top = rows.slice(0, 8), mx = top[0].v;
-  $('#lanes').innerHTML = top.map((x, i) => `<li class="ptr${i ? '' : ' win'}"><span class="pos">${i + 1}</span><button data-open="${x.c.id}" title="${esc(x.c.year + ' ' + x.c.name)}: ${nfmt(x.h)} hp, ${nfmt(x.w)} kg${x.dry ? ' (dry)' : ''}">
-    <span class="bar" data-w="${(x.v / mx * 100).toFixed(1)}"></span><span class="nm"><span>${esc(x.c.year + ' ' + short(x.c))}</span><b data-v="${x.v.toFixed(0)}">${go ? 0 : nfmt(x.v)} hp/t</b></span></button></li>`).join('');
+  $('#lanes').innerHTML = top.map((x, i) => `<li class="ptr${i ? '' : ' win'}"><span class="pos">${i + 1}</span><button data-open="${x.c.id}" title="Open the ${esc(x.c.year + ' ' + x.c.name)}">
+    <span class="pn">${esc(x.c.year + ' ' + short(x.c))}</span><b class="pv" data-v="${x.v.toFixed(0)}">${go ? 0 : nfmt(x.v)} hp/t</b>
+    <span class="pd2">${nfmt(x.h)} hp ÷ ${nfmt(x.w / 1000, 2)} tonnes${x.dry ? ' (dry weight)' : ''}</span>
+    <span class="trk"><span class="bar" data-w="${(x.v / mx * 100).toFixed(1)}"></span></span></button></li>`).join('');
   const dry = top.filter(x => x.dry).length;
   $('#racenote').textContent = `Top ${top.length} of ${rows.length} ${road ? 'road' : 'real'} cars with a sourced power and weight. Sourced power ÷ sourced weight × 1,000.${dry ? ` ${dry} of these weights ${dry === 1 ? 'is a dry weight' : 'are dry weights'} (no fluids), which flatters the number; the rest are as sourced, mostly kerb weights.` : ' Weights are as sourced, mostly kerb weights.'}${road ? '' : ' Race and modified cars are included.'}`;
-  const bars = [...box.querySelectorAll('.bar')], nums = [...box.querySelectorAll('.nm b')];
+  const bars = [...box.querySelectorAll('.bar')], nums = [...box.querySelectorAll('.pv')];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!go || reduce){ bars.forEach(b => b.style.width = b.dataset.w + '%'); nums.forEach(n => n.textContent = nfmt(+n.dataset.v) + ' hp/t'); return; }
-  requestAnimationFrame(() => requestAnimationFrame(() => bars.forEach(b => b.style.width = b.dataset.w + '%')));
+  bars.forEach(b => b.style.width = '0%'); void box.offsetWidth; setTimeout(() => bars.forEach(b => b.style.width = b.dataset.w + '%'), 30);
   const t0 = performance.now();
   const tick = now => { const k = Math.min(1, (now - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
     nums.forEach(n => n.textContent = nfmt(+n.dataset.v * e) + ' hp/t'); if (k < 1 && $('#race')) requestAnimationFrame(tick); };
