@@ -134,13 +134,13 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .epanel h3{font:600 22px/1.1 var(--display);margin:0 0 6px}.epanel .sub{margin:0 0 12px;color:var(--muted)}
 .race-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.race-ctl .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .race-ctl .seg button{border:0;background:none;color:var(--muted);padding:6px 12px;font:600 15px var(--body)}.race-ctl .seg button.on{background:var(--neon-soft);color:var(--ink)}
-.lanes{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.lane{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:center}.lane .pos{font:700 18px var(--display);color:var(--muted);text-align:right}
-.lane button{position:relative;display:block;width:100%;text-align:left;border:0;background:#121530;border-radius:8px;padding:0;height:34px;overflow:hidden}
-.lane .bar{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#ff2d8a55,var(--neon));border-radius:8px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
-.lane.win .bar{background:linear-gradient(90deg,#fea71d66,#fea71d)}
-.lane .nm{position:relative;display:flex;justify-content:space-between;gap:10px;padding:0 10px;line-height:34px;font-size:14px;white-space:nowrap}
-.lane .nm span{overflow:hidden;text-overflow:ellipsis}.lane .nm b{font:700 16px var(--display)}.lane button:hover .nm span{text-decoration:underline}
+.ptl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ptr{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:center}.ptr .pos{font:700 18px var(--display);color:var(--muted);text-align:right}
+.ptr button{position:relative;display:block;width:100%;text-align:left;border:0;background:#121530;border-radius:8px;padding:0;height:34px;overflow:hidden}
+.ptr .bar{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#ff2d8a55,var(--neon));border-radius:8px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.ptr.win .bar{background:linear-gradient(90deg,#fea71d66,#fea71d)}
+.ptr .nm{position:relative;display:flex;justify-content:space-between;gap:10px;padding:0 10px;line-height:34px;font-size:14px;white-space:nowrap}
+.ptr .nm span{overflow:hidden;text-overflow:ellipsis}.ptr .nm b{font:700 16px var(--display)}.ptr button:hover .nm span{text-decoration:underline}
 .cans{display:grid;gap:14px}.canrow b{font:700 22px/1 var(--display)}.canrow p{margin:2px 0 0;color:var(--muted);font-size:14px}
 .canrow button{border:0;background:none;padding:0;color:var(--ink);text-align:left;font:inherit}.canrow button:hover{text-decoration:underline}
 .canline{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0 2px;min-height:44px;align-items:flex-end}.canline svg{width:24px;height:44px}
@@ -172,8 +172,6 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .tree .eng{width:100%}
 @media (max-width:640px){.tree li{grid-template-columns:1fr}.tree .step{grid-template-columns:96px minmax(0,1fr)}.tree .step img{width:96px}}
 /* air */
-.air-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center;text-align:left;width:100%;margin:0 0 22px;padding:16px 20px;background:linear-gradient(110deg,var(--deck),#221a4d);border:1px solid var(--line);border-radius:18px}
-.air-intro:hover{border-color:var(--neon)}.air-intro h3{font:italic 700 30px/1 var(--display);margin:0 0 6px}.air-intro p{margin:0;color:var(--muted)}
 .air-lanes{display:grid;gap:8px}
 .air-lane{display:grid;grid-template-columns:170px minmax(0,1fr) 116px;gap:12px;align-items:center}
 .air-lane .an{font:600 18px/1 var(--display)}.air-lane.on .an{color:var(--ac)}
@@ -184,8 +182,12 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .art-box h3{margin:4px 0 0}
 .air-card{background:var(--night);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:12px;padding:10px 14px}
 .air-card.on{box-shadow:0 0 0 2px var(--ac)}.air-card h3{color:var(--ac)}.air-card .muted{color:var(--muted)}
-@media (max-width:640px){.air-lane{grid-template-columns:96px minmax(0,1fr) 92px}.air-intro{grid-template-columns:1fr}}
+@media (max-width:640px){.air-lane{grid-template-columns:96px minmax(0,1fr) 92px}}
 
+.air-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.air-grid .air-card{display:flex;flex-direction:column;gap:2px;padding:14px}.air-grid .air-card .art-box{margin:0 0 8px}.air-grid .air-card p{margin:4px 0}.air-grid .air-card .btn{margin-top:auto;align-self:flex-start}
+.air-grid .air-card h3{font:italic 700 26px/1 var(--display);margin:4px 0 2px}
+.floorbox{background:var(--deck);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:0 0 18px}.floorbox h3{font:italic 700 26px/1 var(--display);margin:0 0 4px}
 /* grid + cards */
 main{padding:22px 0 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
@@ -424,6 +426,7 @@ button.lnk:hover{color:var(--neon)}
 <nav class="wrap tabs" aria-label="Sections">
   <button data-view="cars" aria-current="page">All cars</button>
   <button data-view="engines">Engines</button>
+  <button data-view="air">Turbo &amp; air</button>
   <button data-view="legends">Legends</button>
   <button data-view="families">Family trees</button>
   <button data-view="compare">Compare &amp; drag race</button>
@@ -459,9 +462,12 @@ button.lnk:hover{color:var(--neon)}
 <section class="view wrap" id="v-engines" hidden>
   <h2>Engines</h2>
   <p class="lead">Every kind of engine in the game, what makes each one tick, and the cars to try it in. Tap an engine to see it run.</p>
-  <button class="air-intro" data-airopen="1"><div class="art-box"></div><div><h3>Turbo, supercharger, or breathing on its own?</h3>
-    <p>Floor it and watch how quickly each kind delivers its push, see how a turbo works inside, and find the cars of each kind.</p></div></button>
   <div class="eng-grid" id="engines"></div>
+</section>
+<section class="view wrap" id="v-air" hidden>
+  <h2>Turbo &amp; air</h2>
+  <p class="lead">How an engine gets its air, and why it changes the way a car feels. Every kind in the game, animated, with the cars to try it in.</p>
+  <div id="air"></div>
 </section>
 <section class="view wrap" id="v-legends" hidden>
   <h2>Legends</h2>
@@ -852,9 +858,9 @@ const viewHash = () => view === 'cars' ? location.pathname + location.search : v
 function setView(v){
   view = v;
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['engines', 'legends', 'families', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['engines', 'air', 'legends', 'families', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'engines') renderEngines(); else if (v === 'legends') renderLegends(); else if (v === 'families') renderFamilies(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
+  if (v === 'engines') renderEngines(); else if (v === 'air') renderAir(); else if (v === 'legends') renderLegends(); else if (v === 'families') renderFamilies(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   history.replaceState(null, '', viewHash());
 }
 
@@ -1165,14 +1171,14 @@ function racePanel(t){
   return `<section class="epanel" id="race" data-t="${esc(t)}" data-road="${both ? 1 : 0}"><h3>Power-per-tonne race</h3>
     <p class="sub">Who has the most horsepower for every tonne they carry? The biggest power figure doesn't always win.</p>
     <div class="race-ctl"><button class="btn hot" id="raceGo">Go</button>${both ? `<span class="seg"><button data-race="1" class="on">Road cars</button><button data-race="0">All real cars</button></span>` : ''}</div>
-    <ol class="lanes" id="lanes"></ol>
+    <ol class="ptl" id="lanes"></ol>
     <p class="missing" id="racenote"></p></section>`;
 }
 function fillRace(go){
   const box = $('#race'); if (!box) return;
   const road = box.dataset.road === '1' && box.querySelector('[data-race="1"]').classList.contains('on');
   const rows = raceRows(box.dataset.t, road), top = rows.slice(0, 8), mx = top[0].v;
-  $('#lanes').innerHTML = top.map((x, i) => `<li class="lane${i ? '' : ' win'}"><span class="pos">${i + 1}</span><button data-open="${x.c.id}" title="${esc(x.c.year + ' ' + x.c.name)}: ${nfmt(x.h)} hp, ${nfmt(x.w)} kg${x.dry ? ' (dry)' : ''}">
+  $('#lanes').innerHTML = top.map((x, i) => `<li class="ptr${i ? '' : ' win'}"><span class="pos">${i + 1}</span><button data-open="${x.c.id}" title="${esc(x.c.year + ' ' + x.c.name)}: ${nfmt(x.h)} hp, ${nfmt(x.w)} kg${x.dry ? ' (dry)' : ''}">
     <span class="bar" data-w="${(x.v / mx * 100).toFixed(1)}"></span><span class="nm"><span>${esc(x.c.year + ' ' + short(x.c))}</span><b data-v="${x.v.toFixed(0)}">${go ? 0 : nfmt(x.v)} hp/t</b></span></button></li>`).join('');
   const dry = top.filter(x => x.dry).length;
   $('#racenote').textContent = `Top ${top.length} of ${rows.length} ${road ? 'road' : 'real'} cars with a sourced power and weight. Sourced power ÷ sourced weight × 1,000.${dry ? ` ${dry} of these weights ${dry === 1 ? 'is a dry weight' : 'are dry weights'} (no fluids), which flatters the number; the rest are as sourced, mostly kerb weights.` : ' Weights are as sourced, mostly kerb weights.'}${road ? '' : ' Race and modified cars are included.'}`;
@@ -1500,8 +1506,33 @@ const airOf = c => { const a = c.cats.aspiration; if (a === 'Unknown') return nu
 function airDiagram(kind, fast){
   const T = fast ? .25 : 1.6, rep = 'repeatCount="indefinite"';
   const flow = (path, col, n, dur) => Array.from({length: n}, (_, i) => `<circle r="3.5" fill="${col}"><animateMotion dur="${dur}s" begin="-${(i * dur / n).toFixed(2)}s" ${rep} path="${path}"/></circle>`).join('');
-  const wheel = (x, y, col) => `<g transform="translate(${x} ${y})"><circle r="26" fill="#0d1030" stroke="${col}" stroke-width="3"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/>${[0, 60, 120, 180, 240, 300].map(a => `<path d="M0,0 Q8,-12 4,-23" stroke="${col}" stroke-width="3" fill="none" transform="rotate(${a})"/>`).join('')}</g><circle r="4" fill="${col}"/></g>`;
+  const wheel = (x, y, col, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})"><circle r="26" fill="#0d1030" stroke="${col}" stroke-width="3"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T}s" ${rep}/>${[0, 60, 120, 180, 240, 300].map(a => `<path d="M0,0 Q8,-12 4,-23" stroke="${col}" stroke-width="3" fill="none" transform="rotate(${a})"/>`).join('')}</g><circle r="4" fill="${col}"/></g>`;
   const engine = `<rect x="150" y="110" width="100" height="70" rx="10" fill="#262b5e" stroke="#4a51a8" stroke-width="2"/><text x="200" y="150" text-anchor="middle" fill="#c9cdf2" font-size="15" font-family="Barlow Condensed">ENGINE</text>`;
+  const pipe = (d, col) => `<path d="${d}" fill="none" stroke="${col}" stroke-opacity=".18" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const lab = (x, y, t, col, a = 'start') => `<text x="${x}" y="${y}" text-anchor="${a}" fill="${col}" font-size="12" font-family="Barlow">${t}</text>`;
+  const zap = (path, n, dur) => flow(path, '#7acb49', n, dur);
+  const box = (x, y, w, h, col, t) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#0d1030" stroke="${col}" stroke-width="3"/><text x="${x + w / 2}" y="${y + h / 2 + 5}" text-anchor="middle" fill="${col}" font-size="13" font-family="Barlow Condensed">${t}</text>`;
+  const shaft = (x1, x2, y) => `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="#a3a8d6" stroke-width="5" stroke-dasharray="10 6"><animate attributeName="stroke-dashoffset" values="0;-32" dur="${T / 3}s" ${rep}/></line>`;
+  const tyre = (x, y) => `<g transform="translate(${x} ${y})"><circle r="22" fill="#0d1030" stroke="#c9cdf2" stroke-width="5"/><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="${T / 1.5}s" ${rep}/><path d="M0,-14 V14 M-14,0 H14" stroke="#7d83b8" stroke-width="3"/></g></g>`;
+  if (kind === 'na') return `<svg class="esv" viewBox="0 0 400 200">${engine.replace('y="150"', 'y="172"')}${pipe('M14,145 L150,145', '#2dcdf9')}${pipe('M250,145 L392,145', '#fea71d')}
+    ${flow('M14,145 L150,145', '#2dcdf9', 6, T * 2)}${flow('M250,145 L392,145', '#fea71d', 6, T * 2)}
+    ${lab(14, 128, 'air at normal pressure', '#2dcdf9')}${lab(392, 128, 'exhaust out', '#fea71d', 'end')}
+    <g fill="none" stroke="#c9cdf2" stroke-width="2">${[170, 200, 230].map((x, i) => `<rect x="${x - 9}" y="116" width="18" height="12" rx="2"><animate attributeName="y" values="116;142;116" dur="${T * .7}s" begin="-${(i * T * .23).toFixed(2)}s" ${rep}/></rect>`).join('')}</g>
+    ${lab(200, 60, 'the pistons going down suck the air in', '#a3a8d6', 'middle')}${lab(200, 78, 'nothing pushes extra air in', '#a3a8d6', 'middle')}</svg>`;
+  if (kind === 'twin') { const one = (cx, side) => { const e = cx - side * 19, ix = side < 0 ? 175 : 225, ex = side < 0 ? 150 : 250;
+      return `<line x1="${cx}" y1="50" x2="${cx}" y2="150" stroke="#4a51a8" stroke-width="6"/>${wheel(cx, 50, '#2dcdf9', .72)}${wheel(cx, 150, '#fea71d', .72)}
+      ${flow(`M${cx},4 L${cx},30`, '#2dcdf9', 2, T * .5)}${flow(`M${e},50 L${ix},50 L${ix},110`, '#2dcdf9', 5, T * 1.1)}
+      ${flow(`M${ex},150 L${e},150`, '#fea71d', 4, T * .9)}${flow(`M${cx},170 L${cx},198`, '#fea71d', 2, T * .5)}`; };
+    return `<svg class="esv" viewBox="0 0 400 200">${engine}${one(70, -1)}${one(330, 1)}
+    ${lab(8, 104, 'turbo 1', '#a3a8d6')}${lab(392, 104, 'turbo 2', '#a3a8d6', 'end')}${lab(200, 196, 'two small turbos: less lag', '#a3a8d6', 'middle')}</svg>`; }
+  if (kind === 'hybrid') return `<svg class="esv" viewBox="0 0 400 200"><rect x="20" y="40" width="100" height="60" rx="10" fill="#262b5e" stroke="#4a51a8" stroke-width="2"/><text x="70" y="75" text-anchor="middle" fill="#c9cdf2" font-size="15" font-family="Barlow Condensed">ENGINE</text>
+    ${box(160, 40, 80, 60, '#2fd3a6', 'E-MOTOR')}${box(300, 40, 80, 60, '#7acb49', 'BATTERY')}
+    ${shaft(120, 160, 70)}<line x1="200" y1="100" x2="200" y2="143" stroke="#a3a8d6" stroke-width="5" stroke-dasharray="10 6"><animate attributeName="stroke-dashoffset" values="0;-32" dur="${T / 3}s" ${rep}/></line>${tyre(200, 165)}
+    ${zap('M300,62 L240,62', 3, T * .6)}${zap('M300,80 L240,80', 3, T * .6)}${flow('M70,4 L70,40', '#2dcdf9', 3, T * .6)}${flow('M70,100 L70,196', '#fea71d', 5, T)}
+    ${lab(80, 18, 'air in', '#2dcdf9')}${lab(80, 190, 'exhaust', '#fea71d')}${lab(340, 124, 'electric push', '#7acb49', 'middle')}${lab(340, 140, 'fills the gaps', '#7acb49', 'middle')}${lab(230, 170, 'to the wheels', '#a3a8d6')}</svg>`;
+  if (kind === 'ev') return `<svg class="esv" viewBox="0 0 400 200">${box(20, 70, 100, 60, '#7acb49', 'BATTERY')}${box(170, 70, 90, 60, '#7acb49', 'MOTOR')}
+    ${zap('M120,90 L170,90', 4, T * .6)}${zap('M170,110 L120,110', 4, T * .6)}${shaft(260, 330, 100)}${tyre(352, 100)}
+    ${lab(200, 40, 'no air in, no exhaust out', '#a3a8d6', 'middle')}${lab(200, 170, 'full torque from a standstill', '#a3a8d6', 'middle')}</svg>`;
   if (kind === 'sc') return `<svg class="esv" viewBox="0 0 400 200">${engine}
     <rect x="160" y="40" width="80" height="44" rx="8" fill="#0d1030" stroke="#d247ed" stroke-width="3"/><text x="200" y="67" text-anchor="middle" fill="#d247ed" font-size="13" font-family="Barlow Condensed">SUPERCHARGER</text>
     <circle cx="290" cy="160" r="14" fill="#262b5e" stroke="#ff3d7f" stroke-width="3"/><circle cx="250" cy="62" r="9" fill="#262b5e" stroke="#ff3d7f" stroke-width="3"/>
@@ -1516,20 +1547,24 @@ function airDiagram(kind, fast){
     ${flow('M250,140 L304,140 L304,70', '#fea71d', 5, T * 1.2)}${flow('M330,44 L395,44', '#fea71d', 4, T)}
     <text x="10" y="30" fill="#2dcdf9" font-size="12" font-family="Barlow">fresh air in</text><text x="330" y="30" fill="#fea71d" font-size="12" font-family="Barlow">exhaust out</text></svg>`;
 }
-function openAir(focus){
-  const lanes = AIR.map(a => ({a, n: airCount(a)}));
-  showDialog(`<div class="plain-head"><button class="btn d-close" id="d-close">Close</button>
-      <p class="meta" style="margin:0">How an engine gets its air</p><h2 id="d-title">Turbo, supercharger, or breathing on its own?</h2>
-      <p style="margin:6px 0 0;max-width:70ch">Press the pedal and watch how quickly each kind delivers its push.</p></div>
-    <div style="padding:18px 28px 6px">
+function renderAir(){
+  const box = $('#air'); if (box.dataset.done) return; box.dataset.done = 1;
+  box.innerHTML = `<section class="floorbox"><h3>Floor it</h3><p class="missing" style="margin:0 0 10px">Press the pedal and watch how quickly each kind delivers its push.</p>
       <div class="row" style="margin-bottom:10px"><button class="btn hot" id="floor">Floor it</button><span class="missing" style="margin:0" id="airclock">0.00 s</span></div>
-      <div class="air-lanes">${lanes.map(({a}) => `<div class="air-lane${focus === a.id ? ' on' : ''}" style="--ac:${a.col}"><span class="an">${esc(a.name)}</span><span class="at"><i data-air="${a.id}"></i></span><b data-airv="${a.id}">0%</b></div>`).join('')}</div>
-      <p class="missing">An illustration of how quickly the push arrives after you floor it, not a measurement of any engine: real lag depends on the turbo size, the revs and the tune.</p></div>
-    <div class="e-body" style="padding-top:0"><div class="art-box"><h3>Inside a turbo</h3>${airDiagram('turbo')}</div><div class="art-box"><h3>Inside a supercharger</h3>${airDiagram('sc')}</div></div>
-    <div class="e-body air-cards">${lanes.map(({a, n}) => `<section class="air-card${focus === a.id ? ' on' : ''}" style="--ac:${a.col}" id="air-${a.id}"><h3>${esc(a.name)}</h3><p>${esc(a.how)}</p><p class="muted">${esc(a.feel)}</p>
-      <button class="lnk" data-showair="${a.id}">Show the ${n} ${n === 1 ? 'car' : 'cars'} in the game</button></section>`).join('')}</div>`, '#air' + (focus ? '-' + focus : ''));
-  motionCheck($('#detail'));
-  if (focus) setTimeout(() => $('#air-' + focus)?.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50);
+      <div class="air-lanes">${AIR.map(a => `<div class="air-lane" style="--ac:${a.col}"><span class="an">${esc(a.name)}</span><span class="at"><i data-air="${a.id}"></i></span><b data-airv="${a.id}">0%</b></div>`).join('')}</div>
+      <p class="missing">An illustration of how quickly the push arrives after you floor it, not a measurement of any engine: real lag depends on the turbo size, the revs and the tune.</p></section>
+    <div class="air-grid">${AIR.map(a => { const n = airCount(a);
+      return `<section class="air-card" style="--ac:${a.col}" id="air-${a.id}"><div class="art-box">${airDiagram(a.id)}</div><h3>${esc(a.name)}</h3><p>${esc(a.how)}</p><p class="muted">${esc(a.feel)}</p>
+      <button class="btn" data-showair="${a.id}">Show the ${n} ${n === 1 ? 'car' : 'cars'} in the game</button></section>`; }).join('')}</div>`;
+  motionCheck(box);
+}
+function openAir(focus){
+  if ($('#detail').open) $('#detail').close();
+  setView('air');
+  document.querySelectorAll('.air-card,.air-lane').forEach(e => e.classList.remove('on'));
+  if (focus && $('#air-' + focus)){ $('#air-' + focus).classList.add('on'); $(`[data-air="${focus}"]`)?.closest('.air-lane').classList.add('on');
+    history.replaceState(null, '', '#air-' + focus); setTimeout(() => $('#air-' + focus).scrollIntoView({block: 'center', behavior: 'smooth'}), 60); }
+  else window.scrollTo(0, 0);
 }
 let airRaf = 0;
 function floorIt(){
@@ -1550,7 +1585,6 @@ function showAir(id){
   $('#detail').close(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'});
 }
 
-document.querySelector('.air-intro .art-box').innerHTML = airDiagram('turbo');
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); });
 document.addEventListener('click', e => {
@@ -1595,7 +1629,7 @@ const he = location.hash.match(/^#engine-(.+)$/); if (he) openEngine(decodeURICo
 const hf = location.hash.match(/^#family-([a-z0-9-]+)$/); if (hf) openFamily(hf[1]);
 const ha = location.hash.match(/^#air(?:-([a-z]+))?$/); if (ha) openAir(ha[1] || null);
 const hl = location.hash.match(/^#legend-([ec])-([a-z0-9]+)$/); if (hl) openLegend(hl[1] + ':' + hl[2]);
-const hv = location.hash.match(/^#(engines|legends|families|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
+const hv = location.hash.match(/^#(engines|air|legends|families|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
 if (hv) { if (hv[2]) cmpIds = hv[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3); setView(hv[1]); }
 </script>
 </body>
