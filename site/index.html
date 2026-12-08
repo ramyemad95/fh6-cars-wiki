@@ -129,7 +129,6 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .tach{display:block;width:min(260px,100%);margin:0 auto}.tach .tk{fill:none;stroke:#33397a;stroke-width:10}.tach .zn{fill:none;stroke:var(--neon);stroke-width:10;opacity:.75}
 .tach text{fill:#a3a8d6;font:11px var(--body)}.tach .rd{fill:var(--ink);font:700 17px var(--display)}.tach .nd{stroke:#fea71d;stroke-width:4;stroke-linecap:round}.tach .hub{fill:#fea71d}
 .rev{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font:600 17px/1 var(--display)}.rev input{width:100%;accent-color:var(--neon)}
-.duo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;margin:8px 28px 6px}
 .epanel{background:var(--night);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
 .epanel h3{font:600 22px/1.1 var(--display);margin:0 0 6px}.epanel .sub{margin:0 0 12px;color:var(--muted)}
 .race-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.race-ctl .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
@@ -141,12 +140,9 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .ptr.win .bar{background:linear-gradient(90deg,#fea71d66,#fea71d)}
 .ptr .nm{position:relative;display:flex;justify-content:space-between;gap:10px;padding:0 10px;line-height:34px;font-size:14px;white-space:nowrap}
 .ptr .nm span{overflow:hidden;text-overflow:ellipsis}.ptr .nm b{font:700 16px var(--display)}.ptr button:hover .nm span{text-decoration:underline}
-.cans{display:grid;gap:14px}.canrow b{font:700 22px/1 var(--display)}.canrow p{margin:2px 0 0;color:var(--muted);font-size:14px}
-.canrow button{border:0;background:none;padding:0;color:var(--ink);text-align:left;font:inherit}.canrow button:hover{text-decoration:underline}
 .canline{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0 2px;min-height:44px;align-items:flex-end}.canline svg{width:24px;height:44px}
 .canline .shell{fill:#121530;stroke:#4a51a8;stroke-width:1.5}.canline .liq{fill:var(--neon)}.canline .rim{fill:#7d83b8}
-.canrow.big .liq{fill:#fea71d}.canrow.small .liq{fill:#2dcdf9}
-@media (max-width:760px){.duo{grid-template-columns:1fr;margin:8px 14px}.epanel{padding:12px}}
+@media (max-width:760px){.epanel{padding:12px}}
 .mixbar{display:flex;height:26px;border-radius:8px;overflow:hidden;gap:2px;margin:0 0 8px}.mixbar button{border:0;padding:0;background:var(--ac);min-width:6px}.mixbar button:hover{filter:brightness(1.2)}
 .mixkey{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}.mixkey button{border:0;background:none;padding:0;font-size:14px;color:var(--muted)}.mixkey button:hover{color:var(--ink)}
 .mixkey i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:6px}.mixkey b{color:var(--ink)}
@@ -196,7 +192,9 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .lctl{display:grid;gap:10px;margin:8px 0}.lctl .seg{display:flex;flex-wrap:wrap;gap:6px}.lctl .seg button{border:1px solid var(--line);background:var(--night);color:var(--muted);border-radius:99px;padding:4px 12px;font:600 15px var(--body)}
 .lctl .seg button.on{border-color:var(--neon);color:var(--ink);background:var(--neon-soft)}.lctl label{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font:600 16px var(--display)}.lctl input{accent-color:var(--neon);width:100%}
 .lgame{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.lgame button{text-align:left;border:1px solid var(--line);background:var(--night);border-radius:10px;padding:6px 10px;color:var(--ink);font-size:14px}.lgame button:hover{border-color:var(--neon)}.lgame small{display:block;color:var(--muted)}
-@media (max-width:760px){.litre{grid-template-columns:1fr;padding:14px}}
+.solo{margin:8px 28px 6px}.litre.solo{background:var(--night);border-radius:16px}.litre h3{font:600 24px/1.1 var(--display)}.lgame button.on{border-color:var(--neon);background:var(--neon-soft)}
+.lcans .canline{min-height:40px;margin:2px 0 0}.lcans p{margin:0;font-size:14px}
+@media (max-width:760px){.litre{grid-template-columns:1fr;padding:14px}.solo{margin:8px 14px}}
 /* grid + cards */
 main{padding:22px 0 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
@@ -471,7 +469,6 @@ button.lnk:hover{color:var(--neon)}
 <section class="view wrap" id="v-engines" hidden>
   <h2>Engines</h2>
   <p class="lead">Every kind of engine in the game, what makes each one tick, and the cars to try it in. Tap an engine to see it run.</p>
-  <section class="litre" id="litre"></section>
   <div class="eng-grid" id="engines"></div>
 </section>
 <section class="view wrap" id="v-air" hidden>
@@ -1120,66 +1117,11 @@ function engSvg(type, T = 1.2){
 }
 const ENGINE_ORDER = Object.keys(ENG);
 const engCars = t => CARS.filter(c => c.cats.engine === t);
-// What the litre figure means: swept volume of every cylinder added up. Interactive: cylinders × size per cylinder.
-const LIT = {n: 4, per: 500, car: null};
-const litres = cc => cc < 1000 ? `${nfmt(cc)} cc (${(cc / 1000).toFixed(cc < 100 ? 2 : 1)} L)` : (cc / 1000).toFixed(1) + ' L';
-function litreSvg(n, per){
-  const W = 400, gap = 6, w = Math.min(72, (W - 30 - gap * (n - 1)) / n), x0 = (W - (n * w + gap * (n - 1))) / 2;
-  const s = 14 + per / 1000 * 116, ph = 16, top = 34, dur = 1.4;
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const cyl = i => { const x = x0 + i * (w + gap), b = `begin="-${(i * dur / n * (n > 1 ? 1.5 : 0) % dur).toFixed(2)}s"`, rep = 'repeatCount="indefinite"';
-    const anim = (attr, a, z) => reduce ? '' : `<animate attributeName="${attr}" values="${a};${z};${a}" dur="${dur}s" ${b} ${rep} calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>`;
-    return `<rect x="${x}" y="${top}" width="${w}" height="${(s + ph + 4).toFixed(1)}" class="wall"/>
-      <rect x="${x + 2}" y="${top}" width="${w - 4}" height="${reduce ? s.toFixed(1) : 0}" class="sw">${anim('height', 0, s.toFixed(1))}</rect>
-      <rect x="${x + 2}" y="${reduce ? (top + s).toFixed(1) : top}" width="${w - 4}" height="${ph}" rx="2" class="pk">${anim('y', top, (top + s).toFixed(1))}</rect>
-      <rect x="${x - 2}" y="${top - 8}" width="${w + 4}" height="8" rx="2" class="hd"/>`; };
-  const H = top + 130 + ph + 30;
-  return `<svg class="lsv esv" viewBox="0 0 ${W} ${H}" role="img" aria-label="${n} cylinders of ${per} cc each">${Array.from({length: n}, (_, i) => cyl(i)).join('')}
-    <text x="${W / 2}" y="18" text-anchor="middle">the blue is the volume each piston sweeps: ${nfmt(per)} cc per cylinder</text>
-    <text x="${W / 2}" y="${H - 10}" text-anchor="middle">${n} × ${nfmt(per)} cc = ${nfmt(n * per)} cc</text></svg>`;
-}
-function litreGame(){
-  const xs = CARS.filter(isReal).map(c => { const cc = rv(c, 'displacement_cc'), e = ENG[c.cats.engine];
-    return cc && e && e.n && c.cats.engine !== 'Rotary' && cc.value > 40 ? {c, cc: cc.value, n: e.n} : null; }).filter(Boolean).sort((a, b) => a.cc - b.cc);
-  if (!xs.length) return {html: '', xs};
-  const tally = {}; for (const x of xs){ const l = (x.cc / 1000).toFixed(1); tally[l] = (tally[l] || 0) + 1; }
-  const [common, cn] = Object.entries(tally).sort((a, b) => b[1] - a[1])[0];
-  const mid = xs.find(x => (x.cc / 1000).toFixed(1) === common);
-  const pick = [['Smallest in the game', xs[0]], [`Most common size: ${common} L (${cn} cars)`, mid], ['Biggest in the game', xs[xs.length - 1]]];
-  return {html: pick.map(([lab, x]) => `<button data-litre="${x.c.id}"><small>${lab}</small>${esc(x.c.year + ' ' + short(x.c))}: ${litres(x.cc)} ${esc(x.c.cats.engine)}</button>`).join(''), xs};
-}
-function renderLitre(){
-  const box = $('#litre'); if (!box) return;
-  if (!box.dataset.done){
-    box.dataset.done = 1;
-    const g = litreGame(); LIT.xs = g.xs;
-    box.innerHTML = `<div><div id="lsvbox"></div></div>
-      <div><h3>What does "2.0 litres" mean?</h3>
-        <p>It's the engine's size: the space the pistons sweep as they slide from the top of their cylinders to the bottom, added up over every cylinder.</p>
-        <p class="muted">1 litre is 1,000 cc (cubic centimetres). So a 2.0 L four-cylinder has four cylinders of about 500 cc each.</p>
-        <div class="lctl"><div class="seg" id="lcyl">${[1, 2, 3, 4, 5, 6, 8, 10, 12].map(n => `<button data-lcyl="${n}">${n} cyl</button>`).join('')}</div>
-          <label>Per cylinder <input type="range" id="lper" min="25" max="1000" step="25" aria-label="Size of each cylinder in cc"></label></div>
-        <p class="lsum" id="lsum"></p><p class="muted" id="lcar" style="min-height:1.4em"></p>
-        <p>More litres means more air and fuel in every turn, so a bigger engine usually makes more power and torque. Turbos and superchargers get round this by forcing extra air in, which is how a small engine can beat a big one.</p>
-        <p class="muted">Americans often quote cubic inches: 1 cubic inch is 16.39 cc, so a 427 is about 7.0 L.</p>
-        ${g.html ? `<p style="margin:12px 0 4px"><b>Try a real one</b></p><div class="lgame">${g.html}</div>` : ''}</div>`;
-  }
-  drawLitre();
-}
-function drawLitre(){
-  if (!$('#lsvbox')) return;
-  $('#lsvbox').innerHTML = litreSvg(LIT.n, LIT.per); motionCheck($('#lsvbox'));
-  $('#lper').value = LIT.per;
-  document.querySelectorAll('#lcyl button').forEach(b => b.classList.toggle('on', +b.dataset.lcyl === LIT.n));
-  const tot = LIT.n * LIT.per;
-  $('#lsum').innerHTML = `${LIT.n} × ${nfmt(LIT.per)} cc = ${nfmt(tot)} cc = <b>${(tot / 1000).toFixed(tot < 100 ? 2 : 1)} litres</b>`;
-  $('#lcar').innerHTML = LIT.car ? `That's the <button class="lnk" data-open="${LIT.car.c.id}">${esc(LIT.car.c.year + ' ' + short(LIT.car.c))}</button>: ${nfmt(LIT.car.cc)} cc from its sourced specs.` : '';
-}
 function renderEngines(){
   const list = ENGINE_ORDER.map(t => [t, engCars(t).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
   $('#engines').innerHTML = list.map(([t, n]) => `<button class="ecard" data-engine="${esc(t)}"><div class="art">${engSvg(t)}</div>
     <div class="eb"><h3>${esc(t)}<small>${n} ${n === 1 ? 'car' : 'cars'}</small></h3><p>${esc(ENG[t].tag)}</p></div></button>`).join('');
-  motionCheck($('#engines')); renderLitre();
+  motionCheck($('#engines'));
 }
 function motionCheck(root){
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) root.querySelectorAll('svg.esv').forEach(s => { s.pauseAnimations?.(); s.setCurrentTime?.(0.3); });
@@ -1233,7 +1175,7 @@ function racePanel(t){
   const all = raceRows(t, false), road = raceRows(t, true);
   if (all.length < 2) return '';
   const both = road.length >= 2 && road.length < all.length;
-  return `<section class="epanel" id="race" data-t="${esc(t)}" data-road="${both ? 1 : 0}"><h3>Power-per-tonne race</h3>
+  return `<section class="epanel solo" id="race" data-t="${esc(t)}" data-road="${both ? 1 : 0}"><h3>Power-per-tonne race</h3>
     <p class="sub">Who has the most horsepower for every tonne they carry? The biggest power figure doesn't always win.</p>
     <div class="race-ctl"><button class="btn hot" id="raceGo">Go</button>${both ? `<span class="seg"><button data-race="1" class="on">Road cars</button><button data-race="0">All real cars</button></span>` : ''}</div>
     <ol class="ptl" id="lanes"></ol>
@@ -1259,33 +1201,69 @@ function fillRace(go){
   setTimeout(() => { if ($('#race')) nums.forEach(n => n.textContent = nfmt(+n.dataset.v) + ' hp/t'); }, 1800);
 }
 
-// One cylinder in soda cans (330 ml): sourced engine size divided by the cylinder count.
+// Engine size for one engine type: its real cylinder count × the size of each cylinder, from the sourced engine sizes
+// of the real cars with that engine. Includes the soda-can comparison (330 ml = 330 cc).
 const CAN = 330;
+const LIT = {n: 4, per: 500, car: null, xs: [], top: 1000};
+const litres = cc => cc < 1000 ? `${nfmt(cc)} cc (${(cc / 1000).toFixed(cc < 100 ? 2 : 1)} L)` : (cc / 1000).toFixed(1) + ' L';
+const canWords = v => { const k = v / CAN; if (k >= 1.15) return `about ${nfmt(k, 1)} soda cans`; if (k >= 0.9) return 'about one soda can';
+  return k >= .7 ? 'about three quarters of a can' : k >= .45 ? 'about half a can' : k >= .2 ? 'about a quarter of a can' : 'less than a quarter of a can'; };
 function canSvg(f){
   const h = 34 * Math.max(0, Math.min(1, f));
   return `<svg viewBox="0 0 24 44" aria-hidden="true"><rect x="3" y="5" width="18" height="37" rx="3" class="shell"/><rect x="4" y="${(41 - h).toFixed(1)}" width="16" height="${h.toFixed(1)}" rx="2" class="liq"/><rect x="5" y="2" width="14" height="4" rx="2" class="rim"/></svg>`;
 }
-const canWords = v => { const k = v / CAN; if (k >= 1.9) return `about ${nfmt(k, 1)} soda cans`; if (k >= 0.95) return 'about one soda can';
-  return k >= .7 ? 'about three quarters of a can' : k >= .45 ? 'about half a can' : k >= .2 ? 'about a quarter of a can' : 'less than a quarter of a can'; };
-function cansPanel(t){
-  const e = ENG[t]; if (!e || t === 'Electric' || t === 'Rotary' || !e.n) return '';
-  const xs = engCars(t).filter(isReal).map(c => { const cc = rv(c, 'displacement_cc'); return cc && cc.value > 40 ? {c, cc: cc.value, per: cc.value / e.n} : null; })
-    .filter(Boolean).sort((a, b) => b.per - a.per);
-  if (!xs.length) return '';
-  const pick = [['big', 'Biggest cylinders', xs[0]]];
-  if (xs.length >= 3) pick.push(['', 'Typical', xs[Math.floor(xs.length / 2)]]);
-  if (xs.length >= 2) pick.push(['small', 'Smallest cylinders', xs[xs.length - 1]]);
-  const row = ([cls, lab, x]) => { const k = x.per / CAN, full = Math.floor(k), cans = [];
-    for (let i = 0; i < full; i++) cans.push(canSvg(1)); if (k - full > .04) cans.push(canSvg(k - full));
-    return `<div class="canrow ${cls}"><p>${lab}</p><b>${nfmt(x.per)} cc</b> <span class="missing">per ${e.n === 1 ? 'engine' : 'cylinder'}</span>
-      <div class="canline" title="${nfmt(x.per)} ml">${cans.join('')}</div>
-      <p>${canWords(x.per)}: <button data-open="${x.c.id}">${esc(x.c.year + ' ' + short(x.c))}</button>, ${nfmt(x.cc)} cc${e.n > 1 ? ` ÷ ${e.n}` : ''}</p></div>`; };
-  return `<section class="epanel"><h3>${e.n === 1 ? 'The cylinder' : 'One cylinder'} in soda cans</h3>
-    <p class="sub">1 cc is 1 ml, so each can is 330 cc of air and fuel ${e.n === 1 ? 'drawn in' : 'one cylinder draws in'} every second turn of the crank.</p>
-    <div class="cans">${pick.map(row).join('')}</div>
-    <p class="missing">Sourced engine size ÷ ${e.n} ${e.n === 1 ? 'cylinder' : 'cylinders'}, from ${xs.length} real ${xs.length === 1 ? 'car' : 'cars'}.</p></section>`;
+const cansOf = cc => { const k = cc / CAN, full = Math.floor(k), out = []; for (let i = 0; i < full; i++) out.push(canSvg(1)); if (k - full > .04) out.push(canSvg(k - full)); return out.join(''); };
+function litreSvg(n, per, top){
+  const W = 400, gap = n > 8 ? 4 : 6, w = Math.min(72, (W - 30 - gap * (n - 1)) / n), x0 = (W - (n * w + gap * (n - 1))) / 2;
+  const s = 14 + Math.min(per, top) / top * 116, ph = 16, y0 = 34, dur = 1.4, rep = 'repeatCount="indefinite"';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cyl = i => { const x = x0 + i * (w + gap), b = `begin="-${(i * dur / n * (n > 1 ? 1.5 : 0) % dur).toFixed(2)}s"`;
+    const anim = (attr, a, z) => reduce ? '' : `<animate attributeName="${attr}" values="${a};${z};${a}" dur="${dur}s" ${b} ${rep} calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>`;
+    return `<rect x="${x}" y="${y0}" width="${w}" height="${(s + ph + 4).toFixed(1)}" class="wall"/>
+      <rect x="${x + 2}" y="${y0}" width="${w - 4}" height="${reduce ? s.toFixed(1) : 0}" class="sw">${anim('height', 0, s.toFixed(1))}</rect>
+      <rect x="${x + 2}" y="${reduce ? (y0 + s).toFixed(1) : y0}" width="${w - 4}" height="${ph}" rx="2" class="pk">${anim('y', y0, (y0 + s).toFixed(1))}</rect>
+      <rect x="${x - 2}" y="${y0 - 8}" width="${w + 4}" height="8" rx="2" class="hd"/>`; };
+  const H = y0 + 130 + ph + 30;
+  return `<svg class="lsv esv" viewBox="0 0 ${W} ${H}" role="img" aria-label="${n} cylinders of ${per} cc each">${Array.from({length: n}, (_, i) => cyl(i)).join('')}
+    <text x="${W / 2}" y="18" text-anchor="middle">blue: the space each piston sweeps, ${nfmt(per)} cc</text>
+    <text x="${W / 2}" y="${H - 10}" text-anchor="middle">${n} × ${nfmt(per)} cc = ${nfmt(n * per)} cc</text></svg>`;
 }
-
+function litrePanel(t){
+  const e = ENG[t]; if (!e || !e.n || t === 'Electric' || t === 'Rotary') return '';
+  const n = e.n, xs = engCars(t).filter(isReal).map(c => { const cc = rv(c, 'displacement_cc'); return cc && cc.value > 40 ? {c, cc: cc.value, n} : null; })
+    .filter(Boolean).sort((a, b) => a.cc - b.cc);
+  if (!xs.length) return '';
+  const tally = {}; for (const x of xs){ const l = litres(x.cc); tally[l] = (tally[l] || 0) + 1; }
+  const [common, cn] = Object.entries(tally).sort((a, b) => b[1] - a[1])[0];
+  const first = xs[0], last = xs[xs.length - 1], same = (a, b) => litres(a.cc) === litres(b.cc);
+  const mid = cn > 1 ? xs.find(x => litres(x.cc) === common && x !== first && x !== last) || xs.find(x => litres(x.cc) === common) : null;
+  const pick = [['Smallest', first]];
+  if (mid && !same(mid, first) && !same(mid, last)) pick.push([`Most common: ${common}, ${cn} cars`, mid]);
+  if (!same(first, last)) pick.push(['Biggest', last]);
+  const lo = Math.max(25, Math.floor(xs[0].cc / n / 25) * 25 - 25), hi = Math.ceil(xs[xs.length - 1].cc / n / 25) * 25 + 25;
+  Object.assign(LIT, {n, xs, lo, hi, top: hi, car: mid || xs[0], per: Math.round((mid || xs[0]).cc / n), t});
+  const word = n === 1 ? 'its one cylinder' : `its ${n} cylinders`;
+  return `<section class="litre solo"><div><div id="lsvbox"></div></div>
+    <div><h3>How big is a${/^[AEIOU]/.test(t) ? 'n' : ''} ${esc(t)}?</h3>
+      <p>The litre figure on ${/^[AEIOU]/.test(t) ? 'an' : 'a'} ${esc(t)} is the space its pistons sweep as they slide from the top of ${word} to the bottom${n === 1 ? '' : ', added up'}. 1 litre is 1,000 cc.</p>
+      <div class="lctl"><label>Per cylinder <input type="range" id="lper" min="${lo}" max="${hi}" step="5" aria-label="Size of each cylinder in cc"></label></div>
+      <p class="lsum" id="lsum"></p>
+      <div class="lcans"><div class="canline" id="lcans"></div><p class="muted" id="lcanw"></p></div>
+      <p class="muted" id="lcar" style="min-height:1.4em"></p>
+      <p style="margin:10px 0 4px"><b>Real ${esc(t)} engines in the game</b></p><div class="lgame">${pick.map(([lab, x]) => `<button data-litre="${x.c.id}"><small>${lab}</small>${esc(x.c.year + ' ' + short(x.c))}: ${litres(x.cc)}</button>`).join('')}</div>
+      <p class="missing">Sourced engine size ÷ ${n} ${n === 1 ? 'cylinder' : 'cylinders'}, from ${xs.length} real ${xs.length === 1 ? 'car' : 'cars'}. The slider covers their range. A soda can is 330 ml, the same as 330 cc.</p></div></section>`;
+}
+function drawLitre(){
+  if (!$('#lsvbox')) return;
+  $('#lsvbox').innerHTML = litreSvg(LIT.n, LIT.per, LIT.top); motionCheck($('#lsvbox'));
+  $('#lper').value = LIT.per;
+  const tot = LIT.n * LIT.per;
+  $('#lsum').innerHTML = `${LIT.n === 1 ? '' : `${LIT.n} × `}${nfmt(LIT.per)} cc = <b>${(tot / 1000).toFixed(tot < 100 ? 2 : 1)} litres</b>`;
+  $('#lcans').innerHTML = cansOf(LIT.per);
+  $('#lcanw').textContent = `${LIT.n === 1 ? 'The cylinder' : 'Each cylinder'} holds ${canWords(LIT.per)}${LIT.n === 1 ? '' : `; the whole engine about ${nfmt(tot / CAN, tot / CAN < 10 ? 1 : 0)} cans`}.`;
+  $('#lcar').innerHTML = LIT.car ? `Showing the <button class="lnk" data-open="${LIT.car.c.id}">${esc(LIT.car.c.year + ' ' + short(LIT.car.c))}</button>: ${nfmt(LIT.car.cc)} cc from its sourced specs.` : 'Your own size: drag the slider or pick a real engine below.';
+  document.querySelectorAll('.lgame button').forEach(b => b.classList.toggle('on', LIT.car && +b.dataset.litre === LIT.car.c.id));
+}
 // By the numbers: from the sourced records of the cars with this engine type.
 function engNumbers(t){
   const cars = engCars(t), real = cars.filter(isReal);
@@ -1343,7 +1321,7 @@ function openEngine(t){
         <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
         <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
         <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
-    ${(() => { const a = racePanel(t), b = cansPanel(t); return a || b ? `<div class="duo"${a && b ? '' : ' style="grid-template-columns:1fr"'}>${a}${b}</div>` : ''; })()}
+    ${litrePanel(t)}${racePanel(t)}
     <div class="e-body">
       <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
       <div>${nums.mix}${nums.sits}</div>
@@ -1353,7 +1331,7 @@ function openEngine(t){
       ${borrowed.length ? `<div><h3>Borrowed engines</h3><p class="missing" style="margin-top:0">Cars in the game powered by another maker's ${esc(t)}, checked against each car's sourced engine description.</p>${miniCars(borrowed.map(c => ({c, sub: BORROWED[c.id] + ' engine'})))}</div>` : ''}</div>` : ''}
     <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
       ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
-  motionCheck($('#detail')); fillRace(false);
+  motionCheck($('#detail')); fillRace(false); drawLitre();
 }
 function showEngAsp(v){
   const [t, id] = v.split('|'), a = AIR.find(x => x.id === id); if (!a) return;
@@ -1653,12 +1631,11 @@ function showAir(id){
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); if (e.target.id === 'lper') { LIT.per = +e.target.value; LIT.car = null; drawLitre(); } });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-lcyl],[data-litre],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-litre],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
-  if (t.dataset.lcyl) { LIT.n = +t.dataset.lcyl; LIT.car = null; drawLitre(); return; }
-  if (t.dataset.litre) { const x = LIT.xs.find(x => x.c.id === +t.dataset.litre); if (x) { LIT.n = x.n; LIT.per = Math.max(25, Math.min(1000, Math.round(x.cc / x.n))); LIT.car = x; drawLitre(); } return; }
+  if (t.dataset.litre) { const x = LIT.xs.find(x => x.c.id === +t.dataset.litre); if (x) { LIT.per = Math.round(x.cc / x.n); LIT.car = x; drawLitre(); } return; }
   if (t.id === 'raceGo') { fillRace(true); return; }
   if (t.dataset.race) { t.parentNode.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === t)); fillRace(true); return; }
   if (t.dataset.legend) { openLegend(t.dataset.legend); return; }
