@@ -198,7 +198,11 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .lcans .canline{min-height:40px;margin:2px 0 0}.lcans p{margin:0;font-size:14px}
 @media (max-width:760px){.litre{grid-template-columns:1fr;padding:14px}.solo{margin:8px 14px}}
 .horses{display:flex;flex-wrap:wrap;gap:2px;font-size:22px;line-height:1;margin:4px 0}.horses span{display:inline-block;animation:gallop .5s ease-in-out infinite alternate}
-@keyframes gallop{from{transform:translateY(0)}to{transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.horses span{animation:none}}
+@keyframes gallop{from{transform:translateY(0)}to{transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.horses span,.why .wic{animation:none}}
+.samegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.samefam h4{font:600 19px/1.15 var(--display);margin:0 0 8px}.samefam h4 small{color:var(--muted);font:500 13px var(--body);margin-left:4px}
+.samebox .ptr .pos{display:none}.samebox .ptr{grid-template-columns:1fr}
+.whygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}.why{display:grid;grid-template-columns:34px 1fr;gap:8px;background:#121530;border:1px solid var(--line);border-radius:12px;padding:10px}
+.why .wic{font-size:24px;line-height:1;animation:gallop 1.2s ease-in-out infinite alternate}.why b{font:700 17px var(--display)}.why p{margin:2px 0 0;font-size:14px;color:var(--muted)}.why a{color:var(--muted)}
 /* tuning */
 .tnote{max-width:80ch}.tjump{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}.tjump button{border:1px solid var(--line);background:var(--night);color:var(--muted);border-radius:99px;padding:5px 12px;font:600 15px var(--body)}.tjump button:hover{color:var(--ink);border-color:var(--neon)}
 .tgrid{display:grid;grid-template-columns:1fr;gap:18px}
@@ -1345,6 +1349,53 @@ function drawHp(){
   $('#hpcar').innerHTML = `Showing the <button class="lnk" data-open="${x.c.id}">${esc(x.c.year + ' ' + short(x.c))}</button>, from its sourced specs.`;
   document.querySelectorAll('#hpgame button').forEach(b => b.classList.toggle('on', +b.dataset.hp === x.c.id));
 }
+// Same engine, different power: engine families that appear in several real cars, matched by name in each car's sourced
+// engine description, plus the general reasons one engine can be rated at different outputs (sources linked).
+const SAME = [
+  ['Toyota 2JZ', /\b2JZ/], ['Toyota 1JZ', /\b1JZ/], ['Nissan RB26DETT', /RB26/], ['Nissan VR38DETT', /VR38/], ['Nissan SR20', /SR20/],
+  ['Mitsubishi 4G63', /4G63/], ['Subaru EJ', /\bEJ2/], ['Mazda 13B rotary', /\b13B/], ['Honda K-series', /\bK2[04]/], ['Honda B-series', /\bB1[68]/],
+  ['Ferrari F140 V12 family', /F140/], ['Ferrari F154 V8', /F154/], ['Ferrari F136 V8', /F136/], ['Mercedes-AMG M177/M178 V8', /M17[78]/], ['Mercedes-AMG M156/M159 V8', /M15[69]/],
+  ['Chrysler HEMI', /hemi|hellcat|demon/i], ['Ford Coyote', /coyote/i], ['BMW B58', /\bB58/], ['BMW S54', /\bS54/],
+  ['BMW S58', /\bS58/], ['VW/Audi EA888', /EA888/], ['Audi 5-cylinder (EA855)', /EA855/], ['Lamborghini V10', /\bV10\b.*(Lamborghini|Huracán|Gallardo)|5\.2 L V10/i], ['Porsche Mezger', /mezger/i],
+];
+const SAME_WHY = [
+  ['💨', 'More air', 'A turbo or supercharger squeezes more air into the same cylinders, so more fuel can burn on every stroke. Turning the boost up is the usual way one engine makes more power.', 'https://en.wikipedia.org/wiki/Turbocharger'],
+  ['⏱️', 'More revs', 'Power is torque times revs. If an engine can spin faster while keeping its twist, it makes more power.', 'https://en.wikipedia.org/wiki/Power_band'],
+  ['🎚️', 'Cams and valve timing', 'The camshafts decide when the valves open and for how long. Wilder timing lets the engine breathe better high in the revs.', 'https://en.wikipedia.org/wiki/Variable_valve_timing'],
+  ['🌀', 'Intake and exhaust', 'Bigger, freer-flowing intakes and exhausts let air in and out more easily.', 'https://en.wikipedia.org/wiki/Engine_tuning'],
+  ['🔥', 'Compression and fuel', 'Squeezing the mixture harder gets more out of each bang, but needs higher-octane fuel so it doesn\'t knock.', 'https://en.wikipedia.org/wiki/Compression_ratio'],
+  ['💻', 'The engine computer', 'The ECU sets fuel, spark timing and boost. A different tune can add or take away power without changing a single part.', 'https://en.wikipedia.org/wiki/Engine_control_unit'],
+  ['📜', 'Rules and markets', 'Japan\'s carmakers kept to an agreed output ceiling for cars sold at home. Toyota quoted the twin-turbo 2JZ-GTE at 280 PS in Japan, but 320 hp for North America and Europe.', 'https://en.wikipedia.org/wiki/Toyota_JZ_engine'],
+  ['📏', 'How it is measured', 'Older US "SAE gross" figures were taken without the alternator, water pump and other accessories, so they read higher than net figures for the same engine. PS is 1.4% smaller than hp, and power at the wheels is lower than at the crank.', 'https://en.wikipedia.org/wiki/Horsepower'],
+];
+function samePanel(t){
+  const real = engCars(t).filter(isReal);
+  const fams = SAME.map(([name, re]) => { const seen = new Set(), xs = real.filter(c => re.test(engText(c))).map(c => ({c, hp: rv(c, 'power_hp')?.value})).filter(x => x.hp > 0 && !seen.has(x.c.year + x.c.name + x.hp) && seen.add(x.c.year + x.c.name + x.hp)).sort((a, b) => a.hp - b.hp);
+    return xs.length >= 2 && xs[xs.length - 1].hp / xs[0].hp >= 1.15 ? {name, xs} : null; }).filter(Boolean)
+    .sort((a, b) => b.xs[b.xs.length - 1].hp / b.xs[0].hp - a.xs[a.xs.length - 1].hp / a.xs[0].hp).slice(0, 3);
+  const tagsOf = c => { const k = c.cats.kind, a = c.cats.aspiration, out = [];
+    if (/race/.test(k)) out.push('race car'); else if (/modified/.test(k)) out.push('modified build');
+    if (/hybrid/i.test(a)) out.push('plus electric motors'); else if (a && a !== 'Unknown') out.push(a.toLowerCase());
+    return out; };
+  const why = f => { const asp = new Set(f.xs.map(x => x.c.cats.aspiration)), yrs = f.xs.map(x => x.c.year), out = [];
+    if (asp.size > 1) out.push('they breathe differently');
+    if (f.xs.some(x => /race|modified/.test(x.c.cats.kind))) out.push('some are race or modified builds');
+    if (f.xs.some(x => /hybrid/i.test(x.c.cats.aspiration))) out.push('some add electric motors');
+    if (Math.max(...yrs) - Math.min(...yrs) >= 5) out.push(`these versions span ${Math.max(...yrs) - Math.min(...yrs)} years`);
+    if (!out.length) out.push('different tunes of the same engine');
+    return out.join(', '); };
+  const famHtml = f => { const mx = f.xs[f.xs.length - 1].hp, show = f.xs.length > 6 ? [...f.xs.slice(0, 2), ...f.xs.slice(-4)] : f.xs;
+    return `<div class="samefam"><h4>${esc(f.name)}: ${nfmt(f.xs[0].hp)} to ${nfmt(mx)} hp <small>${f.xs.length} cars</small></h4>
+      <ol class="ptl">${show.map((x, i) => `<li class="ptr${x.hp === mx ? ' win' : ''}"><span class="pos"></span><button data-open="${x.c.id}"><span class="pn">${esc(x.c.year + ' ' + short(x.c))}</span><b class="pv">${nfmt(x.hp)} hp</b>
+        <span class="pd2">${esc(tagsOf(x.c).join(' · '))}</span><span class="trk"><span class="bar" style="width:${(x.hp / mx * 100).toFixed(1)}%"></span></span></button></li>`).join('')}</ol>
+      ${f.xs.length > show.length ? `<p class="missing" style="margin:4px 0 0">${f.xs.length - show.length} more in between.</p>` : ''}
+      <p class="muted" style="margin:6px 0 0">Why they differ: ${esc(why(f))}.</p></div>`; };
+  return `<section class="epanel solo samebox"><h3>Same engine, different power</h3>
+    <p class="sub">One engine can be sold at very different outputs. These are engines that power several real cars in the game, matched by name in each car's sourced engine description.</p>
+    ${fams.length ? `<div class="samegrid">${fams.map(famHtml).join('')}</div>` : `<p class="missing">No engine of this type appears in enough real cars in the game to compare. The reasons below still apply.</p>`}
+    <h3 style="margin-top:16px">What changes an engine's power</h3>
+    <div class="whygrid">${SAME_WHY.map(([ic, h, d, u]) => `<div class="why"><span class="wic" aria-hidden="true">${ic}</span><div><b>${h}</b><p>${esc(d)} <a href="${u}" target="_blank" rel="noopener">Source</a></p></div></div>`).join('')}</div></section>`;
+}
 // By the numbers: from the sourced records of the cars with this engine type.
 function engNumbers(t){
   const cars = engCars(t), real = cars.filter(isReal);
@@ -1402,7 +1453,7 @@ function openEngine(t){
         <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
         <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
         <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
-    ${litrePanel(t)}${hpPanel(t)}${racePanel(t)}
+    ${litrePanel(t)}${hpPanel(t)}${t === 'Electric' ? '' : samePanel(t)}${racePanel(t)}
     <div class="e-body">
       <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
       <div>${nums.mix}${nums.sits}</div>

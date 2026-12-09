@@ -16,7 +16,10 @@ for that engine and the best ones to try in the game; every car page links to it
 revs slider with a rev counter (its pink band is where the real cars of that type make peak power), a "How big is it?"
 section (the litre figure animated with that engine's cylinder count, in soda cans, with its real smallest and biggest), a
 a "How strong is it?" horsepower section (a turning crank, horses of 100 hp, kW, and torque at the peak-power revs
-where the source gives one figure; hybrids are marked as combined output), a power-per-tonne race of its real cars, how the cars of that type breathe, power over the years, the most power per litre, where the engine
+where the source gives one figure; hybrids are marked as combined output), a "Same engine, different power" section (engine families such as the
+RB26DETT, VR38DETT or HEMI found by name in several real cars' sourced engine descriptions, with their outputs side by side,
+and the sourced reasons one engine can be rated differently: boost, revs, cams, intake and exhaust, compression, the ECU,
+market rules, how power is measured), a power-per-tonne race of its real cars, how the cars of that type breathe, power over the years, the most power per litre, where the engine
 sits, the legendary engines of that type, and cars that borrow another maker's engine (a hand-checked list).
 The **Legends** section lists famous engines (2JZ, RB26DETT, VTEC, HEMI…), each holding only the cars whose sourced engine
 description names it, plus themed collections (rev kings, torque monsters, bargain rockets…) built from stated rules over the
