@@ -48,7 +48,7 @@ Three more sections sit next to the car list:
   (when the sources give the years).
 - **Designers**: the people and design houses credited with each car, linked to every car they shaped.
 
-**Getting around:** the sections are grouped as *Find a car*, *How cars work* and *History and people*; on a phone
+**Getting around:** the sections are grouped as *Find a car*, *How cars work* (Engines, Turbo & air, Tuning) and *History and people* (Legends, Family trees, Makers, Designers); on a phone
 they sit behind a Sections button at the top. Every section and every page you open is its own step in the browser
 history, so Back returns to the last thing you saw (and to where you had scrolled), Close returns to the section you
 started from, and a shared link opens over the car list. Long engine pages start with an "On this page" list.
