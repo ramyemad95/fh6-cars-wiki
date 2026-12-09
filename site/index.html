@@ -467,6 +467,46 @@ button.lnk:hover{color:var(--neon)}
   .grow{grid-template-columns:60px minmax(0,1fr) auto 56px}.grow .v.g{display:none}.grow img{width:60px}
   .wrap{padding:0 14px}
 }
+/* Drivetrain & gears */
+.dsec{background:var(--deck);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:0 0 22px}
+.dsec>h3{font:italic 700 30px/1 var(--display);margin:0 0 6px}
+.dsec .lead2{color:var(--muted);margin:0 0 14px;max-width:80ch}
+.dpick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.dpick .btn{font-size:16px;padding:9px 14px}.dpick .btn small{font:500 13px var(--body);color:var(--muted);margin-left:4px}
+.dpick .btn[aria-pressed=true]{background:color-mix(in srgb,var(--dc,var(--neon)) 22%,transparent);border-color:var(--dc,var(--neon))}
+.dgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:start;margin:0 0 14px}
+.dgrid.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.dtxt h4{font:italic 700 24px/1.1 var(--display);margin:0 0 8px}.dtxt p{margin:0 0 10px}
+.dtxt ul{margin:0 0 10px;padding-left:18px}.dtxt li{margin:0 0 6px}
+.dsrc{font-size:13px;color:var(--muted)}.dsrc a{color:var(--muted)}
+.dsv{width:100%;height:auto;display:block}
+.dsv text{fill:#c9cdf2;font:600 11px var(--body)}.dsv .lbl{fill:var(--muted);font-weight:500}
+.dsv .body{fill:#262b5e;stroke:#3d4386;stroke-width:2}.dsv .glass{fill:#151839}
+.dsv .eng{fill:#3a2f6e;stroke:#8b7fe0;stroke-width:2}
+.dsv .whl rect{fill:#0c0e24;stroke:#4a5090;stroke-width:2}.dsv .whl.on rect{stroke:var(--dc);fill:color-mix(in srgb,var(--dc) 30%,#0c0e24)}
+.dsv .tread{stroke:var(--dc);stroke-width:2;opacity:.8;animation:tread .35s linear infinite}
+@keyframes tread{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+.dsv .whl.on{clip-path:inset(0 round 5px)}
+.dsv .pw{fill:none;stroke:var(--dc);stroke-width:5;stroke-linecap:round;stroke-dasharray:10 8;animation:flow .6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+.dsv .cdiff{fill:#151839;stroke:var(--dc);stroke-width:3}
+.dsv.corner .road{fill:none;stroke:#1c2048;stroke-width:46}.dsv.corner .line{fill:none;stroke:#7d83b8;stroke-width:2;stroke-dasharray:6 6}
+.dsv.corner .trail{fill:none;stroke:var(--dc);stroke-width:3;opacity:.7}
+.dsv.corner #ccar rect{fill:var(--dc)}.dsv.corner #ccar .nose{fill:#fff}
+.dsv.side .tyre{fill:#0c0e24;stroke:#7d83b8;stroke-width:4}.dsv.side .axle{stroke:#7d83b8;stroke-width:3}
+.dsv.side .beam rect{fill:#3d4386}.dsv.side .beam .wt{fill:var(--neon);opacity:.85}.dsv.side .pivot{fill:#7d83b8}
+.dsplit{text-align:center;margin:6px 0 4px;font-size:15px;color:var(--muted)}.dsplit b{font:italic 700 26px var(--display);color:var(--ink)}
+.gread{display:flex;justify-content:center;gap:14px;align-items:baseline;margin:4px 0 10px}.gread b{font:italic 700 24px var(--display)}.gread span{color:var(--muted)}
+.gnote{margin:8px 0 4px}
+.dsv.trace .ax{fill:none;stroke:#4a5090;stroke-width:1.5}.dsv.trace .grid{stroke:#262b5e;stroke-width:1}
+.dsv.trace .rpmline{fill:none;stroke:var(--neon);stroke-width:2.5;stroke-linejoin:round}
+.gdec{margin:16px 0 6px}.gdec h4{font:italic 700 22px var(--display);margin:0 0 4px}
+.gdrow{display:grid;grid-template-columns:70px minmax(0,1fr) 80px 64px;gap:10px;align-items:center;font-size:14px;margin:0 0 6px}
+.gtrk{height:12px;background:var(--night);border-radius:99px;overflow:hidden}.gtrk i{display:block;height:100%;background:linear-gradient(90deg,#ff2d8a66,var(--neon));border-radius:99px}
+.gdrow small{color:var(--muted)}
+@media (max-width:1000px){.dgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dgrid .dtxt{grid-column:1/-1}}
+@media (max-width:640px){.dgrid,.dgrid.two{grid-template-columns:1fr}.dsec{padding:14px 12px}.dsec>h3{font-size:26px}.gdrow{grid-template-columns:52px minmax(0,1fr) 62px}.gdrow small{display:none}}
+@media (prefers-reduced-motion:reduce){.dsv .tread,.dsv .pw{animation:none}}
 /* sections: grouped so the eleven tabs read as three short lists */
 .brand .home{all:unset;cursor:pointer;display:inline-block}
 .brand .home:focus-visible{outline:3px solid var(--neon);outline-offset:2px;border-radius:6px}
@@ -526,6 +566,7 @@ button.lnk:hover{color:var(--neon)}
   .ecard h3{font-size:20px;flex-direction:column;align-items:flex-start;gap:2px}
   .ecard p{font-size:13px}
   .mk-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .mini{grid-template-columns:1fr 1fr;gap:8px}.mini span{font-size:13px}
 }
 @media (max-width:640px){
   dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0}
@@ -556,6 +597,7 @@ button.lnk:hover{color:var(--neon)}
   <div class="tg"><span class="tgl">How cars work</span><div class="tgb">
     <button data-view="engines">Engines</button>
     <button data-view="air">Turbo &amp; air</button>
+    <button data-view="drive">Drivetrain &amp; gears</button>
     <button data-view="tune">Tuning</button></div></div>
   <div class="tg"><span class="tgl">History and people</span><div class="tgb">
     <button data-view="legends">Legends</button>
@@ -596,6 +638,11 @@ button.lnk:hover{color:var(--neon)}
   <h2>Turbo &amp; air</h2>
   <p class="lead">How an engine gets its air, and why it changes the way a car feels. Every kind in the game, animated, with the cars to try it in.</p>
   <div id="air"></div>
+</section>
+<section class="view wrap" id="v-drive" hidden>
+  <h2>Drivetrain &amp; gears</h2>
+  <p class="lead">How the engine's power reaches the road: which wheels it drives, where the engine sits, and the gearbox in between. Pick one and watch what changes, then see the cars in the game built that way.</p>
+  <div id="drive"></div>
 </section>
 <section class="view wrap" id="v-tune" hidden>
   <h2>Tuning</h2>
@@ -661,6 +708,26 @@ function ownerIn(m, year){
   return hits.length === 1 && maybes.length === 1 ? hits[0].owner : null;
 }
 // Designers index: name -> [{car, role, confidence}]; design houses kept apart.
+// Gearbox type, read from the sourced transmission description only (never the game's figure).
+const GB_RX = [['Dual-clutch', /dual[- ](?:dry[- ]|wet[- ])?clutch|\bdct\b|\bpdk\b|\bdsg\b|\btct\b|twin[- ]clutch|s tronic|double[- ]clutch/],
+  ['CVT', /\bcvt\b|continuously variable|xtronic|lineartronic|e-?cvt/],
+  ['Single-speed', /single[- ]speed|1-speed|single reduction|direct[- ]drive|fixed[- ]ratio|reduction gear/],
+  ['Sequential', /sequential/],
+  ['Automated manual', /\bsmg\b|automated (?:manual|gearbox)|single[- ]clutch|\bisr\b|e-?gear|\bf1\b|selespeed|\bamt\b|r tronic|robotis|robotiz|duoselect|\basg\b|semi-automatic|cambiocorsa/],
+  ['Automatic', /automatic|torque[- ]converter|tiptronic|steptronic|powerglide|hydra-?matic|torqueflite|\bauto\b/],
+  ['Manual', /manual|h-pattern|dog-?leg|crash box|non-synchro/]];
+// When a car was offered with two ("6-speed manual or 8-speed automatic"), the one named first counts.
+// "automated manual" is matched before the plain "manual" inside it, so a tie at the same spot keeps list order.
+function gbType(t){
+  let best = null, at = Infinity;
+  for (const [k, rx] of GB_RX){ const m = t.match(rx); if (m && m.index < at){ at = m.index; best = k; } }
+  return best;
+}
+function gearboxOf(c){
+  const v = c.record?.real_specs?.transmission?.value; if (!v || !c.record?.classification?.is_real) return 'Unknown';
+  const first = String(v).split(';')[0].toLowerCase();
+  return gbType(first.replace(/\([^)]*\)/g, '')) || gbType(first) || 'Unknown';
+}
 const DESIGNERS = new Map(), HOUSES = new Map();
 for (const c of CARS){
   for (const d of c.design?.designers || []) (DESIGNERS.get(d.name) || DESIGNERS.set(d.name, []).get(d.name)).push({c, role: d.role, confidence: d.confidence});
@@ -669,13 +736,14 @@ for (const c of CARS){
 for (const c of CARS){
   const m = MAKER.get(c.maker);
   c.cats.maker = m ? m.name : 'Unknown';
+  c.cats.gearbox = gearboxOf(c);
 }
 const CLASSES = ['D','C','B','A','S1','S2','R'];
 const RARITIES = [['Common','common'],['Rare','rare'],['Epic','epic'],['Legendary','legendary'],['Forza Edition','fe'],['Barn Find','barn'],['Treasure Car','treasure']];
 const RKEY = Object.fromEntries(RARITIES);
 const GROUPS = {
   car: {title: 'The car', sub: 'Who made it, when, where, and what kind of car it is.',
-    facets: [['maker','Maker'],['decade','Decade'],['country','Country'],['kind','Kind of car'],['drivetrain','Drivetrain'],['gap','Game vs real power']]},
+    facets: [['maker','Maker'],['decade','Decade'],['country','Country'],['kind','Kind of car'],['drivetrain','Drivetrain'],['gearbox','Gearbox'],['gap','Game vs real power']]},
   engine: {title: 'Engine & power', sub: 'What is under the hood. Real figures where sourced; otherwise the game\'s.',
     facets: [['engine','Engine'],['cyl','Cylinders'],['aspiration','Aspiration'],['fuel','Fuel'],['cc','Engine size'],['power','Power'],
       ['torque','Torque'],['rpm','Peak power at'],['ptw','Power-to-weight'],['position','Engine position']]}};
@@ -684,7 +752,7 @@ const FACET_GROUP = Object.fromEntries(Object.entries(GROUPS).flatMap(([g, x]) =
 const bandRank = x => x === 'Unknown' ? 1e9 : /^Under/.test(x) ? -1 : /^\d/.test(x) ? parseFloat(x.replace(/,/g, '')) : 1e8;
 const ORDER = {power:['Under 100 hp','100–199 hp','200–299 hp','300–399 hp','400–499 hp','500–599 hp','600–799 hp','800–999 hp','1,000+ hp','Unknown'],
   ptw:['Under 100 hp/t','100–149 hp/t','150–199 hp/t','200–299 hp/t','300–399 hp/t','400–599 hp/t','600+ hp/t','Unknown']};
-const LABEL = {cyl:'Cylinders: ', fuel:'', cc:'', torque:'Torque ', rpm:'Peak power at ', maker:'', kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
+const LABEL = {cyl:'Cylinders: ', fuel:'', cc:'', torque:'Torque ', rpm:'Peak power at ', maker:'', kind:'', engine:'', aspiration:'', power:'', ptw:'', drivetrain:'', gearbox:'Gearbox: ', position:'engine: ', gap:'', decade:'', country:'', cls:'Class ', rarity:''};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en-US');
@@ -864,7 +932,7 @@ function openCar(id){
       <h2 id="d-title">${esc(c.name)}</h2>
       <p class="meta">${c.year}, ${esc(c.country)}</p>
       ${madeBy(c)}
-      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}" data-from="${c.id}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}${legendOf(c) ? `<button class="btn" data-legend="e:${legendOf(c).id}">Legendary engine: ${esc(legendOf(c).name)}</button>` : ''}${familyOf(c) ? `<button class="btn" data-family="${familyOf(c).id}">Family tree: ${esc(familyOf(c).name)}</button>` : ''}${airOf(c) ? `<button class="btn" data-airopen="${airOf(c)}">How its ${esc(AIR.find(a => a.id === airOf(c)).name.toLowerCase())} engine breathes</button>` : ''}</div>
+      <div class="row" style="margin-top:12px"><button class="btn hot" data-compare="${c.id}">${cmpIds.includes(c.id) ? 'Open in Compare' : 'Compare with another car'}</button>${ENG[c.cats.engine] ? `<button class="btn" data-engine="${esc(c.cats.engine)}" data-from="${c.id}">Meet its engine: ${esc(c.cats.engine)}</button>` : ''}${legendOf(c) ? `<button class="btn" data-legend="e:${legendOf(c).id}">Legendary engine: ${esc(legendOf(c).name)}</button>` : ''}${familyOf(c) ? `<button class="btn" data-family="${familyOf(c).id}">Family tree: ${esc(familyOf(c).name)}</button>` : ''}${c.cats.drivetrain !== 'Unknown' ? `<button class="btn" data-drivecar="${c.id}">How it drives: ${esc(c.cats.drivetrain === 'AWD / 4WD' ? 'AWD' : c.cats.drivetrain)}, ${esc(c.cats.position.toLowerCase())} engine${GB_ORDER.includes(c.cats.gearbox) ? ', ' + esc(c.cats.gearbox.toLowerCase()) : ''}</button>` : ''}${airOf(c) ? `<button class="btn" data-airopen="${airOf(c)}">How its ${esc(AIR.find(a => a.id === airOf(c)).name.toLowerCase())} engine breathes</button>` : ''}</div>
     </div>
     ${k && !real ? `<div class="real"><div class="note-box fict"><b>This car is imaginary.</b> ${esc(k.real_world_note)} Its figures come from the game or its franchise, not from a real car.</div></div>` : ''}
     ${real && (glance || eng) ? `<section class="real"><h3>The real car</h3>
@@ -1020,7 +1088,8 @@ function route(){
     else {
       closeDlg();
       if ((m = h.match(/^#air-([a-z]+)$/))) openAir(m[1]);
-      else { m = h.match(/^#(engines|air|tune|legends|families|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
+      else if ((m = h.match(/^#drive-(wheels|pos|gears)$/))) openDrive(m[1]);
+      else { m = h.match(/^#(engines|air|drive|tune|legends|families|compare|gap|records|makers|designers)(?:=([\d,]+))?$/);
         if (m && m[2]) cmpIds = m[2].split(',').map(Number).filter(id => BY_ID.has(id)).slice(0, 3);
         setView(m ? m[1] : 'cars'); }
       const y = history.state?.y || 0; requestAnimationFrame(() => window.scrollTo(0, y));
@@ -1033,9 +1102,9 @@ function setView(v, quiet){
   $('#navCur').textContent = $(`.tabs [data-view="${v}"]`)?.textContent || '';
   $('#tabs').classList.remove('open'); $('#navBtn').setAttribute('aria-expanded', 'false');
   document.querySelectorAll('.v-cars').forEach(e => e.hidden = v !== 'cars');
-  for (const x of ['engines', 'air', 'tune', 'legends', 'families', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
+  for (const x of ['engines', 'air', 'drive', 'tune', 'legends', 'families', 'compare', 'gap', 'records', 'makers', 'designers']) $('#v-' + x).hidden = v !== x;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v ? 'page' : 'false'));
-  if (v === 'engines') renderEngines(); else if (v === 'air') renderAir(); else if (v === 'tune') renderTune(); else if (v === 'legends') renderLegends(); else if (v === 'families') renderFamilies(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
+  if (v === 'engines') renderEngines(); else if (v === 'air') renderAir(); else if (v === 'drive') renderDrive(); else if (v === 'tune') renderTune(); else if (v === 'legends') renderLegends(); else if (v === 'families') renderFamilies(); else if (v === 'compare') renderCompare(); else if (v === 'gap') renderGap(); else if (v === 'records') renderRecords(); else if (v === 'makers') renderMakers(); else if (v === 'designers') renderDesigners();
   if (!quiet) go(viewHash());
 }
 
@@ -2028,6 +2097,302 @@ function showAir(id){
   closeDlg(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'});
 }
 
+// Drivetrain & gears: which wheels drive, where the engine sits, and the gearbox. Counts and lists come from each
+// car's sourced specs (engine position: the car's category; weight split: the game's own figure, labelled as such).
+// The animations show the usual tendency the sources describe; they are illustrations, not simulations of a car.
+// Text and sources: reports/Drivetrain layout and gearbox explained.md.
+const DL = (label, url) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+const DS = {
+  layout: DL('Wikipedia: Car layout', 'https://en.wikipedia.org/wiki/Car_layout'),
+  ff: DL('Wikipedia: Front-engine, front-wheel drive', 'https://en.wikipedia.org/wiki/Front-engine,_front-wheel-drive_layout'),
+  fr: DL('Wikipedia: Front-engine, rear-wheel drive', 'https://en.wikipedia.org/wiki/Front-engine,_rear-wheel-drive_layout'),
+  awd: DL('Wikipedia: Four-wheel drive', 'https://en.wikipedia.org/wiki/Four-wheel_drive'),
+  wt: DL('Wikipedia: Weight transfer', 'https://en.wikipedia.org/wiki/Weight_transfer'),
+  ts: DL('Wikipedia: Torque steer', 'https://en.wikipedia.org/wiki/Torque_steer'),
+  uo: DL('Wikipedia: Understeer and oversteer', 'https://en.wikipedia.org/wiki/Understeer_and_oversteer'),
+  ee: DL('Engineering Explained: FWD vs RWD vs AWD (video)', 'https://www.youtube.com/watch?v=5p4NiX4A8hw'),
+  audi: DL('Audi: drifting with torque to the rear', 'https://www.audi.com/en/press-releases/getting-the-hang-of-itdrifting-with-torque-rear-in-all-wheel-and-rear-wheel-drive-14985'),
+  ffire: DL('ForzaFire: FH6 drivetrain tuning guide', 'https://www.forzafire.com/guides/forza-horizon-6-drivetrain-tuning-guide'),
+  mitch: DL('Mitch Cactus: FH6 conversion tuning', 'https://mitchcactus.co/blog/forza-horizon-6/forza-horizon-6-conversion-tuning/'),
+  salam: DL('Ahmed Salam: أنظمة الدفع في السيارات (video, Arabic)', 'https://www.youtube.com/watch?v=CHYSp0QbkOk'),
+  pband: DL('Wikipedia: Power band', 'https://en.wikipedia.org/wiki/Power_band'),
+  m1: DL('Motor1: why your car needs a transmission', 'https://motor1.com/features/816412/why-your-car-needs-a-transmission/'),
+  mt: DL('Wikipedia: Manual transmission', 'https://en.wikipedia.org/wiki/Manual_transmission'),
+  at: DL('Wikipedia: Automatic transmission', 'https://en.wikipedia.org/wiki/Automatic_transmission'),
+  dct: DL('Wikipedia: Dual-clutch transmission', 'https://en.wikipedia.org/wiki/Dual-clutch_transmission'),
+  pdk: DL('Porsche: What is PDK?', 'https://www.porsche.com/stories/innovation/what-is-pdk/'),
+  eedct: DL('Engineering Explained: Manual vs Dual Clutch (video, Hyundai-sponsored)', 'https://www.youtube.com/watch?v=oQQ3nfIf6EE'),
+  amt: DL('Wikipedia: Automated manual transmission', 'https://en.wikipedia.org/wiki/Automated_manual_transmission'),
+  m1amt: DL('Motor1: what is an automated manual', 'https://motor1.com/features/815089/what-is-an-automated-manual-transmission-how-it-works/'),
+  seq: DL('Wikipedia: Sequential manual transmission', 'https://en.wikipedia.org/wiki/Sequential_manual_transmission'),
+  cvt: DL('Wikipedia: Continuously variable transmission', 'https://en.wikipedia.org/wiki/Continuously_variable_transmission'),
+  eecvt: DL('Engineering Explained: CVT explained (video)', 'https://www.youtube.com/watch?v=SQLeKdZWGI4'),
+  taycan: DL('Porsche Newsroom: Taycan powertrain', 'https://newsroom.porsche.com/en/products/taycan/powertrain-18555.html'),
+  jalop: DL('Jalopnik: why most EVs need no gearbox', 'https://www.jalopnik.com/1938058/ev-no-transmission-explained/'),
+  shift: DL('Wikipedia: Shift time', 'https://en.wikipedia.org/wiki/Shift_time'),
+  c8: DL('SAE Automotive Engineering: Engineering the C8 Corvette (PDF)', 'https://assets.techbriefs.com/EML/2020/special_reports/09/corvette/Corvette_0917.pdf'),
+  m1mid: DL('Motor1: do mid-engine cars handle better?', 'https://www.motor1.com/features/771613/motor101-mid-engine-cars-handle-better/'),
+  p911: DL('Porsche: why the 911 engine is in the rear', 'https://www.porsche.com/stories/innovation/why-is-the-porsche-911-engine-in-the-rear/'),
+  eemid: DL('Engineering Explained: Mid Engine Cars, RWD vs AWD (video)', 'https://www.youtube.com/watch?v=M_ZVf6KfqiY'),
+  donut: DL('Donut: Engine Placement EXPLAINED (video)', 'https://www.youtube.com/watch?v=SiOSbHo2dvk'),
+  midw: DL('Wikipedia: Mid-engine design', 'https://en.wikipedia.org/wiki/Mid-engine_design'),
+  salamdct: DL('Ahmed Salam: ناقل الحركة دبل كلتش (video, Arabic)', 'https://www.youtube.com/watch?v=xxIgKz48LIA')};
+const DRV_TXT = {
+  intro: {
+    wheels: `Rear-wheel drive pushes the car from behind, front-wheel drive pulls it with the wheels that also steer, and all-wheel drive uses all four. Pick one: the drawing shows where the power goes, and the corner shows what usually happens when you add power on the way out.`,
+    pos: `Where the heaviest part of the car sits changes how its weight splits between the front and rear wheels, and how eagerly it turns.`,
+    gb: `An engine makes its best power only in a fairly narrow band of revs, so one fixed ratio can't give both a strong launch and a calm cruise (${DS.pband}, ${DS.m1}). Low gears trade speed for pulling force; high gears do the reverse. After an upshift the revs drop, because the same road speed now needs fewer engine turns. Press Floor it to watch each kind of gearbox shift.`},
+  wheels: {
+    'RWD': {name: 'Rear-wheel drive',
+      body: `<p>The engine's power goes back to the rear wheels, usually through a driveshaft down the middle of the car; the front wheels only steer. It was the usual layout for most of the 20th century.</p>
+        <ul><li><b>Launch:</b> accelerating moves weight onto the rear tyres, which gives the driven wheels more grip.</li>
+        <li><b>Corners:</b> with enough power to spin the rear wheels, the driver can make the tail step out at any moment (power oversteer). That is also why drifters use it.</li>
+        <li><b>Trade-offs:</b> the driveshaft adds weight and cost and leaves a hump in the cabin; it spins its wheels more easily on loose ground.</li></ul>
+        <p><b>In FH6:</b> guides treat rear-wheel drive as the layout for drifting, and say it can give a higher top speed for its PI than all-wheel drive.</p>`,
+      src: [DS.layout, DS.wt, DS.uo, DS.ee, DS.ffire, DS.mitch].join(' · ')},
+    'FWD': {name: 'Front-wheel drive',
+      body: `<p>The front wheels both pull and steer, and there is no driveshaft running to the back. It has been the most common layout since the late 20th century; the 1959 Mini used it with its engine mounted sideways.</p>
+        <ul><li><b>Launch:</b> the engine's weight sits on the driven wheels, so it pulls away well, but hard acceleration moves weight to the rear and takes grip away from the front. That is why very powerful cars are rarely front-wheel drive.</li>
+        <li><b>Corners:</b> the front tyres accelerate, steer and do most of the braking, so when they run out of grip the car runs wide (understeer). Powerful front-drive cars can also tug at the steering under power (torque steer).</li>
+        <li><b>Trade-offs:</b> the lightest, simplest and roomiest layout, and good in snow and mud.</li></ul>
+        <p><b>In FH6:</b> guides say front-wheel drive is light and quick to turn in, but weaker off the line.</p>`,
+      src: [DS.ff, DS.wt, DS.ts, DS.ee, DS.salam, DS.mitch].join(' · ')},
+    'AWD / 4WD': {name: 'All-wheel drive',
+      body: `<p>Both axles are driven. Full-time systems use a centre differential so the front and rear can turn at different speeds; on-demand systems drive one axle and clutch in the other when it's needed; part-time 4WD locks the two together and is meant for loose ground only.</p>
+        <ul><li><b>Launch:</b> all of the car's weight sits on driven wheels, so it can put its power down on almost any surface.</li>
+        <li><b>Corners:</b> it tends to push wide rather than slide, which is why many systems send more of the power to the rear (the Porsche Cayenne splits it 38/62 front to rear). Audi found its all-wheel-drive RS 3 harder to start sliding than its rear-drive R8, but easier to hold in a slide.</li>
+        <li><b>Trade-offs:</b> the most traction, but more weight, more drivetrain losses and more cost.</li></ul>
+        <p><b>In FH6:</b> guides agree it launches best and is the usual pick for drag and dirt. Converting a car to all-wheel drive costs PI and adds weight, and one guide says FH6's AWD has a slight built-in understeer, countered by sending more power to the rear.</p>`,
+      src: [DS.awd, DS.wt, DS.ee, DS.audi, DS.ffire, DS.mitch].join(' · ')}},
+  pos: {
+    'Front': {name: 'Front engine',
+      body: `<p>The engine sits ahead of the driver, usually over or just behind the front axle. A typical front-drive hatchback carries about 65% of its weight on the front wheels; mounting the engine behind the front axle, as many front-engined sports cars do, brings it closer to 50:50.</p>
+        <ul><li><b>Corners:</b> the weight over the front tyres makes it tend to understeer a little, which most drivers find easy to manage.</li>
+        <li><b>Trade-offs:</b> the most room for people and luggage, and the simplest to cool and service. A heavy front engine leaves less weight on the rear wheels, which can hurt traction in a powerful rear-drive car.</li></ul>`,
+      src: [DS.m1mid, DS.donut, DS.fr].join(' · ')},
+    'Mid': {name: 'Mid engine',
+      body: `<p>The engine sits behind the driver and ahead of the rear axle, so the heaviest part is close to the middle of the car. The Lotus Emira puts 61% of its weight on the rear wheels and the C8 Corvette 60.6%, against roughly 50:50 for the front-engined C7.</p>
+        <ul><li><b>Corners:</b> with the mass near the middle, the car turns in readily. Engineering Explained says it takes more to unsettle, but once it slides it is harder to catch.</li>
+        <li><b>Launch and braking:</b> weight over the driven rear wheels helps traction; GM gave the C8 a shorter first gear to use it, and quickened its steering because there is less weight on the front.</li>
+        <li><b>Trade-offs:</b> less room, and harder to cool: the C8's chief engineer called cooling its biggest challenge. Motor1 adds that mid-engined cars aren't the only ones that handle well.</li></ul>`,
+      src: [DS.c8, DS.m1mid, DS.eemid, DS.midw].join(' · ')},
+    'Rear': {name: 'Rear engine',
+      body: `<p>The engine sits behind the rear axle, as in the Porsche 911 (a GT3 carries about 60% of its weight at the back).</p>
+        <ul><li><b>Launch and braking:</b> Porsche says the engine's weight on the driven axle improves traction, especially on slippery roads, and the rear wheels can take more of the braking.</li>
+        <li><b>Corners:</b> the heavy engine behind the axle can swing like a pendulum once the rear lets go, causing snap oversteer.</li>
+        </ul>`,
+      src: [DS.p911, DS.m1mid, DS.layout].join(' · ')}},
+  gb: {
+    'Manual': {body: `<p>A clutch pedal disconnects the engine; the gears are always meshed, and the lever slides a collar that locks the chosen gear to its shaft. Synchromesh rings match the speeds first so the gears don't grind.</p>
+        <p>While the clutch is in, no power reaches the wheels, so each shift is a short lull. Engineering Explained puts a driver's shift at half a second to a second. It is the lightest, cheapest and, for many, the most engaging choice.</p>`,
+      src: [DS.mt, DS.eedct].join(' · ')},
+    'Automatic': {body: `<p>A torque converter, a fluid coupling, sits where the clutch would be, and sets of planetary gears are held by clutches and bands to make each ratio. The gearbox shifts itself.</p>
+        <p>Modern ones have many gears: the first 8-speed arrived in 2007 and the first 10-speed in 2017. Some shift quickly, for example about 120 ms for the Lexus LC 500's 10-speed. They are 86 to 94% efficient; lock-up converters cut the slip.</p>`,
+      src: [DS.at, DS.shift].join(' · ')},
+    'Dual-clutch': {body: `<p>Two gearboxes in one: one clutch drives the odd gears, the other the even gears. The next gear is already engaged on the idle side, so a shift is one clutch letting go as the other bites, and the power to the wheels never stops.</p>
+        <p>The first mass-produced car with one was the 2003 VW Golf R32. Published shift times include 40 ms for the McLaren 675LT and 150 ms for the Nissan GT-R in R mode. Porsche's PDK beat its six-speed manual to 100 km/h in a 718 Cayman: 4.9 s against 5.1 s.</p>`,
+      src: [DS.dct, DS.pdk, DS.shift, DS.eedct, DS.salamdct].join(' · ')},
+    'Automated manual': {body: `<p>A normal manual gearbox with a robot working the clutch and the gears, shifted with paddles: Ferrari's F1 gearbox, BMW's SMG, Lamborghini's e-gear and ISR. With only one clutch, the power still drops for a moment each shift, and owners describe them as jerky, especially from first to second.</p>
+        <p>In their fastest modes they can be quick: 50 ms for the Aventador's ISR and 65 ms for the BMW M5's SMG III. Dual-clutch gearboxes largely replaced them in the 2010s.</p>`,
+      src: [DS.amt, DS.m1amt, DS.shift].join(' · ')},
+    'Sequential': {body: `<p>A racing gearbox: no synchros, just dog teeth that engage hard and fast. Each pull or push turns a drum that moves to the next gear or the one before, so you can't skip gears or pick the wrong one, and the clutch is only needed to pull away.</p>
+        <p>They are rare on the road because they wear quickly and shift abruptly.</p>`,
+      src: [DS.seq].join(' · ')},
+    'CVT': {body: `<p>No gears at all: a belt or chain runs between two pulleys whose sides move in and out, so the ratio changes smoothly. The engine can stay at one speed while the car speeds up.</p>
+        <p>The first car with one was the 1958 DAF 600. The belt limits how much torque it can take, so it's rare in powerful cars.</p>`,
+      src: [DS.cvt, DS.eecvt, DS.pband].join(' · ')},
+    'Single-speed': {body: `<p>Most electric cars have one fixed reduction gear. Their motors pull hard from a standstill and can spin to around 20,000 rpm, where a typical petrol engine redlines around 6,000, so one ratio covers everything.</p>
+        <p>The Porsche Taycan is an exception: its rear axle has two gears, a very short first of about 15:1 for launches and a second of about 8:1 for top speed.</p>`,
+      src: [DS.jalop, DS.m1, DS.taycan].join(' · ')}}};
+const DRV = {wheels: 'RWD', pos: 'Front', gb: 'Manual', raf: 0, graf: 0};
+const DRV_LAYOUT = [['RWD', 'RWD', '#ff3d7f'], ['FWD', 'FWD', '#2dcdf9'], ['AWD / 4WD', 'AWD', '#fea71d']];
+const DRV_POS = [['Front', '#2dcdf9'], ['Mid', '#ff3d7f'], ['Rear', '#fea71d']];
+const GB_ORDER = ['Manual', 'Automatic', 'Dual-clutch', 'Automated manual', 'Sequential', 'CVT', 'Single-speed'];
+const drvCars = (k, v) => CARS.filter(c => c.cats[k] === v);
+const drvTop = (k, v, n = 8) => [...drvCars(k, v)].sort((a, b) => (+b.pi || 0) - (+a.pi || 0)).slice(0, n);
+const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
+const gameFront = pos => { const xs = drvCars('position', pos).map(c => +c.ingame?.front_weight_pct).filter(v => v > 0 && v < 100); return {m: median(xs), n: xs.length}; };
+const gearsOf = c => { const m = String(c.record?.real_specs?.transmission?.value || '').split(';')[0].replace(/\([^)]*\)/g, '').match(/(\d+)[- ]speed/i); return m && isReal(c) ? +m[1] : null; };
+
+// Top-down car: the driven wheels light up and the shafts carry power to them.
+function wheelsSvg(lay){
+  const col = DRV_LAYOUT.find(x => x[0] === lay)[2], front = lay !== 'RWD', rear = lay !== 'FWD';
+  const wheel = (x, y, on) => `<g class="${on ? 'whl on' : 'whl'}"><rect x="${x - 9}" y="${y - 24}" width="18" height="48" rx="5"/>${on ? `<path class="tread" d="M${x - 9},${y - 20}h18M${x - 9},${y - 10}h18M${x - 9},${y}h18M${x - 9},${y + 10}h18M${x - 9},${y + 20}h18"/>` : ''}</g>`;
+  const flow = d => `<path class="pw" d="${d}"/>`;
+  return `<svg class="dsv" viewBox="0 0 200 300" role="img" aria-label="${esc(lay)}: ${front && rear ? 'all four wheels are driven' : front ? 'the front wheels are driven' : 'the rear wheels are driven'}" style="--dc:${col}">
+    <rect class="body" x="48" y="22" width="104" height="256" rx="34"/>
+    <rect class="glass" x="62" y="112" width="76" height="70" rx="12"/>
+    <rect class="eng" x="72" y="40" width="56" height="40" rx="6"/><text x="100" y="65" text-anchor="middle">engine</text>
+    ${front ? flow('M100,80 V92 M38,92 H162') : ''}
+    ${rear ? flow((front ? 'M100,92 ' : 'M100,80 ') + 'V232 M38,232 H162') : ''}
+    ${front && rear ? '<circle class="cdiff" cx="100" cy="160" r="9"/>' : ''}
+    ${rear ? '<circle class="cdiff" cx="100" cy="232" r="8"/>' : ''}${front ? '<circle class="cdiff" cx="100" cy="92" r="8"/>' : ''}
+    ${wheel(38, 92, front)}${wheel(162, 92, front)}${wheel(38, 232, rear)}${wheel(162, 232, rear)}
+    <text class="lbl" x="100" y="14" text-anchor="middle">front</text></svg>`;
+}
+// Corner exit: the dashed line is the path you aim for; the car shows the usual tendency when you add power.
+const CORNER = {cx: 250, cy: 210, r: 180};
+function cornerPose(lay, t){
+  const p = Math.min(1, t), push = p * p;
+  const k = lay === 'FWD' ? {dr: .5, yaw: -6} : lay === 'RWD' ? {dr: -.1, yaw: 38} : {dr: .1, yaw: 4};
+  const a = Math.PI + p * Math.PI / 2, r = CORNER.r * (1 + k.dr * push);
+  const x = CORNER.cx + r * Math.cos(a), y = CORNER.cy + r * Math.sin(a);
+  const head = a * 180 / Math.PI + 90 + k.yaw * push;
+  return {x, y, head};
+}
+function cornerSvg(lay){
+  const col = DRV_LAYOUT.find(x => x[0] === lay)[2], {cx, cy, r} = CORNER;
+  const arc = rr => `M${cx - rr},${cy} A${rr},${rr} 0 0 1 ${cx},${cy - rr}`;
+  return `<svg class="dsv corner" viewBox="0 0 270 230" role="img" aria-label="Accelerating out of a corner in a ${esc(lay)} car" style="--dc:${col}">
+    <path class="road" d="${arc(r)}"/><path class="line" d="${arc(r)}"/>
+    <polyline class="trail" id="ctrail" points=""/>
+    <g id="ccar"><rect x="-8" y="-14" width="16" height="28" rx="5"/><rect class="nose" x="-6" y="-14" width="12" height="6" rx="2"/></g>
+    <text class="lbl" x="${cx - r + 4}" y="${cy + 16}">corner entry</text><text class="lbl" x="${cx - 4}" y="${cy - r - 10}" text-anchor="end">exit</text></svg>`;
+}
+function placeCar(lay, t){
+  const p = cornerPose(lay, t), car = $('#ccar'); if (!car) return;
+  car.setAttribute('transform', `translate(${p.x.toFixed(1)},${p.y.toFixed(1)}) rotate(${p.head.toFixed(1)})`);
+}
+function runCorner(){
+  cancelAnimationFrame(DRV.raf);
+  const lay = DRV.wheels, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now(), dur = 2200, pts = [];
+  const step = now => { const t = reduce ? 1 : Math.min(1, (now - t0) / dur); const p = cornerPose(lay, t); pts.push(p.x.toFixed(1) + ',' + p.y.toFixed(1));
+    placeCar(lay, t); const tr = $('#ctrail'); if (!tr) return; tr.setAttribute('points', pts.join(' '));
+    if (t < 1) DRV.raf = requestAnimationFrame(step); };
+  DRV.raf = requestAnimationFrame(step);
+}
+
+// Side view: move the engine and the seesaw shows how the weight splits.
+function posSvg(pos){
+  const fw = gameFront(pos).m ?? 50, tilt = Math.max(-12, Math.min(12, (fw - 50) * .9));
+  const ex = pos === 'Front' ? 40 : pos === 'Mid' ? 170 : 262;
+  return `<svg class="dsv side" viewBox="0 0 340 250" role="img" aria-label="${esc(pos)}-engined car, about ${Math.round(fw)}% of its weight on the front wheels in the game's figures">
+    <path class="body" d="M18,128 C22,104 52,96 96,92 L132,62 C150,50 220,50 244,64 L280,92 C312,96 326,108 326,128 L326,140 L18,140 Z"/>
+    <rect class="eng" x="${ex}" y="${pos === 'Mid' ? 80 : 94}" width="${pos === 'Mid' ? 56 : 46}" height="${pos === 'Mid' ? 42 : 34}" rx="5" style="transition:x .6s ease, y .6s ease"/>
+    <circle class="tyre" cx="78" cy="140" r="24"/><circle class="tyre" cx="262" cy="140" r="24"/>
+    <path class="axle" d="M78,140 v-6 M262,140 v-6"/>
+    <text class="lbl" x="78" y="182" text-anchor="middle">front axle</text><text class="lbl" x="262" y="182" text-anchor="middle">rear axle</text>
+    <g transform="translate(170,222) rotate(${(-tilt).toFixed(1)})" class="beam" style="transition:transform .6s ease">
+      <rect x="-140" y="-5" width="280" height="10" rx="5"/>
+      <rect class="wt" x="-136" y="${-6 - fw * .5}" width="44" height="${fw * .5}" rx="4"/>
+      <rect class="wt" x="92" y="${-6 - (100 - fw) * .5}" width="44" height="${(100 - fw) * .5}" rx="4"/>
+    </g>
+    <path class="pivot" d="M170,227 l-12,20 h24 z"/></svg>`;
+}
+
+// Gearbox: rev the engine through the gears. Each box shifts its own way; the trace below draws the revs over time.
+const GB_MODEL = {
+  'Manual': {gap: .45, dip: 1, label: 'Clutch in, lift, change, clutch out: the drive pauses for a moment.'},
+  'Automatic': {gap: .25, dip: .85, slip: true, label: 'The gearbox shifts by itself; the torque converter softens each step.'},
+  'Dual-clutch': {gap: .02, dip: 1, label: 'The next gear is already waiting on the second clutch, so the drive barely pauses.'},
+  'Automated manual': {gap: .3, dip: 1, lurch: true, label: 'A robot works one clutch: quicker than most people, but each shift can nod the car.'},
+  'Sequential': {gap: .08, dip: 1, label: 'Pull or push for the next gear, one at a time; race boxes shift very fast.'},
+  'CVT': {cvt: true, label: 'No steps: the ratio slides so the engine can sit at its strongest revs.'},
+  'Single-speed': {ev: true, label: 'One ratio from standstill to top speed: the motor just spins faster.'}};
+const GB_R = [3.4, 2.2, 1.6, 1.25, 1.0, .82];
+function gearTrace(type){
+  // Returns [{t, rpm, gear, kmh}] over 6 s of flat-out acceleration for an imaginary car. Illustration only.
+  const m = GB_MODEL[type], out = [], dt = 1 / 60, top = 7000, idle = 3000, kmhPerRpm = r => 1 / (r * 34);
+  let t = 0, g = 0, v = 0, pause = 0;
+  while (t <= 6){
+    let rpm, gear = g + 1;
+    if (m.ev){ v += dt * 30 * (1 - v / 300); rpm = v / 260 * top; gear = 1; }
+    else if (m.cvt){ v += dt * 31 * (1 - v / 300); rpm = Math.min(6000, idle + v * 120); gear = 0; }
+    else {
+      if (pause > 0){ pause -= dt; v += m.slip ? dt * 4 : m.lurch ? -dt * 6 : 0; }
+      else v += dt * 16 * GB_R[g] * (1 - v / 300);
+      rpm = Math.max(idle, v / kmhPerRpm(GB_R[g]));
+      if (rpm >= top && g < GB_R.length - 1){ g++; pause = m.gap; rpm = Math.max(idle, v / kmhPerRpm(GB_R[g])); }
+      rpm = Math.min(rpm, top);
+    }
+    out.push({t, rpm, gear, kmh: v}); t += dt;
+  }
+  return out;
+}
+function traceSvg(pts, upto){
+  const X = t => 30 + t / 6 * 290, Y = r => 108 - r / 8000 * 96, shown = pts.filter(p => p.t <= upto);
+  return `<svg class="dsv trace" viewBox="0 0 330 126" role="img" aria-label="Engine revs over six seconds of full throttle">
+    <path class="ax" d="M30,12 V108 H320"/>${[2000, 4000, 6000, 8000].map(r => `<text class="lbl" x="26" y="${Y(r) + 3}" text-anchor="end">${r / 1000}k</text><path class="grid" d="M30,${Y(r)} H320"/>`).join('')}
+    <text class="lbl" x="320" y="122" text-anchor="end">time →</text>
+    <polyline class="rpmline" points="${shown.map(p => X(p.t).toFixed(1) + ',' + Y(p.rpm).toFixed(1)).join(' ')}"/></svg>`;
+}
+function runGears(){
+  cancelAnimationFrame(DRV.graf);
+  const type = DRV.gb, pts = gearTrace(type), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now();
+  const step = now => { const t = reduce ? 6 : Math.min(6, (now - t0) / 1000), p = pts[Math.min(pts.length - 1, Math.round(t * 60))];
+    if (!$('#gtach')) return;
+    $('#gtach').innerHTML = tachSvg(Math.round(p.rpm), 8000, null);
+    $('#gread').innerHTML = `<b>${GB_MODEL[type].ev ? 'One gear' : GB_MODEL[type].cvt ? 'No fixed gears' : 'Gear ' + p.gear}</b><span>${Math.round(p.kmh)} km/h</span>`;
+    $('#gtrace').innerHTML = traceSvg(pts, t);
+    if (t < 6) DRV.graf = requestAnimationFrame(step); };
+  DRV.graf = requestAnimationFrame(step);
+}
+
+function drvWheels(){
+  const lay = DRV.wheels, t = DRV_TXT.wheels[lay], n = drvCars('drivetrain', lay).length;
+  return `<div class="dpick" role="group" aria-label="Which wheels drive">${DRV_LAYOUT.map(([k, s, c]) => `<button class="btn" data-dwheels="${k}" aria-pressed="${k === lay}" style="--dc:${c}">${s} <small>${drvCars('drivetrain', k).length} cars</small></button>`).join('')}</div>
+    <div class="dgrid"><div class="art-box">${wheelsSvg(lay)}</div>
+      <div class="art-box"><div id="cbox">${cornerSvg(lay)}</div><div class="row"><button class="btn hot" id="cgo">Power out of the corner</button></div>
+        <p class="missing">The dashed line is where you aim. The car shows the usual tendency the sources describe when you add power mid-corner; real cars, tyres and tunes differ.</p></div>
+      <div class="dtxt"><h4>${esc(t.name)}</h4>${t.body}<p class="dsrc">Sources: ${t.src}</p>
+        <button class="btn" data-dshow="drivetrain|${esc(lay)}">Show the ${n} ${esc(DRV_LAYOUT.find(x => x[0] === lay)[1])} cars</button></div></div>
+    ${miniCars(drvTop('drivetrain', lay).map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}`;
+}
+function drvPos(){
+  const pos = DRV.pos, t = DRV_TXT.pos[pos], n = drvCars('position', pos).length, g = gameFront(pos);
+  return `<div class="dpick" role="group" aria-label="Where the engine sits">${DRV_POS.map(([k, c]) => `<button class="btn" data-dpos="${k}" aria-pressed="${k === pos}" style="--dc:${c}">${k} engine <small>${drvCars('position', k).length} cars</small></button>`).join('')}</div>
+    <div class="dgrid two"><div class="art-box">${posSvg(pos)}
+        <p class="dsplit"><b>${g.m != null ? Math.round(g.m) : '–'}%</b> front <span>·</span> <b>${g.m != null ? 100 - Math.round(g.m) : '–'}%</b> rear</p>
+        <p class="missing">The split is the game's own front-weight figure: the middle value of the ${g.n} ${esc(pos.toLowerCase())}-engined cars that list one. The drawing is not to scale.</p></div>
+      <div class="dtxt"><h4>${esc(t.name)}</h4>${t.body}<p class="dsrc">Sources: ${t.src}</p>
+        <button class="btn" data-dshow="position|${esc(pos)}">Show the ${n} ${esc(pos.toLowerCase())}-engined cars</button></div></div>
+    ${miniCars(drvTop('position', pos).map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}`;
+}
+function drvGears(){
+  const type = DRV.gb, t = DRV_TXT.gb[type], n = drvCars('gearbox', type).length;
+  return `<div class="dpick" role="group" aria-label="Kind of gearbox">${GB_ORDER.map(k => `<button class="btn" data-dgb="${k}" aria-pressed="${k === type}">${k} <small>${drvCars('gearbox', k).length}</small></button>`).join('')}</div>
+    <div class="dgrid"><div class="art-box"><div id="gtach">${tachSvg(GB_MODEL[type].ev || GB_MODEL[type].cvt ? 2500 : 2500, 8000, null)}</div><p class="gread" id="gread"></p>
+        <div class="row"><button class="btn hot" id="ggo">Floor it</button></div></div>
+      <div class="art-box"><div id="gtrace">${traceSvg(gearTrace(type), 0)}</div><p class="gnote">${esc(GB_MODEL[type].label)}</p>
+        <p class="missing">An imaginary car revved to 7,000 rpm in each gear; the pauses show how each kind of gearbox shifts, not measured shift times.</p></div>
+      <div class="dtxt"><h4>${esc(type)}</h4>${t.body}<p class="dsrc">Sources: ${t.src}</p>
+        ${n ? `<button class="btn" data-dshow="gearbox|${esc(type)}">Show the ${n} ${n === 1 ? 'car' : 'cars'}</button>` : ''}</div></div>
+    ${n ? miniCars(drvTop('gearbox', type).map(c => ({c, sub: String(c.record.real_specs.transmission.value).split(/[;(]/)[0].trim()}))) : ''}`;
+}
+function gearsByDecade(){
+  const by = {}; for (const c of CARS){ const g = gearsOf(c); if (g && g < 12 && GB_ORDER.slice(0, 5).includes(c.cats.gearbox)) (by[c.cats.decade] ||= []).push(g); }
+  const rows = Object.entries(by).filter(([d, xs]) => d !== 'Unknown' && xs.length >= 5).sort((a, b) => parseInt(a[0]) - parseInt(b[0]));
+  if (!rows.length) return '';
+  const max = Math.max(...rows.map(([, xs]) => median(xs)));
+  return `<div class="gdec"><h4>Gears over the decades</h4><p class="missing" style="margin-top:0">The middle gear count of the cars in the game from each decade, read from their sourced gearbox (decades with at least five cars; electric and CVT cars left out).</p>
+    ${rows.map(([d, xs]) => { const m = median(xs); return `<div class="gdrow"><span>${esc(d)}</span><span class="gtrk"><i style="width:${(m / max * 100).toFixed(0)}%"></i></span><b>${m % 1 ? m.toFixed(1) : m} gears</b><small>${xs.length} cars</small></div>`; }).join('')}</div>`;
+}
+function renderDrive(){
+  const box = $('#drive'); if (box.dataset.done) return; box.dataset.done = 1;
+  box.innerHTML = `<nav class="tjump"><button data-tjump="drive-wheels">Which wheels drive</button><button data-tjump="drive-pos">Where the engine sits</button><button data-tjump="drive-gears">The gearbox</button></nav>
+    <section class="dsec" id="drive-wheels"><h3>Which wheels drive?</h3><p class="lead2">${DRV_TXT.intro.wheels}</p><div id="dwheels">${drvWheels()}</div></section>
+    <section class="dsec" id="drive-pos"><h3>Where the engine sits</h3><p class="lead2">${DRV_TXT.intro.pos}</p><div id="dpos">${drvPos()}</div></section>
+    <section class="dsec" id="drive-gears"><h3>The gearbox</h3><p class="lead2">${DRV_TXT.intro.gb}</p><div id="dgears">${drvGears()}</div>${gearsByDecade()}
+      <p class="missing">A car sold with more than one gearbox counts under the one its sources list first. ${drvCars('gearbox', 'Unknown').length} cars have no sourced gearbox, or are imaginary, and are left out.</p></section>`;
+  placeCar(DRV.wheels, 0); runGearsIdle();
+}
+function runGearsIdle(){ const r = $('#gread'); if (r) r.innerHTML = `<b>${GB_MODEL[DRV.gb].ev ? 'One gear' : GB_MODEL[DRV.gb].cvt ? 'No fixed gears' : 'Gear 1'}</b><span>0 km/h</span>`; }
+function drvSet(kind, v){
+  if (kind === 'wheels'){ DRV.wheels = v; cancelAnimationFrame(DRV.raf); $('#dwheels').innerHTML = drvWheels(); placeCar(v, 0); }
+  if (kind === 'pos'){ DRV.pos = v; $('#dpos').innerHTML = drvPos(); }
+  if (kind === 'gb'){ DRV.gb = v; cancelAnimationFrame(DRV.graf); $('#dgears').innerHTML = drvGears(); runGearsIdle(); }
+}
+function openDrive(focus, val){
+  closeDlg(); setView('drive', true);
+  if (val){ if (focus === 'wheels' && DRV_LAYOUT.some(x => x[0] === val)) drvSet('wheels', val); if (focus === 'pos' && DRV_POS.some(x => x[0] === val)) drvSet('pos', val); if (focus === 'gears' && GB_ORDER.includes(val)) drvSet('gb', val); }
+  go(focus ? '#drive-' + focus : '#drive');
+  if (focus && $('#drive-' + focus)) setTimeout(() => $('#drive-' + focus).scrollIntoView({block: 'start', behavior: 'smooth'}), 60); else window.scrollTo(0, 0);
+}
+function showDrive(k, v){
+  for (const x in sel) delete sel[x]; $('#q').value = ''; sel[k] = new Set([v]);
+  closeDlg(); setView('cars'); render(); $('#grid').scrollIntoView({behavior: 'smooth'});
+}
+
 // Tuning: one interactive card per FH6 tuning setting. Directions of effect follow the physics the sources agree on;
 // every number is a community starting point, and disputes are labelled. See reports/FH6 tuning parameters explained.md.
 const TSRC = {
@@ -2306,11 +2671,18 @@ function drawTune(id){
 // Events
 document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); if (e.target.dataset?.tv) drawTune(e.target.dataset.tv); if (e.target.dataset?.lab) { const k = e.target.dataset.lab; if (k === 'car') { LAB.c = LAB.xs.find(x => x.c.id === +e.target.value); labReset(); } else { LAB.v[k] = +e.target.value; $('#labecu').textContent = ''; drawLab(); } } if (e.target.dataset?.vs) drawVs(); if (e.target.id === 'lper') { LIT.per = +e.target.value; LIT.car = null; drawLitre(); } });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#d-back,#navBtn,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-hp],[data-labset],[data-labunit],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#d-back,#navBtn,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-hp],[data-labset],[data-labunit],[data-dwheels],[data-dpos],[data-dgb],[data-dshow],[data-drivecar],#cgo,#ggo,[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { closeDlg(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine, t.dataset.from); return; }
   if (t.dataset.labset) { labSet(t.dataset.labset); return; }
+  if (t.dataset.dwheels) { drvSet('wheels', t.dataset.dwheels); return; }
+  if (t.dataset.dpos) { drvSet('pos', t.dataset.dpos); return; }
+  if (t.dataset.dgb) { drvSet('gb', t.dataset.dgb); return; }
+  if (t.dataset.dshow) { const [k, v] = t.dataset.dshow.split('|'); showDrive(k, v); return; }
+  if (t.dataset.drivecar) { const c = BY_ID.get(+t.dataset.drivecar); if (c) { Object.assign(DRV, {wheels: DRV_LAYOUT.some(x => x[0] === c.cats.drivetrain) ? c.cats.drivetrain : DRV.wheels, pos: c.cats.position, gb: GB_ORDER.includes(c.cats.gearbox) ? c.cats.gearbox : DRV.gb}); delete $('#drive').dataset.done; } openDrive('wheels'); return; }
+  if (t.id === 'cgo') { runCorner(); return; }
+  if (t.id === 'ggo') { runGears(); return; }
   if (t.dataset.labunit) { LAB.unit = t.dataset.labunit; document.querySelectorAll('[data-labunit]').forEach(b => b.classList.toggle('on', b === t)); drawLab(); return; }
   if (t.dataset.hp) { const x = HP.xs.find(x => x.c.id === +t.dataset.hp); if (x) { HP.car = x; drawHp(); } return; }
   if (t.dataset.litre) { const x = LIT.xs.find(x => x.c.id === +t.dataset.litre); if (x) { LIT.per = Math.round(x.cc / x.n); LIT.car = x; drawLitre(); } return; }

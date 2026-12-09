@@ -32,6 +32,12 @@ sourced figures.
 (Gallardo → Huracán → Temerario), with a chart of real power over the years and the change from one road car to the next.
 **Turbo & air** races the kinds of aspiration against each other and animates how each one breathes (natural, supercharger,
 turbo, twin-turbo, hybrid, electric); the response curves are illustrations, not measurements.
+**Drivetrain & gears** shows how power reaches the road in three animated parts: which wheels drive (RWD, FWD, AWD,
+with the usual tendency when you add power out of a corner), where the engine sits (front, mid, rear, with the game's own
+front-weight figure on a seesaw) and the gearbox (manual, automatic, dual-clutch, automated manual, sequential, CVT,
+single-speed, revved through the gears, plus the gear count over the decades from the sourced gearboxes). Each part lists
+the cars in the game built that way, and each car page links to it. The gearbox type is read from each car's sourced
+transmission (the one listed first when a car had two); the research is in `reports/Drivetrain layout and gearbox explained.md`.
 **Tuning** explains every slider in the FH6 tuning menu with a drawing you can move, what raising or lowering it does, what
 FH6 tuners say (disputes labelled, sources linked) and starting points per discipline. Playground has published no official
 slider guide, so numbers are community starting points; the research is in `reports/FH6 tuning parameters explained.md`. Click a car to see
@@ -48,7 +54,7 @@ Three more sections sit next to the car list:
   (when the sources give the years).
 - **Designers**: the people and design houses credited with each car, linked to every car they shaped.
 
-**Getting around:** the sections are grouped as *Find a car*, *How cars work* (Engines, Turbo & air, Tuning) and *History and people* (Legends, Family trees, Makers, Designers); on a phone
+**Getting around:** the sections are grouped as *Find a car*, *How cars work* (Engines, Turbo & air, Drivetrain & gears, Tuning) and *History and people* (Legends, Family trees, Makers, Designers); on a phone
 they sit behind a Sections button at the top. Every section and every page you open is its own step in the browser
 history, so Back returns to the last thing you saw (and to where you had scrolled), Close returns to the section you
 started from, and a shared link opens over the car list. Long engine pages start with an "On this page" list.
