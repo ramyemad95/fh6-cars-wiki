@@ -19,7 +19,10 @@ a "How strong is it?" horsepower section (a turning crank, horses of 100 hp, kW,
 where the source gives one figure; hybrids are marked as combined output), a "Same engine, different power" section (engine families such as the
 RB26DETT, VR38DETT or HEMI found by name in several real cars' sourced engine descriptions, with their outputs side by side,
 and the sourced reasons one engine can be rated differently: boost, revs, cams, intake and exhaust, compression, the ECU,
-market rules, how power is measured), a power-per-tonne race of its real cars, how the cars of that type breathe, power over the years, the most power per litre, where the engine
+market rules, how power is measured), a Power lab (start from a real car's sourced power and move boost, breathing,
+revs and compression to see the horsepower change live; a simplified physics model, labelled as such, diesels and hybrids
+left out), Maker vs maker (any two real cars of that engine type side by side from their sourced specs, with the
+differences spelled out), a power-per-tonne race of its real cars, how the cars of that type breathe, power over the years, the most power per litre, where the engine
 sits, the legendary engines of that type, and cars that borrow another maker's engine (a hand-checked list).
 The **Legends** section lists famous engines (2JZ, RB26DETT, VTEC, HEMI…), each holding only the cars whose sourced engine
 description names it, plus themed collections (rev kings, torque monsters, bargain rockets…) built from stated rules over the

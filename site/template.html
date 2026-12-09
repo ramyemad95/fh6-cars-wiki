@@ -203,6 +203,16 @@ select{background:var(--deck);color:var(--ink);border:1px solid var(--line);bord
 .samebox .ptr .pos{display:none}.samebox .ptr{grid-template-columns:1fr}
 .whygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}.why{display:grid;grid-template-columns:34px 1fr;gap:8px;background:#121530;border:1px solid var(--line);border-radius:12px;padding:10px}
 .why .wic{font-size:24px;line-height:1;animation:gallop 1.2s ease-in-out infinite alternate}.why b{font:700 17px var(--display)}.why p{margin:2px 0 0;font-size:14px;color:var(--muted)}.why a{color:var(--muted)}
+.labpick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:600 16px var(--display);margin:0 0 12px}.labbox select,.vsbox select{background:var(--night);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 8px;font:500 14px var(--body);max-width:100%}
+.labgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}@media (max-width:820px){.labgrid{grid-template-columns:1fr}}
+.labk{background:#121530;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 8px}.labh{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font:600 16px var(--display)}.labh output{font:700 16px var(--display);color:var(--ink)}
+.labk input{width:100%;accent-color:var(--neon);margin:6px 0 2px}.labd{display:flex;gap:8px;align-items:baseline;font-size:13px;color:var(--muted)}.labd span{flex:1}.labd a{color:var(--muted)}.labd b,.lsum .up,.lsum .dn{font:700 15px var(--display)}
+.up{color:#3ddc97}.dn{color:#ff6b6b}.labrow{margin:4px 0}.labunit{display:flex;gap:6px}.labunit button{border:1px solid var(--line);background:var(--night);color:var(--muted);border-radius:99px;padding:4px 12px;font:600 15px var(--body)}.labunit button.on{border-color:var(--neon);color:var(--ink);background:var(--neon-soft)}
+.labbars{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:14px;color:var(--muted);margin:6px 0}.labbars .trk,.vtrk{display:block;height:12px;border-radius:99px;background:#121530;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.labbars .bar,.vtrk .bar{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ff2d8a66,var(--neon));transition:width .3s}.labbars .bar.s{background:#7d83b8}.labbars b{color:var(--ink);font:700 15px var(--display)}
+.vspick{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:0 0 12px}.vspick select{width:100%}.vshead{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 10px}.vshead small{display:block;color:var(--muted);font-size:13px}.vshead div:last-child{text-align:right}
+.vsr{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr) auto;gap:4px 8px;align-items:center;margin:0 0 8px}.vsl{grid-column:1/-1;text-align:center;font-size:13px;color:var(--muted)}.vsr b{font:700 15px var(--display);color:var(--muted);min-width:64px}.vsr b:last-child{text-align:right}.vsr b.win{color:var(--ink)}
+.vtrk.l{transform:scaleX(-1)}.vtrk .bar.b{background:linear-gradient(90deg,#1d8cfe66,#4fb3ff)}.vsnotes{margin:10px 0 0;padding-left:18px}.vsnotes li{margin:0 0 6px}
 /* tuning */
 .tnote{max-width:80ch}.tjump{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px}.tjump button{border:1px solid var(--line);background:var(--night);color:var(--muted);border-radius:99px;padding:5px 12px;font:600 15px var(--body)}.tjump button:hover{color:var(--ink);border-color:var(--neon)}
 .tgrid{display:grid;grid-template-columns:1fr;gap:18px}
@@ -1358,16 +1368,6 @@ const SAME = [
   ['Chrysler HEMI', /hemi|hellcat|demon/i], ['Ford Coyote', /coyote/i], ['BMW B58', /\bB58/], ['BMW S54', /\bS54/],
   ['BMW S58', /\bS58/], ['VW/Audi EA888', /EA888/], ['Audi 5-cylinder (EA855)', /EA855/], ['Lamborghini V10', /\bV10\b.*(Lamborghini|Huracán|Gallardo)|5\.2 L V10/i], ['Porsche Mezger', /mezger/i],
 ];
-const SAME_WHY = [
-  ['💨', 'More air', 'A turbo or supercharger squeezes more air into the same cylinders, so more fuel can burn on every stroke. Turning the boost up is the usual way one engine makes more power.', 'https://en.wikipedia.org/wiki/Turbocharger'],
-  ['⏱️', 'More revs', 'Power is torque times revs. If an engine can spin faster while keeping its twist, it makes more power.', 'https://en.wikipedia.org/wiki/Power_band'],
-  ['🎚️', 'Cams and valve timing', 'The camshafts decide when the valves open and for how long. Wilder timing lets the engine breathe better high in the revs.', 'https://en.wikipedia.org/wiki/Variable_valve_timing'],
-  ['🌀', 'Intake and exhaust', 'Bigger, freer-flowing intakes and exhausts let air in and out more easily.', 'https://en.wikipedia.org/wiki/Engine_tuning'],
-  ['🔥', 'Compression and fuel', 'Squeezing the mixture harder gets more out of each bang, but needs higher-octane fuel so it doesn\'t knock.', 'https://en.wikipedia.org/wiki/Compression_ratio'],
-  ['💻', 'The engine computer', 'The ECU sets fuel, spark timing and boost. A different tune can add or take away power without changing a single part.', 'https://en.wikipedia.org/wiki/Engine_control_unit'],
-  ['📜', 'Rules and markets', 'Japan\'s carmakers kept to an agreed output ceiling for cars sold at home. Toyota quoted the twin-turbo 2JZ-GTE at 280 PS in Japan, but 320 hp for North America and Europe.', 'https://en.wikipedia.org/wiki/Toyota_JZ_engine'],
-  ['📏', 'How it is measured', 'Older US "SAE gross" figures were taken without the alternator, water pump and other accessories, so they read higher than net figures for the same engine. PS is 1.4% smaller than hp, and power at the wheels is lower than at the crank.', 'https://en.wikipedia.org/wiki/Horsepower'],
-];
 function samePanel(t){
   const real = engCars(t).filter(isReal);
   const fams = SAME.map(([name, re]) => { const seen = new Set(), xs = real.filter(c => re.test(engText(c))).map(c => ({c, hp: rv(c, 'power_hp')?.value})).filter(x => x.hp > 0 && !seen.has(x.c.year + x.c.name + x.hp) && seen.add(x.c.year + x.c.name + x.hp)).sort((a, b) => a.hp - b.hp);
@@ -1393,8 +1393,140 @@ function samePanel(t){
   return `<section class="epanel solo samebox"><h3>Same engine, different power</h3>
     <p class="sub">One engine can be sold at very different outputs. These are engines that power several real cars in the game, matched by name in each car's sourced engine description.</p>
     ${fams.length ? `<div class="samegrid">${fams.map(famHtml).join('')}</div>` : `<p class="missing">No engine of this type appears in enough real cars in the game to compare. The reasons below still apply.</p>`}
-    <h3 style="margin-top:16px">What changes an engine's power</h3>
-    <div class="whygrid">${SAME_WHY.map(([ic, h, d, u]) => `<div class="why"><span class="wic" aria-hidden="true">${ic}</span><div><b>${h}</b><p>${esc(d)} <a href="${u}" target="_blank" rel="noopener">Source</a></p></div></div>`).join('')}</div></section>`;
+    <p class="muted" style="margin:10px 0 0">Two more reasons the same engine gets different numbers: market rules (Toyota quoted the twin-turbo 2JZ-GTE at 280 PS in Japan under the carmakers' agreement, but 320 hp for export, <a href="https://en.wikipedia.org/wiki/Toyota_JZ_engine" target="_blank" rel="noopener">source</a>) and how power is measured (older US "SAE gross" figures were taken without accessories, so they read higher than net, <a href="https://en.wikipedia.org/wiki/Horsepower" target="_blank" rel="noopener">source</a>). Try the rest yourself in the power lab below.</p></section>`;
+}
+// Power lab: start from one real car's sourced power and peak-power revs, then move what changes power. The model is the
+// textbook scaling: power ∝ air burned per stroke × strokes per second × thermal efficiency (ideal Otto cycle for compression).
+// It is a simplified illustration anchored on the sourced figure, not a dyno result.
+const LAB = {xs: [], c: null, unit: 'hp'};
+const ottoEff = r => 1 - Math.pow(r, -0.4);
+const LAB_K = [
+  {k: 'air', ic: '💨', name: 'Boost: air squeezed in', fmt: v => v.toFixed(2) + '×', tip: v => v > 1 ? 'more air in, so more fuel can burn' : v < 1 ? 'less boost than stock' : 'stock',
+    src: 'https://en.wikipedia.org/wiki/Turbocharger'},
+  {k: 've', ic: '🌀', name: 'Cams, intake & exhaust', fmt: v => (v > 0 ? '+' : '') + Math.round(v * 100) + '% fuller', tip: v => v > 0 ? 'freer breathing fills each cylinder more' : v < 0 ? 'choked breathing' : 'stock',
+    src: 'https://en.wikipedia.org/wiki/Volumetric_efficiency'},
+  {k: 'rpm', ic: '⏱️', name: 'Revs at peak power', fmt: v => nfmt(v) + ' rpm', tip: (v, s) => v > s ? 'more power strokes per second' : v < s ? 'fewer power strokes per second' : 'stock',
+    src: 'https://en.wikipedia.org/wiki/Power_band'},
+  {k: 'cr', ic: '🔥', name: 'Compression ratio', fmt: v => v.toFixed(1) + ':1', tip: v => v > 10 ? 'more work from each bang (needs higher octane)' : v < 10 ? 'less work from each bang' : 'assumed stock',
+    src: 'https://en.wikipedia.org/wiki/Compression_ratio'},
+];
+function labPanel(t){
+  if (t === 'Electric') return '';
+  const xs = engCars(t).filter(isReal).map(c => { const h = rv(c, 'power_hp'), r = rpmOne(c);
+    return h && h.value > 0 && r && !/hybrid/i.test(c.cats.aspiration) && !/diesel/i.test(c.cats.fuel + ' ' + engText(c)) ? {c, hp: h.value, rpm: r, boosted: /turbo|super|charg/i.test(c.cats.aspiration)} : null; })
+    .filter(Boolean).sort((a, b) => a.hp - b.hp);
+  if (!xs.length) return '';
+  const road = xs.filter(x => /production/.test(x.c.cats.kind)); LAB.xs = xs; LAB.c = HP.car && xs.find(x => x.c.id === HP.car.c.id) || (road.length ? road : xs)[Math.floor((road.length ? road : xs).length / 2)];
+  return `<section class="epanel solo labbox" id="lab"><h3>Power lab: what changes horsepower?</h3>
+    <p class="sub">Pick a real ${esc(t)} car, then move the sliders. Each one shows how much power it adds or takes away, starting from the car's sourced figure.</p>
+    <label class="labpick">Start from <select id="labcar" data-lab="car" aria-label="Car to start from">${xs.map(x => `<option value="${x.c.id}"${x === LAB.c ? ' selected' : ''}>${esc(x.c.year + ' ' + short(x.c))} · ${nfmt(x.hp)} hp</option>`).join('')}</select></label>
+    <div class="labgrid"><div><div id="labart"></div><div id="labout"></div></div>
+      <div><div id="labctl"></div>
+        <div class="labrow"><button class="lnk" data-labset="reset">Back to stock</button> · <button class="lnk" data-labset="ecu">Try an example ECU tune</button></div>
+        <p class="missing" id="labecu"></p>
+        <p class="muted" style="margin:8px 0 4px">Show power in</p><div class="seg labunit">${['hp', 'PS', 'kW'].map(u => `<button data-labunit="${u}"${u === LAB.unit ? ' class="on"' : ''}>${u}</button>`).join('')}</div>
+      </div></div>
+    <p class="missing">A simplified model, not a dyno: power grows in step with the air burned per stroke and the strokes per second, and compression follows the ideal Otto cycle (the real gain is smaller). Real engines lose some of this to heat and friction, need stronger parts and better fuel, and their torque is not flat across the revs. Diesels are left out. This car's compression ratio isn't in our sources, so 10:1 is assumed (petrol cars typically run 8:1 to 12:1, <a href="https://en.wikipedia.org/wiki/Compression_ratio" target="_blank" rel="noopener">source</a>). 1 PS = 0.986 hp; 1 hp = 0.746 kW (<a href="https://en.wikipedia.org/wiki/Horsepower" target="_blank" rel="noopener">source</a>).</p></section>`;
+}
+function labReset(){
+  const x = LAB.c; LAB.v = {air: 1, ve: 0, rpm: x.rpm, cr: 10}; LAB.ecu = false;
+  const rng = {air: [x.boosted ? .8 : 1, 2, .05], ve: [-.15, .15, .01], rpm: [Math.round(x.rpm * .7 / 100) * 100, Math.round(x.rpm * 1.3 / 100) * 100, 100], cr: [8, 13, .5]};
+  $('#labctl').innerHTML = LAB_K.map(d => `<div class="labk"><div class="labh"><span aria-hidden="true">${d.ic}</span><b>${d.name}</b><output id="labv-${d.k}"></output></div>
+    <input type="range" data-lab="${d.k}" min="${rng[d.k][0]}" max="${rng[d.k][1]}" step="${rng[d.k][2]}" value="${LAB.v[d.k]}" aria-label="${d.name}">
+    <div class="labd"><span id="labt-${d.k}"></span><b id="labd-${d.k}"></b><a href="${d.src}" target="_blank" rel="noopener">source</a></div></div>`).join('');
+  if (!x.boosted) $('#labctl .labk').insertAdjacentHTML('beforeend', '<p class="missing" style="margin:2px 0 0">This car breathes on its own: anything above 1× means adding a turbo or supercharger.</p>');
+  $('#labecu').textContent = ''; drawLab();
+}
+const labUnit = hp => LAB.unit === 'PS' ? hp / 0.98632 : LAB.unit === 'kW' ? hp * 0.7457 : hp;
+function drawLab(){
+  const x = LAB.c, v = LAB.v; if (!x || !$('#labout')) return;
+  const f = {air: v.air, ve: 1 + v.ve, rpm: v.rpm / x.rpm, cr: ottoEff(v.cr) / ottoEff(10)};
+  const hp = x.hp * f.air * f.ve * f.rpm * f.cr, d = hp - x.hp, u = LAB.unit;
+  LAB_K.forEach(k => { $('#labv-' + k.k).textContent = k.fmt(v[k.k]); $('#labt-' + k.k).textContent = k.tip(v[k.k], x.rpm);
+    const dk = x.hp * (f[k.k] - 1); const el = $('#labd-' + k.k); el.textContent = Math.abs(dk) < .5 ? '±0' : (dk > 0 ? '+' : '−') + nfmt(Math.abs(labUnit(dk))) + ' ' + u; el.className = dk > .5 ? 'up' : dk < -.5 ? 'dn' : ''; });
+  const near = CARS.filter(c => isReal(c) && c.id !== x.c.id && short(c) !== short(x.c) && rv(c, 'power_hp')?.value > 0).reduce((b, c) => Math.abs(rv(c, 'power_hp').value - hp) < Math.abs(rv(b, 'power_hp').value - hp) ? c : b);
+  const mx = Math.max(hp, x.hp), n = hp / 100, full = Math.floor(n), part = n - full, nm = hp * 7121 / v.rpm;
+  $('#labout').innerHTML = `<p class="lsum"><b>${nfmt(labUnit(hp))} ${u}</b> <span class="${d > .5 ? 'up' : d < -.5 ? 'dn' : 'muted'}">${Math.abs(d) < .5 ? 'stock' : (d > 0 ? '+' : '−') + nfmt(Math.abs(labUnit(d))) + ' ' + u + ' (' + (d > 0 ? '+' : '−') + Math.abs(d / x.hp * 100).toFixed(0) + '%)'}</span></p>
+    <div class="labbars"><span>Stock</span><span class="trk"><span class="bar s" style="width:${(x.hp / mx * 100).toFixed(1)}%"></span></span><b>${nfmt(labUnit(x.hp))}</b>
+      <span>Now</span><span class="trk"><span class="bar" style="width:${(hp / mx * 100).toFixed(1)}%"></span></span><b>${nfmt(labUnit(hp))}</b></div>
+    <div class="horses" aria-hidden="true">${Array.from({length: Math.min(full, 40)}, (_, i) => `<span style="animation-delay:-${(i * .13).toFixed(2)}s">🐎</span>`).join('')}${part > .05 && full < 40 ? `<span style="opacity:${(.25 + part * .75).toFixed(2)}">🐎</span>` : ''}</div>
+    <p class="muted" style="margin:4px 0">Torque at ${nfmt(v.rpm)} rpm: about ${nfmt(nm)} N·m. About as strong as the <button class="lnk" data-open="${near.id}">${esc(near.year + ' ' + short(near))}</button> (${nfmt(rv(near, 'power_hp').value)} hp).</p>`;
+  // drawing: one cylinder; piston speed follows revs, the gap at the top follows compression, valve lift follows breathing, dots follow air
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, dur = (60 / v.rpm * 260).toFixed(2), top = 58 + 70 / (v.cr - 1), lift = 6 + v.ve * 40,
+    dots = Math.max(2, Math.round(5 * v.air * (1 + v.ve))), tsp = (1.4 / v.air).toFixed(2), turbo = x.boosted || v.air > 1;
+  const anim = (vals, a = 'y') => reduce ? '' : `<animate attributeName="${a}" values="${vals}" dur="${dur}s" repeatCount="indefinite"/>`;
+  $('#labart').innerHTML = `<svg class="lsv esv" viewBox="0 0 400 220" role="img" aria-label="One cylinder: air in, piston, crank">
+    <path d="M10,${turbo ? 40 : 30} C80,30 120,30 160,52" class="wall" fill="none" stroke-width="16" stroke-opacity=".35"/>
+    ${Array.from({length: dots}, (_, i) => `<circle r="${(3 + v.air).toFixed(1)}" fill="#7fd4ff">${reduce ? '' : `<animateMotion dur="${(1.2 / v.air).toFixed(2)}s" begin="-${(i * 1.2 / v.air / dots).toFixed(2)}s" repeatCount="indefinite" path="M10,${turbo ? 40 : 30} C80,30 120,30 160,52"/>`}</circle>`).join('')}
+    ${turbo ? `<g transform="translate(46,48)"><circle r="20" class="wall"/><g>${reduce ? '' : `<animateTransform attributeName="transform" type="rotate" values="0;360" dur="${tsp}s" repeatCount="indefinite"/>`}${[0, 60, 120, 180, 240, 300].map(a => `<line x1="0" y1="0" x2="${(15 * Math.cos(a * Math.PI / 180)).toFixed(1)}" y2="${(15 * Math.sin(a * Math.PI / 180)).toFixed(1)}" stroke="#7fd4ff" stroke-width="3"/>`).join('')}</g><text y="36" text-anchor="middle">turbo</text></g>` : `<text x="40" y="20" text-anchor="middle">air</text>`}
+    <rect x="150" y="50" width="100" height="140" rx="4" class="wall" fill="none"/>
+    <line x1="175" y1="30" x2="175" y2="${(50 + lift).toFixed(1)}" stroke="#c9cdf2" stroke-width="4"/><line x1="163" y1="${(50 + lift).toFixed(1)}" x2="187" y2="${(50 + lift).toFixed(1)}" stroke="#c9cdf2" stroke-width="5" stroke-linecap="round"/>
+    <text x="300" y="44">valve lift</text><text x="300" y="60" class="muted">${v.ve >= 0 ? '+' : ''}${Math.round(v.ve * 100)}%</text>
+    <rect x="152" width="96" height="${(top - 52).toFixed(1)}" y="52" fill="#fea71d" opacity=".25">${anim(`${top - 52};92;${top - 52}`, 'height')}</rect>
+    <rect x="154" width="92" height="26" rx="3" fill="#7d83b8" y="${top.toFixed(1)}">${anim(`${top.toFixed(1)};144;${top.toFixed(1)}`)}</rect>
+    <text x="300" y="100">top gap at</text><text x="300" y="116">${v.cr.toFixed(1)}:1</text>
+    <text x="300" y="156">${nfmt(v.rpm)} rpm</text><text x="300" y="172">(slowed right down)</text>
+    <line x1="150" y1="${top.toFixed(1)}" x2="250" y2="${top.toFixed(1)}" stroke="var(--neon)" stroke-dasharray="4 4"/></svg>`;
+  motionCheck($('#labart'));
+}
+function labSet(kind){
+  const x = LAB.c;
+  if (kind === 'reset') return labReset();
+  // An example only: a turbo car gets 15% more boost and the same revs; a non-turbo car gets a 5% higher rev limit and freer breathing.
+  LAB.v = x.boosted ? {air: 1.15, ve: 0, rpm: x.rpm, cr: 10} : {air: 1, ve: .04, rpm: Math.round(x.rpm * 1.05 / 100) * 100, cr: 10};
+  document.querySelectorAll('#labctl input').forEach(i => i.value = LAB.v[i.dataset.lab]);
+  $('#labecu').textContent = 'An ECU tune changes no parts: it rewrites the boost, rev limit, fuel and spark timing. ' + (x.boosted ? 'This example asks for 15% more boost.' : 'This example raises the rev limit 5% and opens the valves a little longer (variable valve timing).') + ' These are example amounts, not a real tune\'s figures.';
+  drawLab();
+}
+
+// Maker vs maker: two real cars with the same engine type side by side, from their sourced specs.
+const VS = {xs: []};
+function vsPanel(t){
+  const xs = engCars(t).filter(isReal).filter(c => rv(c, 'power_hp')?.value > 0).sort((a, b) => (a.cats.maker || '').localeCompare(b.cats.maker || '') || a.year - b.year);
+  const road = xs.filter(c => /production/.test(c.cats.kind)), count = {};
+  road.forEach(c => count[c.maker] = (count[c.maker] || 0) + 1);
+  const makers = Object.keys(count).sort((a, b) => count[b] - count[a]);
+  if (new Set(xs.map(c => c.maker)).size < 2) return '';
+  const pref = [['bmw', 'mercedes-amg'], ['bmw', 'mercedes-benz'], ['ferrari', 'lamborghini'], ['nissan', 'toyota'], ['honda', 'toyota'], ['chevrolet', 'ford'], ['porsche', 'subaru']];
+  const pair = pref.find(([a, b]) => count[a] && count[b]) || (makers.length >= 2 ? makers.slice(0, 2) : [...new Set(xs.map(c => c.maker))].slice(0, 2));
+  const best = m => (road.filter(c => c.maker === m).length ? road : xs).filter(c => c.maker === m).sort((a, b) => rv(b, 'power_hp').value - rv(a, 'power_hp').value)[0];
+  VS.xs = xs; VS.a = best(pair[0]); VS.b = best(pair[1]);
+  const groups = [...new Set(xs.map(c => c.cats.maker))];
+  const sel = (id, cur) => `<select id="${id}" data-vs="1" aria-label="Car to compare">${groups.map(g => `<optgroup label="${esc(g)}">${xs.filter(c => c.cats.maker === g).map(c => `<option value="${c.id}"${c === cur ? ' selected' : ''}>${esc(c.year + ' ' + short(c))}</option>`).join('')}</optgroup>`).join('')}</select>`;
+  return `<section class="epanel solo vsbox"><h3>Maker vs maker: two ${esc(t)}s</h3>
+    <p class="sub">Same kind of engine, different makers. Pick any two real cars; every figure is from their sourced specs.</p>
+    <div class="vspick">${sel('vsa', VS.a)}<b>vs</b>${sel('vsb', VS.b)}</div><div id="vsout"></div></section>`;
+}
+function drawVs(){
+  if (!$('#vsout')) return;
+  const a = CARS.find(c => c.id === +$('#vsa').value), b = CARS.find(c => c.id === +$('#vsb').value);
+  const g = (c, f) => rv(c, f)?.value ?? null, L = c => g(c, 'displacement_cc'), cyl = c => g(c, 'cylinders'), hyb = c => /hybrid/i.test(c.cats.aspiration);
+  const per = c => L(c) && cyl(c) ? L(c) / cyl(c) : null, hpl = c => L(c) && !hyb(c) ? g(c, 'power_hp') / (L(c) / 1000) : null, rpm = c => rpmOne(c);
+  const rows = [
+    ['Engine size', c => L(c), v => litres(v)], ['Each cylinder', per, v => nfmt(v) + ' cc'], ['Power', c => g(c, 'power_hp'), v => nfmt(v) + ' hp'],
+    ['Torque', c => g(c, 'torque_nm'), v => nfmt(v) + ' N·m'], ['Peak power at', rpm, v => nfmt(v) + ' rpm'], ['Power per litre', hpl, v => nfmt(v) + ' hp/L'],
+  ];
+  const name = c => esc(c.cats.maker), head = c => `<button class="lnk" data-open="${c.id}">${esc(c.year + ' ' + short(c))}</button><small>${esc(g(c, 'engine') ?? rv(c, 'engine')?.value ?? String(c.record?.real_specs?.engine?.value ?? ''))}</small><small>${esc(c.cats.aspiration || '')}${hyb(c) ? ' (power is engine + motors combined)' : ''}</small>`;
+  const out = rows.map(([lab, fn, fm]) => { const va = fn(a), vb = fn(b); if (va == null && vb == null) return '';
+    const mx = Math.max(va || 0, vb || 0) || 1, wa = va == null ? '' : `style="width:${(va / mx * 100).toFixed(1)}%"`, wb = vb == null ? '' : `style="width:${(vb / mx * 100).toFixed(1)}%"`;
+    return `<div class="vsr"><span class="vsl">${lab}</span><b class="${va > vb ? 'win' : ''}">${va == null ? 'not sourced' : fm(va)}</b><span class="vtrk l"><span class="bar" ${wa}></span></span><span class="vtrk"><span class="bar b" ${wb}></span></span><b class="${vb > va ? 'win' : ''}">${vb == null ? 'not sourced' : fm(vb)}</b></div>`; }).join('');
+  // plain-language differences from the figures above
+  const pct = (x, y) => Math.round((x / y - 1) * 100), notes = [], A = name(a), B = name(b);
+  if (a === b) notes.push('Pick two different cars to compare.');
+  else {
+    if (L(a) && L(b) && Math.abs(pct(L(a), L(b))) >= 5) { const [big, sm] = L(a) > L(b) ? [a, b] : [b, a]; notes.push(`The ${name(big)} engine is bigger: ${litres(L(big))} against ${litres(L(sm))}, ${pct(L(big), L(sm))}% more room for air and fuel.`); }
+    else if (L(a) && L(b)) notes.push(`Both engines are about the same size (${litres(L(a))} and ${litres(L(b))}).`);
+    if (hpl(a) && hpl(b) && Math.abs(pct(hpl(a), hpl(b))) >= 5) { const [hi, lo] = hpl(a) > hpl(b) ? [a, b] : [b, a]; const why = [];
+      if (/turbo|super|charg/i.test(hi.cats.aspiration) && !/turbo|super|charg/i.test(lo.cats.aspiration)) why.push(`it is ${hi.cats.aspiration.toLowerCase()} and the other breathes on its own`);
+      if (rpm(hi) && rpm(lo) && rpm(hi) > rpm(lo) * 1.05) why.push(`it revs higher (${nfmt(rpm(hi))} against ${nfmt(rpm(lo))} rpm)`);
+      notes.push(`The ${name(hi)} gets ${pct(hpl(hi), hpl(lo))}% more power from each litre${why.length ? ': ' + why.join(', and ') : ''}.`); }
+    if (rpm(a) && rpm(b) && Math.abs(rpm(a) - rpm(b)) >= 300 && !notes.some(n => n.includes('revs higher'))) { const [hi, lo] = rpm(a) > rpm(b) ? [a, b] : [b, a]; notes.push(`The ${name(hi)} makes its peak power higher up: ${nfmt(rpm(hi))} rpm against ${nfmt(rpm(lo))}.`); }
+    if (g(a, 'torque_nm') && g(b, 'torque_nm') && g(a, 'power_hp') && g(b, 'power_hp')) { const ta = g(a, 'torque_nm') / g(a, 'power_hp'), tb = g(b, 'torque_nm') / g(b, 'power_hp');
+      if (Math.abs(ta / tb - 1) > .12) { const [hi] = ta > tb ? [a, b] : [b, a]; notes.push(`For its power, the ${name(hi)} has more torque, so it pulls harder before reaching its peak-power revs.`); } }
+    if (hyb(a) || hyb(b)) notes.push('A hybrid\'s power includes its electric motors, so its power per litre is not shown.');
+  }
+  $('#vsout').innerHTML = `<div class="vshead"><div>${head(a)}</div><div>${head(b)}</div></div><div class="vsrows">${out}</div>
+    <ul class="vsnotes">${notes.map(n => `<li>${n}</li>`).join('')}</ul>`;
 }
 // By the numbers: from the sourced records of the cars with this engine type.
 function engNumbers(t){
@@ -1453,7 +1585,7 @@ function openEngine(t){
         <h3 style="font:600 22px/1.1 var(--display);margin:18px 0 8px">How it works</h3><p style="margin:0 0 10px">${esc(e.how)}</p>
         <h3 style="font:600 22px/1.1 var(--display);margin:8px 0 8px">Why people love it</h3><p style="margin:0">${esc(e.feel)}</p>
         <p class="missing">The drawing shows the layout and the pistons firing in turn; it is not the real firing order or to scale. Read more on <a href="https://en.wikipedia.org/wiki/${e.wiki}" target="_blank" rel="noopener">Wikipedia</a>.</p></div></div>
-    ${litrePanel(t)}${hpPanel(t)}${t === 'Electric' ? '' : samePanel(t)}${racePanel(t)}
+    ${litrePanel(t)}${hpPanel(t)}${t === 'Electric' ? '' : samePanel(t)}${labPanel(t)}${vsPanel(t)}${racePanel(t)}
     <div class="e-body">
       <div>${stats.some(Boolean) ? `<h3>Standouts among the real cars</h3><div class="e-stats">${stats.join('')}</div>` : ''}${nums.perLHtml}</div>
       <div>${nums.mix}${nums.sits}</div>
@@ -1463,7 +1595,7 @@ function openEngine(t){
       ${borrowed.length ? `<div><h3>Borrowed engines</h3><p class="missing" style="margin-top:0">Cars in the game powered by another maker's ${esc(t)}, checked against each car's sourced engine description.</p>${miniCars(borrowed.map(c => ({c, sub: BORROWED[c.id] + ' engine'})))}</div>` : ''}</div>` : ''}
     <div style="padding:0 28px 28px"><h3 style="font:600 22px/1.1 var(--display);margin:0 0 12px">Try it in the game: the top ${best.length} by class</h3>
       ${miniCars(best.map(c => ({c, sub: (c.cls || '') + ' ' + c.pi})))}</div>`, '#engine-' + encodeURIComponent(t));
-  motionCheck($('#detail')); fillRace(false); drawLitre(); drawHp();
+  motionCheck($('#detail')); fillRace(false); drawLitre(); drawHp(); if ($('#labctl')) labReset(); drawVs();
 }
 function showEngAsp(v){
   const [t, id] = v.split('|'), a = AIR.find(x => x.id === id); if (!a) return;
@@ -2036,12 +2168,14 @@ function drawTune(id){
 }
 
 // Events
-document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); if (e.target.dataset?.tv) drawTune(e.target.dataset.tv); if (e.target.id === 'lper') { LIT.per = +e.target.value; LIT.car = null; drawLitre(); } });
+document.addEventListener('input', e => { if (e.target.classList?.contains('pick')) suggest(e.target); if (e.target.id === 'revs') setRevs(e.target.dataset.t, +e.target.value); if (e.target.dataset?.tv) drawTune(e.target.dataset.tv); if (e.target.dataset?.lab) { const k = e.target.dataset.lab; if (k === 'car') { LAB.c = LAB.xs.find(x => x.c.id === +e.target.value); labReset(); } else { LAB.v[k] = +e.target.value; $('#labecu').textContent = ''; drawLab(); } } if (e.target.dataset?.vs) drawVs(); if (e.target.id === 'lper') { LIT.per = +e.target.value; LIT.car = null; drawLitre(); } });
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-hp],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
+  const t = e.target.closest('[data-open],[data-k],#clear,#d-close,#nextFeature,[data-view],[data-pick],[data-unpick],[data-compare],#go,[data-maker],[data-designer],[data-engine],[data-showengine],[data-engasp],#raceGo,[data-race],[data-tjump],[data-litre],[data-hp],[data-labset],[data-labunit],[data-legend],[data-family],[data-airopen],[data-showair],#floor');
   if (!t) return;
   if (t.dataset.view) { if ($('#detail').open) $('#detail').close(); setView(t.dataset.view); window.scrollTo(0, 0); return; }
   if (t.dataset.engine) { openEngine(t.dataset.engine); return; }
+  if (t.dataset.labset) { labSet(t.dataset.labset); return; }
+  if (t.dataset.labunit) { LAB.unit = t.dataset.labunit; document.querySelectorAll('[data-labunit]').forEach(b => b.classList.toggle('on', b === t)); drawLab(); return; }
   if (t.dataset.hp) { const x = HP.xs.find(x => x.c.id === +t.dataset.hp); if (x) { HP.car = x; drawHp(); } return; }
   if (t.dataset.litre) { const x = LIT.xs.find(x => x.c.id === +t.dataset.litre); if (x) { LIT.per = Math.round(x.cc / x.n); LIT.car = x; drawLitre(); } return; }
   if (t.dataset.tjump) { $('#' + t.dataset.tjump)?.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
