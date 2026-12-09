@@ -12,7 +12,8 @@ Filter by class and rarity, then in two panels: **Car filters** (maker, decade, 
 game-vs-real power gap) and **Engine filters** (engine type, cylinders, aspiration, fuel, engine size in cc, power, torque,
 the revs where peak power arrives, power-to-weight, engine position).
 The **Engines** section explains each of the 18 kinds of engine in the game with a running drawing, the standout real cars
-for that engine and the best ones to try in the game; every car page links to its engine. Each engine page also has a
+for that engine and the best ones to try in the game; every car page links to its engine, and an engine page opened from a car starts every section from that car (its cylinder
+size, horsepower, power lab, maker comparison and place in the race), with the smallest and biggest still shown. Each engine page also has a
 revs slider with a rev counter (its pink band is where the real cars of that type make peak power), a "How big is it?"
 section (the litre figure animated with that engine's cylinder count, in soda cans, with its real smallest and biggest), a
 a "How strong is it?" horsepower section (a turning crank, horses of 100 hp, kW, and torque at the peak-power revs
